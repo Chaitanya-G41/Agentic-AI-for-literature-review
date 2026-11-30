@@ -37,7 +37,10 @@ export default function MermaidViewer({ chartCode, title, diagramId }) {
       if (!chartCode) return;
       try {
         setError(null);
-        const uniqueId = `mermaid-${diagramId || 'diag'}-${Date.now()}`;
+        const safeId = String(diagramId || 'diag')
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]/g, '_');
+        const uniqueId = `mermaid_${safeId}_${Date.now()}`.replace(/[^a-zA-Z0-9_-]/g, '_');
         const { svg: renderedSvg } = await mermaid.render(uniqueId, chartCode);
         if (isMounted) {
           setSvg(renderedSvg);

@@ -16,18 +16,21 @@ mermaid.initialize({
     fontSize: '12px',
   },
   securityLevel: 'loose',
+  suppressErrorRendering: true,
 })
 
 const LABELS = {
   methodology_flowchart: 'Methodology Flowchart',
   themes_mindmap: 'Thematic Clusters',
   research_gaps_flowchart: 'Research Gaps',
+  six_agent_pipeline: 'Six-Agent Pipeline',
+  'Six-agent pipeline': 'Six-Agent Pipeline',
 }
 
 let renderSequence = 0
 
 function applySvgDimensions(svgEl, zoom) {
-  if (!svgEl) return
+  if (!svgEl || !svgEl.style) return
   svgEl.style.height = 'auto'
   svgEl.style.transition = 'width 0.2s ease, max-width 0.2s ease, transform 0.2s ease'
 
@@ -35,7 +38,7 @@ function applySvgDimensions(svgEl, zoom) {
   if (svgEl.viewBox && svgEl.viewBox.baseVal && svgEl.viewBox.baseVal.width > 0) {
     vbWidth = svgEl.viewBox.baseVal.width
   } else {
-    const vbAttr = svgEl.getAttribute('viewBox')
+    const vbAttr = svgEl.getAttribute?.('viewBox')
     if (vbAttr) {
       const parts = vbAttr.split(/[\s,]+/)
       if (parts.length >= 4) {
@@ -47,8 +50,8 @@ function applySvgDimensions(svgEl, zoom) {
   // Diagnostic assessment diagrams (single card) or narrow compact charts
   // should render as readable, well-proportioned horizontal cards rather than collapsing into narrow pillars
   const isDiagnostic = !!(
-    svgEl.querySelector('.diagStyle') ||
-    svgEl.querySelector('[class*="diagStyle"]') ||
+    svgEl.querySelector?.('.diagStyle') ||
+    svgEl.querySelector?.('[class*="diagStyle"]') ||
     svgEl.textContent?.includes('Diagnostic Assessment')
   )
 
@@ -92,15 +95,33 @@ function Chart({ code, id }) {
     if (!ref.current || !code) return
 
     setErr(null)
-    ref.current.innerHTML = ''
+    if (ref.current) {
+      ref.current.innerHTML = ''
+    }
 
-    const clean = code
+    const clean = String(code || '')
       .replace(/^```mermaid\s*/i, '')
       .replace(/```\s*$/, '')
       .replace(/^%%(?!\{init)[^\n]*\n?/gm, '')
       .trim()
 
-    const uniqueId = `mermaid-${id}-${++renderSequence}`
+    if (!clean) return
+
+    // Sanitize diagram ID to guarantee a valid CSS identifier and prevent null DOM queries
+    const safeId = String(id || 'chart')
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]/g, '_')
+
+    const uniqueId = `mermaid_${safeId}_${Date.now()}_${++renderSequence}`.replace(/[^a-zA-Z0-9_-]/g, '_')
+
+    const cleanupTempElements = () => {
+      try {
+        document.getElementById(uniqueId)?.remove()
+        document.getElementById(`d${uniqueId}`)?.remove()
+      } catch {
+        // Safe no-op if elements are already cleaned up
+      }
+    }
 
     try {
       mermaid.render(uniqueId, clean)
@@ -115,18 +136,21 @@ function Chart({ code, id }) {
           }
         })
         .catch(e => {
+          cleanupTempElements()
           if (!isCancelled) {
-            setErr(e.message || String(e))
+            setErr(e?.message || String(e))
           }
         })
     } catch (e) {
+      cleanupTempElements()
       if (!isCancelled) {
-        setErr(e.message || String(e))
+        setErr(e?.message || String(e))
       }
     }
 
     return () => {
       isCancelled = true
+      cleanupTempElements()
     }
   }, [code, id])
 
