@@ -68,7 +68,7 @@ export default function ReviewInfoModal({ kind, onClose, corpus, content }) {
         <button autoFocus onClick={onClose} aria-label="Close dialog"><X size={20} /></button>
       </div>
       {architecture ? <>        <p>Six specialized agents communicate through structured JSON and Pydantic models. NVIDIA NIM uses <code>nvidia/nemotron-3.5-bolt-e4b</code>; Gemini 2.5 Flash is the secondary provider.</p>
-        <MermaidDiagrams diagrams={{ 'Six-agent pipeline': PIPELINE }} />
+        <MermaidDiagrams diagrams={{ six_agent_pipeline: PIPELINE }} />
         <div className={styles.tableWrap}><table><thead><tr><th>Agent</th><th>Responsibility</th><th>Communication schema</th><th>Fallback</th></tr></thead>
           <tbody>{AGENTS.map(row => <tr key={row[0]}>{row.map(cell => <td key={cell}>{cell}</td>)}</tr>)}</tbody></table></div>
         <p>Call counts describe logical requests per stage; provider retries and fallback attempts can add API calls. Typed validation checks structure, not scientific truth.</p>
