@@ -72,7 +72,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
             const inc = data.candidates
               .filter(c => c.decision === 'Include')
               .map(c => c.arxiv_id || c.id)
-            setSelectedIds(inc.length ? inc : data.candidates.map(c => c.arxiv_id || c.id))
+            setSelectedIds(inc)
           }
         })
         .catch(() => {})
@@ -94,7 +94,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
           query: query.trim(),
           max_candidates: maxResults,
           max_results: maxResults,
-          recency_weight: 0.20,
+          recency_weight: 0,
           inclusion_criteria: inclusionCriteria.trim(),
           exclusion_criteria: exclusionCriteria.trim(),
         }),
@@ -119,12 +119,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
       }
 
       const included = list.filter(p => p.decision === 'Include').map(p => p.arxiv_id || p.id)
-      if (included.length > 0) {
-        setSelectedIds(included)
-      } else {
-        const nonExcluded = list.filter(p => p.decision !== 'Exclude').map(p => p.arxiv_id || p.id)
-        setSelectedIds(nonExcluded.length ? nonExcluded : list.map(p => p.arxiv_id || p.id))
-      }
+      setSelectedIds(included)
     } catch (err) {
       setScreenError(err.message || 'Failed to screen arXiv.')
     } finally {
@@ -547,7 +542,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
                               const id = p.arxiv_id || p.id
                               const isSelected = selectedIds.includes(id)
                               const scoreVal = typeof p.relevance_score === 'number'
-                                ? Math.round(p.relevance_score > 1 ? p.relevance_score : p.relevance_score * 100)
+                                ? Math.round(p.relevance_score)
                                 : null
 
                               return (
