@@ -19,6 +19,11 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from dotenv import load_dotenv
 from src.paper_identity import pdf_id, read_schema, store_upload
+from src.corpus_store import review_lock, read_review, save_review, include_paper
+from pathlib import Path
+import tempfile
+import shutil
+import pymupdf
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(BASE_DIR, ".env"))
@@ -66,6 +71,7 @@ class SaveScreeningRequest(BaseModel):
 
 
 class DownloadRequest(BaseModel):
+    allow_versions: bool = False
     papers: List[Dict[str, Any]]
     query: Optional[str] = ""
 
@@ -223,10 +229,11 @@ def get_corpus():
 
     active_ids = _get_active_corpus_ids()
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
-    if active_ids:
+    if active_ids or os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         active_set = set(active_ids)
         pdf_files = [p for p in pdf_files if pdf_id(p) in active_set]
 
+    review = read_review(DATA_DIR, PDF_DIR)
     papers = []
 
     for pdf_path in pdf_files:
@@ -271,6 +278,11 @@ def get_corpus():
             except Exception:
                 pass
 
+        saved_meta = review.get("papers", {}).get(paper_id, {})
+        meta["sources"] = saved_meta.get("sources", [{"type": "arxiv" if re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", paper_id) else "upload"}])
+        meta["active"] = True
+        if not os.path.exists(schema_file) and saved_meta.get("title"):
+            meta["title"] = saved_meta["title"]
         paper_fig_dir = os.path.join(FIGURES_DIR, paper_id)
         if os.path.exists(paper_fig_dir):
             figs = [
@@ -393,7 +405,7 @@ def _load_paper_schemas(active_ids: Optional[List[str]] = None) -> List[Any]:
     from src.agents.extraction import PaperSchema
     if active_ids is None:
         active_ids = _get_active_corpus_ids()
-    if active_ids:
+    if active_ids or os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         schema_files = [os.path.join(SCHEMAS_DIR, f"{pid}_schema.json") for pid in active_ids if os.path.exists(os.path.join(SCHEMAS_DIR, f"{pid}_schema.json"))]
     else:
         schema_files = sorted(glob.glob(os.path.join(SCHEMAS_DIR, "*_schema.json")))
@@ -807,89 +819,92 @@ def get_screening_api():
 
 @app.post("/api/download-papers")
 def download_selected(req: DownloadRequest):
-    """Downloads approved candidate papers to data/pdf_corpus/ and updates active review."""
-    try:
-        from src.ingestion.screening_agent import RelevanceScreeningAgent
-        agent = RelevanceScreeningAgent()
-
-        paper_ids = [str(p.get("arxiv_id") or p.get("id")).strip() for p in req.papers if (p.get("arxiv_id") or p.get("id"))]
-
-        # Clean out any old PDFs in PDF_DIR that are NOT part of the new selection
-        if os.path.exists(PDF_DIR):
-            for old_pdf in glob.glob(os.path.join(PDF_DIR, "*.pdf")):
-                old_id = os.path.basename(old_pdf).split("_")[0]
-                if old_id not in paper_ids:
-                    try:
-                        os.remove(old_pdf)
-                    except Exception:
-                        pass
-
-        saved = agent.download_papers(req.papers, output_dir=PDF_DIR)
-
-        # Track active paper IDs and review query
-        active_file = os.path.join(DATA_DIR, "active_review.json")
-        
-        # Determine active topic / query
-        active_query = (req.query or "").strip()
-        if not active_query:
-            scr_file = os.path.join(DATA_DIR, "screening_results.json")
-            if os.path.exists(scr_file):
-                try:
-                    with open(scr_file, "r", encoding="utf-8") as sf:
-                        active_query = json.load(sf).get("query", "").strip()
-                except Exception:
-                    pass
-
-        try:
-            with open(active_file, "w", encoding="utf-8") as f:
-                json.dump({
-                    "active_paper_ids": paper_ids,
-                    "query": active_query,
-                    "count": len(paper_ids),
-                    "timestamp": datetime.now(timezone.utc).isoformat()
-                }, f, indent=2)
-        except Exception:
-            pass
-
-        if active_query:
-            aq_file = os.path.join(DATA_DIR, "active_query.json")
+    """Add successfully downloaded papers to the current review."""
+    from src.ingestion.screening_agent import RelevanceScreeningAgent
+    failures, imported = [], []
+    with tempfile.TemporaryDirectory() as staging:
+        for paper in req.papers:
+            key = str(paper.get("arxiv_id") or paper.get("id") or "")
+            if not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", key):
+                failures.append({"paper_id": key, "error": "A valid arXiv ID is required"})
+                continue
+            candidate = dict(paper, arxiv_id=key)
+            saved = RelevanceScreeningAgent().download_papers([candidate], output_dir=staging)
+            if not saved:
+                failures.append({"paper_id": key, "error": "Download failed"})
+                continue
             try:
-                with open(aq_file, "w", encoding="utf-8") as aqf:
-                    json.dump({"query": active_query}, aqf, indent=2)
-            except Exception:
-                pass
+                content = Path(saved[0]).read_bytes()
+                with pymupdf.open(stream=content, filetype="pdf") as doc:
+                    if not len(doc):
+                        raise ValueError("PDF has no pages")
+                with review_lock(DATA_DIR):
+                    os.makedirs(PDF_DIR, exist_ok=True)
+                    review = read_review(DATA_DIR, PDF_DIR)
+                    related = [p for p in Path(PDF_DIR).glob("*.pdf")
+                               if re.sub(r"v\d+$", "", pdf_id(p)) == re.sub(r"v\d+$", "", key)
+                               and p.read_bytes() != content]
+                    if related and not req.allow_versions:
+                        failures.append({"paper_id": key, "error": "A different version is stored locally",
+                                         "confirmation_required": True})
+                        continue
+                    if any(pdf_id(p) == key for p in related):
+                        failures.append({"paper_id": key, "error": "This ID already belongs to different PDF content"})
+                        continue
+                    matching = [
+                        p for p in Path(PDF_DIR).glob("*.pdf")
+                        if p.read_bytes() == content
+                    ]
+                    dest = matching[0] if matching else Path(PDF_DIR) / Path(saved[0]).name
+                    if not matching:
+                        shutil.copyfile(saved[0], dest)
+                    include_paper(review, dest, {"type": "arxiv", "id": key}, paper.get("title"))
+                    if not review.get("query"):
+                        review["query"] = (req.query or "").strip()
+                    save_review(DATA_DIR, review)
+                    imported.append(str(dest))
+            except (OSError, ValueError, RuntimeError) as error:
+                failures.append({"paper_id": key, "error": str(error)})
+    return {"downloaded": imported, "count": len(imported), "failures": failures,
+            "active_ids": _get_active_corpus_ids()}
 
-        return {"downloaded": saved, "count": len(saved), "active_ids": paper_ids}
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/api/review")
+def get_review():
+    return read_review(DATA_DIR, PDF_DIR)
+
+
+class ReviewSelection(BaseModel):
+    paper_id: Optional[str] = None
+    included: Optional[bool] = None
+    query: Optional[str] = None
+
+
+@app.post("/api/review")
+def update_review(req: ReviewSelection):
+    with review_lock(DATA_DIR):
+        review = read_review(DATA_DIR, PDF_DIR)
+        if req.paper_id is not None:
+            if req.included:
+                paths = [p for p in Path(PDF_DIR).glob("*.pdf") if pdf_id(p) == req.paper_id]
+                if len(paths) != 1:
+                    raise HTTPException(status_code=404, detail="Paper PDF is unavailable")
+                if req.paper_id not in review["active_paper_ids"]:
+                    review["active_paper_ids"].append(req.paper_id)
+            else:
+                review["active_paper_ids"] = [p for p in review["active_paper_ids"] if p != req.paper_id]
+        if req.query is not None:
+            review["query"] = req.query.strip()
+        save_review(DATA_DIR, review)
+        return review
 
 
 @app.post("/api/load-benchmark")
 def load_benchmark_corpus_api():
-    """Downloads the default 12 benchmark Agentic AI papers."""
-    try:
-        # Clear out current corpus first
-        clear_corpus_api()
-
-        from src.ingestion.downloader import download_benchmark_corpus, BENCHMARK_PAPERS
-        download_benchmark_corpus()
-        benchmark_ids = [p["arxiv_id"] for p in BENCHMARK_PAPERS if "arxiv_id" in p]
-
-        active_file = os.path.join(DATA_DIR, "active_review.json")
-        try:
-            with open(active_file, "w", encoding="utf-8") as f:
-                json.dump({
-                    "active_paper_ids": benchmark_ids,
-                    "query": "Agentic AI Multi-Agent Benchmark",
-                    "count": len(benchmark_ids),
-                    "timestamp": datetime.now(timezone.utc).isoformat()
-                }, f, indent=2)
-        except Exception:
-            pass
-
-        return {"status": "success", "message": "12 Benchmark Papers Downloaded", "active_ids": benchmark_ids}
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    """Add the sample benchmark through the same import path as selected papers."""
+    from src.ingestion.downloader import BENCHMARK_PAPERS
+    return download_selected(DownloadRequest(papers=BENCHMARK_PAPERS,
+                                            query="Agentic AI Multi-Agent Benchmark"))
 
 
 def _get_active_corpus_ids() -> List[str]:
@@ -904,8 +919,7 @@ def _get_active_corpus_ids() -> List[str]:
             with open(active_file, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 ids = data.get("active_paper_ids", [])
-                if ids:
-                    return [str(pid).split("_")[0].strip() for pid in ids if str(pid).strip()]
+                return [str(pid).strip() for pid in ids if str(pid).strip()]
         except Exception:
             pass
 
@@ -917,31 +931,15 @@ def _get_active_corpus_ids() -> List[str]:
 
 @app.post("/api/clear-corpus")
 def clear_corpus_api():
-    """Clears workspace session markers, active PDFs, and stale comparison files for a fresh topic review."""
-    for fpath in [
-        os.path.join(DATA_DIR, "active_review.json"),
-        os.path.join(DATA_DIR, "active_query.json"),
-        os.path.join(DATA_DIR, "screening_results.json"),
-        os.path.join(DATA_DIR, "gap_analysis.json"),
-        os.path.join(DATA_DIR, "comparative_analysis.json"),
-        os.path.join(REPORTS_DIR, "diagram_data.json"),
-        os.path.join(REPORTS_DIR, "literature_review_report.md"),
-    ]:
-        if os.path.exists(fpath):
-            try:
-                os.remove(fpath)
-            except Exception:
-                pass
-
-    # Remove active PDFs from corpus directory so previous review papers are not carried over
-    if os.path.exists(PDF_DIR):
-        for pdf_path in glob.glob(os.path.join(PDF_DIR, "*.pdf")):
-            try:
-                os.remove(pdf_path)
-            except Exception:
-                pass
-
-    return {"status": "cleared", "message": "Workspace initialized for fresh topic exploration"}
+    """Start a new review while retaining the local paper library."""
+    with review_lock(DATA_DIR):
+        review = {"active_paper_ids": [], "papers": {}, "query": ""}
+        save_review(DATA_DIR, review)
+        for name in ("active_query.json", "screening_results.json"):
+            path = Path(DATA_DIR) / name
+            if path.exists():
+                path.unlink()
+    return {"status": "cleared"}
 
 
 @app.post("/api/run-agent/extraction")
@@ -954,7 +952,7 @@ def run_extraction_agent_api():
 
     active_ids = _get_active_corpus_ids()
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
-    if active_ids:
+    if active_ids or os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         active_set = set(active_ids)
         pdf_files = [p for p in pdf_files if pdf_id(p) in active_set]
 
@@ -963,6 +961,8 @@ def run_extraction_agent_api():
     skipped = []
 
     if not pdf_files:
+        if os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
+            raise HTTPException(status_code=400, detail="Select at least one paper first")
         existing_schemas = glob.glob(os.path.join(SCHEMAS_DIR, "*_schema.json"))
         if existing_schemas:
             for s_path in existing_schemas:
@@ -1022,7 +1022,7 @@ def run_summarizer_agent_api():
         for pid in active_ids
         if os.path.exists(os.path.join(SCHEMAS_DIR, f"{pid}_schema.json"))
     ]
-    if not schema_files:
+    if not schema_files and not os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         # Fallback to all schemas if no PDFs in corpus
         schema_files = sorted(glob.glob(os.path.join(SCHEMAS_DIR, "*_schema.json")))
 
@@ -1048,7 +1048,7 @@ def run_comparative_agent_api():
     from src.agents.comparative import run_comparative_analysis
     try:
         active_ids = _get_active_corpus_ids()
-        comp_analysis = run_comparative_analysis(target_paper_ids=active_ids if active_ids else None)
+        comp_analysis = run_comparative_analysis(target_paper_ids=active_ids)
         return {"status": "completed", "comparative": comp_analysis.dict() if hasattr(comp_analysis, "dict") else comp_analysis}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
@@ -1061,7 +1061,7 @@ def run_research_gap_agent_api():
     from src.agents.extraction import PaperSchema
 
     active_ids = _get_active_corpus_ids()
-    if active_ids:
+    if active_ids or os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         schema_files = [
             os.path.join(SCHEMAS_DIR, f"{pid}_schema.json")
             for pid in active_ids
@@ -1098,7 +1098,7 @@ def run_report_agent_api():
     from src.agents.research_gap import run_research_gap_agent
 
     active_ids = _get_active_corpus_ids()
-    if active_ids:
+    if active_ids or os.path.exists(os.path.join(DATA_DIR, "active_review.json")):
         schema_files = [
             os.path.join(SCHEMAS_DIR, f"{pid}_schema.json")
             for pid in active_ids
@@ -1123,7 +1123,7 @@ def run_report_agent_api():
         with open(sum_file, "r", encoding="utf-8") as f:
             summaries.append(ComprehensivePaperSummary(**json.load(f)))
 
-    comp = run_comparative_analysis(target_paper_ids=active_ids if active_ids else None)
+    comp = run_comparative_analysis(target_paper_ids=active_ids)
     
     # Use cached gap analysis from Stage 4 if available to avoid duplicate LLM invocation
     gaps = None
@@ -1182,25 +1182,18 @@ async def upload_pdf(request: Request, filename: Optional[str] = Query(None)):
     if not fname.lower().endswith(".pdf"):
         fname += ".pdf"
 
-    dest = store_upload(PDF_DIR, fname, content)
-    paper_id = pdf_id(dest)
-    active_file = os.path.join(DATA_DIR, "active_review.json")
     try:
-        active_ids = []
-        if os.path.exists(active_file):
-            with open(active_file, "r", encoding="utf-8") as af:
-                active_ids = json.load(af).get("active_paper_ids", [])
-        if paper_id not in active_ids:
-            active_ids.append(paper_id)
-        with open(active_file, "w", encoding="utf-8") as af:
-            json.dump({
-                "active_paper_ids": active_ids,
-                "query": "Custom Uploaded Corpus",
-                "count": len(active_ids),
-                "timestamp": datetime.now(timezone.utc).isoformat()
-            }, af, indent=2)
-    except (OSError, ValueError) as error:
-        raise HTTPException(status_code=500, detail="Could not save review membership") from error
+        with pymupdf.open(stream=content, filetype="pdf") as doc:
+            if not len(doc):
+                raise ValueError("PDF has no pages")
+    except Exception as error:
+        raise HTTPException(status_code=400, detail="The file is not a readable PDF") from error
+    with review_lock(DATA_DIR):
+        dest = store_upload(PDF_DIR, fname, content)
+        paper_id = pdf_id(dest)
+        review = read_review(DATA_DIR, PDF_DIR)
+        include_paper(review, dest, {"type": "upload", "filename": os.path.basename(fname)})
+        save_review(DATA_DIR, review)
 
     return {"status": "ok", "paper_id": paper_id, "filename": dest.name, "size": len(content)}
 

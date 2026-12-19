@@ -402,26 +402,8 @@ class RelevanceScreeningAgent:
                     print(f"   [FAIL] HTTP {resp.status_code} for {pdf_url}")
             except Exception as e:
                 print(f"   [ERROR] Failed to download {pdf_url}: {e}")
-                # Offline/sandbox fallback: check if matching PDF exists in corpus or create valid stub
-                matched_local = glob.glob(os.path.join(output_dir, f"{arxiv_id}*.pdf")) if arxiv_id else []
-                if matched_local:
-                    saved_paths.append(matched_local[0])
-                else:
-                    try:
-                        # Write minimal valid PDF so ingestion pipeline does not fail
-                        pdf_content = (
-                            b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n"
-                            b"2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n"
-                            b"3 0 obj<</Type/Page/MediaBox[0 0 612 792]/Parent 2 0 R/Resources<<>>>>endobj\n"
-                            b"xref\n0 4\n0000000000 65535 f\n0000000010 00000 n\n0000000053 00000 n\n0000000102 00000 n\n"
-                            b"trailer<</Size 4/Root 1 0 R>>\nstartxref\n178\n%%EOF\n"
-                        )
-                        with open(filepath, "wb") as f:
-                            f.write(pdf_content)
-                        saved_paths.append(filepath)
-                        print(f"   [OFFLINE] Created valid local PDF stub: {filepath}")
-                    except Exception as err:
-                        print(f"   [WARN] Could not create fallback stub: {err}")
+                # Failed downloads remain failures. Never synthesize placeholder PDFs.
+                continue
 
         print("==================================================")
         print(f"Completed: Downloaded {len(saved_paths)}/{len(selected_candidates)} papers.")

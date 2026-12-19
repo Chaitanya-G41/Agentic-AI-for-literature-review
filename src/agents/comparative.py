@@ -822,19 +822,19 @@ def run_comparative_analysis(
                     pass
 
     # Filter by target paper IDs if specified; check active review run to prevent cross-topic leakage
-    if not target_paper_ids:
+    if target_paper_ids is None:
         ar_file = "data/active_review.json"
         if os.path.exists(ar_file):
             try:
                 with open(ar_file, "r", encoding="utf-8") as arf:
                     ar_data = json.load(arf)
-                    ar_pids = ar_data.get("active_paper_ids") or ar_data.get("paper_ids")
-                    if ar_pids:
+                    ar_pids = ar_data.get("active_paper_ids", ar_data.get("paper_ids"))
+                    if ar_pids is not None:
                         target_paper_ids = [str(p).strip() for p in ar_pids if str(p).strip()]
             except Exception:
                 pass
 
-    if target_paper_ids:
+    if target_paper_ids is not None:
         summaries = {pid: all_summaries[pid] for pid in target_paper_ids if pid in all_summaries}
     else:
         summaries = all_summaries
@@ -847,7 +847,7 @@ def run_comparative_analysis(
             for f in os.listdir(summaries_dir):
                 if f.endswith("_summary.json"):
                     pid = f.replace("_summary.json", "")
-                    if target_paper_ids and pid not in target_paper_ids:
+                    if target_paper_ids is not None and pid not in target_paper_ids:
                         continue
                     try:
                         with open(os.path.join(summaries_dir, f), "r", encoding="utf-8") as sfile:
