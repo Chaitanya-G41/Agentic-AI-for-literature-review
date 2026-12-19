@@ -93,9 +93,11 @@ export default function App() {
     )
     if (confirmReset) {
       try {
-        await fetch('/api/clear-corpus', { method: 'POST' })
+        const response = await fetch('/api/clear-corpus', { method: 'POST' })
+        if (!response.ok) throw new Error('Could not start a new review')
       } catch (e) {
-        console.error('Error clearing corpus:', e)
+        alert(e.message)
+        return
       }
       localStorage.removeItem('monograph_session_active')
       setHasActiveSession(false)

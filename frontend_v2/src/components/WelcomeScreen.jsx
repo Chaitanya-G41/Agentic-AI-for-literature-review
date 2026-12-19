@@ -17,9 +17,13 @@ import {
   CheckCircle2
 } from 'lucide-react'
 import clsx from 'clsx'
+import CorpusSelection, { addArxiv, addUploads } from './CorpusSelection'
 import styles from './WelcomeScreen.module.css'
 
 export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existingCorpusCount = 0 }) {
+  const [corpusRevision, setCorpusRevision] = useState(0)
+  const [importing, setImporting] = useState(false)
+  const [importError, setImportError] = useState('')
   const [tab, setTab] = useState('arxiv') // 'arxiv' | 'upload'
   const [query, setQuery] = useState('')
   const [maxResults, setMaxResults] = useState(6)
@@ -215,7 +219,6 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
       if (downloadPromise) {
         setPipelineStage('Initializing Workspace')
         addLog('Resetting corpus workspace for fresh topic review...')
-        await fetch('/api/clear-corpus', { method: 'POST' }).catch(() => {})
         setPipelineStage('Downloading Papers')
         addLog('Agent 1: Fetching candidate PDFs from arXiv repository...')
         await downloadPromise
@@ -256,46 +259,30 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
     }
   }
 
-  const handleDownloadAndSynthesize = () => {
-    const selected = candidates.filter(p => selectedIds.includes(p.arxiv_id || p.id))
-    if (!selected.length) return
-    const p = fetch('/api/download-papers', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ papers: selected, query: query.trim() }),
-    }).then(async res => {
-      if (!res.ok) {
-        const j = await res.json().catch(() => ({}))
-        throw new Error(`Download failed (${res.status}): ${j.detail || 'unknown'}`)
-      }
-      return res
-    })
-    runPipelineWithStep(p)
+  const importPapers = async (operation) => {
+    setImporting(true)
+    setImportError('')
+    try { await operation() }
+    catch (e) { setImportError(e.message) }
+    finally {
+      setImporting(false)
+      setCorpusRevision(value => value + 1)
+
+    }
   }
+
+  const handleDownloadAndSynthesize = () => importPapers(() =>
+    addArxiv(candidates.filter(p => selectedIds.includes(p.arxiv_id || p.id)), query.trim()))
 
   const handleFilesChosen = (files) => {
     const pdfs = Array.from(files).filter(f => f.name.toLowerCase().endsWith('.pdf'))
     setLocalFiles(prev => [...prev, ...pdfs])
   }
 
-  const handleUploadAndSynthesize = async () => {
-    if (!localFiles.length) return
-    const uploadStep = (async () => {
-      await fetch('/api/clear-corpus', { method: 'POST' }).catch(() => {})
-      const uploads = localFiles.map(async file => {
-        try {
-          await fetch(`/api/upload-pdf?filename=${encodeURIComponent(file.name)}`, {
-            method: 'POST',
-            body: file,
-          })
-        } catch (e) {
-          console.error('Upload failed for', file.name, e)
-        }
-      })
-      await Promise.all(uploads)
-    })()
-    runPipelineWithStep(uploadStep)
-  }
+  const handleUploadAndSynthesize = () => importPapers(async () => {
+    await addUploads(localFiles)
+    setLocalFiles([])
+  })
 
   return (
     <div className={styles.container}>
@@ -350,6 +337,12 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
           </div>
         ) : (
           <>
+                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
+                  query={query} setQuery={setQuery}
+                  onChanged={() => {  }}
+                  onGenerate={() => runPipelineWithStep()} />
+                {importing && <p role="status">Adding papers…</p>}
+                {importError && <p role="alert">{importError}</p>}
             <div className={styles.tabBar}>
               <button
                 className={clsx(styles.tabBtn, tab === 'arxiv' && styles.tabBtnActive)}
@@ -586,9 +579,9 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
                     <button
                       className={styles.submitBtn}
                       onClick={handleDownloadAndSynthesize}
-                      disabled={!selectedIds.length}
+                      disabled={importing || !selectedIds.length}
                     >
-                      <Sparkles size={14} /> Download Approved Papers & Synthesize Monograph ({selectedIds.length} papers)
+                      <Sparkles size={14} /> Add approved papers ({selectedIds.length} papers)
                     </button>
                   </div>
                 )}
@@ -642,8 +635,9 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
                     <button
                       className={styles.submitBtn}
                       onClick={handleUploadAndSynthesize}
+                          disabled={importing}
                     >
-                      <ArrowRight size={14} /> Upload & Synthesize Monograph ({localFiles.length} PDFs)
+                      <ArrowRight size={14} /> Add uploaded papers ({localFiles.length} PDFs)
                     </button>
                   </div>
                 )}
