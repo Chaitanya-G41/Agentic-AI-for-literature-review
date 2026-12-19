@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
+import { paperLabel } from './reviewStats'
 import {
   Search,
   Upload,
@@ -520,7 +521,7 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
                               />
                               <div className={styles.candidateDetails}>
                                 <div className={styles.candidateTop}>
-                                  <span className={styles.arxivId}>arXiv:{id}</span>
+                                  <span className={styles.arxivId}>{paperLabel(id)}</span>
                                   {scoreVal !== null && (
                                     <span className={styles.matchScore}>
                                       {scoreVal}% relevance

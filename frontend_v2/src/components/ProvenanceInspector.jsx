@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { arxivId, paperLabel } from './reviewStats'
 import { MousePointerClick, FileText, Copy, ExternalLink, Columns } from 'lucide-react'
 import styles from './ProvenanceInspector.module.css'
 
@@ -35,16 +36,20 @@ export default function ProvenanceInspector({ inspectorState, corpus, onOpenPdf 
   const sim = inspectorState?.similarity
 
   const pdfUrl = id ? `/api/pdf/${encodeURIComponent(filename)}` : null
-  const arxivUrl = id && id.includes('.') ? `https://arxiv.org/abs/${id}` : null
-
-  const bibtex = id
-    ? `@article{arxiv${id.replace(/\./g, '')},
-  title   = {${title}},
-  year    = {${paper?.year || 2024}},
-  archivePrefix = {arXiv},
-  eprint  = {${id}}
-}`
-    : ''
+  const archive = arxivId(id)
+  const arxivUrl = archive ? `https://arxiv.org/abs/${archive}` : null
+  const fields = {
+    title,
+    author: paper?.authors?.join(' and '),
+    year: paper?.year,
+    doi: paper?.doi,
+    archivePrefix: archive && 'arXiv',
+    eprint: archive,
+  }
+  const entries = Object.entries(fields)
+    .filter(([, value]) => value && value !== 'N/A')
+    .map(([key, value]) => `  ${key} = {${value}}`)
+  const bibtex = id ? `@misc{${id},\n${entries.join(',\n')}\n}` : ''
 
   const copy = () => {
     navigator.clipboard.writeText(bibtex)
@@ -97,7 +102,7 @@ export default function ProvenanceInspector({ inspectorState, corpus, onOpenPdf 
 
             {/* arXiv ID + location */}
             <div className={styles.idRow}>
-              <span className={styles.arxivId}>arXiv:{id}</span>
+              <span className={styles.arxivId}>{paperLabel(id)}</span>
               {inspectorState?.loc && (
                 <span className={styles.loc}>{inspectorState.loc}</span>
               )}
