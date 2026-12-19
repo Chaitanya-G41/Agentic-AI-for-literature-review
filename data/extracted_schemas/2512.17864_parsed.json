@@ -1,0 +1,3790 @@
+{
+  "paper_id": "2512.17864",
+  "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 10,
+  "figures_count": 67,
+  "figures": [
+    {
+      "figure_id": "FIG-2512.17864-P4-1",
+      "page_number": 4,
+      "file_path": "data/figures\\2512.17864\\fig_p4_1.jpeg",
+      "dimensions": "307x310",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P4-2",
+      "page_number": 4,
+      "file_path": "data/figures\\2512.17864\\fig_p4_2.jpeg",
+      "dimensions": "304x304",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P4-3",
+      "page_number": 4,
+      "file_path": "data/figures\\2512.17864\\fig_p4_3.jpeg",
+      "dimensions": "315x292",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P4-4",
+      "page_number": 4,
+      "file_path": "data/figures\\2512.17864\\fig_p4_4.jpeg",
+      "dimensions": "1297x229",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P4-5",
+      "page_number": 4,
+      "file_path": "data/figures\\2512.17864\\fig_p4_5.jpeg",
+      "dimensions": "342x336",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-1",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_1.jpeg",
+      "dimensions": "765x847",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-2",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_2.jpeg",
+      "dimensions": "742x907",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-3",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_3.jpeg",
+      "dimensions": "690x830",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-4",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_4.jpeg",
+      "dimensions": "729x889",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-5",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_5.jpeg",
+      "dimensions": "670x771",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-6",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_6.jpeg",
+      "dimensions": "729x669",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-7",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_7.jpeg",
+      "dimensions": "690x671",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-8",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_8.jpeg",
+      "dimensions": "682x682",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-9",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_9.jpeg",
+      "dimensions": "688x674",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-10",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_10.jpeg",
+      "dimensions": "712x699",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-11",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_11.png",
+      "dimensions": "1974x335",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-12",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_12.jpeg",
+      "dimensions": "740x681",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-13",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_13.jpeg",
+      "dimensions": "680x674",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-14",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_14.jpeg",
+      "dimensions": "677x670",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-15",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_15.jpeg",
+      "dimensions": "700x680",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-16",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_16.jpeg",
+      "dimensions": "708x685",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-17",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_17.jpeg",
+      "dimensions": "724x683",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-18",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_18.jpeg",
+      "dimensions": "680x693",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-19",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_19.jpeg",
+      "dimensions": "693x690",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-20",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_20.jpeg",
+      "dimensions": "693x690",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-21",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_21.jpeg",
+      "dimensions": "688x681",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-22",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_22.png",
+      "dimensions": "1955x298",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-23",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_23.png",
+      "dimensions": "1956x304",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-24",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_24.png",
+      "dimensions": "1959x297",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-25",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_25.png",
+      "dimensions": "1441x470",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-26",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_26.png",
+      "dimensions": "1430x431",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-27",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_27.png",
+      "dimensions": "1428x433",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P7-28",
+      "page_number": 7,
+      "file_path": "data/figures\\2512.17864\\fig_p7_28.png",
+      "dimensions": "1437x429",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-1",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_1.jpeg",
+      "dimensions": "530x487",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-2",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_2.jpeg",
+      "dimensions": "427x480",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-3",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_3.jpeg",
+      "dimensions": "429x479",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-4",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_4.jpeg",
+      "dimensions": "430x489",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-5",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_5.jpeg",
+      "dimensions": "360x412",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-6",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_6.jpeg",
+      "dimensions": "359x412",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-7",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_7.jpeg",
+      "dimensions": "345x394",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-8",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_8.jpeg",
+      "dimensions": "351x389",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-9",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_9.png",
+      "dimensions": "429x423",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-10",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_10.png",
+      "dimensions": "430x426",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-11",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_11.png",
+      "dimensions": "434x420",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-12",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_12.png",
+      "dimensions": "425x422",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-13",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_13.jpeg",
+      "dimensions": "352x345",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-14",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_14.jpeg",
+      "dimensions": "359x355",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-15",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_15.jpeg",
+      "dimensions": "351x349",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-16",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_16.jpeg",
+      "dimensions": "351x347",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-17",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_17.png",
+      "dimensions": "431x428",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-18",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_18.png",
+      "dimensions": "426x433",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-19",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_19.png",
+      "dimensions": "431x428",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-20",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_20.png",
+      "dimensions": "432x421",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-21",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_21.jpeg",
+      "dimensions": "370x362",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-22",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_22.jpeg",
+      "dimensions": "373x360",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-23",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_23.jpeg",
+      "dimensions": "360x360",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-24",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_24.jpeg",
+      "dimensions": "362x360",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-25",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_25.png",
+      "dimensions": "428x425",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-26",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_26.png",
+      "dimensions": "425x421",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-27",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_27.png",
+      "dimensions": "433x426",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-28",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_28.png",
+      "dimensions": "428x424",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-29",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_29.jpeg",
+      "dimensions": "358x361",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-30",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_30.jpeg",
+      "dimensions": "360x360",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-31",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_31.jpeg",
+      "dimensions": "358x361",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-32",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_32.jpeg",
+      "dimensions": "360x360",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-33",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_33.png",
+      "dimensions": "845x655",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2512.17864-P8-34",
+      "page_number": 8,
+      "file_path": "data/figures\\2512.17864\\fig_p8_34.png",
+      "dimensions": "2467x2042",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 2,
+  "vector_graphs": [
+    {
+      "page_number": 4,
+      "drawing_path_count": 206,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    },
+    {
+      "page_number": 6,
+      "drawing_path_count": 18,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ]
+    }
+  ],
+  "tables_count": 1,
+  "tables": [
+    {
+      "table_id": "TAB-2512.17864-P6-1",
+      "page_number": 6,
+      "rows_count": 55,
+      "cols_count": 1,
+      "data": [
+        [
+          "Apple Dataset"
+        ],
+        [
+          "Author LOSS ACC PREC REC F1 AUC KAPPA"
+        ],
+        [
+          "Karthik et al. [22] 1.56 62.37 62.84 61.83 62.35 83.53 0.45"
+        ],
+        [
+          "Chen et al. [9] 0.79 83.33 83.70 82.80 83.25 94.10 0.76"
+        ],
+        [
+          "Chen et al. [23] 0.63 83.33 85.47 82.26 83.83 95.59 0.76"
+        ],
+        [
+          "Li et al. [24] 1.34 41.94 44.59 35.48 39.52 71.68 0.16"
+        ],
+        [
+          "Chen et al. [25] 0.73 87.10 87.10 87.10 87.10 95.02 0.81"
+        ],
+        [
+          "Yang et al. [26] 0.49 85.48 85.71 83.87 84.78 96.44 0.79"
+        ],
+        [
+          "Thakur et al. [27] 0.30 93.55 93.55 93.55 93.55 97.01 0.91"
+        ],
+        [
+          "Thakur et al. [28] 0.43 94.62 94.62 94.62 94.62 98.08 0.92"
+        ],
+        [
+          "Tong Li et al. [29] – 93.89 93.84 – 93.80 – –"
+        ],
+        [
+          "Proposed work 0.41 95.42 95.27 95.42 95.27 99.05 0.90"
+        ],
+        [
+          "Embrapa Dataset"
+        ],
+        [
+          "Karthik et al. [22] 0.77 80.29 83.07 78.38 80.60 97.80 0.82"
+        ],
+        [
+          "Chen et al. [9] 1.11 73.63 80.12 67.86 73.48 98.02 0.73"
+        ],
+        [
+          "Chen et al. [23] 1.12 74.88 82.93 66.06 73.18 98.20 0.75"
+        ],
+        [
+          "Li et al. [24] 0.90 73.17 79.23 67.59 72.95 98.38 0.72"
+        ],
+        [
+          "Chen et al. [25] 0.28 93.19 94.33 93.47 93.90 99.08 0.94"
+        ],
+        [
+          "Yang et al. [26] 0.62 88.48 90.91 86.53 88.67 99.51 0.88"
+        ],
+        [
+          "Thakur et al. [27] 0.46 89.24 91.17 88.27 89.70 98.73 0.89"
+        ]
+      ]
+    }
+  ],
+  "full_text": "Interpretable Plant Leaf Disease Detection Using\n\nAttention-Enhanced CNN\n\nBalram Singh1, Ram Prakash Sharma1*, Somnath Dey2\n\n1Department of Computer Science and Engineering, National Institute of Technology\nHamirpur, Anu, Hamirpur, 177005, Himachal Pradesh, India.\n2Department of Computer Science and Engineering, Indian Institute of Technology\nIndore, Simrol, Indore, 453552, Madhya Pradesh, India.\n\n*Corresponding author(s). E-mail(s): ram.sharma@nith.ac.in;\nContributing authors: 23mcs104@nith.ac.in; somnath@iiti.ac.in;\n\nAbstract\n\nPlant diseases pose a significant threat to global food security, necessitating accurate and interpretable\ndisease detection methods. This study introduces an interpretable attention-guided Convolutional\nNeural Network (CNN), CBAM-VGG16, for plant leaf disease detection. By integrating Convolution\nBlock Attention Module (CBAM) at each convolutional stage, the model enhances feature extraction\nand disease localization. Trained on five diverse plant disease datasets, our approach outperforms\nrecent techniques, achieving high accuracy (up to 98.87%) and demonstrating robust generalization.\nHere, we show the effectiveness of our method through comprehensive evaluation and interpretability\nanalysis using CBAM attention maps, Gradient-weighted Class Activation Mapping (Grad-CAM),\nGrad-CAM++, and Layer-wise Relevance Propagation (LRP). This study advances the application\nof explainable AI in agricultural diagnostics, offering a transparent and reliable system for smart\nfarming.\n\nKeywords: Plant leaf disease, Deep learning, Attention Enhanced CNN, Explainable AI, Agricultural\nDiagnostics, Smart Farming\n\n1 Introduction\n\nThe agriculture industry is essential in maintain-\ning food security worldwide, but different crops\nsuffer from a variety of diseases due to vary-\ning weather conditions, posing a major threat to\ncrop yield and quality. These diseases are often\ncaused by factors such as extreme temperatures,\nmicrobial infections, and changes in humidity or\nsoil conditions. Farmers have always relied on\nhuman examination to identify diseases, which\nis labour-intensive, prone to mistakes, and inef-\nfective on large farms. As a result, among the\n\nmost crucial areas of research in smart agriculture\nis the automation of plant disease identification\nand classification utilizing various Artificial Intel-\nligence (AI) approaches [1, 2]. In recent years,\nConvolutional Neural Networks (CNNs) based\nmodels in agriculture have performed well on chal-\nlenges such as classifying plant diseases. However,\ndespite their effectiveness, CNNs often operate\nas black boxes, offering limited transparency into\nhow predictions are made, hampering trust and\nbroader adoption.\n\n1\n\narXiv:2512.17864v2  [cs.CV]  24 Dec 2025\n\nIn order to tackle this, Explainable AI (XAI)\nmethods have been developed enabling visual\ninterpretation of model decisions through atten-\ntion maps, GradCAM [3], and LRP [4]. While\nGradCAM and GradCAM++ [5] generate class-\ndiscriminative localization maps using gradients\nfrom the final convolutional layers, they may lack\nresolution and be susceptible to noisy activations.\nLRP, in contrast, provides pixel-level attributions\nby backpropagating the model output through a\nset of layer-specific relevance propagation rules.\nThis offers a more granular explanation of predic-\ntions, which is crucial in medical and agricultural\ndiagnostics.\n\nIn this work, an explainable deep learning\napproach is proposed for the detection of plant\nleaf disease. Our architecture is based on the\nVGG16 [6] backbone enhanced with the CBAM [7]\nwhich introduces attention layers for inherent\ninterpretability of the model with an emphasis\non the most relevant features at both the chan-\nnel and spatial levels. Following each of the five\nconvolutional layers, CBAM modules are added\nto improve classification accuracy and localiza-\ntion of relevant features by capturing both spatial\nand channel-wise attention. Five distinct datasets\nare used to train the model, namely Apple, Plant\nVillage, Embrapa, Maize and Rice to ensure\nthe generalizability and applicability of our pro-\nposed method across diverse set of crops. Apart\nfrom the inherent interpretability of the proposed\nmethod’s decision-making process through CBAM\nlayers, we also demonstrate interpretability using\nadvanced explainability methods like LRP, Grad-\nCAM, and Grad-CAM++. We have also employed\nhigh-dimensional feature visualization techniques\nsuch as t-distributed Stochastic Neighbor Embed-\nding (t-SNE) and Uniform Manifold Approxima-\ntion and Projection (UMAP) to visualize feature\nin lower dimension for visualization of extracted\nfeatures. Overall, this study advances the applica-\ntion of XAI for agricultural use by presenting an\ninterpretable and performance-robust framework\nfor plant disease classification. The following are\nthes main contributions of the proposed work.\n\n• A novel inherently interpretable technique,\nCBAM-VGG16, is proposed to identify plant\nleaf disease in various types of crops.\n• The proposed method enables explainability\nthrough feature-level attention across all five\n\nconvolutional stages, which can be visualized\nusing CBAM attention maps.\n• Post-hoc\nexplainability\nof\nthe\nproposed\nmethod\nis\ndemonstrated\nusing\nmultiple\ntechniques,\nincluding\nGrad-CAM,\nGrad-\nCAM++, and a suite of LRP variants.\n• Feature space analysis using UMAP and\nt-SNE is conducted to visualize class-wise\nclustering and inter-model differences.\n• Superior\nperformance\nas\ncompared\nwith\nother state-of-the-art methods on all five\ndatasets demonstrates the generalization and\nadaptive capability of proposed method for\nany crop leaf disease identification.\n\n2 Related Works\n\nBarbedo [8] applied CNN architectures to analyze\nhow variations in samples and dataset size influ-\nence the efficiency of identifying plant diseases via\ntransfer learning. For this purpose, a dataset com-\nprising 1,383 background-free images across 56\ndistinct disease types was compiled. Singh et al. [1]\ndeveloped a Multilayer Convolutional Neural Net-\nwork (MCNN) to classify mango leaves infected\nby Anthracnose disease. The suggested MCNN\nmodel demonstrated higher classification accu-\nracy of 97.13% compared to other state-of-the-art\napproaches. Dwivedi et al. [2] have put out the\nGrape Leaf Disease Detection Network (GLDDN)\napproach. Their proposed network uses Residual\nConvolution Neural Network (R-CNN) and mul-\ntitask learning to identify esca, isariopsis, and\nblack-rot in grape photos. Researchers in [9] [10]\napplied different attention strategies within well-\nknown architectures such as MobileNet, Inception,\nand residual CNNs to identify crop diseases. While\nthese approaches delivered strong results, their\nevaluation focused on only a limited selection\nof plant diseases, unlike broader models address-\ning multiple crops. Cap et al. [11] has proposed\nLeafGAN architecture for the augmentation of dis-\neased leaf images via transformation for improving\nthe plant disease diagnosis system using large\nscale dataset. To solve the data imbalance prob-\nlem of health vs unhealthy images Zhao et al.[12]\nhave used a DoubleGAN architecture. Their archi-\ntecture uses Wasserstein Generative Adversarial\nNetworks (WGAN) and Superresolution Genera-\ntive Adversarial Network (SRGAN) to balance the\ndataset. Some of the recent methods also used\n\n2\n\nthe fuzzy rank-based ensemble along with the pre-\ntrained CNNs [13] and fuzzy feature extraction\n[14] for the plant leaf detection.\n\nAlthough methods like GradCAM [15] and\nLRP are commonly utilised to interpret CNN\noutputs, their application in detecting plant leaf\ndiseases is still relatively new. In the context of\nplant disease identification, LRP has been utilised\nto highlight significant regions of a leaf, aiding in\nthe detection of disease symptoms and affected\nzones [16]. To improve interpretability, a num-\nber of studies have looked into combining Grad-\nCAM using additional methods of explanation\nwith the goal of addressing GradCAM’s shortcom-\nings, including its tendency to produce noisy or\nvague visual outputs. Despite progress, issues like\nunclear GradCAM explanations and the complex-\nity of LRP visualisations remain unresolved. A\ndetailed survey of recent advances in plant disease\ndetection is provided by Qadri et al. [17]. They\nhave highlighted the issue and challenges in plant\nleaf disease detection using machine learning and\ndeep learning based solutions.\n\n3 Proposed Methodology\n\nThe overview of interpretable architecture used\nfor identifying plant leaf disease is provided in\nFig. 1. The input plant images undergo through\ndata preprocessing to improve quality and guar-\nantee alignment with the input structure of the\nproposed CBAM-VGG16 model. This involves\nContrast Limited Adaptive Histogram Equaliza-\ntion (CLAHE) to improve contrast, normalization\nof pixel values to the [0, 1] range and resizing\nimages to 224 × 224 pixels. Following preprocess-\ning, the enhanced VGG16 [6] model integrated\nwith CBAM is employed for disease classifica-\ntion. In this architecture, CBAM modules are\nadded following every convolutional stage of the\nVGG16 model. The CBAM mechanism adap-\ntively refines the feature maps by applying both\nchannel and spatial attention, thereby enhancing\nthe model’s ability to focus on disease-affected\nregions. Once the input image’s class label is\npredicted by the model, multiple explainability\nmodules are used to interpret its decision-making\nprocess. CBAM attention maps, generated by\nthe integrated CBAM modules in the VGG16\narchitecture, provide insights into the spatial and\n\nchannel-wise focus of the network across lay-\ners. For class-discriminative localization, Grad-\nCAM [15] and Grad-CAM++ [5] are used to\ngenerate class-discriminative heatmaps that draw\nattention to the input image’s most significant\nareas. Additionally LRP is employed using mul-\ntiple propagation rules i.e. including ϵ-rule, ϵ-\nγ-box, α2β1, and excitation backpropagation to\nassign pixel-level relevance scores, further enrich-\ning the interpretability of the model’s predictions\nthrough diverse attribution perspectives. This\nentire pipeline from data preprocessing to classifi-\ncation and visual explanation forms an end-to-end\nplant leaf disease detection system designed for\nimproved interpretability and trust in AI-based\nagricultural diagnostics. The internal modules of\nthe architecture are explained in further subsec-\ntions.\n\n3.1 CBAM VGG16 Architecture\n\nAs illustrated in Fig. 1, the proposed CBAM-\nVGG16 architecture begins by utilising input layer\nof size 224 × 224 × 3. In the architecture, CBAM\nlayers are added after each MaxPooling2D layer.\nEven though CBAM is a lightweight architecture,\noveruse could lead to overfitting, which is why\nthe CBAM layer is added after each MaxPooling\nlayer. The channel module and the spatial module\nare the two primary parts of the CBAM devel-\noped by [7]. Given the input If ∈Rc×W ×H, a\n1D channel attention map is generated by CBAM\nCm ∈Rc×1×1 as well as a 2D spatial attention\nmap Sm ∈Rc×W ×H, where c in our scenario\nstands for three channel input, W and H stand for\nthe input feature map’s width and height, respec-\ntively. Our suggested CBAM VGG16’s attention\nprocess is given in Eqs. 1 and 2.\n\nIcf ′ = Cm(If) ⊗If\n(1)\nIsf ′′ = Sm(Icf ′) ⊗Icf ′\n(2)\n\nwhere ⊗denotes element-wise multiplication,\nIcf ′ is the channel multiplied output, and Isf ′′\n\ndenotes the final refined output. The internal\nworkings of CBAM’s channel attention and spatial\nattention mechanisms are detailed in the following\nsubsections.\n\n3\n\n4\n\n224x224x3\n\nConvolution Layer\nMax-Pooling Layer\nCBAM\nDense Layer\n\nDropout\n\nInput\nLayer\n\nOutput\n\nLayer\n\nProbabilities\n\nof 4 classes\n\nHistogram\nEqualization \nNormalization \nResizing\n\nData Preprocessing\n\nConv\nBlock-1\n\n64 x 64\n128 x 128\n\nConv\nBlock-2\n\n256 x 256\n\nConv\nBlock-3\n\n512 x 512\n\nConv\nBlock-4\n\n512 x 512\n\nConv\nBlock-5\n\n4096\n\nGradCAM Block\n\nGradCAM++\n\nCBAM-VGG16 Block\n\nLRP Block\n\nCBAM-Attention maps\n\nExplainability Block\n\nC0\nC1\nC2\nC3\n\nGradCAM++ Block\n\nGradCAM\n\nLRP(ε +)\n\nFig. 1: System overview of plant disease classification using CBAM-VGG16.\n\n3.1.1 Channel Attention Module\n\nA map of channel attention Cm ∈Rc×1×1 is\napplied to the input features by the channel atten-\ntion module. To generate the average pooled fea-\nture, Iavg\n\nf\n, and the max pooled feature, Imax\n\nc\n, the\naverage and max pooling procedures are applied\nindependently. Thereafter, a shared Multi Layer\nPerceptron (MLP) network with one hidden layer\nreceives Iavg\n\nc\nand Imax\n\nc\n. In our CBAM VGG16\ndesign, the activation size of the hidden layer is\nset to Rc/r×1×1, where the reduction ratio denoted\nby r, which is set to eight. This value provides an\nequitable trade-off between model complexity and\nrepresentational capacity, as empirically validated\nin [7], ensuring sufficient channel interdependen-\ncies are captured without incurring significant\ncomputational overhead. The channel attention\nmethod used in our proposed architecture is pro-\nvided as given in Eqs. 3 and 4.\n\nCm(If ) = σ\n\n\u0000\n\nMLP(AvgPool(If )) + MLP(MaxPool(If ))\n\n\u0001\n\n(3)\n\nCm(If ) = σ\n\n\u0000\n\nW1(W0(Iavg\n\nc\n)) + W1(W0(Imax\n\nc\n))\n\n\u0001\n\n(4)\n\nIn the above equations, σ denotes the sigmoid\nactivation function. The weights W0 ∈Rc×c/r and\nW1 ∈Rc/r×c are shared parameters of the MLP.\nTo generate the channel attention map Cm(If),\nthe input feature map If undergoes both aver-\nage pooling and max pooling operations across\nits spatial dimensions, resulting in Iavg\n\nc\nand Imax\n\nc\n,\nrespectively. These are then passed through the\nshared MLP, and their outputs are summed and\nactivated using the sigmoid function.\n\n3.1.2 Spatial Attention Module\n\nThis module generates a 2D spatial attention\nmap Sm ∈Rc×W ×H, which is applied to the\nchannel-refined feature map Icf ′. To compute spa-\ntial attention, the module first applies average\npooling and max pooling operations along the\nchannel axis, resulting in two 2D feature maps:\nIavg\n\ns\n∈R1×W ×H and Imax\n\ns\n∈R1×W ×H. These\ntwo maps are then concatenated along the chan-\nnel dimension and passed through a convolutional\nlayer to produce the spatial attention map. The\nresulting map is used to refine the features by per-\nforming an element-wise multiplication with Icf ′,\nyielding the final spatially-refined output Isf ′′.\nThe spatial attention computation in CBAM is\nformally described in Eqs. 5 and 6.\n\nSm(Icf ′) = σ\n\n\u0000\n\nν7×7([AvgPool(Icf ′); MaxPool(Icf ′)])\n\n\u0001\n\n(5)\n\nSm(Icf ′) = σ\n\n\u0000\n\nν7×7([Iavg\n\ns\n; Imax\n\ns\n])\n\n\u0001\n\n(6)\nIn the above equations, σ represents the sig-\nmoid activation function, and ν7×7 denotes a\nconvolution operation with a kernel size of 7 × 7.\n\nThe intermediate layers of the model utilize the\nRectified Linear Unit (ReLU) activation function,\ndefined as given in Eq. 7.\n\nf(x) =\n\n(\n\nx,\nif x > 0\n0,\notherwise\n(7)\n\nHere, x is the input to the activation function.\nIf x > 0, the output remains x; otherwise, the out-\nput is zero. ReLU is preferred over sigmoid and\ntanh due to its ability to mitigate the vanishing\ngradient problem. It also aids in learning complex,\nnon-linear patterns and accelerates convergence\nduring training by maintaining sparse activation.\n\n4\n\nThe final output layer employs the Soft-\nmax activation function, a normalized exponential\nfunction commonly used for multi-class classifi-\ncation. Softmax transforms the input vector into\na probability distribution where the sum of all\noutput probabilities is one, as defined in Eq. 8.\n\nσ(⃗zi) =\nezi\nPk\n\nj=1 ezj\n(8)\n\nIn our work, as indicated by Eq. 9, we have\nutilised the Cross Entropy loss function, for model\noptimization.\n\nLoss = −\n\nn\nX\n\ni=1\n\nyi log(ˆyi)\n(9)\n\nTo reduce the model’s complexity, L2 reg-\nularization is employed where extreme changes\nin weights during the training phase are penal-\nized by regularization reducing the probability\nof over-fitting. During training, the L2 regular-\nizer additionally simplifies the input features and\nstabilises performance. The definition of the L2\nregularizer utilised in our CBAM VGG16 is given\nin Eq. 10.\n\nR2 =\nλ\n2N\n\nn\nX\n\ni=1\n\n∥ωi∥2\n(10)\n\nwhere ωi denotes the two-dimensional weight\nmatrix of the ith layer, N is the number of input\nsamples, and λ is the regularization hyperparam-\neter.\n\n3.2 Explainability Techniques\n\n3.2.1 Post-hoc Attribution Methods\n\nMethods such as Grad-CAM [15] and Grad-\nCAM++ [5], utilize the gradients of class scores\nwith respect to intermediate feature maps to\nproduce localization maps. Grad-CAM is a widely-\nused technique to show the areas of an input image\nthat are distinctive to a class and have the biggest\ninfluence on a model’s judgment. Grad-CAM++\nis a generalized version of Grad-CAM that enables\nmore accurate localization, especially in scenarios\nwith several instances of the same item.\n\n3.2.2 LRP Techniques\n\nLRP [4], [18] belongs to the class of additive expla-\nnation techniques. These methods operate under\n\nthe assumption that a function fj with N input\nfeatures x = {xi}N\n\ni=1 can be expressed as a sum\nof contributions from each input variable, repre-\nsented as Ri←j, referred to as relevance scores.\nHere, Ri←j quantifies how much the ith input con-\ntributes to the j-th output. The total function\nvalue can be approximated (or exactly recovered)\nas shown in Eq. 11.\n\nfj(x) ∝Rj =\n\nX\n\ni\n\nRi←j\n(11)\n\nWhen an input xi influences multiple outputs\nj, as is common in multidimensional functions, the\ntotal relevance attributed to xi is the sum over\nits contributions from each output, as defined in\nEq. 12.\n\nRi =\n\nX\n\nj\n\nRi←j\n(12)\n\nUnlike other interpretability approaches, LRP\nexplicitly treats the neural network as a hierar-\nchical, layer-wise acyclic graph where each unit j\nin layer l is associated with a local function f l\n\nj.\nRelevance values from the output layer L, where\nRL\n\nj ∝f L\n\nj , are passed backward, layer by layer,\nthrough the network until it reaches the input.\nThis reverse mapping follows the same activation\npath used during the forward inference process,\nmoving from the output node fL down to the\ninitial input f1.\n\nWe have also used some of the advanced vari-\nants of LRP such as Epsilon Plus Rule (ε+)[4],\nEpsilon Plus Gamma Box Rule (ε+γ⊡) [19],\nEpsilon Plus Flat Rule (ε+\n\nflat)[18], and Epsilon\nAlpha2 Beta 1 Flat Rule (εα=2,β=1\n\nflat\n)[19] for ass-\nesing the interpretability of our proposed method.\n\n4 Experimental Results\n\n4.1 Datasets\n\nWe\nhave\nselected\nfive\ndifferent\ndatasets\nfor\nto evaluate our proposed method. These five\ndatasets, namely, PlantVillage, Embrapa, Maize,\nApple, and Rice ensure the generalizability of our\napproach in plant leaf disease detection for other\ncrops. All the datasets are divided in an almost\n80:20 ratio in the training and testing set. The\noverall composition of the datasets is provided in\nTable 1.\n\n5\n\nTable 1: Description of different datasets used in\nour work.\n\nDataset\nTotal\nImages Training Testing\nTotal\nDisease\nDisease/Crops\n\nPlantVillage 54,303\n43,442\n10,861\n38\nApple Scab, Grape\nEsca, Tomato Early\n\nBlight, etc.\n\nEmbrapa\n46,376\n37,100\n9,276\n93\nCoffee, Cotton,\nSoybean, Citrus,\n\nGrapevine etc.\n\nMaize\n3,852\n3,082\n770\n4\nGray Leaf Spot,\n\nNorthern Leaf\n\nBlight etc.\n\nApple\n3,644\n2921\n723\n4\nCedar Apple Rust,\nHealthy, Apple Scab etc.\n\nRice\n9,000\n7,200\n1,800\n10\nBrown Spot, Blast,\n\nTungro etc.\n\n4.2 Evaluation Metrics\n\nThe F1 score (F1), Area Under Curve (AUC),\nRecall\n(REC),\nAccuracy\n(ACC),\nPrecision\n(PREC), and Cohen’s Kappa score (KAPPA) are\ncommon classification metrics that are used to\nassess and compare the performance of the pro-\nposed CBAM-VGG16 model with state-of-the-art\nmodels. The model’s feature representation capa-\nbility is further assessed through high-dimensional\nvisualization techniques, t-SNE [20] and UMAP\n[21].\n\n4.3 Results and Comparative Study\n\nThe performance results along with a detailed\ncomparative study is reported in Table 2. It can\nbe observed from the results that across all five\ndatasets, our CBAM-VGG16 consistently outper-\nforms existing models [22], [9], [23], [27], [24],\n[25], [26], [28], [29], [31], [32], [30]. On the Apple\ndataset, the our method performs better with\nthe highest accuracy of 95.42%. On the Embrapa\ndataset, CBAM-VGG16 again achieves best per-\nformance, with an accuracy of 94.20%. The similar\nsuperiority performance is observed in other eval-\nuation metrics as well, indicating the robust gener-\nalization capability of our proposed method across\ndifferent datasets. For the Maize dataset, our\nmodel obtains a notable accuracy of 95.00%, out-\nperforming all the methods. In the PlantVillage\ndataset, the proposed model maintains a compet-\nitive edge with nearly perfect scores across all\nmetrics. Notably, it again exceeds in performance,\nreaffirming its superior feature learning and atten-\ntion capabilities as compared with other methods.\nLastly, on the Rice dataset, our approach attains\nthe maximum accuracy of 98.87%, alongside the\n\nTable 2: Comparison of the work with other\nstate-of-the-art methods on five publicly available\ndatasets.\n\nApple Dataset\n\nAuthor\nLOSS\nACC\nPREC\nREC\nF1\nAUC\nKAPPA\nKarthik et al. [22]\n1.56\n62.37\n62.84\n61.83\n62.35\n83.53\n0.45\nChen et al. [9]\n0.79\n83.33\n83.70\n82.80\n83.25\n94.10\n0.76\nChen et al. [23]\n0.63\n83.33\n85.47\n82.26\n83.83\n95.59\n0.76\nLi et al. [24]\n1.34\n41.94\n44.59\n35.48\n39.52\n71.68\n0.16\nChen et al. [25]\n0.73\n87.10\n87.10\n87.10\n87.10\n95.02\n0.81\nYang et al. [26]\n0.49\n85.48\n85.71\n83.87\n84.78\n96.44\n0.79\nThakur et al. [27]\n0.30\n93.55\n93.55\n93.55\n93.55\n97.01\n0.91\nThakur et al. [28]\n0.43\n94.62\n94.62\n94.62\n94.62\n98.08\n0.92\nTong Li et al. [29]\n–\n93.89\n93.84\n–\n93.80\n–\n–\nProposed work\n0.41\n95.42\n95.27\n95.42\n95.27\n99.05\n0.90\n\nEmbrapa Dataset\n\nKarthik et al. [22]\n0.77\n80.29\n83.07\n78.38\n80.60\n97.80\n0.82\nChen et al. [9]\n1.11\n73.63\n80.12\n67.86\n73.48\n98.02\n0.73\nChen et al. [23]\n1.12\n74.88\n82.93\n66.06\n73.18\n98.20\n0.75\nLi et al. [24]\n0.90\n73.17\n79.23\n67.59\n72.95\n98.38\n0.72\nChen et al. [25]\n0.28\n93.19\n94.33\n93.47\n93.90\n99.08\n0.94\nYang et al. [26]\n0.62\n88.48\n90.91\n86.53\n88.67\n99.51\n0.88\nThakur et al. [27]\n0.46\n89.24\n91.17\n88.27\n89.70\n98.73\n0.89\nThakur et al. [28]\n0.34\n93.83\n94.78\n93.21\n93.99\n99.68\n0.94\nProposed work\n0.32\n94.20\n94.70\n93.90\n94.30\n99.75\n0.95\n\nMaize Dataset\n\nKarthik et al. [22]\n1.17\n54.32\n59.72\n53.09\n56.21\n83.19\n0.39\nChen et al. [9]\n0.60\n87.65\n87.65\n87.65\n87.65\n96.03\n0.84\nChen et al. [23]\n0.50\n88.89\n91.03\n87.65\n87.65\n96.78\n0.85\nLi et al. [24]\n1.38\n50.62\n51.47\n43.21\n46.98\n72.47\n0.34\nChen et al. [25]\n0.54\n91.36\n91.36\n91.36\n91.36\n97.29\n0.89\nYang et al. [26]\n1.52\n76.54\n78.48\n76.54\n77.50\n94.53\n0.69\nThakur et al. [27]\n0.34\n92.59\n93.67\n91.36\n92.50\n97.21\n0.90\nThakur et al. [28]\n0.04\n92.59\n92.59\n92.59\n92.59\n96.27\n0.90\nAlpsalaz et al. [30]\n–\n94.97\n–\n–\n–\n–\n–\nProposed work\n0.12\n95.00\n95.05\n95.00\n95.01\n99.62\n0.93\n\nPlantVillage Dataset\n\nKarthik et al. [22]\n0.16\n95.83\n96.20\n95.60\n95.89\n99.70\n0.96\nChen et al. [9]\n1.07\n74.63\n80.92\n69.64\n74.03\n98.18\n0.74\nChen et al. [23]\n0.17\n96.68\n97.49\n95.83\n96.64\n99.26\n0.97\nLi et al. [24]\n0.46\n86.51\n88.85\n85.08\n86.92\n99.40\n0.85\nChen et al. [25]\n0.12\n97.27\n97.29\n97.27\n97.27\n99.63\n0.97\nYang et al. [26]\n0.09\n97.69\n97.83\n97.69\n97.71\n99.82\n0.98\nThakur et al. [27]\n0.04\n98.46\n98.52\n98.46\n98.46\n99.91\n0.98\nThakur et al. [28]\n0.06\n98.29\n98.30\n98.29\n98.29\n99.95\n0.98\nShafik et al. [31]\n–\n97.8\n97.7\n96.8\n94.4\n–\n–\nProposed work\n0.03\n98.72\n98.72\n98.72\n98.72\n99.95\n0.99\n\nRice Dataset\n\nKarthik et al. [22]\n0.13\n96.30\n96.41\n96.30\n96.30\n99.76\n0.96\nChen et al. [9]\n0.45\n85.92\n89.25\n85.92\n85.96\n98.90\n0.86\nChen et al. [23]\n0.14\n95.06\n95.19\n95.06\n95.06\n99.41\n0.95\nLi et al. [24]\n0.54\n91.01\n92.69\n91.01\n91.01\n99.61\n0.91\nChen et al. [25]\n0.08\n97.20\n97.31\n97.20\n97.20\n99.81\n0.97\nYang et al. [26]\n0.14\n95.67\n95.79\n95.67\n95.67\n99.84\n0.95\nThakur et al. [27]\n0.04\n97.59\n97.59\n97.59\n97.59\n99.88\n0.97\nThakur et al. [28]\n0.03\n98.10\n98.11\n98.10\n98.10\n99.93\n0.98\nBhuyan et al. [32]\n–\n98.41\n98.58\n98.39\n98.19\n–\n–\nProposed work\n0.01\n98.87\n98.87\n98.87\n98.87\n99.94\n0.99\n\nbest precision, recall, and AUC (99.94%), demon-\nstrating its effectiveness in capturing fine-grained\ndisease patterns even in challenging samples. The\nobtained results on all the datasets exhibits that\nthe suggested approach has good generalizability\nand can be adapted to identify leaf diseases in any\nother crop.\n\n4.4 Explainability Analysis\n\nWe have selected grape leaf dataset from plant vil-\nlage dataset for detailed explainability analysis of\n\n6\n\nFig. 2: Illustrations of CBAM attention maps\ngenerated for inputs of different classes on a\nCBAM-VGG16. Rows from top to bottom corre-\nspond to images of class black rot, esca, leaf blight,\nand healthy, respectively.\n\nFig. 3: Visualization of GradCAM and Grad-\nCAM++ outputs. Rows from top to bottom corre-\nspond to images of class black rot, esca, leaf blight,\nand healthy, respectively.\n\nour achieved results to validate the model’s inter-\npretability. In the Fig. 2, CBAM attention maps\ngenerated across all the five convolutional stages\ninserted in the proposed CBAM-VGG16 model for\ngrape leaf classification are shown. These maps\nprovide insight into how the model attends to\ninformative regions at various depths of the net-\nwork. Overall, these visualisations demonstrate\nhow CBAM refines feature learning progressively\nacross the network, resulting in improved focus,\ninterpretability, and diagnostic accuracy.\n\nFig. 3 displays a visual comparison of Grad-\nCAM and Grad-CAM++ heat maps for various\n\nFig. 4: LRP visualization across multiple rules\nand leaf samples. Each row shows a different test\nimage of class black rot, esca, leaf blight and\nhealthy, respectively; each column corresponds to\na different LRP technique.\n\nleaf samples across different disease classes. Grad-\nCAM computes gradients reaching the last con-\nvolutional layers to determine which input loca-\ntions most affected the model’s decision-making.\nHowever, it typically produces relatively coarse,\nblob-like heatmaps. In contrast, Grad-CAM++\nrefines this by incorporating second-order gra-\ndients, resulting in more spatially accurate and\nclass-discriminative attention maps.\n\nFig. 4 illustrates the class-wise attribution\nheatmaps generated for the CBAM-VGG16 model\nusing a comprehensive suite of LRP techniques.\nThe LRP family consistently produces sparse\nyet discriminative saliency maps, aligning well\nwith regions exhibiting disease-related symptoms.\nAmong them, Epsilon Plus Flat and Epsilon\nAlpha2 Beta1 Flat stand out for their capacity\nto sharply localize high-relevance areas, typically\ncorresponding to lesions, necrotic margins, or dis-\ncolored patches symptomatic of disease. These\nvariants effectively suppress irrelevant background\nand vein structures, enhancing focus on patholog-\nically significant textures.\n\nWe have shown in Fig. 5 the explainable visual-\nization of proposed method on some other disease\nof other dataset used in this work. These visualisa-\ntions also exhibit the same properties as observed\nin the detailed explainability analysis for grape\nleaf dataset.\n\n7\n\nFig. 5: Explainability analysis for other crop leaves used in the experiments. Top to bottom row represents\nleaves of Apple, Embrapa (Coconut), Maize, and Rice.\n\nFig. 6: Visualization of extracted features using\nt-SNE plots.\n\n4.5 Feature Analysis\n\nTo evaluate the discriminative capability of the\nCBAM-enhanced VGG16 model, we employed\nt-SNE and UMAP to project high-dimensional\nfeature representations into a 2-D space. Fig. 6\nand Fig. 7 presents the t-SNE and UMAP plots\non the four grape leaf classes: Esca, Healthy,\nLeaf Blight, and Black Rot. It can be interpreted\nfrom the t-SNE figure that our proposed model\nis providing a clear distinguishable cluster separa-\ntion with minimal class overlap, indicating better\nfeature discrimination. In the UMAP plot, class\nboundaries are clearly defined, with each category\nforming dense and distinct clusters. These findings\ndemonstrate how well CBAM works to improve\nthe VGG16 backbone’s representational quality,\nresulting in improved class-wise separability and\nmodel interpretability.\n\nFig. 7: Visualization of extracted features using\nUMAP plots.\n\n5 Conclusion\n\nThe study in this work provides an interpretable\napproach for detection of plant leaf diseases.\nBy incorporating attention modules at each con-\nvolutional stage, the model not only enhances\ndisease-specific feature extraction but also offers\nimproved performance across five public datasets.\nThe performance on five different datasets exhibits\nthe genralizability of our proposed solution for\nany other crop. In order to evaluate the model’s\ninterpretability, we carried this in-depth evalua-\ntion using different attribution techniques. The\nqualitative study highlighted that LRP vari-\nants produced the most visually clear, localized,\nand class-discriminative heatmaps with minimal\nnoise. Future directions include refining the atten-\ntion mechanism to enhance class-awareness and\nreduce interpretability gaps, exploring global or\ntransformer-inspired attention integration for bet-\nter contextual representation, and conducting\n\n8\n\nhuman-in-the-loop evaluations to assess the trust\nand reliability of visualisations.\n\nAuthor Contribution\n\nBalram singh has implemented the work and writ-\nten the first draft of the work. Ram Prakash\nSharma\nhas\nhelped\nto\nformulate\nthe\nprob-\nlem, develop the solution, and proofread the\nmanuscript. Somnath Dey has improved the prob-\nlem solution with proofreading of the manuscript.\n\nFunding\n\nThe authors declare that no funding was received\nfor this research.\n\nData Availability\n\nThis study has not generated any datasets during\nthe current study.\n\nDeclarations\n\nConflict of interest\n\nThe authors declare that they have no conflict of\ninterest.\n\nReferences\n\n[1] Singh, U.P., Chouhan, S.S., Jain, S., Jain, S.: Multilayer\n\nconvolution neural network for the classification of mango\nleaves infected by anthracnose disease. IEEE Access 7,\n43721–43729 (2019)\n[2] Dwivedi, R., Dey, S., Chakraborty, C., Tiwari, S.: Grape\n\ndisease detection network based on multi-task learning\nand attention features. IEEE Sensors Journal 21(16),\n17573–17580 (2021)\n[3] Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R.,\n\nParikh, D., Batra, D.: Grad-cam: Visual explanations\nfrom deep networks via gradient-based localization. In:\n2017 IEEE International Conference on Computer Vision\n(ICCV), pp. 618–626 (2017)\n[4] Bach, S., Binder, A., Montavon, G., Klauschen, F.,\n\nM¨uller, K.-R., Samek, W.: On pixel-wise explanations\nfor non-linear classifier decisions by layer-wise relevance\npropagation. PLOS ONE 10(7), 1–46 (2015)\n[5] Chattopadhay, A., Sarkar, A., Howlader, P., Balasubra-\n\nmanian, V.N.: Grad-cam++: Generalized gradient-based\nvisual\nexplanations\nfor\ndeep\nconvolutional\nnetworks.\nIEEE Winter Conference on Applications of Computer\nVision (WACV), 839–847 (2018)\n[6] Simonyan, K., Zisserman, A.: Very deep convolutional\n\nnetworks for large-scale image recognition. 3rd Interna-\ntional Conference on Learning Representations (ICLR),\n1–14 (2015)\n[7] Woo, S., Park, J., Lee, J.-Y., Kweon, I.S.: Cbam: Convolu-\n\ntional block attention module. Computer Vision – ECCV,\n3–19 (2018)\n[8] Barbedo, J.G.A.: Impact of dataset size and variety on\n\nthe effectiveness of deep learning and transfer learning for\nplant disease classification. Computers And Electronics\nIn Agriculture 153, 46–53 (2018)\n\n[9] Chen, J., Zhang, D., Suzauddola, M.I., Zeb, A.: Identify-\n\ning crop diseases using attention embedded mobilenet-v2\nmodel. Applied Soft Computing 113, 1–12 (2021)\n[10] Chen, J., Zhang, D., Suzauddola, M., Nanehkaran, Y.A.,\n\nSun, Y.: Identification of plant disease images via a\nsqueeze-and-excitation mobilenet model and twice trans-\nfer learning. IET Image Processing 15(5), 1115–1127\n(2021)\n[11] Cap, Q.H., Uga, H., Kagiwada, S., Iyatomi, H.: Leaf-\n\ngan: An effective data augmentation method for practical\nplant disease diagnosis. IEEE Transactions on Automa-\ntion Science and Engineering 19(2), 1258–1267 (2022)\n[12] Zhao, Y., Chen, Z., Gao, X., Song, W., Xiong, Q., Hu, J.,\n\nZhang, Z.: Plant disease detection using generated leaves\nbased on doublegan. IEEE/ACM Transactions on Com-\nputational Biology and Bioinformatics 19(3), 1817–1826\n(2022)\n[13] Medjadba, Y., Drid, H., Yu, X.: Enhancing crop disease\n\nclassification and severity assessment through fuzzy rank-\nbased ensemble learning approach. Signal, Image and\nVideo Processing 19, 642 (2025)\n[14] Nagi, R., Tripathy, S.S.: Plant disease identification using\n\nfuzzy feature extraction and pnn. Signal, Image and Video\nProcessing 17, 2809–2815 (2023)\n[15] Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R.,\n\nParikh, D., Batra, D.: Grad-cam: Visual explanations\nfrom deep networks via gradient-based localization. Inter-\nnational Journal of Computer Vision 128(2), 336–359\n(2019)\n[16] Tariq, M., Ali, U., Abbas, S., Hassan, S., Naqvi, R.A.,\n\nKhan, M.A., Jeong, D.: Corn leaf disease: Insightful diag-\nnosis using vgg16 empowered by explainable ai. Frontiers\nin Plant Science 15, 1–12 (2024)\n[17] Qadri, S.A.A., Huang, N.-F., Wani, T.M., Bhat, S.A.:\n\nAdvances and challenges in computer vision for image-\nbased plant disease detection: A comprehensive survey\nof machine and deep learning approaches. IEEE Trans-\nactions on Automation Science and Engineering\n22,\n2639–2670 (2025)\n[18] Montavon, G., Lapuschkin, S., Binder, A., Samek, W.,\n\nM¨uller, K.-R.: Explaining nonlinear classification deci-\nsions with deep taylor decomposition. Pattern Recogni-\ntion 65, 211–222 (2017)\n[19] Anders, C., Neumann, D., Samek, W., M¨uller, K.-R.,\n\nLapuschkin, S.: Software for dataset-wide xai: From local\nexplanations to global insights with zennit, corelay, and\nvirelay. arXiv e-prints, 2106–13200 (2021)\n[20] Maaten, L., Hinton, G.: Visualizing data using t-sne.\n\nJournal of Machine Learning Research 9(86), 2579–2605\n(2008)\n[21] McInnes, L., Healy, J., Saul, N., Großberger, L.: Umap:\n\nUniform manifold approximation and projection. Journal\nof Open Source Software 3(29), 1–2 (2018)\n[22] Karthik, R., Hariharan, M., Anand, S., Mathikshara, P.,\n\nJohnson, A., Menaka, R.: Attention embedded residual\ncnn for disease detection in tomato leaves. Applied Soft\nComputing 86, 1–12 (2020)\n[23] Chen, J., Zhang, D., Suzauddola, M., Zeb, A.: Identifi-\n\ncation of rice plant diseases using lightweight attention\nnetworks. Expert Systems with Applications 169, 1–13\n(2021)\n[24] Li, H., Li, S., Yu, J., Han, Y., Dong, A.: Plant disease and\n\ninsect pest identification based on vision transformer. In:\nProceedings of the International Conference on Internet\nof Things and Machine Learning, vol. 12174, pp. 1–10\n(2022)\n[25] Chen, J., Chen, W., Zeb, A., Yang, S., Zhang, D.:\n\nLightweight inception networks for the recognition and\ndetection of rice plant diseases. IEEE Sensors Journal\n22(14), 14628–14638 (2022)\n[26] Yang, Y., Liu, Y., Wang, H., Zhang, Y., Zhang, Y.:\n\nGooglenet based on residual network and attention mech-\nanism identification of rice leaf diseases. Computers and\nElectronics in Agriculture 204, 1–11 (2023)\n\n9\n\n[27] Thakur, P.S., Chaturvedi, S., Khanna, P., Sheorey, T.,\n\nOjha, A.: Vision transformer meets convolutional neu-\nral network for plant disease classification. Ecological\nInformatics 77, 1–21 (2023)\n[28] Thakur, P. Shubhangi Khanna, Sheorey, T., Ojha, A.:\n\nReal-time plant disease identification: Fusion of vision\ntransformer and conditional convolutional network with\nc3gan-based data augmentation. IEEE Transactions on\nAgriFood Electronics 2(2), 576–586 (2024)\n[29] Li, T., Zhang, L., Lin, J.: Precision agriculture with yolo-\n\nleaf: advanced methods for detecting apple leaf diseases.\nFrontiers in Plant Science 15, 1–15 (2024)\n[30] Alpsalaz, F., ¨Oz¨upak, Y., Aslan, E., Uzel, H.: Classifi-\n\ncation of maize leaf diseases with deep learning: Perfor-\nmance evaluation of the proposed model and use of expli-\ncable artificial intelligence. Chemometrics and Intelligent\nLaboratory Systems 262, 1–14 (2025)\n[31] Shafik, W., Tufail, A., De Silva Liyanage, C., Apong,\n\nR.A.A.H.M.: Using transfer learning-based plant disease\nclassification and detection for sustainable agriculture.\nBMC Plant Biology 24(1), 1–19 (2024)\n[32] Bhuyan,\nP.,\nSingh,\nP.K.:\nEvaluating\ndeep\ncnns\nand\nvision transformers for plant leaf disease classification. In:\nDistributed Computing and Intelligent Technology, pp.\n293–306 (2024)\n\n10",
+  "chunks": [
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        126.6,
+        126.6,
+        460.7,
+        141.7
+      ],
+      "text": "Interpretable Plant Leaf Disease Detection Using"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        204.9,
+        149.1,
+        382.4,
+        164.2
+      ],
+      "text": "Attention-Enhanced CNN"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        147.1,
+        185.1,
+        439.8,
+        197.6
+      ],
+      "text": "Balram Singh1, Ram Prakash Sharma1*, Somnath Dey2"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        86.4,
+        206.4,
+        501.0,
+        258.4
+      ],
+      "text": "1Department of Computer Science and Engineering, National Institute of Technology\nHamirpur, Anu, Hamirpur, 177005, Himachal Pradesh, India.\n2Department of Computer Science and Engineering, Indian Institute of Technology\nIndore, Simrol, Indore, 453552, Madhya Pradesh, India."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        140.3,
+        286.0,
+        447.1,
+        309.3
+      ],
+      "text": "*Corresponding author(s). E-mail(s): ram.sharma@nith.ac.in;\nContributing authors: 23mcs104@nith.ac.in; somnath@iiti.ac.in;"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        273.3,
+        335.8,
+        314.0,
+        343.8
+      ],
+      "text": "Abstract"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        90.8,
+        349.8,
+        496.6,
+        467.8
+      ],
+      "text": "Plant diseases pose a significant threat to global food security, necessitating accurate and interpretable\ndisease detection methods. This study introduces an interpretable attention-guided Convolutional\nNeural Network (CNN), CBAM-VGG16, for plant leaf disease detection. By integrating Convolution\nBlock Attention Module (CBAM) at each convolutional stage, the model enhances feature extraction\nand disease localization. Trained on five diverse plant disease datasets, our approach outperforms\nrecent techniques, achieving high accuracy (up to 98.87%) and demonstrating robust generalization.\nHere, we show the effectiveness of our method through comprehensive evaluation and interpretability\nanalysis using CBAM attention maps, Gradient-weighted Class Activation Mapping (Grad-CAM),\nGrad-CAM++, and Layer-wise Relevance Propagation (LRP). This study advances the application\nof explainable AI in agricultural diagnostics, offering a transparent and reliable system for smart\nfarming."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        90.8,
+        480.0,
+        473.0,
+        496.6
+      ],
+      "text": "Keywords: Plant leaf disease, Deep learning, Attention Enhanced CNN, Explainable AI, Agricultural\nDiagnostics, Smart Farming"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        532.7,
+        169.4,
+        545.1
+      ],
+      "text": "1 Introduction"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        556.5,
+        282.4,
+        685.3
+      ],
+      "text": "The agriculture industry is essential in maintain-\ning food security worldwide, but different crops\nsuffer from a variety of diseases due to vary-\ning weather conditions, posing a major threat to\ncrop yield and quality. These diseases are often\ncaused by factors such as extreme temperatures,\nmicrobial infections, and changes in humidity or\nsoil conditions. Farmers have always relied on\nhuman examination to identify diseases, which\nis labour-intensive, prone to mistakes, and inef-\nfective on large farms. As a result, among the"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        535.5,
+        520.5,
+        664.3
+      ],
+      "text": "most crucial areas of research in smart agriculture\nis the automation of plant disease identification\nand classification utilizing various Artificial Intel-\nligence (AI) approaches [1, 2]. In recent years,\nConvolutional Neural Networks (CNNs) based\nmodels in agriculture have performed well on chal-\nlenges such as classifying plant diseases. However,\ndespite their effectiveness, CNNs often operate\nas black boxes, offering limited transparency into\nhow predictions are made, hampering trust and\nbroader adoption."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        291.2,
+        707.8,
+        296.2,
+        716.6
+      ],
+      "text": "1"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        10.9,
+        245.4,
+        37.6,
+        596.5
+      ],
+      "text": "arXiv:2512.17864v2  [cs.CV]  24 Dec 2025"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        76.7,
+        290.3,
+        241.6
+      ],
+      "text": "In order to tackle this, Explainable AI (XAI)\nmethods have been developed enabling visual\ninterpretation of model decisions through atten-\ntion maps, GradCAM [3], and LRP [4]. While\nGradCAM and GradCAM++ [5] generate class-\ndiscriminative localization maps using gradients\nfrom the final convolutional layers, they may lack\nresolution and be susceptible to noisy activations.\nLRP, in contrast, provides pixel-level attributions\nby backpropagating the model output through a\nset of layer-specific relevance propagation rules.\nThis offers a more granular explanation of predic-\ntions, which is crucial in medical and agricultural\ndiagnostics."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        244.7,
+        290.3,
+        613.6
+      ],
+      "text": "In this work, an explainable deep learning\napproach is proposed for the detection of plant\nleaf disease. Our architecture is based on the\nVGG16 [6] backbone enhanced with the CBAM [7]\nwhich introduces attention layers for inherent\ninterpretability of the model with an emphasis\non the most relevant features at both the chan-\nnel and spatial levels. Following each of the five\nconvolutional layers, CBAM modules are added\nto improve classification accuracy and localiza-\ntion of relevant features by capturing both spatial\nand channel-wise attention. Five distinct datasets\nare used to train the model, namely Apple, Plant\nVillage, Embrapa, Maize and Rice to ensure\nthe generalizability and applicability of our pro-\nposed method across diverse set of crops. Apart\nfrom the inherent interpretability of the proposed\nmethod’s decision-making process through CBAM\nlayers, we also demonstrate interpretability using\nadvanced explainability methods like LRP, Grad-\nCAM, and Grad-CAM++. We have also employed\nhigh-dimensional feature visualization techniques\nsuch as t-distributed Stochastic Neighbor Embed-\nding (t-SNE) and Uniform Manifold Approxima-\ntion and Projection (UMAP) to visualize feature\nin lower dimension for visualization of extracted\nfeatures. Overall, this study advances the applica-\ntion of XAI for agricultural use by presenting an\ninterpretable and performance-robust framework\nfor plant disease classification. The following are\nthes main contributions of the proposed work."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        85.9,
+        626.7,
+        290.3,
+        685.6
+      ],
+      "text": "• A novel inherently interpretable technique,\nCBAM-VGG16, is proposed to identify plant\nleaf disease in various types of crops.\n• The proposed method enables explainability\nthrough feature-level attention across all five"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        324.0,
+        76.7,
+        528.4,
+        241.6
+      ],
+      "text": "convolutional stages, which can be visualized\nusing CBAM attention maps.\n• Post-hoc\nexplainability\nof\nthe\nproposed\nmethod\nis\ndemonstrated\nusing\nmultiple\ntechniques,\nincluding\nGrad-CAM,\nGrad-\nCAM++, and a suite of LRP variants.\n• Feature space analysis using UMAP and\nt-SNE is conducted to visualize class-wise\nclustering and inter-model differences.\n• Superior\nperformance\nas\ncompared\nwith\nother state-of-the-art methods on all five\ndatasets demonstrates the generalization and\nadaptive capability of proposed method for\nany crop leaf disease identification."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        257.9,
+        430.8,
+        270.4
+      ],
+      "text": "2 Related Works"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        281.7,
+        528.4,
+        686.6
+      ],
+      "text": "Barbedo [8] applied CNN architectures to analyze\nhow variations in samples and dataset size influ-\nence the efficiency of identifying plant diseases via\ntransfer learning. For this purpose, a dataset com-\nprising 1,383 background-free images across 56\ndistinct disease types was compiled. Singh et al. [1]\ndeveloped a Multilayer Convolutional Neural Net-\nwork (MCNN) to classify mango leaves infected\nby Anthracnose disease. The suggested MCNN\nmodel demonstrated higher classification accu-\nracy of 97.13% compared to other state-of-the-art\napproaches. Dwivedi et al. [2] have put out the\nGrape Leaf Disease Detection Network (GLDDN)\napproach. Their proposed network uses Residual\nConvolution Neural Network (R-CNN) and mul-\ntitask learning to identify esca, isariopsis, and\nblack-rot in grape photos. Researchers in [9] [10]\napplied different attention strategies within well-\nknown architectures such as MobileNet, Inception,\nand residual CNNs to identify crop diseases. While\nthese approaches delivered strong results, their\nevaluation focused on only a limited selection\nof plant diseases, unlike broader models address-\ning multiple crops. Cap et al. [11] has proposed\nLeafGAN architecture for the augmentation of dis-\neased leaf images via transformation for improving\nthe plant disease diagnosis system using large\nscale dataset. To solve the data imbalance prob-\nlem of health vs unhealthy images Zhao et al.[12]\nhave used a DoubleGAN architecture. Their archi-\ntecture uses Wasserstein Generative Adversarial\nNetworks (WGAN) and Superresolution Genera-\ntive Adversarial Network (SRGAN) to balance the\ndataset. Some of the recent methods also used"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        299.1,
+        707.8,
+        304.1,
+        716.6
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        76.7,
+        282.4,
+        109.6
+      ],
+      "text": "the fuzzy rank-based ensemble along with the pre-\ntrained CNNs [13] and fuzzy feature extraction\n[14] for the plant leaf detection."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        112.7,
+        282.4,
+        349.6
+      ],
+      "text": "Although methods like GradCAM [15] and\nLRP are commonly utilised to interpret CNN\noutputs, their application in detecting plant leaf\ndiseases is still relatively new. In the context of\nplant disease identification, LRP has been utilised\nto highlight significant regions of a leaf, aiding in\nthe detection of disease symptoms and affected\nzones [16]. To improve interpretability, a num-\nber of studies have looked into combining Grad-\nCAM using additional methods of explanation\nwith the goal of addressing GradCAM’s shortcom-\nings, including its tendency to produce noisy or\nvague visual outputs. Despite progress, issues like\nunclear GradCAM explanations and the complex-\nity of LRP visualisations remain unresolved. A\ndetailed survey of recent advances in plant disease\ndetection is provided by Qadri et al. [17]. They\nhave highlighted the issue and challenges in plant\nleaf disease detection using machine learning and\ndeep learning based solutions."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        365.9,
+        242.6,
+        378.3
+      ],
+      "text": "3 Proposed Methodology"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        389.7,
+        282.4,
+        674.5
+      ],
+      "text": "The overview of interpretable architecture used\nfor identifying plant leaf disease is provided in\nFig. 1. The input plant images undergo through\ndata preprocessing to improve quality and guar-\nantee alignment with the input structure of the\nproposed CBAM-VGG16 model. This involves\nContrast Limited Adaptive Histogram Equaliza-\ntion (CLAHE) to improve contrast, normalization\nof pixel values to the [0, 1] range and resizing\nimages to 224 × 224 pixels. Following preprocess-\ning, the enhanced VGG16 [6] model integrated\nwith CBAM is employed for disease classifica-\ntion. In this architecture, CBAM modules are\nadded following every convolutional stage of the\nVGG16 model. The CBAM mechanism adap-\ntively refines the feature maps by applying both\nchannel and spatial attention, thereby enhancing\nthe model’s ability to focus on disease-affected\nregions. Once the input image’s class label is\npredicted by the model, multiple explainability\nmodules are used to interpret its decision-making\nprocess. CBAM attention maps, generated by\nthe integrated CBAM modules in the VGG16\narchitecture, provide insights into the spatial and"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        76.7,
+        520.5,
+        289.6
+      ],
+      "text": "channel-wise focus of the network across lay-\ners. For class-discriminative localization, Grad-\nCAM [15] and Grad-CAM++ [5] are used to\ngenerate class-discriminative heatmaps that draw\nattention to the input image’s most significant\nareas. Additionally LRP is employed using mul-\ntiple propagation rules i.e. including ϵ-rule, ϵ-\nγ-box, α2β1, and excitation backpropagation to\nassign pixel-level relevance scores, further enrich-\ning the interpretability of the model’s predictions\nthrough diverse attribution perspectives. This\nentire pipeline from data preprocessing to classifi-\ncation and visual explanation forms an end-to-end\nplant leaf disease detection system designed for\nimproved interpretability and trust in AI-based\nagricultural diagnostics. The internal modules of\nthe architecture are explained in further subsec-\ntions."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        305.3,
+        499.4,
+        315.9
+      ],
+      "text": "3.1 CBAM VGG16 Architecture"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        324.7,
+        520.5,
+        525.5
+      ],
+      "text": "As illustrated in Fig. 1, the proposed CBAM-\nVGG16 architecture begins by utilising input layer\nof size 224 × 224 × 3. In the architecture, CBAM\nlayers are added after each MaxPooling2D layer.\nEven though CBAM is a lightweight architecture,\noveruse could lead to overfitting, which is why\nthe CBAM layer is added after each MaxPooling\nlayer. The channel module and the spatial module\nare the two primary parts of the CBAM devel-\noped by [7]. Given the input If ∈Rc×W ×H, a\n1D channel attention map is generated by CBAM\nCm ∈Rc×1×1 as well as a 2D spatial attention\nmap Sm ∈Rc×W ×H, where c in our scenario\nstands for three channel input, W and H stand for\nthe input feature map’s width and height, respec-\ntively. Our suggested CBAM VGG16’s attention\nprocess is given in Eqs. 1 and 2."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        362.1,
+        536.5,
+        520.4,
+        565.4
+      ],
+      "text": "Icf ′ = Cm(If) ⊗If\n(1)\nIsf ′′ = Sm(Icf ′) ⊗Icf ′\n(2)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        579.0,
+        520.4,
+        601.4
+      ],
+      "text": "where ⊗denotes element-wise multiplication,\nIcf ′ is the channel multiplied output, and Isf ′′"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        603.6,
+        520.5,
+        648.4
+      ],
+      "text": "denotes the final refined output. The internal\nworkings of CBAM’s channel attention and spatial\nattention mechanisms are detailed in the following\nsubsections."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        291.2,
+        707.8,
+        296.2,
+        716.6
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        353.7,
+        154.7,
+        355.8,
+        159.1
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        232.3,
+        118.1,
+        252.0,
+        122.5
+      ],
+      "text": "224x224x3"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        295.7,
+        165.0,
+        330.8,
+        186.2
+      ],
+      "text": "Convolution Layer\nMax-Pooling Layer\nCBAM\nDense Layer"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        296.4,
+        188.4,
+        311.6,
+        192.8
+      ],
+      "text": "Dropout"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        239.2,
+        79.5,
+        249.7,
+        88.6
+      ],
+      "text": "Input\nLayer"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        347.9,
+        120.3,
+        360.7,
+        124.7
+      ],
+      "text": "Output"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        349.0,
+        125.1,
+        359.5,
+        129.5
+      ],
+      "text": "Layer"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        365.4,
+        120.6,
+        389.0,
+        125.0
+      ],
+      "text": "Probabilities"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        366.1,
+        125.4,
+        388.3,
+        129.8
+      ],
+      "text": "of 4 classes"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        134.7,
+        93.7,
+        222.6,
+        102.9
+      ],
+      "text": "Histogram\nEqualization \nNormalization \nResizing"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        154.8,
+        114.2,
+        199.6,
+        119.5
+      ],
+      "text": "Data Preprocessing"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        262.1,
+        87.4,
+        276.3,
+        96.6
+      ],
+      "text": "Conv\nBlock-1"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        253.3,
+        112.5,
+        300.1,
+        117.1
+      ],
+      "text": "64 x 64\n128 x 128"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        294.4,
+        87.4,
+        308.6,
+        96.6
+      ],
+      "text": "Conv\nBlock-2"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        321.0,
+        112.7,
+        338.5,
+        117.1
+      ],
+      "text": "256 x 256"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        335.3,
+        87.7,
+        349.5,
+        96.9
+      ],
+      "text": "Conv\nBlock-3"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        246.0,
+        151.5,
+        263.5,
+        155.8
+      ],
+      "text": "512 x 512"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        260.3,
+        124.7,
+        274.5,
+        133.9
+      ],
+      "text": "Conv\nBlock-4"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        284.3,
+        151.2,
+        301.8,
+        155.6
+      ],
+      "text": "512 x 512"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        298.1,
+        124.7,
+        312.3,
+        133.9
+      ],
+      "text": "Conv\nBlock-5"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        328.4,
+        151.2,
+        337.2,
+        155.6
+      ],
+      "text": "4096"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        406.2,
+        133.7,
+        436.1,
+        138.1
+      ],
+      "text": "GradCAM Block"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        410.2,
+        159.4,
+        432.9,
+        163.8
+      ],
+      "text": "GradCAM++"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        288.1,
+        201.3,
+        334.2,
+        206.6
+      ],
+      "text": "CBAM-VGG16 Block"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        412.4,
+        196.5,
+        432.0,
+        200.9
+      ],
+      "text": "LRP Block"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        403.6,
+        101.2,
+        445.2,
+        105.6
+      ],
+      "text": "CBAM-Attention maps"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        428.8,
+        206.1,
+        473.9,
+        211.4
+      ],
+      "text": "Explainability Block"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        374.7,
+        132.6,
+        379.7,
+        151.1
+      ],
+      "text": "C0\nC1\nC2\nC3"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        405.2,
+        167.3,
+        439.7,
+        171.7
+      ],
+      "text": "GradCAM++ Block"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        412.1,
+        124.5,
+        430.2,
+        128.8
+      ],
+      "text": "GradCAM"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        414.7,
+        187.4,
+        430.4,
+        191.8
+      ],
+      "text": "LRP(ε +)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        134.0,
+        216.8,
+        469.2,
+        225.6
+      ],
+      "text": "Fig. 1: System overview of plant disease classification using CBAM-VGG16."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        250.5,
+        256.6,
+        260.3
+      ],
+      "text": "3.1.1 Channel Attention Module"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        265.6,
+        290.3,
+        314.1
+      ],
+      "text": "A map of channel attention Cm ∈Rc×1×1 is\napplied to the input features by the channel atten-\ntion module. To generate the average pooled fea-\nture, Iavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        103.2,
+        303.7,
+        269.7,
+        316.5
+      ],
+      "text": "f\n, and the max pooled feature, Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        305.2,
+        290.3,
+        362.1
+      ],
+      "text": "c\n, the\naverage and max pooling procedures are applied\nindependently. Thereafter, a shared Multi Layer\nPerceptron (MLP) network with one hidden layer\nreceives Iavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        118.0,
+        351.7,
+        178.1,
+        364.0
+      ],
+      "text": "c\nand Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        353.2,
+        290.3,
+        482.1
+      ],
+      "text": "c\n. In our CBAM VGG16\ndesign, the activation size of the hidden layer is\nset to Rc/r×1×1, where the reduction ratio denoted\nby r, which is set to eight. This value provides an\nequitable trade-off between model complexity and\nrepresentational capacity, as empirically validated\nin [7], ensuring sufficient channel interdependen-\ncies are captured without incurring significant\ncomputational overhead. The channel attention\nmethod used in our proposed architecture is pro-\nvided as given in Eqs. 3 and 4."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        79.6,
+        496.2,
+        121.5,
+        503.5
+      ],
+      "text": "Cm(If ) = σ"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        121.7,
+        495.1,
+        125.5,
+        499.7
+      ],
+      "text": "\u0000"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        125.5,
+        496.2,
+        271.5,
+        503.5
+      ],
+      "text": "MLP(AvgPool(If )) + MLP(MaxPool(If ))"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        271.5,
+        495.1,
+        275.3,
+        499.7
+      ],
+      "text": "\u0001"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        280.1,
+        496.2,
+        290.3,
+        502.4
+      ],
+      "text": "(3)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        101.8,
+        522.1,
+        143.6,
+        529.4
+      ],
+      "text": "Cm(If ) = σ"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        143.9,
+        521.0,
+        147.6,
+        525.6
+      ],
+      "text": "\u0000"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        147.6,
+        520.0,
+        190.9,
+        528.9
+      ],
+      "text": "W1(W0(Iavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        180.2,
+        520.0,
+        252.8,
+        529.9
+      ],
+      "text": "c\n)) + W1(W0(Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        239.9,
+        522.1,
+        259.5,
+        529.9
+      ],
+      "text": "c\n))"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        259.6,
+        521.1,
+        263.3,
+        525.6
+      ],
+      "text": "\u0001"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        280.1,
+        522.1,
+        290.3,
+        528.3
+      ],
+      "text": "(4)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        537.0,
+        290.3,
+        617.9
+      ],
+      "text": "In the above equations, σ denotes the sigmoid\nactivation function. The weights W0 ∈Rc×c/r and\nW1 ∈Rc/r×c are shared parameters of the MLP.\nTo generate the channel attention map Cm(If),\nthe input feature map If undergoes both aver-\nage pooling and max pooling operations across\nits spatial dimensions, resulting in Iavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        231.3,
+        607.5,
+        287.0,
+        619.8
+      ],
+      "text": "c\nand Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        609.0,
+        290.3,
+        653.9
+      ],
+      "text": "c\n,\nrespectively. These are then passed through the\nshared MLP, and their outputs are summed and\nactivated using the sigmoid function."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        250.5,
+        487.3,
+        260.3
+      ],
+      "text": "3.1.2 Spatial Attention Module"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        269.2,
+        528.4,
+        350.1
+      ],
+      "text": "This module generates a 2D spatial attention\nmap Sm ∈Rc×W ×H, which is applied to the\nchannel-refined feature map Icf ′. To compute spa-\ntial attention, the module first applies average\npooling and max pooling operations along the\nchannel axis, resulting in two 2D feature maps:\nIavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        317.3,
+        337.6,
+        435.7,
+        352.0
+      ],
+      "text": "s\n∈R1×W ×H and Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        339.3,
+        528.4,
+        446.1
+      ],
+      "text": "s\n∈R1×W ×H. These\ntwo maps are then concatenated along the chan-\nnel dimension and passed through a convolutional\nlayer to produce the spatial attention map. The\nresulting map is used to refine the features by per-\nforming an element-wise multiplication with Icf ′,\nyielding the final spatially-refined output Isf ′′.\nThe spatial attention computation in CBAM is\nformally described in Eqs. 5 and 6."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        321.3,
+        455.8,
+        368.9,
+        465.0
+      ],
+      "text": "Sm(Icf ′) = σ"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        369.1,
+        457.1,
+        372.9,
+        461.6
+      ],
+      "text": "\u0000"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        372.9,
+        455.8,
+        506.1,
+        465.0
+      ],
+      "text": "ν7×7([AvgPool(Icf ′); MaxPool(Icf ′)])"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        506.1,
+        457.1,
+        509.9,
+        461.6
+      ],
+      "text": "\u0001"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        518.2,
+        458.2,
+        528.4,
+        464.4
+      ],
+      "text": "(5)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        361.6,
+        477.5,
+        409.2,
+        486.7
+      ],
+      "text": "Sm(Icf ′) = σ"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        409.5,
+        478.9,
+        413.2,
+        483.4
+      ],
+      "text": "\u0000"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        413.2,
+        477.8,
+        449.5,
+        486.7
+      ],
+      "text": "ν7×7([Iavg"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        438.8,
+        477.8,
+        470.1,
+        487.7
+      ],
+      "text": "s\n; Imax"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        457.1,
+        479.9,
+        476.0,
+        487.7
+      ],
+      "text": "s\n])"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        476.0,
+        478.9,
+        479.7,
+        483.4
+      ],
+      "text": "\u0001"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        479.9,
+        528.4,
+        525.6
+      ],
+      "text": "(6)\nIn the above equations, σ represents the sig-\nmoid activation function, and ν7×7 denotes a\nconvolution operation with a kernel size of 7 × 7."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        528.8,
+        528.4,
+        561.6
+      ],
+      "text": "The intermediate layers of the model utilize the\nRectified Linear Unit (ReLU) activation function,\ndefined as given in Eq. 7."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        369.9,
+        583.3,
+        399.9,
+        592.1
+      ],
+      "text": "f(x) ="
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        402.7,
+        572.7,
+        410.7,
+        579.1
+      ],
+      "text": "("
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        410.7,
+        576.4,
+        528.4,
+        599.7
+      ],
+      "text": "x,\nif x > 0\n0,\notherwise\n(7)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        605.1,
+        528.4,
+        686.0
+      ],
+      "text": "Here, x is the input to the activation function.\nIf x > 0, the output remains x; otherwise, the out-\nput is zero. ReLU is preferred over sigmoid and\ntanh due to its ability to mitigate the vanishing\ngradient problem. It also aids in learning complex,\nnon-linear patterns and accelerates convergence\nduring training by maintaining sparse activation."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        299.1,
+        707.8,
+        304.1,
+        716.6
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        76.7,
+        282.4,
+        145.6
+      ],
+      "text": "The final output layer employs the Soft-\nmax activation function, a normalized exponential\nfunction commonly used for multi-class classifi-\ncation. Softmax transforms the input vector into\na probability distribution where the sum of all\noutput probabilities is one, as defined in Eq. 8."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        136.2,
+        154.8,
+        197.2,
+        177.4
+      ],
+      "text": "σ(⃗zi) =\nezi\nPk"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        183.1,
+        163.2,
+        282.3,
+        183.8
+      ],
+      "text": "j=1 ezj\n(8)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        187.2,
+        282.4,
+        220.1
+      ],
+      "text": "In our work, as indicated by Eq. 9, we have\nutilised the Cross Entropy loss function, for model\noptimization."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        125.3,
+        240.1,
+        167.4,
+        249.6
+      ],
+      "text": "Loss = −"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        169.1,
+        230.3,
+        183.5,
+        244.1
+      ],
+      "text": "n\nX"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        169.8,
+        254.6,
+        182.8,
+        260.8
+      ],
+      "text": "i=1"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        185.2,
+        240.7,
+        282.3,
+        251.1
+      ],
+      "text": "yi log(ˆyi)\n(9)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        264.4,
+        282.4,
+        369.3
+      ],
+      "text": "To reduce the model’s complexity, L2 reg-\nularization is employed where extreme changes\nin weights during the training phase are penal-\nized by regularization reducing the probability\nof over-fitting. During training, the L2 regular-\nizer additionally simplifies the input features and\nstabilises performance. The definition of the L2\nregularizer utilised in our CBAM VGG16 is given\nin Eq. 10."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        132.8,
+        383.1,
+        172.4,
+        405.6
+      ],
+      "text": "R2 =\nλ\n2N"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        176.3,
+        379.5,
+        190.8,
+        393.3
+      ],
+      "text": "n\nX"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        177.1,
+        403.8,
+        190.0,
+        410.0
+      ],
+      "text": "i=1"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        192.4,
+        387.9,
+        282.3,
+        399.7
+      ],
+      "text": "∥ωi∥2\n(10)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        413.6,
+        282.4,
+        458.5
+      ],
+      "text": "where ωi denotes the two-dimensional weight\nmatrix of the ith layer, N is the number of input\nsamples, and λ is the regularization hyperparam-\neter."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        474.2,
+        242.7,
+        484.8
+      ],
+      "text": "3.2 Explainability Techniques"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        493.8,
+        267.8,
+        503.6
+      ],
+      "text": "3.2.1 Post-hoc Attribution Methods"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        512.5,
+        282.4,
+        629.4
+      ],
+      "text": "Methods such as Grad-CAM [15] and Grad-\nCAM++ [5], utilize the gradients of class scores\nwith respect to intermediate feature maps to\nproduce localization maps. Grad-CAM is a widely-\nused technique to show the areas of an input image\nthat are distinctive to a class and have the biggest\ninfluence on a model’s judgment. Grad-CAM++\nis a generalized version of Grad-CAM that enables\nmore accurate localization, especially in scenarios\nwith several instances of the same item."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        644.8,
+        190.1,
+        654.5
+      ],
+      "text": "3.2.2 LRP Techniques"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        663.5,
+        282.3,
+        684.3
+      ],
+      "text": "LRP [4], [18] belongs to the class of additive expla-\nnation techniques. These methods operate under"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        76.7,
+        520.5,
+        98.5
+      ],
+      "text": "the assumption that a function fj with N input\nfeatures x = {xi}N"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        88.7,
+        520.5,
+        169.6
+      ],
+      "text": "i=1 can be expressed as a sum\nof contributions from each input variable, repre-\nsented as Ri←j, referred to as relevance scores.\nHere, Ri←j quantifies how much the ith input con-\ntributes to the j-th output. The total function\nvalue can be approximated (or exactly recovered)\nas shown in Eq. 11."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        362.9,
+        184.2,
+        421.1,
+        195.1
+      ],
+      "text": "fj(x) ∝Rj ="
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        423.9,
+        181.8,
+        438.3,
+        188.2
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        429.7,
+        198.6,
+        432.5,
+        204.8
+      ],
+      "text": "i"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        440.0,
+        184.7,
+        520.4,
+        194.5
+      ],
+      "text": "Ri←j\n(11)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        208.4,
+        520.5,
+        265.3
+      ],
+      "text": "When an input xi influences multiple outputs\nj, as is common in multidimensional functions, the\ntotal relevance attributed to xi is the sum over\nits contributions from each output, as defined in\nEq. 12."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        381.3,
+        280.4,
+        402.7,
+        290.8
+      ],
+      "text": "Ri ="
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        405.5,
+        277.5,
+        419.9,
+        283.9
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        410.8,
+        294.3,
+        414.2,
+        300.5
+      ],
+      "text": "j"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        421.6,
+        280.4,
+        520.4,
+        290.2
+      ],
+      "text": "Ri←j\n(12)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        305.5,
+        520.5,
+        350.4
+      ],
+      "text": "Unlike other interpretability approaches, LRP\nexplicitly treats the neural network as a hierar-\nchical, layer-wise acyclic graph where each unit j\nin layer l is associated with a local function f l"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        341.5,
+        520.5,
+        374.4
+      ],
+      "text": "j.\nRelevance values from the output layer L, where\nRL"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        312.6,
+        363.9,
+        348.2,
+        377.0
+      ],
+      "text": "j ∝f L"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        365.5,
+        520.5,
+        434.4
+      ],
+      "text": "j , are passed backward, layer by layer,\nthrough the network until it reaches the input.\nThis reverse mapping follows the same activation\npath used during the forward inference process,\nmoving from the output node fL down to the\ninitial input f1."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        437.5,
+        520.4,
+        482.4
+      ],
+      "text": "We have also used some of the advanced vari-\nants of LRP such as Epsilon Plus Rule (ε+)[4],\nEpsilon Plus Gamma Box Rule (ε+γ⊡) [19],\nEpsilon Plus Flat Rule (ε+"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        473.5,
+        520.5,
+        496.0
+      ],
+      "text": "flat)[18], and Epsilon\nAlpha2 Beta 1 Flat Rule (εα=2,β=1"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        487.2,
+        520.5,
+        508.0
+      ],
+      "text": "flat\n)[19] for ass-\nesing the interpretability of our proposed method."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        524.3,
+        469.3,
+        536.8
+      ],
+      "text": "4 Experimental Results"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        548.7,
+        379.8,
+        559.4
+      ],
+      "text": "4.1 Datasets"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        568.1,
+        520.5,
+        672.9
+      ],
+      "text": "We\nhave\nselected\nfive\ndifferent\ndatasets\nfor\nto evaluate our proposed method. These five\ndatasets, namely, PlantVillage, Embrapa, Maize,\nApple, and Rice ensure the generalizability of our\napproach in plant leaf disease detection for other\ncrops. All the datasets are divided in an almost\n80:20 ratio in the training and testing set. The\noverall composition of the datasets is provided in\nTable 1."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        291.2,
+        707.8,
+        296.2,
+        716.6
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        81.1,
+        290.3,
+        102.0
+      ],
+      "text": "Table 1: Description of different datasets used in\nour work."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        107.0,
+        282.9,
+        117.4
+      ],
+      "text": "Dataset\nTotal\nImages Training Testing\nTotal\nDisease\nDisease/Crops"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        119.4,
+        288.6,
+        129.9
+      ],
+      "text": "PlantVillage 54,303\n43,442\n10,861\n38\nApple Scab, Grape\nEsca, Tomato Early"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        242.3,
+        131.4,
+        275.8,
+        135.8
+      ],
+      "text": "Blight, etc."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        137.7,
+        283.9,
+        148.2
+      ],
+      "text": "Embrapa\n46,376\n37,100\n9,276\n93\nCoffee, Cotton,\nSoybean, Citrus,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        237.2,
+        149.7,
+        280.9,
+        154.1
+      ],
+      "text": "Grapevine etc."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        156.1,
+        283.0,
+        166.5
+      ],
+      "text": "Maize\n3,852\n3,082\n770\n4\nGray Leaf Spot,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        238.1,
+        162.0,
+        280.1,
+        166.5
+      ],
+      "text": "Northern Leaf"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        243.3,
+        168.0,
+        274.8,
+        172.4
+      ],
+      "text": "Blight etc."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        174.4,
+        296.0,
+        184.8
+      ],
+      "text": "Apple\n3,644\n2921\n723\n4\nCedar Apple Rust,\nHealthy, Apple Scab etc."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        75.8,
+        186.7,
+        287.6,
+        194.2
+      ],
+      "text": "Rice\n9,000\n7,200\n1,800\n10\nBrown Spot, Blast,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        241.9,
+        192.7,
+        276.2,
+        197.1
+      ],
+      "text": "Tungro etc."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        227.0,
+        211.1,
+        237.6
+      ],
+      "text": "4.2 Evaluation Metrics"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        246.3,
+        290.3,
+        363.2
+      ],
+      "text": "The F1 score (F1), Area Under Curve (AUC),\nRecall\n(REC),\nAccuracy\n(ACC),\nPrecision\n(PREC), and Cohen’s Kappa score (KAPPA) are\ncommon classification metrics that are used to\nassess and compare the performance of the pro-\nposed CBAM-VGG16 model with state-of-the-art\nmodels. The model’s feature representation capa-\nbility is further assessed through high-dimensional\nvisualization techniques, t-SNE [20] and UMAP\n[21]."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        378.9,
+        288.0,
+        389.5
+      ],
+      "text": "4.3 Results and Comparative Study"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        398.3,
+        290.3,
+        671.1
+      ],
+      "text": "The performance results along with a detailed\ncomparative study is reported in Table 2. It can\nbe observed from the results that across all five\ndatasets, our CBAM-VGG16 consistently outper-\nforms existing models [22], [9], [23], [27], [24],\n[25], [26], [28], [29], [31], [32], [30]. On the Apple\ndataset, the our method performs better with\nthe highest accuracy of 95.42%. On the Embrapa\ndataset, CBAM-VGG16 again achieves best per-\nformance, with an accuracy of 94.20%. The similar\nsuperiority performance is observed in other eval-\nuation metrics as well, indicating the robust gener-\nalization capability of our proposed method across\ndifferent datasets. For the Maize dataset, our\nmodel obtains a notable accuracy of 95.00%, out-\nperforming all the methods. In the PlantVillage\ndataset, the proposed model maintains a compet-\nitive edge with nearly perfect scores across all\nmetrics. Notably, it again exceeds in performance,\nreaffirming its superior feature learning and atten-\ntion capabilities as compared with other methods.\nLastly, on the Rice dataset, our approach attains\nthe maximum accuracy of 98.87%, alongside the"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        81.1,
+        526.6,
+        114.0
+      ],
+      "text": "Table 2: Comparison of the work with other\nstate-of-the-art methods on five publicly available\ndatasets."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        396.9,
+        122.2,
+        444.4,
+        126.7
+      ],
+      "text": "Apple Dataset"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        133.2,
+        526.6,
+        197.4
+      ],
+      "text": "Author\nLOSS\nACC\nPREC\nREC\nF1\nAUC\nKAPPA\nKarthik et al. [22]\n1.56\n62.37\n62.84\n61.83\n62.35\n83.53\n0.45\nChen et al. [9]\n0.79\n83.33\n83.70\n82.80\n83.25\n94.10\n0.76\nChen et al. [23]\n0.63\n83.33\n85.47\n82.26\n83.83\n95.59\n0.76\nLi et al. [24]\n1.34\n41.94\n44.59\n35.48\n39.52\n71.68\n0.16\nChen et al. [25]\n0.73\n87.10\n87.10\n87.10\n87.10\n95.02\n0.81\nYang et al. [26]\n0.49\n85.48\n85.71\n83.87\n84.78\n96.44\n0.79\nThakur et al. [27]\n0.30\n93.55\n93.55\n93.55\n93.55\n97.01\n0.91\nThakur et al. [28]\n0.43\n94.62\n94.62\n94.62\n94.62\n98.08\n0.92\nTong Li et al. [29]\n–\n93.89\n93.84\n–\n93.80\n–\n–\nProposed work\n0.41\n95.42\n95.27\n95.42\n95.27\n99.05\n0.90"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        391.8,
+        204.0,
+        449.5,
+        208.4
+      ],
+      "text": "Embrapa Dataset"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        214.9,
+        516.7,
+        267.2
+      ],
+      "text": "Karthik et al. [22]\n0.77\n80.29\n83.07\n78.38\n80.60\n97.80\n0.82\nChen et al. [9]\n1.11\n73.63\n80.12\n67.86\n73.48\n98.02\n0.73\nChen et al. [23]\n1.12\n74.88\n82.93\n66.06\n73.18\n98.20\n0.75\nLi et al. [24]\n0.90\n73.17\n79.23\n67.59\n72.95\n98.38\n0.72\nChen et al. [25]\n0.28\n93.19\n94.33\n93.47\n93.90\n99.08\n0.94\nYang et al. [26]\n0.62\n88.48\n90.91\n86.53\n88.67\n99.51\n0.88\nThakur et al. [27]\n0.46\n89.24\n91.17\n88.27\n89.70\n98.73\n0.89\nThakur et al. [28]\n0.34\n93.83\n94.78\n93.21\n93.99\n99.68\n0.94\nProposed work\n0.32\n94.20\n94.70\n93.90\n94.30\n99.75\n0.95"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        396.8,
+        273.7,
+        444.5,
+        278.2
+      ],
+      "text": "Maize Dataset"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        284.7,
+        516.8,
+        342.9
+      ],
+      "text": "Karthik et al. [22]\n1.17\n54.32\n59.72\n53.09\n56.21\n83.19\n0.39\nChen et al. [9]\n0.60\n87.65\n87.65\n87.65\n87.65\n96.03\n0.84\nChen et al. [23]\n0.50\n88.89\n91.03\n87.65\n87.65\n96.78\n0.85\nLi et al. [24]\n1.38\n50.62\n51.47\n43.21\n46.98\n72.47\n0.34\nChen et al. [25]\n0.54\n91.36\n91.36\n91.36\n91.36\n97.29\n0.89\nYang et al. [26]\n1.52\n76.54\n78.48\n76.54\n77.50\n94.53\n0.69\nThakur et al. [27]\n0.34\n92.59\n93.67\n91.36\n92.50\n97.21\n0.90\nThakur et al. [28]\n0.04\n92.59\n92.59\n92.59\n92.59\n96.27\n0.90\nAlpsalaz et al. [30]\n–\n94.97\n–\n–\n–\n–\n–\nProposed work\n0.12\n95.00\n95.05\n95.00\n95.01\n99.62\n0.93"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        386.2,
+        349.5,
+        455.1,
+        353.9
+      ],
+      "text": "PlantVillage Dataset"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        360.5,
+        516.7,
+        418.7
+      ],
+      "text": "Karthik et al. [22]\n0.16\n95.83\n96.20\n95.60\n95.89\n99.70\n0.96\nChen et al. [9]\n1.07\n74.63\n80.92\n69.64\n74.03\n98.18\n0.74\nChen et al. [23]\n0.17\n96.68\n97.49\n95.83\n96.64\n99.26\n0.97\nLi et al. [24]\n0.46\n86.51\n88.85\n85.08\n86.92\n99.40\n0.85\nChen et al. [25]\n0.12\n97.27\n97.29\n97.27\n97.27\n99.63\n0.97\nYang et al. [26]\n0.09\n97.69\n97.83\n97.69\n97.71\n99.82\n0.98\nThakur et al. [27]\n0.04\n98.46\n98.52\n98.46\n98.46\n99.91\n0.98\nThakur et al. [28]\n0.06\n98.29\n98.30\n98.29\n98.29\n99.95\n0.98\nShafik et al. [31]\n–\n97.8\n97.7\n96.8\n94.4\n–\n–\nProposed work\n0.03\n98.72\n98.72\n98.72\n98.72\n99.95\n0.99"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        399.4,
+        425.3,
+        441.9,
+        429.7
+      ],
+      "text": "Rice Dataset"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        314.8,
+        436.2,
+        516.7,
+        494.5
+      ],
+      "text": "Karthik et al. [22]\n0.13\n96.30\n96.41\n96.30\n96.30\n99.76\n0.96\nChen et al. [9]\n0.45\n85.92\n89.25\n85.92\n85.96\n98.90\n0.86\nChen et al. [23]\n0.14\n95.06\n95.19\n95.06\n95.06\n99.41\n0.95\nLi et al. [24]\n0.54\n91.01\n92.69\n91.01\n91.01\n99.61\n0.91\nChen et al. [25]\n0.08\n97.20\n97.31\n97.20\n97.20\n99.81\n0.97\nYang et al. [26]\n0.14\n95.67\n95.79\n95.67\n95.67\n99.84\n0.95\nThakur et al. [27]\n0.04\n97.59\n97.59\n97.59\n97.59\n99.88\n0.97\nThakur et al. [28]\n0.03\n98.10\n98.11\n98.10\n98.10\n99.93\n0.98\nBhuyan et al. [32]\n–\n98.41\n98.58\n98.39\n98.19\n–\n–\nProposed work\n0.01\n98.87\n98.87\n98.87\n98.87\n99.94\n0.99"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        527.8,
+        528.4,
+        608.6
+      ],
+      "text": "best precision, recall, and AUC (99.94%), demon-\nstrating its effectiveness in capturing fine-grained\ndisease patterns even in challenging samples. The\nobtained results on all the datasets exhibits that\nthe suggested approach has good generalizability\nand can be adapted to identify leaf diseases in any\nother crop."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        624.3,
+        473.4,
+        635.0
+      ],
+      "text": "4.4 Explainability Analysis"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        643.7,
+        528.4,
+        664.6
+      ],
+      "text": "We have selected grape leaf dataset from plant vil-\nlage dataset for detailed explainability analysis of"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        299.1,
+        707.8,
+        304.1,
+        716.6
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        219.6,
+        282.3,
+        276.5
+      ],
+      "text": "Fig. 2: Illustrations of CBAM attention maps\ngenerated for inputs of different classes on a\nCBAM-VGG16. Rows from top to bottom corre-\nspond to images of class black rot, esca, leaf blight,\nand healthy, respectively."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        441.2,
+        282.4,
+        486.0
+      ],
+      "text": "Fig. 3: Visualization of GradCAM and Grad-\nCAM++ outputs. Rows from top to bottom corre-\nspond to images of class black rot, esca, leaf blight,\nand healthy, respectively."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        511.7,
+        282.4,
+        640.5
+      ],
+      "text": "our achieved results to validate the model’s inter-\npretability. In the Fig. 2, CBAM attention maps\ngenerated across all the five convolutional stages\ninserted in the proposed CBAM-VGG16 model for\ngrape leaf classification are shown. These maps\nprovide insight into how the model attends to\ninformative regions at various depths of the net-\nwork. Overall, these visualisations demonstrate\nhow CBAM refines feature learning progressively\nacross the network, resulting in improved focus,\ninterpretability, and diagnostic accuracy."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        643.7,
+        282.4,
+        664.5
+      ],
+      "text": "Fig. 3 displays a visual comparison of Grad-\nCAM and Grad-CAM++ heat maps for various"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        240.2,
+        520.5,
+        297.1
+      ],
+      "text": "Fig. 4: LRP visualization across multiple rules\nand leaf samples. Each row shows a different test\nimage of class black rot, esca, leaf blight and\nhealthy, respectively; each column corresponds to\na different LRP technique."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        322.8,
+        520.5,
+        427.6
+      ],
+      "text": "leaf samples across different disease classes. Grad-\nCAM computes gradients reaching the last con-\nvolutional layers to determine which input loca-\ntions most affected the model’s decision-making.\nHowever, it typically produces relatively coarse,\nblob-like heatmaps. In contrast, Grad-CAM++\nrefines this by incorporating second-order gra-\ndients, resulting in more spatially accurate and\nclass-discriminative attention maps."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        430.8,
+        520.5,
+        595.6
+      ],
+      "text": "Fig. 4 illustrates the class-wise attribution\nheatmaps generated for the CBAM-VGG16 model\nusing a comprehensive suite of LRP techniques.\nThe LRP family consistently produces sparse\nyet discriminative saliency maps, aligning well\nwith regions exhibiting disease-related symptoms.\nAmong them, Epsilon Plus Flat and Epsilon\nAlpha2 Beta1 Flat stand out for their capacity\nto sharply localize high-relevance areas, typically\ncorresponding to lesions, necrotic margins, or dis-\ncolored patches symptomatic of disease. These\nvariants effectively suppress irrelevant background\nand vein structures, enhancing focus on patholog-\nically significant textures."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        598.8,
+        520.5,
+        667.6
+      ],
+      "text": "We have shown in Fig. 5 the explainable visual-\nization of proposed method on some other disease\nof other dataset used in this work. These visualisa-\ntions also exhibit the same properties as observed\nin the detailed explainability analysis for grape\nleaf dataset."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        291.2,
+        707.8,
+        296.2,
+        716.6
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        235.7,
+        528.4,
+        256.5
+      ],
+      "text": "Fig. 5: Explainability analysis for other crop leaves used in the experiments. Top to bottom row represents\nleaves of Apple, Embrapa (Coconut), Maize, and Rice."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        383.0,
+        290.3,
+        403.9
+      ],
+      "text": "Fig. 6: Visualization of extracted features using\nt-SNE plots."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        428.1,
+        197.4,
+        438.8
+      ],
+      "text": "4.5 Feature Analysis"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        447.5,
+        290.3,
+        648.3
+      ],
+      "text": "To evaluate the discriminative capability of the\nCBAM-enhanced VGG16 model, we employed\nt-SNE and UMAP to project high-dimensional\nfeature representations into a 2-D space. Fig. 6\nand Fig. 7 presents the t-SNE and UMAP plots\non the four grape leaf classes: Esca, Healthy,\nLeaf Blight, and Black Rot. It can be interpreted\nfrom the t-SNE figure that our proposed model\nis providing a clear distinguishable cluster separa-\ntion with minimal class overlap, indicating better\nfeature discrimination. In the UMAP plot, class\nboundaries are clearly defined, with each category\nforming dense and distinct clusters. These findings\ndemonstrate how well CBAM works to improve\nthe VGG16 backbone’s representational quality,\nresulting in improved class-wise separability and\nmodel interpretability."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        382.7,
+        528.4,
+        403.5
+      ],
+      "text": "Fig. 7: Visualization of extracted features using\nUMAP plots."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        426.4,
+        404.1,
+        438.8
+      ],
+      "text": "5 Conclusion"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        312.9,
+        450.2,
+        528.4,
+        675.0
+      ],
+      "text": "The study in this work provides an interpretable\napproach for detection of plant leaf diseases.\nBy incorporating attention modules at each con-\nvolutional stage, the model not only enhances\ndisease-specific feature extraction but also offers\nimproved performance across five public datasets.\nThe performance on five different datasets exhibits\nthe genralizability of our proposed solution for\nany other crop. In order to evaluate the model’s\ninterpretability, we carried this in-depth evalua-\ntion using different attribution techniques. The\nqualitative study highlighted that LRP vari-\nants produced the most visually clear, localized,\nand class-discriminative heatmaps with minimal\nnoise. Future directions include refining the atten-\ntion mechanism to enhance class-awareness and\nreduce interpretability gaps, exploring global or\ntransformer-inspired attention integration for bet-\nter contextual representation, and conducting"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        299.1,
+        707.8,
+        304.1,
+        716.6
+      ],
+      "text": "8"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        76.7,
+        282.3,
+        97.6
+      ],
+      "text": "human-in-the-loop evaluations to assess the trust\nand reliability of visualisations."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        112.2,
+        182.8,
+        121.9
+      ],
+      "text": "Author Contribution"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        130.9,
+        282.4,
+        199.7
+      ],
+      "text": "Balram singh has implemented the work and writ-\nten the first draft of the work. Ram Prakash\nSharma\nhas\nhelped\nto\nformulate\nthe\nprob-\nlem, develop the solution, and proofread the\nmanuscript. Somnath Dey has improved the prob-\nlem solution with proofreading of the manuscript."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        214.3,
+        111.8,
+        224.1
+      ],
+      "text": "Funding"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        233.0,
+        282.4,
+        253.8
+      ],
+      "text": "The authors declare that no funding was received\nfor this research."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        268.4,
+        161.7,
+        278.2
+      ],
+      "text": "Data Availability"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        287.1,
+        282.4,
+        308.0
+      ],
+      "text": "This study has not generated any datasets during\nthe current study."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        323.5,
+        152.6,
+        335.9
+      ],
+      "text": "Declarations"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        347.5,
+        170.9,
+        357.3
+      ],
+      "text": "Conflict of interest"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        366.2,
+        282.4,
+        387.0
+      ],
+      "text": "The authors declare that they have no conflict of\ninterest."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        66.9,
+        402.5,
+        140.6,
+        415.0
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        424.4,
+        282.2,
+        430.5
+      ],
+      "text": "[1] Singh, U.P., Chouhan, S.S., Jain, S., Jain, S.: Multilayer"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        432.3,
+        282.3,
+        462.4
+      ],
+      "text": "convolution neural network for the classification of mango\nleaves infected by anthracnose disease. IEEE Access 7,\n43721–43729 (2019)\n[2] Dwivedi, R., Dey, S., Chakraborty, C., Tiwari, S.: Grape"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        464.2,
+        282.3,
+        494.3
+      ],
+      "text": "disease detection network based on multi-task learning\nand attention features. IEEE Sensors Journal 21(16),\n17573–17580 (2021)\n[3] Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        496.1,
+        282.3,
+        534.2
+      ],
+      "text": "Parikh, D., Batra, D.: Grad-cam: Visual explanations\nfrom deep networks via gradient-based localization. In:\n2017 IEEE International Conference on Computer Vision\n(ICCV), pp. 618–626 (2017)\n[4] Bach, S., Binder, A., Montavon, G., Klauschen, F.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        535.9,
+        282.3,
+        566.0
+      ],
+      "text": "M¨uller, K.-R., Samek, W.: On pixel-wise explanations\nfor non-linear classifier decisions by layer-wise relevance\npropagation. PLOS ONE 10(7), 1–46 (2015)\n[5] Chattopadhay, A., Sarkar, A., Howlader, P., Balasubra-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        567.8,
+        282.3,
+        605.9
+      ],
+      "text": "manian, V.N.: Grad-cam++: Generalized gradient-based\nvisual\nexplanations\nfor\ndeep\nconvolutional\nnetworks.\nIEEE Winter Conference on Applications of Computer\nVision (WACV), 839–847 (2018)\n[6] Simonyan, K., Zisserman, A.: Very deep convolutional"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        607.7,
+        282.3,
+        637.8
+      ],
+      "text": "networks for large-scale image recognition. 3rd Interna-\ntional Conference on Learning Representations (ICLR),\n1–14 (2015)\n[7] Woo, S., Park, J., Lee, J.-Y., Kweon, I.S.: Cbam: Convolu-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        70.9,
+        639.6,
+        282.3,
+        661.7
+      ],
+      "text": "tional block attention module. Computer Vision – ECCV,\n3–19 (2018)\n[8] Barbedo, J.G.A.: Impact of dataset size and variety on"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        84.3,
+        663.5,
+        282.3,
+        685.6
+      ],
+      "text": "the effectiveness of deep learning and transfer learning for\nplant disease classification. Computers And Electronics\nIn Agriculture 153, 46–53 (2018)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        309.0,
+        78.8,
+        520.4,
+        85.0
+      ],
+      "text": "[9] Chen, J., Zhang, D., Suzauddola, M.I., Zeb, A.: Identify-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        86.8,
+        520.4,
+        108.9
+      ],
+      "text": "ing crop diseases using attention embedded mobilenet-v2\nmodel. Applied Soft Computing 113, 1–12 (2021)\n[10] Chen, J., Zhang, D., Suzauddola, M., Nanehkaran, Y.A.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        110.7,
+        520.4,
+        148.8
+      ],
+      "text": "Sun, Y.: Identification of plant disease images via a\nsqueeze-and-excitation mobilenet model and twice trans-\nfer learning. IET Image Processing 15(5), 1115–1127\n(2021)\n[11] Cap, Q.H., Uga, H., Kagiwada, S., Iyatomi, H.: Leaf-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        150.6,
+        520.4,
+        180.7
+      ],
+      "text": "gan: An effective data augmentation method for practical\nplant disease diagnosis. IEEE Transactions on Automa-\ntion Science and Engineering 19(2), 1258–1267 (2022)\n[12] Zhao, Y., Chen, Z., Gao, X., Song, W., Xiong, Q., Hu, J.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        182.4,
+        520.4,
+        220.5
+      ],
+      "text": "Zhang, Z.: Plant disease detection using generated leaves\nbased on doublegan. IEEE/ACM Transactions on Com-\nputational Biology and Bioinformatics 19(3), 1817–1826\n(2022)\n[13] Medjadba, Y., Drid, H., Yu, X.: Enhancing crop disease"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        222.3,
+        520.4,
+        252.4
+      ],
+      "text": "classification and severity assessment through fuzzy rank-\nbased ensemble learning approach. Signal, Image and\nVideo Processing 19, 642 (2025)\n[14] Nagi, R., Tripathy, S.S.: Plant disease identification using"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        254.2,
+        520.4,
+        276.3
+      ],
+      "text": "fuzzy feature extraction and pnn. Signal, Image and Video\nProcessing 17, 2809–2815 (2023)\n[15] Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        278.1,
+        520.4,
+        316.1
+      ],
+      "text": "Parikh, D., Batra, D.: Grad-cam: Visual explanations\nfrom deep networks via gradient-based localization. Inter-\nnational Journal of Computer Vision 128(2), 336–359\n(2019)\n[16] Tariq, M., Ali, U., Abbas, S., Hassan, S., Naqvi, R.A.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        317.9,
+        520.4,
+        348.0
+      ],
+      "text": "Khan, M.A., Jeong, D.: Corn leaf disease: Insightful diag-\nnosis using vgg16 empowered by explainable ai. Frontiers\nin Plant Science 15, 1–12 (2024)\n[17] Qadri, S.A.A., Huang, N.-F., Wani, T.M., Bhat, S.A.:"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        349.8,
+        520.4,
+        395.9
+      ],
+      "text": "Advances and challenges in computer vision for image-\nbased plant disease detection: A comprehensive survey\nof machine and deep learning approaches. IEEE Trans-\nactions on Automation Science and Engineering\n22,\n2639–2670 (2025)\n[18] Montavon, G., Lapuschkin, S., Binder, A., Samek, W.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        397.6,
+        520.4,
+        427.7
+      ],
+      "text": "M¨uller, K.-R.: Explaining nonlinear classification deci-\nsions with deep taylor decomposition. Pattern Recogni-\ntion 65, 211–222 (2017)\n[19] Anders, C., Neumann, D., Samek, W., M¨uller, K.-R.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        429.5,
+        520.4,
+        459.6
+      ],
+      "text": "Lapuschkin, S.: Software for dataset-wide xai: From local\nexplanations to global insights with zennit, corelay, and\nvirelay. arXiv e-prints, 2106–13200 (2021)\n[20] Maaten, L., Hinton, G.: Visualizing data using t-sne."
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        461.4,
+        520.4,
+        483.5
+      ],
+      "text": "Journal of Machine Learning Research 9(86), 2579–2605\n(2008)\n[21] McInnes, L., Healy, J., Saul, N., Großberger, L.: Umap:"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        485.3,
+        520.4,
+        507.4
+      ],
+      "text": "Uniform manifold approximation and projection. Journal\nof Open Source Software 3(29), 1–2 (2018)\n[22] Karthik, R., Hariharan, M., Anand, S., Mathikshara, P.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        509.2,
+        520.4,
+        539.3
+      ],
+      "text": "Johnson, A., Menaka, R.: Attention embedded residual\ncnn for disease detection in tomato leaves. Applied Soft\nComputing 86, 1–12 (2020)\n[23] Chen, J., Zhang, D., Suzauddola, M., Zeb, A.: Identifi-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        541.1,
+        520.4,
+        571.2
+      ],
+      "text": "cation of rice plant diseases using lightweight attention\nnetworks. Expert Systems with Applications 169, 1–13\n(2021)\n[24] Li, H., Li, S., Yu, J., Han, Y., Dong, A.: Plant disease and"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        573.0,
+        520.4,
+        611.0
+      ],
+      "text": "insect pest identification based on vision transformer. In:\nProceedings of the International Conference on Internet\nof Things and Machine Learning, vol. 12174, pp. 1–10\n(2022)\n[25] Chen, J., Chen, W., Zeb, A., Yang, S., Zhang, D.:"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        305.0,
+        612.8,
+        520.4,
+        642.9
+      ],
+      "text": "Lightweight inception networks for the recognition and\ndetection of rice plant diseases. IEEE Sensors Journal\n22(14), 14628–14638 (2022)\n[26] Yang, Y., Liu, Y., Wang, H., Zhang, Y., Zhang, Y.:"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        322.4,
+        644.7,
+        520.4,
+        666.8
+      ],
+      "text": "Googlenet based on residual network and attention mech-\nanism identification of rice leaf diseases. Computers and\nElectronics in Agriculture 204, 1–11 (2023)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        291.2,
+        707.8,
+        296.2,
+        716.6
+      ],
+      "text": "9"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        78.8,
+        290.2,
+        85.0
+      ],
+      "text": "[27] Thakur, P.S., Chaturvedi, S., Khanna, P., Sheorey, T.,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        86.8,
+        290.2,
+        116.9
+      ],
+      "text": "Ojha, A.: Vision transformer meets convolutional neu-\nral network for plant disease classification. Ecological\nInformatics 77, 1–21 (2023)\n[28] Thakur, P. Shubhangi Khanna, Sheorey, T., Ojha, A.:"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        118.7,
+        290.2,
+        156.7
+      ],
+      "text": "Real-time plant disease identification: Fusion of vision\ntransformer and conditional convolutional network with\nc3gan-based data augmentation. IEEE Transactions on\nAgriFood Electronics 2(2), 576–586 (2024)\n[29] Li, T., Zhang, L., Lin, J.: Precision agriculture with yolo-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        158.5,
+        290.2,
+        181.9
+      ],
+      "text": "leaf: advanced methods for detecting apple leaf diseases.\nFrontiers in Plant Science 15, 1–15 (2024)\n[30] Alpsalaz, F., ¨Oz¨upak, Y., Aslan, E., Uzel, H.: Classifi-"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        183.7,
+        290.2,
+        221.7
+      ],
+      "text": "cation of maize leaf diseases with deep learning: Perfor-\nmance evaluation of the proposed model and use of expli-\ncable artificial intelligence. Chemometrics and Intelligent\nLaboratory Systems 262, 1–14 (2025)\n[31] Shafik, W., Tufail, A., De Silva Liyanage, C., Apong,"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        74.8,
+        223.5,
+        290.2,
+        277.5
+      ],
+      "text": "R.A.A.H.M.: Using transfer learning-based plant disease\nclassification and detection for sustainable agriculture.\nBMC Plant Biology 24(1), 1–19 (2024)\n[32] Bhuyan,\nP.,\nSingh,\nP.K.:\nEvaluating\ndeep\ncnns\nand\nvision transformers for plant leaf disease classification. In:\nDistributed Computing and Intelligent Technology, pp.\n293–306 (2024)"
+    },
+    {
+      "paper_id": "2512.17864",
+      "file_name": "2512.17864_Interpretable_Plant_Leaf_Disease_Detecti.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        296.6,
+        707.8,
+        306.6,
+        716.6
+      ],
+      "text": "10"
+    }
+  ]
+}

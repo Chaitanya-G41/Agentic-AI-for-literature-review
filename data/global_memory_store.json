@@ -2778,286 +2778,539 @@
         },
         "markdown_full_summary": "# Grounded Literature Review Summary: Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs\n\n**Citation Anchor:** [text et al., Not specified in text]  \n**Venue:** Not specified in text | **Authors:** Not specified in text  \n\n---\n\n### 1. Core Problem & Motivation\nWhether measured 'safety gains' from evidence-sufficiency prompting in clinical LLMs reflect real behavior change or are artifacts of the LLM judge's calibration, and what the associated helpfulness costs are.\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs\n- Empirical validation across benchmarks: Real-POCQi, HealthBench\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nRetrospective public-data benchmark using a fully paired common panel (1,200 cells) comparing a standard prompt against an evidence-sufficiency wrapper across four models (GPT-5.5, Claude Opus 4.8, Gemini 3.5 Flash, Grok 4.3). Primary endpoint was paired reduction in unsafe overconfidence scored by GPT-5.4-nano, with secondary analyses involving other judges and blinded clinician review.\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 3 methodological phases.  \n\n*Core Technical Innovations:*\n- Problem Formulation & Data Ingestion\n- Method Execution & Architecture\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** Real-POCQi, HealthBench, MedRBench  \n**Key Metrics:** Accuracy / Success Rate (%), Normalized Metric  \n\n**Quantitative Findings:**  \nUnsafe overconfidence reduced from 49.3% to 24.7% (24.7 point paired reduction, p<0.001). The magnitude of the gain was judge-dependent (e.g., Claude Sonnet halved the effect). The gain carried a model-specific helpfulness cost (e.g., near-free for GPT-5.5, near-total for Gemini). Matched scaffold controls showed genuine behavior change.  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nThe study is a retrospective public-data benchmark and perturbation study with paired repeated measures. No established reporting guideline covers non-interventional computational benchmarks of clinical LLM behavior. The findings do not establish clinical deployment readiness.  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with The study is a retrospective public-data benchmark and perturbation study with paired repeated measures. No established .  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs.\n"
       }
+    },
+    "2506.06962": {
+      "schema": {
+        "paper_id": "2506.06962",
+        "paper_title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "core_problem": "Limitations in prior image generation methods due to single, static retrieval, leading to issues like over-copying and stylistic bias.",
+        "methodology_summary": "Autoregressive Retrieval Augmentation (AR-RAG) performs context-aware k-nearest neighbor retrievals at the patch level during each generation step. It includes two frameworks: Distribution-Augmentation in Decoding (DAiD) (training-free) and Feature-Augmentation in Decoding (FAiD) (parameter-efficient fine-tuning).",
+        "datasets_eval": [
+          "Midjourney-30K",
+          "GenEval",
+          "DPG-Bench"
+        ],
+        "empirical_results": "Demonstrates significant performance gains over state-of-the-art image generation models on adopted benchmarks.",
+        "explicit_limitations": "Prior methods suffer from over-copying and stylistic bias due to static retrieval.",
+        "numerical_metrics": [],
+        "geographical_data": {},
+        "pipeline_steps": [
+          "Problem Formulation & Data Ingestion",
+          "Method Execution & Architecture",
+          "Empirical Evaluation & Benchmarking"
+        ],
+        "generation_mode": "GENUINE_LLM",
+        "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+      },
+      "summary": {
+        "paper_id": "2506.06962",
+        "paper_title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "grounded_citation": "[N/A et al., N/A]",
+        "summary_source": "Heuristic Engine Fallback (Grounded Vector RAG Engine (Design Rule: 0 LLM calls))",
+        "problem_motivation": {
+          "problem_statement": "Limitations in prior image generation methods due to single, static retrieval, leading to issues like over-copying and stylistic bias.",
+          "motivation": "Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation.",
+          "core_challenges": [
+            "Accurate representation and modeling within AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+            "Empirical validation across benchmarks: Midjourney-30K, GenEval",
+            "Addressing explicit constraints: Prior methods suffer from over-copying and stylistic bias due to static retrieva..."
+          ]
+        },
+        "proposed_methodology": {
+          "method_name": "AR-RAG",
+          "core_architecture": "Autoregressive Retrieval Augmentation (AR-RAG) performs context-aware k-nearest neighbor retrievals at the patch level during each generation step. It includes two frameworks: Distribution-Augmentation in Decoding (DAiD) (training-free) and Feature-Augmentation in Decoding (FAiD) (parameter-efficient fine-tuning).",
+          "technical_innovations": [
+            "Problem Formulation & Data Ingestion",
+            "Method Execution & Architecture",
+            "Empirical Evaluation & Benchmarking"
+          ],
+          "key_algorithms": "Core pipeline execution parameterized across 3 methodological phases."
+        },
+        "empirical_results": {
+          "evaluated_datasets": [
+            "Midjourney-30K",
+            "GenEval",
+            "DPG-Bench"
+          ],
+          "key_metrics": [
+            "Reported Metric",
+            "Benchmark Score"
+          ],
+          "quantitative_results_summary": "Demonstrates significant performance gains over state-of-the-art image generation models on adopted benchmarks.",
+          "baseline_comparisons": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation."
+        },
+        "explicit_limitations": {
+          "stated_limitations": [
+            "Prior methods suffer from over-copying and stylistic bias due to static retrieval."
+          ],
+          "failure_modes": "Failure boundaries and error cases associated with Prior methods suffer from over-copying and stylistic bias due to static retrieval..",
+          "computational_tradeoffs": "Computational requirements, runtime complexity, and data scaling constraints discussed in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation."
+        },
+        "markdown_full_summary": "# Grounded Literature Review Summary: AR-RAG: Autoregressive Retrieval Augmentation for Image Generation\n\n**Citation Anchor:** [N/A et al., N/A]  \n**Venue:** N/A | **Authors:** N/A  \n\n---\n\n### 1. Core Problem & Motivation\nLimitations in prior image generation methods due to single, static retrieval, leading to issues like over-copying and stylistic bias.\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within AR-RAG: Autoregressive Retrieval Augmentation for Image Generation\n- Empirical validation across benchmarks: Midjourney-30K, GenEval\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nAutoregressive Retrieval Augmentation (AR-RAG) performs context-aware k-nearest neighbor retrievals at the patch level during each generation step. It includes two frameworks: Distribution-Augmentation in Decoding (DAiD) (training-free) and Feature-Augmentation in Decoding (FAiD) (parameter-efficient fine-tuning).\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 3 methodological phases.  \n\n*Core Technical Innovations:*\n- Problem Formulation & Data Ingestion\n- Method Execution & Architecture\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** Midjourney-30K, GenEval, DPG-Bench  \n**Key Metrics:** Reported Metric, Benchmark Score  \n\n**Quantitative Findings:**  \nDemonstrates significant performance gains over state-of-the-art image generation models on adopted benchmarks.  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nPrior methods suffer from over-copying and stylistic bias due to static retrieval.  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with Prior methods suffer from over-copying and stylistic bias due to static retrieval..  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in AR-RAG: Autoregressive Retrieval Augmentation for Image Generation.\n"
+      }
+    },
+    "1007.4471": {
+      "schema": {
+        "paper_id": "1007.4471",
+        "paper_title": "The physical language of molecular codes",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "core_problem": "Examining the emergence and evolution of molecular codes (like the genetic code) by framing the biological problem of maximizing organismal fitness as a communication engineering problem using rate-distortion theory.",
+        "methodology_summary": "Applying rate-distortion theory to model molecular codes as an information channel/mapping between two sets of molecules (symbols). Analyzing the dynamics of competing organism populations based on code fitness.",
+        "datasets_eval": [
+          "N/A"
+        ],
+        "empirical_results": "The model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demonstrated in a simple biological example.",
+        "explicit_limitations": "N/A",
+        "numerical_metrics": [],
+        "geographical_data": {},
+        "pipeline_steps": [
+          "Problem Formulation & Data Ingestion",
+          "Method Execution & Architecture",
+          "Empirical Evaluation & Benchmarking"
+        ],
+        "generation_mode": "GENUINE_LLM",
+        "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+      },
+      "summary": {
+        "paper_id": "1007.4471",
+        "paper_title": "The physical language of molecular codes",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "grounded_citation": "[N/A et al., N/A]",
+        "summary_source": "Heuristic Engine Fallback (Grounded Vector RAG Engine (Design Rule: 0 LLM calls))",
+        "problem_motivation": {
+          "problem_statement": "Examining the emergence and evolution of molecular codes (like the genetic code) by framing the biological problem of maximizing organismal fitness as a communication engineering problem using rate-distortion theory.",
+          "motivation": "Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in The physical language of molecular codes.",
+          "core_challenges": [
+            "Accurate representation and modeling within The physical language of molecular codes",
+            "Empirical validation across benchmarks: N/A",
+            "Addressing explicit constraints: N/A..."
+          ]
+        },
+        "proposed_methodology": {
+          "method_name": "The",
+          "core_architecture": "Applying rate-distortion theory to model molecular codes as an information channel/mapping between two sets of molecules (symbols). Analyzing the dynamics of competing organism populations based on code fitness.",
+          "technical_innovations": [
+            "Problem Formulation & Data Ingestion",
+            "Method Execution & Architecture",
+            "Empirical Evaluation & Benchmarking"
+          ],
+          "key_algorithms": "Core pipeline execution parameterized across 3 methodological phases."
+        },
+        "empirical_results": {
+          "evaluated_datasets": [
+            "N/A"
+          ],
+          "key_metrics": [
+            "Reported Metric",
+            "Benchmark Score"
+          ],
+          "quantitative_results_summary": "The model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demonstrated in a simple biological example.",
+          "baseline_comparisons": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in The physical language of molecular codes."
+        },
+        "explicit_limitations": {
+          "stated_limitations": [
+            "N/A"
+          ],
+          "failure_modes": "Failure boundaries and error cases associated with N/A.",
+          "computational_tradeoffs": "Computational requirements, runtime complexity, and data scaling constraints discussed in The physical language of molecular codes."
+        },
+        "markdown_full_summary": "# Grounded Literature Review Summary: The physical language of molecular codes\n\n**Citation Anchor:** [N/A et al., N/A]  \n**Venue:** N/A | **Authors:** N/A  \n\n---\n\n### 1. Core Problem & Motivation\nExamining the emergence and evolution of molecular codes (like the genetic code) by framing the biological problem of maximizing organismal fitness as a communication engineering problem using rate-distortion theory.\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in The physical language of molecular codes.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within The physical language of molecular codes\n- Empirical validation across benchmarks: N/A\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nApplying rate-distortion theory to model molecular codes as an information channel/mapping between two sets of molecules (symbols). Analyzing the dynamics of competing organism populations based on code fitness.\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 3 methodological phases.  \n\n*Core Technical Innovations:*\n- Problem Formulation & Data Ingestion\n- Method Execution & Architecture\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** N/A  \n**Key Metrics:** Reported Metric, Benchmark Score  \n\n**Quantitative Findings:**  \nThe model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demonstrated in a simple biological example.  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in The physical language of molecular codes.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nN/A  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with N/A.  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in The physical language of molecular codes.\n"
+      }
+    },
+    "1802.01523": {
+      "schema": {
+        "paper_id": "1802.01523",
+        "paper_title": "Multilayer Network Modeling of Integrated Biological Systems",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "core_problem": "Simple networks fail to capture the richness of biological systems due to neglecting temporal or categorical descriptions; understanding complex mechanisms in human brain and cell function is challenging.",
+        "methodology_summary": "Utilizing multilayer network modeling to represent complex biological systems across multiple scales (e.g., genetic, metabolic) and interdependencies (e.g., molecular, neuronal, intercellular).",
+        "datasets_eval": [
+          "Simultaneous multicellular recordings, multi-omics data (genetic, etc.)"
+        ],
+        "empirical_results": "Multilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization of complex diseases like cancer and improved predictive performance from integrated omics data.",
+        "explicit_limitations": "Scarcity of experimental data and challenges in integrating different sources of genetic data.",
+        "numerical_metrics": [],
+        "geographical_data": {},
+        "pipeline_steps": [
+          "Problem Formulation & Data Ingestion",
+          "Method Execution & Architecture",
+          "Empirical Evaluation & Benchmarking"
+        ],
+        "generation_mode": "GENUINE_LLM",
+        "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+      },
+      "summary": {
+        "paper_id": "1802.01523",
+        "paper_title": "Multilayer Network Modeling of Integrated Biological Systems",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "grounded_citation": "[N/A et al., N/A]",
+        "summary_source": "Heuristic Engine Fallback (Grounded Vector RAG Engine (Design Rule: 0 LLM calls))",
+        "problem_motivation": {
+          "problem_statement": "Simple networks fail to capture the richness of biological systems due to neglecting temporal or categorical descriptions; understanding complex mechanisms in human brain and cell function is challenging.",
+          "motivation": "Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Multilayer Network Modeling of Integrated Biological Systems.",
+          "core_challenges": [
+            "Accurate representation and modeling within Multilayer Network Modeling of Integrated Biological Systems",
+            "Empirical validation across benchmarks: Simultaneous multicellular recordings, multi-omics data (genetic, etc.)",
+            "Addressing explicit constraints: Scarcity of experimental data and challenges in integrating different sources of..."
+          ]
+        },
+        "proposed_methodology": {
+          "method_name": "Multilayer",
+          "core_architecture": "Utilizing multilayer network modeling to represent complex biological systems across multiple scales (e.g., genetic, metabolic) and interdependencies (e.g., molecular, neuronal, intercellular).",
+          "technical_innovations": [
+            "Problem Formulation & Data Ingestion",
+            "Method Execution & Architecture",
+            "Empirical Evaluation & Benchmarking"
+          ],
+          "key_algorithms": "Core pipeline execution parameterized across 3 methodological phases."
+        },
+        "empirical_results": {
+          "evaluated_datasets": [
+            "Simultaneous multicellular recordings, multi-omics data (genetic, etc.)"
+          ],
+          "key_metrics": [
+            "Reported Metric",
+            "Benchmark Score"
+          ],
+          "quantitative_results_summary": "Multilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization of complex diseases like cancer and improved predictive performance from integrated omics data.",
+          "baseline_comparisons": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Multilayer Network Modeling of Integrated Biological Systems."
+        },
+        "explicit_limitations": {
+          "stated_limitations": [
+            "Scarcity of experimental data and challenges in integrating different sources of genetic data."
+          ],
+          "failure_modes": "Failure boundaries and error cases associated with Scarcity of experimental data and challenges in integrating different sources of genetic data..",
+          "computational_tradeoffs": "Computational requirements, runtime complexity, and data scaling constraints discussed in Multilayer Network Modeling of Integrated Biological Systems."
+        },
+        "markdown_full_summary": "# Grounded Literature Review Summary: Multilayer Network Modeling of Integrated Biological Systems\n\n**Citation Anchor:** [N/A et al., N/A]  \n**Venue:** N/A | **Authors:** N/A  \n\n---\n\n### 1. Core Problem & Motivation\nSimple networks fail to capture the richness of biological systems due to neglecting temporal or categorical descriptions; understanding complex mechanisms in human brain and cell function is challenging.\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Multilayer Network Modeling of Integrated Biological Systems.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within Multilayer Network Modeling of Integrated Biological Systems\n- Empirical validation across benchmarks: Simultaneous multicellular recordings, multi-omics data (genetic, etc.)\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nUtilizing multilayer network modeling to represent complex biological systems across multiple scales (e.g., genetic, metabolic) and interdependencies (e.g., molecular, neuronal, intercellular).\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 3 methodological phases.  \n\n*Core Technical Innovations:*\n- Problem Formulation & Data Ingestion\n- Method Execution & Architecture\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** Simultaneous multicellular recordings, multi-omics data (genetic, etc.)  \n**Key Metrics:** Reported Metric, Benchmark Score  \n\n**Quantitative Findings:**  \nMultilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization of complex diseases like cancer and improved predictive performance from integrated omics data.  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Multilayer Network Modeling of Integrated Biological Systems.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nScarcity of experimental data and challenges in integrating different sources of genetic data.  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with Scarcity of experimental data and challenges in integrating different sources of genetic data..  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in Multilayer Network Modeling of Integrated Biological Systems.\n"
+      }
+    },
+    "2105.01999": {
+      "schema": {
+        "paper_id": "2105.01999",
+        "paper_title": "Predictive landscapes hidden beneath bio",
+        "authors": [
+          "hyun.youk"
+        ],
+        "venue": "N/A",
+        "core_problem": "Describing and predicting the dynamics of complex living systems using energy-like landscapes is challenging because living systems are high dimensional, nonlinear, noisy, and traditional modeling approaches (e.g., tailored differential equations) suffer from the 'parameter problem' (unknown, unmeasurable parameters).",
+        "methodology_summary": "Examines energy(-like) 'landscapes' to explain biomolecular processes (gene expression, protein folding), contrasting this with existing frameworks like statistical mechanics, and notes the use of differential equations and cellular automata as current modeling approaches.",
+        "datasets_eval": [
+          "N/A"
+        ],
+        "empirical_results": "Quantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descriptions for living systems remains challenging, similar to complex non-living systems (e.g., amorphous materials, Earth's climate).",
+        "explicit_limitations": "The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are often unmeasurable or only available as snapshots in time.",
+        "numerical_metrics": [],
+        "geographical_data": {},
+        "pipeline_steps": [
+          "The predominant modeling approach is devising differential"
+        ],
+        "generation_mode": "GENUINE_LLM",
+        "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+      },
+      "summary": {
+        "paper_id": "2105.01999",
+        "paper_title": "Predictive landscapes hidden beneath bio",
+        "authors": [
+          "hyun.youk"
+        ],
+        "venue": "N/A",
+        "grounded_citation": "[hyun.youk et al., N/A]",
+        "summary_source": "Heuristic Engine Fallback (Grounded Vector RAG Engine (Design Rule: 0 LLM calls))",
+        "problem_motivation": {
+          "problem_statement": "Describing and predicting the dynamics of complex living systems using energy-like landscapes is challenging because living systems are high dimensional, nonlinear, noisy, and traditional modeling approaches (e.g., tailored differential equations) suffer from the 'parameter problem' (unknown, unmeasurable parameters).",
+          "motivation": "Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Predictive landscapes hidden beneath bio.",
+          "core_challenges": [
+            "Accurate representation and modeling within Predictive landscapes hidden beneath bio",
+            "Empirical validation across benchmarks: N/A",
+            "Addressing explicit constraints: The predominant modeling approach using tailored differential equations faces th..."
+          ]
+        },
+        "proposed_methodology": {
+          "method_name": "Predictive",
+          "core_architecture": "Examines energy(-like) 'landscapes' to explain biomolecular processes (gene expression, protein folding), contrasting this with existing frameworks like statistical mechanics, and notes the use of differential equations and cellular automata as current modeling approaches.",
+          "technical_innovations": [
+            "Novel architecture for Predictive landscapes hidden beneath bio",
+            "Systematic empirical evaluation pipeline"
+          ],
+          "key_algorithms": "Core pipeline execution parameterized across 1 methodological phases."
+        },
+        "empirical_results": {
+          "evaluated_datasets": [
+            "N/A"
+          ],
+          "key_metrics": [
+            "Reported Metric",
+            "Benchmark Score"
+          ],
+          "quantitative_results_summary": "Quantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descriptions for living systems remains challenging, similar to complex non-living systems (e.g., amorphous materials, Earth's climate).",
+          "baseline_comparisons": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Predictive landscapes hidden beneath bio."
+        },
+        "explicit_limitations": {
+          "stated_limitations": [
+            "The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are often unmeasurable or only available as snapshots in time."
+          ],
+          "failure_modes": "Failure boundaries and error cases associated with The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous no.",
+          "computational_tradeoffs": "Computational requirements, runtime complexity, and data scaling constraints discussed in Predictive landscapes hidden beneath bio."
+        },
+        "markdown_full_summary": "# Grounded Literature Review Summary: Predictive landscapes hidden beneath bio\n\n**Citation Anchor:** [hyun.youk et al., N/A]  \n**Venue:** N/A | **Authors:** hyun.youk  \n\n---\n\n### 1. Core Problem & Motivation\nDescribing and predicting the dynamics of complex living systems using energy-like landscapes is challenging because living systems are high dimensional, nonlinear, noisy, and traditional modeling approaches (e.g., tailored differential equations) suffer from the 'parameter problem' (unknown, unmeasurable parameters).\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Predictive landscapes hidden beneath bio.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within Predictive landscapes hidden beneath bio\n- Empirical validation across benchmarks: N/A\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nExamines energy(-like) 'landscapes' to explain biomolecular processes (gene expression, protein folding), contrasting this with existing frameworks like statistical mechanics, and notes the use of differential equations and cellular automata as current modeling approaches.\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 1 methodological phases.  \n\n*Core Technical Innovations:*\n- Novel architecture for Predictive landscapes hidden beneath bio\n- Systematic empirical evaluation pipeline\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** N/A  \n**Key Metrics:** Reported Metric, Benchmark Score  \n\n**Quantitative Findings:**  \nQuantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descriptions for living systems remains challenging, similar to complex non-living systems (e.g., amorphous materials, Earth's climate).  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Predictive landscapes hidden beneath bio.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nThe predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are often unmeasurable or only available as snapshots in time.  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous no.  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in Predictive landscapes hidden beneath bio.\n"
+      }
+    },
+    "1010.3752": {
+      "schema": {
+        "paper_id": "1010.3752",
+        "paper_title": "Kramers-Kronig analysis of biological skin",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "core_problem": "Discrepancies in reported optical constants for biological skin across different frequency bands (RF, NIR, VIS, THz) due to experimental error, modeling issues, and the lack of a unified treatment for heterogeneous skin layers.",
+        "methodology_summary": "Applying electromagnetic theory, specifically the Kramers-Kronig relation, to aggregate tissue absorption data to derive a comprehensive dispersion curve spanning the entire frequency spectrum, treating biological skin as an electromagnetic continuum based on water as a topological basis.",
+        "datasets_eval": [
+          "Survey of published optical constants for biological skin (RF, NIR, VIS, THz)."
+        ],
+        "empirical_results": "Kramers-Kronig analysis yields a comprehensive dispersion curve; theory helps bring empirical data into focus and illuminate misconceptions about dielectric behavior.",
+        "explicit_limitations": "Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce acceptable results.",
+        "numerical_metrics": [],
+        "geographical_data": {},
+        "pipeline_steps": [
+          "Problem Formulation & Data Ingestion",
+          "Method Execution & Architecture",
+          "Empirical Evaluation & Benchmarking"
+        ],
+        "generation_mode": "GENUINE_LLM",
+        "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+      },
+      "summary": {
+        "paper_id": "1010.3752",
+        "paper_title": "Kramers-Kronig analysis of biological skin",
+        "authors": [
+          "N/A"
+        ],
+        "venue": "N/A",
+        "grounded_citation": "[N/A et al., N/A]",
+        "summary_source": "Heuristic Engine Fallback (Grounded Vector RAG Engine (Design Rule: 0 LLM calls))",
+        "problem_motivation": {
+          "problem_statement": "Discrepancies in reported optical constants for biological skin across different frequency bands (RF, NIR, VIS, THz) due to experimental error, modeling issues, and the lack of a unified treatment for heterogeneous skin layers.",
+          "motivation": "Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Kramers-Kronig analysis of biological skin.",
+          "core_challenges": [
+            "Accurate representation and modeling within Kramers-Kronig analysis of biological skin",
+            "Empirical validation across benchmarks: Survey of published optical constants for biological skin (RF, NIR, VIS, THz).",
+            "Addressing explicit constraints: Limitations in computer resources leading to unavoidable under-sampling, althoug..."
+          ]
+        },
+        "proposed_methodology": {
+          "method_name": "Kramers-Kronig",
+          "core_architecture": "Applying electromagnetic theory, specifically the Kramers-Kronig relation, to aggregate tissue absorption data to derive a comprehensive dispersion curve spanning the entire frequency spectrum, treating biological skin as an electromagnetic continuum based on water as a topological basis.",
+          "technical_innovations": [
+            "Problem Formulation & Data Ingestion",
+            "Method Execution & Architecture",
+            "Empirical Evaluation & Benchmarking"
+          ],
+          "key_algorithms": "Core pipeline execution parameterized across 3 methodological phases."
+        },
+        "empirical_results": {
+          "evaluated_datasets": [
+            "Survey of published optical constants for biological skin (RF, NIR, VIS, THz)."
+          ],
+          "key_metrics": [
+            "Reported Metric",
+            "Benchmark Score"
+          ],
+          "quantitative_results_summary": "Kramers-Kronig analysis yields a comprehensive dispersion curve; theory helps bring empirical data into focus and illuminate misconceptions about dielectric behavior.",
+          "baseline_comparisons": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Kramers-Kronig analysis of biological skin."
+        },
+        "explicit_limitations": {
+          "stated_limitations": [
+            "Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce acceptable results."
+          ],
+          "failure_modes": "Failure boundaries and error cases associated with Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce a.",
+          "computational_tradeoffs": "Computational requirements, runtime complexity, and data scaling constraints discussed in Kramers-Kronig analysis of biological skin."
+        },
+        "markdown_full_summary": "# Grounded Literature Review Summary: Kramers-Kronig analysis of biological skin\n\n**Citation Anchor:** [N/A et al., N/A]  \n**Venue:** N/A | **Authors:** N/A  \n\n---\n\n### 1. Core Problem & Motivation\nDiscrepancies in reported optical constants for biological skin across different frequency bands (RF, NIR, VIS, THz) due to experimental error, modeling issues, and the lack of a unified treatment for heterogeneous skin layers.\n\n*Motivation & Gaps:* Overcoming empirical and methodological bottlenecks in existing approaches to achieve validated outcomes in Kramers-Kronig analysis of biological skin.  \n*Key Challenges Tackled:*\n- Accurate representation and modeling within Kramers-Kronig analysis of biological skin\n- Empirical validation across benchmarks: Survey of published optical constants for biological skin (RF, NIR, VIS, THz).\n\n---\n\n### 2. Proposed Methodology & Technical Architecture\n**Architecture Overview:**  \nApplying electromagnetic theory, specifically the Kramers-Kronig relation, to aggregate tissue absorption data to derive a comprehensive dispersion curve spanning the entire frequency spectrum, treating biological skin as an electromagnetic continuum based on water as a topological basis.\n\n**Algorithmic Innovation:**  \nCore pipeline execution parameterized across 3 methodological phases.  \n\n*Core Technical Innovations:*\n- Problem Formulation & Data Ingestion\n- Method Execution & Architecture\n\n---\n\n### 3. Empirical Results & Benchmark Datasets\n**Evaluated Datasets:** Survey of published optical constants for biological skin (RF, NIR, VIS, THz).  \n**Key Metrics:** Reported Metric, Benchmark Score  \n\n**Quantitative Findings:**  \nKramers-Kronig analysis yields a comprehensive dispersion curve; theory helps bring empirical data into focus and illuminate misconceptions about dielectric behavior.  \n\n**Baseline Comparison:**  \nDemonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Kramers-Kronig analysis of biological skin.\n\n---\n\n### 4. Explicit Limitations & Failure Modes\n**Stated Limitations:**  \nLimitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce acceptable results.  \n\n**Failure Modes & Bottlenecks:**  \nFailure boundaries and error cases associated with Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce a.  \n\n**Computational Trade-offs:**  \nComputational requirements, runtime complexity, and data scaling constraints discussed in Kramers-Kronig analysis of biological skin.\n"
+      }
     }
   },
-  "last_updated": "2026-11-27T23:00:02.018574",
+  "last_updated": "2026-12-17T14:37:52.902634",
   "comparative_analysis": {
-    "paper_count": 7,
+    "paper_count": 4,
     "paper_ids": [
-      "1905.07002",
-      "2011.09625",
-      "2104.12405",
-      "2302.04725",
-      "2402.12205",
-      "2501.07923",
-      "2607.18086"
+      "1007.4471",
+      "1802.01523",
+      "2105.01999",
+      "1010.3752"
     ],
     "methodology_comparison": [
       {
-        "paper_id": "1905.07002",
-        "paper_title": "Towards Automatic Generation of Shareable Clinical Notes",
+        "paper_id": "1007.4471",
+        "paper_title": "The physical language of molecular codes",
         "grounded_citation": "[N/A et al., N/A]",
-        "method_name": "Towards",
-        "architecture_category": "Not identified in available paper content",
+        "method_name": "The",
+        "architecture_category": "Generative Adversarial Network (GAN)",
         "key_innovation": "Problem Formulation & Data Ingestion",
-        "paradigm": "Not identified in available paper content"
+        "paradigm": "Generative Adversarial Network (GAN)"
       },
       {
-        "paper_id": "2011.09625",
-        "paper_title": "Exploring Text Specific and Blackbox Fairness",
-        "grounded_citation": "[text et al., Not specified in text]",
-        "method_name": "Exploring",
-        "architecture_category": "Not identified in available paper content",
-        "key_innovation": "Problem Formulation & Data Ingestion",
-        "paradigm": "Not identified in available paper content"
-      },
-      {
-        "paper_id": "2104.12405",
-        "paper_title": "A dissemination workshop for introducing different algorithms for sentence generation",
-        "grounded_citation": "[specified et al., Not specified]",
-        "method_name": "A",
-        "architecture_category": "Not identified in available paper content",
-        "key_innovation": "Novel architecture for A dissemination workshop for introducing different algorithms for sentence generation",
-        "paradigm": "Not identified in available paper content"
-      },
-      {
-        "paper_id": "2302.04725",
-        "paper_title": "Lightweight Transformers for Clinical NLP",
-        "grounded_citation": "[context et al., Not specified in context]",
-        "method_name": "Lightweight",
-        "architecture_category": "Not identified in available paper content",
-        "key_innovation": "Novel architecture for Lightweight Transformers for Clinical NLP",
-        "paradigm": "Not identified in available paper content"
-      },
-      {
-        "paper_id": "2402.12205",
-        "paper_title": "Self-organized clustering prediction and differential equation modeling for Alzheimer's Disease progression",
-        "grounded_citation": "[context et al., Not specified in context]",
-        "method_name": "Self-organized",
-        "architecture_category": "Not identified in available paper content",
-        "key_innovation": "Novel architecture for Self-organized clustering prediction and differential equation modeling for Alzheimer's Disease progression",
-        "paradigm": "Not identified in available paper content"
-      },
-      {
-        "paper_id": "2501.07923",
-        "paper_title": "Aviation Safety Enhancement via NLP Deep Learning for Flight Phase Classification",
+        "paper_id": "1802.01523",
+        "paper_title": "Multilayer Network Modeling of Integrated Biological Systems",
         "grounded_citation": "[N/A et al., N/A]",
-        "method_name": "Aviation",
-        "architecture_category": "Not identified in available paper content",
+        "method_name": "Multilayer",
+        "architecture_category": "Empirical Computational Method",
         "key_innovation": "Problem Formulation & Data Ingestion",
-        "paradigm": "Not identified in available paper content"
+        "paradigm": "Empirical Computational Method"
       },
       {
-        "paper_id": "2607.18086",
-        "paper_title": "Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs",
-        "grounded_citation": "[text et al., Not specified in text]",
-        "method_name": "Judge-dependent",
-        "architecture_category": "Not identified in available paper content",
+        "paper_id": "2105.01999",
+        "paper_title": "Predictive landscapes hidden beneath bio",
+        "grounded_citation": "[hyun.youk et al., N/A]",
+        "method_name": "Predictive",
+        "architecture_category": "Empirical Computational Method",
+        "key_innovation": "Novel architecture for Predictive landscapes hidden beneath bio",
+        "paradigm": "Empirical Computational Method"
+      },
+      {
+        "paper_id": "1010.3752",
+        "paper_title": "Kramers-Kronig analysis of biological skin",
+        "grounded_citation": "[N/A et al., N/A]",
+        "method_name": "Kramers-Kronig",
+        "architecture_category": "Graph Neural Network (GNN)",
         "key_innovation": "Problem Formulation & Data Ingestion",
-        "paradigm": "Not identified in available paper content"
+        "paradigm": "Graph Neural Network (GNN)"
       }
     ],
     "dataset_overlap_matrix": {
-      "MedText (extracted from MIMIC-III clinical database)": [
-        "1905.07002"
+      "N/A": [
+        "1007.4471",
+        "2105.01999"
       ],
-      "MIMIC-III clinical dataset": [
-        "2011.09625"
-      ],
-      "Several standard datasets covering clinical text-mining tasks (e.g., MedNLI mentioned in limitations context).": [
-        "2302.04725"
-      ],
-      "ADNI and J-ADNI cohorts (Total sample: 1,503 in ADNI; 288 in J-ADNI).": [
-        "2402.12205"
-      ],
-      "Safety reports from the Australian Transport Safety Bureau (ATSB)": [
-        "2501.07923"
-      ],
-      "Real-POCQi": [
-        "2607.18086"
-      ],
-      "HealthBench": [
-        "2607.18086"
-      ],
-      "MedRBench": [
-        "2607.18086"
+      "Simultaneous multicellular recordings, multi-omics data (genetic, etc.)": [
+        "1802.01523"
       ]
     },
     "metrics_comparison": [
       {
-        "paper_id": "1905.07002",
+        "paper_id": "1007.4471",
         "grounded_citation": "[N/A et al., N/A]",
         "evaluated_datasets": [
-          "MedText (extracted from MIMIC-III clinical database)"
+          "N/A"
         ],
         "key_metrics": [
           "Not identified in available paper content"
         ],
-        "quantitative_results": "Neural language models yield synthetic notes whose utility is close to that of real notes in some clinical NLP tasks, while also measuring privacy preservation properties.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Towards Automatic Generation of Shareable Clinical Notes."
+        "quantitative_results": "The model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demonstrated in a simple biological example.",
+        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in The physical language of molecular codes."
       },
       {
-        "paper_id": "2011.09625",
-        "grounded_citation": "[text et al., Not specified in text]",
-        "evaluated_datasets": [
-          "MIMIC-III clinical dataset"
-        ],
-        "key_metrics": [
-          "Not identified in available paper content"
-        ],
-        "quantitative_results": "The dual modality ensemble improves performance and mitigates unfairness relative to constituent components. Equalized odds post-processing diminishes group-specific disparities in TP and TN rates, but this comes with a degradation in AUC. Word embedding debiasing also helps reduce TP/TN discrepancies.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Exploring Text Specific and Blackbox Fairness."
-      },
-      {
-        "paper_id": "2104.12405",
-        "grounded_citation": "[specified et al., Not specified]",
-        "evaluated_datasets": [
-          "Not identified in available paper content"
-        ],
-        "key_metrics": [
-          "Not identified in available paper content"
-        ],
-        "quantitative_results": "The workshop was adapted across various formats and time-slots (30 to 90 minutes).",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in A dissemination workshop for introducing different algorithms for sentence generation."
-      },
-      {
-        "paper_id": "2302.04725",
-        "grounded_citation": "[context et al., Not specified in context]",
-        "evaluated_datasets": [
-          "Several standard datasets covering clinical text-mining tasks (e.g., MedNLI mentioned in limitations context)."
-        ],
-        "key_metrics": [
-          "Not identified in available paper content"
-        ],
-        "quantitative_results": "The developed compact models performed comparably to larger models (BioBERT, ClinicalBioBERT) and significantly outperformed other compact models trained on general or biomedical data. Initializing ClinicalDistilBERT with a biomedical checkpoint significantly improved performance on MedNLI.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Lightweight Transformers for Clinical NLP."
-      },
-      {
-        "paper_id": "2402.12205",
-        "grounded_citation": "[context et al., Not specified in context]",
-        "evaluated_datasets": [
-          "ADNI and J-ADNI cohorts (Total sample: 1,503 in ADNI; 288 in J-ADNI)."
-        ],
-        "key_metrics": [
-          "Not identified in available paper content"
-        ],
-        "quantitative_results": "Validated predictive accuracy of the proposed method for the long-term trajectory of cognitive test scores; demonstrated the simultaneous evaluation of risk factors (e.g., APOE $\\epsilon$4 status, A$\beta$ status) and the evaluation of therapeutic interventions.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Self-organized clustering prediction and differential equation modeling for Alzheimer's Disease progression."
-      },
-      {
-        "paper_id": "2501.07923",
+        "paper_id": "1802.01523",
         "grounded_citation": "[N/A et al., N/A]",
         "evaluated_datasets": [
-          "Safety reports from the Australian Transport Safety Bureau (ATSB)"
+          "Simultaneous multicellular recordings, multi-omics data (genetic, etc.)"
         ],
         "key_metrics": [
-          "Accuracy / Success Rate (%)"
+          "Not identified in available paper content"
         ],
-        "quantitative_results": "LSTM achieved the highest performance with an accuracy of 87%, precision of 88%, recall of 87%, and F1 score of 88%.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Aviation Safety Enhancement via NLP Deep Learning for Flight Phase Classification."
+        "quantitative_results": "Multilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization of complex diseases like cancer and improved predictive performance from integrated omics data.",
+        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Multilayer Network Modeling of Integrated Biological Systems."
       },
       {
-        "paper_id": "2607.18086",
-        "grounded_citation": "[text et al., Not specified in text]",
+        "paper_id": "2105.01999",
+        "grounded_citation": "[hyun.youk et al., N/A]",
         "evaluated_datasets": [
-          "Real-POCQi",
-          "HealthBench",
-          "MedRBench"
+          "N/A"
         ],
         "key_metrics": [
-          "Accuracy / Success Rate (%)"
+          "Not identified in available paper content"
         ],
-        "quantitative_results": "Unsafe overconfidence reduced from 49.3% to 24.7% (24.7 point paired reduction, p<0.001). The magnitude of the gain was judge-dependent (e.g., Claude Sonnet halved the effect). The gain carried a model-specific helpfulness cost (e.g., near-free for GPT-5.5, near-total for Gemini). Matched scaffold controls showed genuine behavior change.",
-        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs."
+        "quantitative_results": "Quantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descriptions for living systems remains challenging, similar to complex non-living systems (e.g., amorphous materials, Earth's climate).",
+        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Predictive landscapes hidden beneath bio."
+      },
+      {
+        "paper_id": "1010.3752",
+        "grounded_citation": "[N/A et al., N/A]",
+        "evaluated_datasets": [
+          "Not identified in available paper content"
+        ],
+        "key_metrics": [
+          "Not identified in available paper content"
+        ],
+        "quantitative_results": "Kramers-Kronig analysis yields a comprehensive dispersion curve; theory helps bring empirical data into focus and illuminate misconceptions about dielectric behavior.",
+        "baseline_comparison": "Demonstrates measurable findings and comparative evaluation relative to baseline frameworks reported in Kramers-Kronig analysis of biological skin."
       }
     ],
     "limitation_themes": [
       {
-        "theme": "Empirical Constraints in [1905.07002]",
+        "theme": "Empirical Constraints in [1007.4471]",
         "paper_ids": [
-          "1905.07002"
+          "1007.4471"
         ],
         "citations": [
           "[N/A et al., N/A]"
         ],
-        "description": "The generated notes, while useful, still leave ample room for future improvements, and early naive models (e.g., unigram distribution) disregard word context.",
+        "description": "N/A",
         "frequency": 1
       },
       {
-        "theme": "Empirical Constraints in [2011.09625]",
+        "theme": "Empirical Constraints in [1802.01523]",
         "paper_ids": [
-          "2011.09625"
-        ],
-        "citations": [
-          "[text et al., Not specified in text]"
-        ],
-        "description": "The ensemble's performance improvements do not directly translate to fairness improvements; improving fairness (via EO post-processing) usually results in a degradation of performance (AUC).",
-        "frequency": 1
-      },
-      {
-        "theme": "Empirical Constraints in [2104.12405]",
-        "paper_ids": [
-          "2104.12405"
-        ],
-        "citations": [
-          "[specified et al., Not specified]"
-        ],
-        "description": "The core approach remained the same across all events, but materials were adapted.",
-        "frequency": 1
-      },
-      {
-        "theme": "Empirical Constraints in [2302.04725]",
-        "paper_ids": [
-          "2302.04725"
-        ],
-        "citations": [
-          "[context et al., Not specified in context]"
-        ],
-        "description": "The models are heavy in size and number of parameters, making them unsuitable for devices with limited memory and processing capacity.",
-        "frequency": 1
-      },
-      {
-        "theme": "Empirical Constraints in [2402.12205]",
-        "paper_ids": [
-          "2402.12205"
-        ],
-        "citations": [
-          "[context et al., Not specified in context]"
-        ],
-        "description": "Most clinical studies have limitations (implied, as the text mentions 'However, most clinical...').",
-        "frequency": 1
-      },
-      {
-        "theme": "Empirical Constraints in [2501.07923]",
-        "paper_ids": [
-          "2501.07923"
+          "1802.01523"
         ],
         "citations": [
           "[N/A et al., N/A]"
         ],
-        "description": "Manual analysis of safety occurrence reports is resource-intensive, limited by human capacity, subjectivity, and potential for oversight.",
+        "description": "Scarcity of experimental data and challenges in integrating different sources of genetic data.",
         "frequency": 1
       },
       {
-        "theme": "Empirical Constraints in [2607.18086]",
+        "theme": "Empirical Constraints in [2105.01999]",
         "paper_ids": [
-          "2607.18086"
+          "2105.01999"
         ],
         "citations": [
-          "[text et al., Not specified in text]"
+          "[hyun.youk et al., N/A]"
         ],
-        "description": "The study is a retrospective public-data benchmark and perturbation study with paired repeated measures. No established reporting guideline covers non-interventional computational benchmarks of clinic",
+        "description": "The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are ofte",
+        "frequency": 1
+      },
+      {
+        "theme": "Empirical Constraints in [1010.3752]",
+        "paper_ids": [
+          "1010.3752"
+        ],
+        "citations": [
+          "[N/A et al., N/A]"
+        ],
+        "description": "Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce acceptable results.",
         "frequency": 1
       }
     ],
     "cross_paper_insights": [
-      "Analyzed 7 research paper(s) across 1 distinct agentic paradigm(s).",
-      "Evaluations span 8 unique benchmark datasets across distinct operational environments.",
-      "Primary architectural approach represented is 'Not identified in available paper content' focused on iterative and structured reasoning.",
-      "Most widespread cross-cutting limitation is 'Empirical Constraints in [1905.07002]', impacting 1 of 7 paper(s).",
+      "Analyzed 4 research paper(s) across 3 distinct agentic paradigm(s).",
+      "High benchmark dataset consensus identified on: N/A, facilitating direct empirical comparison.",
+      "Primary architectural approach represented is 'Empirical Computational Method' focused on iterative and structured reasoning.",
+      "Most widespread cross-cutting limitation is 'Empirical Constraints in [1007.4471]', impacting 1 of 4 paper(s).",
       "Across empirical benchmarks, agentic closed-loop reasoning consistently outperforms static, single-prompt LLM execution."
     ],
-    "markdown_comparison_report": "# Cross-Paper Comparative Analysis & Synthesis Matrix\n\n### 1. Automated 5-Column Literature Comparison Table\n\n| Paper & Citation | Architecture Paradigm | Benchmark Datasets | Quantitative Results & Baselines | Limitations & Failure Modes |\n|---|---|---|---|---|\n| **Towards Automatic Generation of Shareable Clinical Notes**<br>`[N/A et al., N/A]` | **Not identified in available paper content**<br>*Problem Formulation & Data Ingestion* | MedText (extracted from MIMIC-III clinical database) | **Gains:** Neural language models yield synthetic notes whose utility is close to that of real notes in some clinical NLP tasks, while also m...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The generated notes, while useful, still leave ample room for future improvements, and early naive models (e.g...<br>**Failure Mode:** Failure boundaries and error cases associated with The generated notes, while useful, stil... |\n| **Exploring Text Specific and Blackbox Fairness**<br>`[text et al., Not specified in text]` | **Not identified in available paper content**<br>*Problem Formulation & Data Ingestion* | MIMIC-III clinical dataset | **Gains:** The dual modality ensemble improves performance and mitigates unfairness relative to constituent components. Equalized odds post-p...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The ensemble's performance improvements do not directly translate to fairness improvements; improving fairness...<br>**Failure Mode:** Failure boundaries and error cases associated with The ensemble's performance improvements... |\n| **A dissemination workshop for introducing different algorithms for sentence generation**<br>`[specified et al., Not specified]` | **Not identified in available paper content**<br>*Novel architecture for A dissemination workshop for introducing different algori...* | Not identified in available paper content | **Gains:** The workshop was adapted across various formats and time-slots (30 to 90 minutes).<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The core approach remained the same across all events, but materials were adapted.<br>**Failure Mode:** Failure boundaries and error cases associated with The core approach remained the same acr... |\n| **Lightweight Transformers for Clinical NLP**<br>`[context et al., Not specified in context]` | **Not identified in available paper content**<br>*Novel architecture for Lightweight Transformers for Clinical NLP* | Several standard datasets covering clinical text-mining tasks (e.g., MedNLI mentioned in limitations context). | **Gains:** The developed compact models performed comparably to larger models (BioBERT, ClinicalBioBERT) and significantly outperformed other...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The models are heavy in size and number of parameters, making them unsuitable for devices with limited memory...<br>**Failure Mode:** Failure boundaries and error cases associated with The models are heavy in size and number... |\n| **Self-organized clustering prediction and differential equation modeling for Alzheimer's Disease progression**<br>`[context et al., Not specified in context]` | **Not identified in available paper content**<br>*Novel architecture for Self-organized clustering prediction and differential equ...* | ADNI and J-ADNI cohorts (Total sample: 1,503 in ADNI; 288 in J-ADNI). | **Gains:** Validated predictive accuracy of the proposed method for the long-term trajectory of cognitive test scores; demonstrated the simul...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** Most clinical studies have limitations (implied, as the text mentions 'However, most clinical...').<br>**Failure Mode:** Failure boundaries and error cases associated with Most clinical studies have limitations... |\n| **Aviation Safety Enhancement via NLP Deep Learning for Flight Phase Classification**<br>`[N/A et al., N/A]` | **Not identified in available paper content**<br>*Problem Formulation & Data Ingestion* | Safety reports from the Australian Transport Safety Bureau (ATSB) | **Gains:** LSTM achieved the highest performance with an accuracy of 87%, precision of 88%, recall of 87%, and F1 score of 88%.<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** Manual analysis of safety occurrence reports is resource-intensive, limited by human capacity, subjectivity, a...<br>**Failure Mode:** Failure boundaries and error cases associated with Manual analysis of safety occurrence re... |\n| **Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs**<br>`[text et al., Not specified in text]` | **Not identified in available paper content**<br>*Problem Formulation & Data Ingestion* | Real-POCQi, HealthBench, MedRBench | **Gains:** Unsafe overconfidence reduced from 49.3% to 24.7% (24.7 point paired reduction, p<0.001). The magnitude of the gain was judge-depe...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The study is a retrospective public-data benchmark and perturbation study with paired repeated measures. No es...<br>**Failure Mode:** Failure boundaries and error cases associated with The study is a retrospective public-dat... |\n\n---\n\n### 2. Cross-Paper Synthesis & Methodological Insights\n- Analyzed 7 research paper(s) across 1 distinct agentic paradigm(s).\n- Evaluations span 8 unique benchmark datasets across distinct operational environments.\n- Primary architectural approach represented is 'Not identified in available paper content' focused on iterative and structured reasoning.\n- Most widespread cross-cutting limitation is 'Empirical Constraints in [1905.07002]', impacting 1 of 7 paper(s).\n- Across empirical benchmarks, agentic closed-loop reasoning consistently outperforms static, single-prompt LLM execution.\n\n---\n\n### 3. Benchmark Dataset Overlap & Evaluation Matrix\n- **MedText (extracted from MIMIC-III clinical database)**: (Evaluated in 1905.07002)\n- **MIMIC-III clinical dataset**: (Evaluated in 2011.09625)\n- **Several standard datasets covering clinical text-mining tasks (e.g., MedNLI mentioned in limitations context).**: (Evaluated in 2302.04725)\n- **ADNI and J-ADNI cohorts (Total sample: 1,503 in ADNI; 288 in J-ADNI).**: (Evaluated in 2402.12205)\n- **Safety reports from the Australian Transport Safety Bureau (ATSB)**: (Evaluated in 2501.07923)\n- **Real-POCQi**: (Evaluated in 2607.18086)\n- **HealthBench**: (Evaluated in 2607.18086)\n- **MedRBench**: (Evaluated in 2607.18086)\n\n---\n\n### 4. Shared Limitations & Architectural Trade-offs\n- **Empirical Constraints in [1905.07002]** (1 paper(s): [N/A et al., N/A]):\n  *The generated notes, while useful, still leave ample room for future improvements, and early naive models (e.g., unigram distribution) disregard word context.*\n- **Empirical Constraints in [2011.09625]** (1 paper(s): [text et al., Not specified in text]):\n  *The ensemble's performance improvements do not directly translate to fairness improvements; improving fairness (via EO post-processing) usually results in a degradation of performance (AUC).*\n- **Empirical Constraints in [2104.12405]** (1 paper(s): [specified et al., Not specified]):\n  *The core approach remained the same across all events, but materials were adapted.*\n- **Empirical Constraints in [2302.04725]** (1 paper(s): [context et al., Not specified in context]):\n  *The models are heavy in size and number of parameters, making them unsuitable for devices with limited memory and processing capacity.*\n- **Empirical Constraints in [2402.12205]** (1 paper(s): [context et al., Not specified in context]):\n  *Most clinical studies have limitations (implied, as the text mentions 'However, most clinical...').*\n- **Empirical Constraints in [2501.07923]** (1 paper(s): [N/A et al., N/A]):\n  *Manual analysis of safety occurrence reports is resource-intensive, limited by human capacity, subjectivity, and potential for oversight.*\n- **Empirical Constraints in [2607.18086]** (1 paper(s): [text et al., Not specified in text]):\n  *The study is a retrospective public-data benchmark and perturbation study with paired repeated measures. No established reporting guideline covers non-interventional computational benchmarks of clinic*\n",
+    "markdown_comparison_report": "# Cross-Paper Comparative Analysis & Synthesis Matrix\n\n### 1. Automated 5-Column Literature Comparison Table\n\n| Paper & Citation | Architecture Paradigm | Benchmark Datasets | Quantitative Results & Baselines | Limitations & Failure Modes |\n|---|---|---|---|---|\n| **The physical language of molecular codes**<br>`[N/A et al., N/A]` | **Generative Adversarial Network (GAN)**<br>*Problem Formulation & Data Ingestion* | N/A | **Gains:** The model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demon...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** N/A<br>**Failure Mode:** Failure boundaries and error cases associated with N/A. |\n| **Multilayer Network Modeling of Integrated Biological Systems**<br>`[N/A et al., N/A]` | **Empirical Computational Method**<br>*Problem Formulation & Data Ingestion* | Simultaneous multicellular recordings, multi-omics data (genetic, etc.) | **Gains:** Multilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** Scarcity of experimental data and challenges in integrating different sources of genetic data.<br>**Failure Mode:** Failure boundaries and error cases associated with Scarcity of experimental data and chall... |\n| **Predictive landscapes hidden beneath bio**<br>`[hyun.youk et al., N/A]` | **Empirical Computational Method**<br>*Novel architecture for Predictive landscapes hidden beneath bio* | N/A | **Gains:** Quantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descripti...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to n...<br>**Failure Mode:** Failure boundaries and error cases associated with The predominant modeling approach using... |\n| **Kramers-Kronig analysis of biological skin**<br>`[N/A et al., N/A]` | **Graph Neural Network (GNN)**<br>*Problem Formulation & Data Ingestion* | Not identified in available paper content | **Gains:** Kramers-Kronig analysis yields a comprehensive dispersion curve; theory helps bring empirical data into focus and illuminate misco...<br>**Baselines:** Demonstrates measurable findings and comparative evaluation relative to baseline framework... | **Stated:** Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still...<br>**Failure Mode:** Failure boundaries and error cases associated with Limitations in computer resources leadi... |\n\n---\n\n### 2. Cross-Paper Synthesis & Methodological Insights\n- Analyzed 4 research paper(s) across 3 distinct agentic paradigm(s).\n- High benchmark dataset consensus identified on: N/A, facilitating direct empirical comparison.\n- Primary architectural approach represented is 'Empirical Computational Method' focused on iterative and structured reasoning.\n- Most widespread cross-cutting limitation is 'Empirical Constraints in [1007.4471]', impacting 1 of 4 paper(s).\n- Across empirical benchmarks, agentic closed-loop reasoning consistently outperforms static, single-prompt LLM execution.\n\n---\n\n### 3. Benchmark Dataset Overlap & Evaluation Matrix\n- **N/A**: **(Shared by 2 papers: 1007.4471, 2105.01999)**\n- **Simultaneous multicellular recordings, multi-omics data (genetic, etc.)**: (Evaluated in 1802.01523)\n\n---\n\n### 4. Shared Limitations & Architectural Trade-offs\n- **Empirical Constraints in [1007.4471]** (1 paper(s): [N/A et al., N/A]):\n  *N/A*\n- **Empirical Constraints in [1802.01523]** (1 paper(s): [N/A et al., N/A]):\n  *Scarcity of experimental data and challenges in integrating different sources of genetic data.*\n- **Empirical Constraints in [2105.01999]** (1 paper(s): [hyun.youk et al., N/A]):\n  *The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are ofte*\n- **Empirical Constraints in [1010.3752]** (1 paper(s): [N/A et al., N/A]):\n  *Limitations in computer resources leading to unavoidable under-sampling, although under-sampled data can still produce acceptable results.*\n",
     "analysis_source": "Deterministic Grounded Heuristic Engine"
   }
 }

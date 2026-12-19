@@ -1,0 +1,24 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "ORGAN: OBJECT-CENTRIC REPRESENTATION LEARNING USING",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Extracting meaningful information from data, specifically in image analysis, is difficult, and existing object-centric representation learning methods are often dominated by autoencoder architectures.",
+  "methodology_summary": "ORGAN is a novel object-centric representation learning approach based on cycle-consistent Generative Adversarial Networks (CycleGANs), which segments images into object subcomponents and represents each object in a low-dimensional latent space.",
+  "datasets_eval": [
+    "Synthetic datasets and challenging real-world datasets with many objects and low visual contrast."
+  ],
+  "empirical_results": "ORGAN performs similarly to state-of-the-art approaches on synthetic datasets, handles challenging real-world datasets effectively, creates expressive latent space representations allowing for object manipulation, and scales well with respect to the number of objects and image size.",
+  "explicit_limitations": "ORGAN has several limitations.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Although data generation is often straightforward, extracting information from data is more difficult.",
+    "Object-centric representation learning can extract information from images in an unsupervised\nmanner.",
+    "Each object is\nthen represented in a low-dimensional latent space that can be used for downstream processing."
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

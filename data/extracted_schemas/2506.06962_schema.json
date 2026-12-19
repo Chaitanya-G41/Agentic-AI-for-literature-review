@@ -1,0 +1,26 @@
+{
+  "paper_id": "2506.06962",
+  "paper_title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Limitations in prior image generation methods due to single, static retrieval, leading to issues like over-copying and stylistic bias.",
+  "methodology_summary": "Autoregressive Retrieval Augmentation (AR-RAG) performs context-aware k-nearest neighbor retrievals at the patch level during each generation step. It includes two frameworks: Distribution-Augmentation in Decoding (DAiD) (training-free) and Feature-Augmentation in Decoding (FAiD) (parameter-efficient fine-tuning).",
+  "datasets_eval": [
+    "Midjourney-30K",
+    "GenEval",
+    "DPG-Bench"
+  ],
+  "empirical_results": "Demonstrates significant performance gains over state-of-the-art image generation models on adopted benchmarks.",
+  "explicit_limitations": "Prior methods suffer from over-copying and stylistic bias due to static retrieval.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "1007.4471",
+  "paper_title": "The physical language of molecular codes",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Examining the emergence and evolution of molecular codes (like the genetic code) by framing the biological problem of maximizing organismal fitness as a communication engineering problem using rate-distortion theory.",
+  "methodology_summary": "Applying rate-distortion theory to model molecular codes as an information channel/mapping between two sets of molecules (symbols). Analyzing the dynamics of competing organism populations based on code fitness.",
+  "datasets_eval": [
+    "N/A"
+  ],
+  "empirical_results": "The model suggests a generic mechanism for the emergence of molecular codes as a phase transition in an information channel, demonstrated in a simple biological example.",
+  "explicit_limitations": "N/A",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

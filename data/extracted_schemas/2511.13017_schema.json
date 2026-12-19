@@ -1,0 +1,24 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "Prospects for a Solid-State Nuclear Clock",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Achieving higher precision in timekeeping by developing next-generation solid-state nuclear clocks, specifically utilizing the low-energy 8.4 eV nuclear transition in Th-229.",
+  "methodology_summary": "Reviewing the technology and physics motivation for solid-state Th-229 nuclear clocks, focusing on the long lifetime (T1 ~641 s) and high frequency of the 8.4 eV transition, and discussing the use of optical, NQR, and NMR resonances for quantum control.",
+  "datasets_eval": [
+    "N/A"
+  ],
+  "empirical_results": "Recent breakthrough experiments located the extremely narrow optical resonance of 229Th near 8.4 eV and directly excited it with laser light. 87Sr optical clocks are approaching precisions of 10⁻²⁰.",
+  "explicit_limitations": "Understanding and minimizing the effects of inhomogeneous broadening, associated with strains and electric field gradients due to both the Th dopants and intrinsic crystal defects in CaF2 crystals.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

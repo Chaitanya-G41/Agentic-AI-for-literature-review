@@ -1,0 +1,3455 @@
+{
+  "paper_id": "2410.00062",
+  "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 10,
+  "figures_count": 8,
+  "figures": [
+    {
+      "figure_id": "FIG-2410.00062-P3-1",
+      "page_number": 3,
+      "file_path": "data/figures\\2410.00062\\fig_p3_1.jpeg",
+      "dimensions": "5390x2415",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P4-1",
+      "page_number": 4,
+      "file_path": "data/figures\\2410.00062\\fig_p4_1.jpeg",
+      "dimensions": "4477x939",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P4-2",
+      "page_number": 4,
+      "file_path": "data/figures\\2410.00062\\fig_p4_2.jpeg",
+      "dimensions": "3102x1668",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P5-1",
+      "page_number": 5,
+      "file_path": "data/figures\\2410.00062\\fig_p5_1.jpeg",
+      "dimensions": "872x576",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P6-1",
+      "page_number": 6,
+      "file_path": "data/figures\\2410.00062\\fig_p6_1.jpeg",
+      "dimensions": "2030x1324",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P6-2",
+      "page_number": 6,
+      "file_path": "data/figures\\2410.00062\\fig_p6_2.jpeg",
+      "dimensions": "988x590",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P7-1",
+      "page_number": 7,
+      "file_path": "data/figures\\2410.00062\\fig_p7_1.jpeg",
+      "dimensions": "990x590",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2410.00062-P8-1",
+      "page_number": 8,
+      "file_path": "data/figures\\2410.00062\\fig_p8_1.jpeg",
+      "dimensions": "790x698",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 0,
+  "vector_graphs": [],
+  "tables_count": 2,
+  "tables": [
+    {
+      "table_id": "TAB-2410.00062-P5-1",
+      "page_number": 5,
+      "rows_count": 11,
+      "cols_count": 3,
+      "data": [
+        [
+          "Learning rate scheduler",
+          "Initial learning rate",
+          "Accuracy (%)"
+        ],
+        [
+          "",
+          "001\n.",
+          "8364\n."
+        ],
+        [
+          "",
+          "0001\n.",
+          "8556\n."
+        ],
+        [
+          "MultiStep after 5 epochs",
+          "00001\n.",
+          "8633\n."
+        ],
+        [
+          "",
+          "0 00001\n.",
+          "87 78\n."
+        ],
+        [
+          "",
+          "0000001\n.",
+          "5389\n."
+        ],
+        [
+          "",
+          "001\n.",
+          "8389\n."
+        ],
+        [
+          "",
+          "0001\n.",
+          "8389\n."
+        ],
+        [
+          "MultiStep after 10 epochs",
+          "00001\n.",
+          "8500\n."
+        ],
+        [
+          "",
+          "000001\n.",
+          "8667\n."
+        ],
+        [
+          "",
+          "0000001\n.",
+          "7056\n."
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2410.00062-P7-1",
+      "page_number": 7,
+      "rows_count": 18,
+      "cols_count": 6,
+      "data": [
+        [
+          "Backbone",
+          "Accuracy",
+          "Precision",
+          "Recall",
+          "GMac",
+          "Params (M)"
+        ],
+        [
+          "ResNet -18",
+          "8400\n.",
+          "8443\n.",
+          "8400\n.",
+          "183\n.",
+          "1169\n."
+        ],
+        [
+          "ResNet -34",
+          "86 00\n.",
+          "86 81\n.",
+          "86 00\n.",
+          "3 68\n.",
+          "21 80\n."
+        ],
+        [
+          "ResNet -50",
+          "8450\n.",
+          "8505\n.",
+          "8450\n.",
+          "413\n.",
+          "2556\n."
+        ],
+        [
+          "ResNet -101",
+          "8400\n.",
+          "8422\n.",
+          "8400\n.",
+          "787\n.",
+          "4455\n."
+        ],
+        [
+          "ResNet -152",
+          "8550\n.",
+          "8610\n.",
+          "8550\n.",
+          "1160\n.",
+          "6019\n."
+        ],
+        [
+          "DenseNet -121",
+          "86 00\n.",
+          "86 33\n.",
+          "86 00\n.",
+          "2 90\n.",
+          "7 98\n."
+        ],
+        [
+          "DenseNet -161",
+          "8550\n.",
+          "8548\n.",
+          "8550\n.",
+          "785\n.",
+          "2868\n."
+        ],
+        [
+          "DenseNet -169",
+          "8500\n.",
+          "8529\n.",
+          "8500\n.",
+          "344\n.",
+          "1415\n."
+        ],
+        [
+          "DenseNet -201",
+          "8500\n.",
+          "8539\n.",
+          "8500\n.",
+          "439\n.",
+          "2001\n."
+        ],
+        [
+          "EfficientNet -B0",
+          "8250\n.",
+          "8339\n.",
+          "8250\n.",
+          "041\n.",
+          "529\n."
+        ],
+        [
+          "EfficientNet -B1",
+          "8100\n.",
+          "8132\n.",
+          "8100\n.",
+          "060\n.",
+          "779\n."
+        ],
+        [
+          "EfficientNet -B2",
+          "8450\n.",
+          "8517\n.",
+          "8450\n.",
+          "069\n.",
+          "911\n."
+        ],
+        [
+          "EfficientNet -B3",
+          "8250\n.",
+          "8353\n.",
+          "8250\n.",
+          "101\n.",
+          "1223\n."
+        ],
+        [
+          "EfficientNet -B4",
+          "7250\n.",
+          "7505\n.",
+          "7250\n.",
+          "157\n.",
+          "1934\n."
+        ],
+        [
+          "EfficientNet -B5",
+          "8400\n.",
+          "8474\n.",
+          "8400\n.",
+          "244\n.",
+          "3039\n."
+        ],
+        [
+          "EfficientNet -B6",
+          "8400\n.",
+          "8426\n.",
+          "8400\n.",
+          "347\n.",
+          "4304\n."
+        ],
+        [
+          "EfficientNet -B7",
+          "86 00\n.",
+          "86 32\n.",
+          "86 00\n.",
+          "5 32\n.",
+          "66 35\n."
+        ]
+      ]
+    }
+  ],
+  "full_text": "Automated Disease Diagnosis in Pumpkin Plants Using Advanced CNN\n\nModels\n\nAymane Khaldia, El Mostafa Kalmouna,∗\n\naSchool of Science and Engineering, Al Akhawayn University, Ifrane, Morocco\n\nAbstract\n\nPumpkin is a vital crop cultivated globally, and its productivity is crucial for food security, especially in\n\ndeveloping regions. Accurate and timely detection of pumpkin leaf diseases is essential to mitigate significant\n\nlosses in yield and quality. Traditional methods of disease identification rely heavily on subjective judgment\n\nby farmers or experts, which can lead to inefficiencies and missed opportunities for intervention. Recent\n\nadvancements in machine learning and deep learning offer promising solutions for automating and improving\n\nthe accuracy of plant disease detection.\n\nThis paper presents a comprehensive analysis of state-of-the-art Convolutional Neural Network (CNN)\n\nmodels for classifying diseases in pumpkin plant leaves. Using a publicly available dataset of 2000 high-\n\nresolution images, we evaluate the performance of several CNN architectures, including ResNet, DenseNet,\n\nand EfficientNet, in recognizing five classes: healthy leaves and four common diseases—downy mildew, pow-\n\ndery mildew, mosaic disease, and bacterial leaf spot. We fine-tuned these pretrained models and conducted\n\nhyperparameter optimization experiments. ResNet-34, DenseNet-121, and EfficientNet-B7 were identified as\n\ntop-performing models, each excelling in different classes of leaf diseases.\n\nOur analysis revealed DenseNet-121 as the optimal model when considering both accuracy and compu-\n\ntational complexity achieving an overall accuracy of 86%. This study underscores the potential of CNNs in\n\nautomating disease diagnosis for pumpkin plants, offering valuable insights that can contribute to enhancing\n\nagricultural productivity and minimizing economic losses.\n\nKeywords:\nConvolutional neural network (CNN), Deep learning, Transfer learning, Pumpkin leaf disease,\n\nPlant disease classification, Agricultural productivity\n\n1. Introduction\n\nAgriculture is a key component of the global economy, with significant advancements in recent years to\n\nmeet the rising demand for food driven by population growth. This sector plays a vital role in boosting the\n\neconomic growth of many countries (Bezabh et al. 2024, Mondal et al. 2023).\n\n∗Corresponding author.\n\nEmail addresses: ay.khaldi@aui.ma (Aymane Khaldi), e.kalmoun@aui.ma (El Mostafa Kalmoun )\n\nPreprint submitted to Elsevier\nOctober 2, 2024\n\narXiv:2410.00062v1  [eess.IV]  29 Sep 2024\n\nPlant diseases caused by bacteria, fungi, viruses, mites, and pests significantly reduce crop yields each\n\nyear, impacting production, growth, and economic stability. Around 40% of global crop yield is lost annually\n\ndue to pests, resulting in a financial loss of $70 billion, while total losses from all plant diseases reach $220\n\nbillion annually (United Nations 2021). Early and accurate detection of these diseases is crucial to prevent\n\ncrop waste and reduce financial losses (Mondal et al. 2023).\n\nThe identification of crop diseases largely relies on farmers’ personal experience, which often lacks ob-\n\njectivity and leads to suboptimal outcomes (Han et al. 2012). Expert manual detection of plant diseases\n\nis time-consuming, costly, labor-intensive, and may involve destructive methods. Additionally, subjective\n\njudgments can result in missed opportunities for timely prevention or treatment (Shougang et al. 2016,\n\nSankaran et al. 2010). To address these limitations, along with recent advancements in computer vision,\n\nvarious machine learning and deep learning models have been applied to plant disease recognition. These\n\napproaches enable automated, reliable, and non-destructive detection of plant diseases, helping to enhance\n\nand predict agricultural productivity (Jackulin & Murugavalli 2022, Harakannanavar et al. 2022, Kotwal\n\net al. 2023, Dang et al. 2023).\n\nPumpkin is a widely cultivated and consumed vegetable across Asia, Europe, and North America (Hussain\n\net al. 2022). Its production plays a crucial role in the agricultural goals of food sufficiency in developing\n\ncountries. Identifying pumpkin diseases early is essential to prevent significant losses in both productivity\n\nand crop quality (Bezabh et al. 2024). However, recognizing pumpkin leaf diseases can be challenging by\n\nmere visual inspection. A deep learning approach, leveraging leaf color, can be instrumental in accurately\n\ndetecting pumpkin plant diseases (Mithu et al. 2022).\n\nFew studies have utilized machine and deep learning models for automating the recognition of pumpkin\n\nleaf diseases. For example, Gomathy et al. (2023) applied a feed-forward neural network classifier to detect\n\npumpkin leaf disease in India, while Mithu et al. (2022) compared various machine learning models with\n\nnon-state-of-the-art Convolutional Neural Networks (CNNs) for disease recognition. Bezabh et al. (2024)\n\ndeveloped a hybrid method combining LeNet and ResNet to classify pumpkin leaf and fruit rot diseases, and\n\nSethy et al. (2019) used k-means and PCA for identifying downy mildew in pumpkin leaves. Despite these\n\nefforts, a comprehensive study on the effectiveness of state-of-the-art CNN models for pumpkin leaf disease\n\ndetection is lacking.\n\nThis study aims to conduct a comparative analysis of several state-of-the-art CNN models, including\n\nResNet, DenseNet, and EfficientNet, for classifying pumpkin leaves into healthy and four common dis-\n\neases—downy mildew, powdery mildew, mosaic disease, and bacterial leaf spot. To the best of our knowl-\n\nedge, this is the first study to explore different CNN architectures for pumpkin leaf disease classification.\n\nThe rest of the paper is organized as follows: Section 2 describes the experimental setup, Section 3 presents\n\nthe experimental results, and Section 4 concludes the study and sheds light int future work.\n\n2\n\n2. Experiment\n\nIn this section, we present the pumpkin leaf disease dataset, as well as the pipeline used to perform the\n\nautomatic recognition of leaf disease, finally, we present the metrics used for model evaluation.\n\n2.1. Data Acquisition\n\nIn this study, we used the publicly available \"Pumpkin Leaf Diseases\" dataset, which can be accessed\n\nfrom Kaggle via this link (Pumpkin Leaf Diseases). The dataset contains 2000 high-resolution RGB images\n\nof pumpkin leaves, with 400 images per class. It features both healthy leaves and four categories of diseased\n\nleaves: downy mildew, powdery mildew, mosaic disease, and bacterial leaf spot. Representative samples\n\nfrom each class are shown in Fig. 1. This dataset is intended for the study and identification of various\n\npumpkin leaf diseases and for differentiating between healthy and diseased leaves.\n\nFor the experimental analysis, the dataset was divided into three subsets: (1) 80% as training set to\n\noptimize model parameters, (2) 10% as validation set to determine the best model configuration and prevent\n\noverfitting, and (3) 10% as test set to assess the model’s generalization performance.\n\nFigure 1: Visualization of four samples per class from the Pumpkin Leaf Diseases dataset.\n\n2.2. Experimental Design\n\nIn this study, we evaluated different architectures of state-of-the-art CNN models, including ResNet,\n\nDenseNet, and EfficientNet, each with varying numbers of layers. All models were pretrained on the ImageNet\n\ndataset (Deng et al. 2009) and then fine-tuned for the specific task of pumpkin leaf disease classification.\n\nTo adapt these models for our 5-class problem, the classifier heads were modified accordingly, and the input\n\nimages were resized to 224x224 and normalized using ImageNet statistics. The overall learning approach is\n\ndepicted in Fig. 3.\n\nTo determine the optimal CNN configuration, we initially fixed the backbone to ResNet-50 and explored\n\nseveral hyperparameter settings: (1) Five different learning rates ranging from 10−2 to 10−6 with a step\n\n3\n\nsize of 10. (2) Two multi-step learning rate schedulers, one decreasing the learning rate by a factor of 10\n\nevery 5 epochs and the other every 10 epochs. (3) Five batch sizes: {4, 8, 16, 32, 64}. (4) The use of data\n\naugmentation techniques combining color jittering, image shearing, and Gaussian blurring (Fig 2). Each\n\nmodel was trained for 50 epochs using the Adam optimizer with weight decay. To mitigate overfitting, the\n\nmodels were evaluated on the validation set after each epoch, on which the best model was saved. After\n\nselecting the optimal configuration, we trained and tested 17 different backbones.\n\nFigure 2: Visualization of the three transforms used in data augmentation.\n\nFigure 3: Workflow describing the learning approach used for pumpkin leaf disease recognition.\n\n2.3. Model Evaluation\n\nTo evaluate the overall performance of the model, we employed three metrics: precision (1) to measure\n\nthe accuracy of the model in recognizing different pumpkin leaf diseases, recall (2) to assess the model’s\n\neffectiveness in retrieving instances of each disease, and accuracy (3), which indicates the proportion of\n\ncorrectly classified images relative to the total number of images.\n\nPrecision =\nTP\nTP+FP\n(1)\n\nRecall =\nTP\nTP+FN\n(2)\n\nAccuracy =\nTP+TN\nTP+FP+TN+FN\n(3)\n\n4\n\nWhere: TP (True Positives), TN (True Negatives), FP (False Positives), and FN (False Negatives).\n\n3. Results and Discussion\n\nTable 1 shows the validation results of ResNet-50 using a multi-step learning rate scheduler with various\n\ndecay rates and initial learning rates. The best model accuracy, 87.78%, was achieved with the scheduler\n\ndecaying every five epochs and with an initial learning rate of 10−6.\nFig.\n4 illustrates the validation\n\nperformance of ResNet-50 across different batch sizes (4, 8, 16, 32, 64). The highest accuracy, 87.78%, was\n\nachieved with a batch size of 8 images. Fig. 5 compares the validation accuracy of ResNet-50 trained with\n\nand without data augmentation. The best performance, 87.78%, was observed without any augmentation,\n\ncompared to 86.11% when augmentation techniques were applied.\n\nTable 1: Accuracy of the ResNet-50 model evaluated on the validation set across two different learning rate schedulers\n\nand various initial values of learning rates using a batch size of 8 images.\n\nLearning rate scheduler\nInitial learning rate\nAccuracy (%)\n\nMultiStep after 5 epochs\n\n0.01\n83.64\n\n0.001\n85.56\n\n0.0001\n86.33\n\n0.00001\n87.78\n\n0.000001\n53.89\n\nMultiStep after 10 epochs\n\n0.01\n83.89\n\n0.001\n83.89\n\n0.0001\n85.00\n\n0.00001\n86.67\n\n0.000001\n70.56\n\nFigure 4: Accuracy of the ResNet-50 model evaluated on the validation set across various batch sizes.\n\n5\n\nFigure 5: Accuracy of the ResNet-50 model evaluated on the validation set and trained with and without data\n\naugmentation using a batch size of 8 images.\n\nTable 2 outlines the test results of various CNN backbones—ResNet, DenseNet, and EfficientNet—using\n\nthe optimal configuration identified in earlier experiments. The top-performing models, ResNet-34, DenseNet-\n\n121, and EfficientNet-B7, all achieved an accuracy of 86%. Despite sharing the same accuracy, their mem-\n\nory complexities differ: EfficientNet-B7 is the most resource-intensive with 5.32 GMac (Giga Multiply-\n\nAccumulate Operations) and 66.35 million parameters, followed by ResNet-34 with 3.68 GMac and 21.80\n\nmillion parameters, and DenseNet-121 with 2.90 GMac and 7.98 million parameters. Fig. 6 plots the learn-\n\ning curves of these models over 50 epochs, with ResNet-34 converging faster, followed by DenseNet-121 and\n\nthen EfficientNet-B7.\n\nFigure 6: Learning curves showing the training process for the top three models: DenseNet-121, EfficientNet-B7, and\n\nResNet-34.\n\n6\n\nTable 2: Test results for the different evaluated backbones using a batch size of 8 images.\n\nBackbone\nAccuracy\nPrecision\nRecall\nGMac\nParams (M)\n\nResNet-18\n84.00\n84.43\n84.00\n1.83\n11.69\n\nResNet-34\n86.00\n86.81\n86.00\n3.68\n21.80\n\nResNet-50\n84.50\n85.05\n84.50\n4.13\n25.56\n\nResNet-101\n84.00\n84.22\n84.00\n7.87\n44.55\n\nResNet-152\n85.50\n86.10\n85.50\n11.60\n60.19\n\nDenseNet-121\n86.00\n86.33\n86.00\n2.90\n7.98\n\nDenseNet-161\n85.50\n85.48\n85.50\n7.85\n28.68\n\nDenseNet-169\n85.00\n85.29\n85.00\n3.44\n14.15\n\nDenseNet-201\n85.00\n85.39\n85.00\n4.39\n20.01\n\nEfficientNet-B0\n82.50\n83.39\n82.50\n0.41\n5.29\n\nEfficientNet-B1\n81.00\n81.32\n81.00\n0.60\n7.79\n\nEfficientNet-B2\n84.50\n85.17\n84.50\n0.69\n9.11\n\nEfficientNet-B3\n82.50\n83.53\n82.50\n1.01\n12.23\n\nEfficientNet-B4\n72.50\n75.05\n72.50\n1.57\n19.34\n\nEfficientNet-B5\n84.00\n84.74\n84.00\n2.44\n30.39\n\nEfficientNet-B6\n84.00\n84.26\n84.00\n3.47\n43.04\n\nEfficientNet-B7\n86.00\n86.32\n86.00\n5.32\n66.35\n\nFigure 7: Evaluation of the top three models on the test data for different types of pumpkin leaf diseases.\n\n7\n\nFig. 7 presents the test performance of the top three models across different pumpkin leaf diseases. For\n\nbacterial leaf spot and mosaic disease, ResNet-34 achieved the highest accuracy at 90% and 95%, respectively.\n\nEfficientNet-B7 excelled in the healthy leaf class with 90% accuracy. For downy mildew and powdery mildew,\n\nEfficientNet-B7 and DenseNet-121 performed equally well, achieving 100% and 75% accuracy, respectively.\n\nConsidering both accuracy and computational complexity, DenseNet-121 emerges as the most optimal model.\n\nAmong the disease classes, powdery mildew proved the most difficult to identify, while downy mildew was\n\nthe easiest.\n\nFig.\n8 presents the confusion matrix for DenseNet-121, highlighting areas of misclassification.\nFor\n\nexample, bacterial leaf spot was often confused with powdery mildew, as both present similar leaf spots.\n\nHealthy leaf images were occasionally misclassified as bacterial leaf spot. There were also instances of overlap\n\nbetween downy mildew, powdery mildew, and mosaic disease, potentially due to images exhibiting symptoms\n\nof multiple diseases.\n\nFigure 8: Confusion matrix displaying true and predicted pumpkin leaf disease class distributions on test data,\n\ngenerated by DenseNet-121.\n\n4. Conclusion\n\nIn this study, we conducted a comprehensive analysis of state-of-the-art CNN models for classifying\n\npumpkin leaf diseases. Using a publicly available dataset, we explored the performance of several CNN\n\narchitectures, including ResNet, DenseNet, and EfficientNet. Our experimental results demonstrated that\n\n8\n\ndifferent models excel in different disease classes, with ResNet-34 performing best for bacterial leaf spot\n\nand mosaic disease, and EfficientNet-B7 showing superior performance for the healthy leaf class. While,\n\nDenseNet-121 emerged as the most optimal model when balancing both accuracy and computational com-\n\nplexity.\n\nDespite achieving high accuracy in certain classes, challenges remain, particularly with the recognition of\n\npowdery mildew, which proved more difficult to classify. This highlights the need for further refinement of\n\nmodels or the incorporation of additional features to improve overall performance. The findings of this study\n\ncan help guide future research in the automated identification of plant diseases and contribute to enhancing\n\nagricultural productivity through better disease management practices. Future work could focus on testing\n\nadditional architectures, developing ensemble-based systems that combine predictions from various CNN\n\nmodels, or exploring other plant species to expand the applicability of the developed models.\n\nDeclaration of Competing Interest\n\nThe authors declare that they have no known competing financial interests or personal relationships that\n\ncould have appeared to influence the work reported in this paper.\n\nReferences\n\nBezabh, Y. A., Abuhayi, B. M., Ayalew, A. M., & Asegie, H. A. (2024). Classification of pumpkin disease\n\nby using a hybrid approach. Smart Agricultural Technology, 7, 100398.\n\nDang, L. M., Nadeem, M., Nguyen, T. N., Park, H. Y., Lee, O. N., Song, H.-K., & Moon, H. (2023). Vpbr:\n\nAn automatic and low-cost vision-based biophysical properties recognition pipeline for pumpkin. Plants,\n\n12, 2647.\n\nDeng, J., Dong, W., Socher, R., Li, L.-J., Li, K., & Fei-Fei, L. (2009). Imagenet: A large-scale hierarchical\n\nimage database. In 2009 IEEE conference on computer vision and pattern recognition (pp. 248–255).\n\nIeee.\n\nGomathy, B., Nirmala, V., & Ramesh, S. (2023). Intelligent feed forward neural network classifier detects\n\npumpkin leaf disease. In AIP Conference Proceedings. AIP Publishing volume 2764.\n\nHan, D., Huang, X., & Fu, H. (2012). Measurement of plant leaf area based on image segmentation of color\n\nchannel similarity. Transactions of the Chinese Society of Agricultural Engineering, 28, 179–183.\n\nHarakannanavar, S. S., Rudagi, J. M., Puranikmath, V. I., Siddiqua, A., & Pramodhini, R. (2022). Plant\n\nleaf disease detection using computer vision and machine learning algorithms. Global Transitions Pro-\n\nceedings, 3, 305–310.\n\n9\n\nHussain, A., Kausar, T., Sehar, S., Sarwar, A., Ashraf, A. H., Jamil, M. A., Noreen, S., Rafique, A., Iftikhar,\n\nK., Aslam, J. et al. (2022).\nUtilization of pumpkin, pumpkin powders, extracts, isolates, purified\n\nbioactives and pumpkin based functional food products: A key strategy to improve health in current\n\npost covid 19 period: An updated review. Applied Food Research, 2, 100241.\n\nJackulin, C., & Murugavalli, S. (2022). A comprehensive review on detection of plant disease using machine\n\nlearning and deep learning approaches. Measurement: Sensors, 24, 100441.\n\nKotwal, J., Kashyap, R., & Pathan, S. (2023). Agricultural plant diseases identification: From traditional\n\napproach to deep learning. Materials Today: Proceedings, 80, 344–356.\n\nMithu, M. A., Momo, S. I., Hasan, M. M., Rahman, K. M., & Sattar, A. (2022). Pumpkin leaf disease\n\ndetection: Convenience of cnn over traditional machine learning in terms of image classification. In\n\nSmart Systems: Innovations in Computing: Proceedings of SSIC 2021 (pp. 347–357). Springer.\n\nMondal, P., Banerjee, S., & Chaudhuri, S. S. (2023). Plant data survey: A comprehensive survey on plant\n\ndisease detection database. In International Conference on Computer Vision and Robotics (pp. 427–\n\n438). Springer.\n\nSankaran, S., Mishra, A., Ehsani, R., & Davis, C. (2010). A review of advanced techniques for detecting\n\nplant diseases. Computers and electronics in agriculture, 72, 1–13.\n\nSethy, P. K., Bisoi, A., Panigrahi, G. R., & Behera, S. K. (2019). Detection and identification of downy mildew\n\ndiseased leaf of cucurbita pepo (pumpkin) using digital image processing. In Emerging Technologies in\n\nData Mining and Information Security: Proceedings of IEMIS 2018, Volume 3 (pp. 353–363). Springer.\n\nShougang, R., Haifei, L., Peisen, Y., Wei, X., & Huanliang, X. (2016). Segmentation algorithm of cucumber\n\nleaf disease image based on saliency detection. Nongye Jixie Xuebao/Transactions of the Chinese Society\n\nof Agricultural Machinery, 47.\n\nUnited Nations (2021). Invasive pest spread another fallout from climate change, un-backed study finds.\n\nURL: https://news.un.org/en/story/2021/06/1093202 accessed: 17-Sep-2024.\n\n10",
+  "chunks": [
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        90.9,
+        72.1,
+        521.1,
+        84.7
+      ],
+      "text": "Automated Disease Diagnosis in Pumpkin Plants Using Advanced CNN"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        284.7,
+        90.0,
+        327.3,
+        102.7
+      ],
+      "text": "Models"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        216.5,
+        120.9,
+        396.0,
+        131.7
+      ],
+      "text": "Aymane Khaldia, El Mostafa Kalmouna,∗"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        159.4,
+        142.2,
+        452.7,
+        150.8
+      ],
+      "text": "aSchool of Science and Engineering, Al Akhawayn University, Ifrane, Morocco"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        199.0,
+        115.8,
+        207.8
+      ],
+      "text": "Abstract"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        222.9,
+        540.0,
+        231.7
+      ],
+      "text": "Pumpkin is a vital crop cultivated globally, and its productivity is crucial for food security, especially in"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        240.8,
+        540.0,
+        249.6
+      ],
+      "text": "developing regions. Accurate and timely detection of pumpkin leaf diseases is essential to mitigate significant"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        258.8,
+        540.0,
+        267.6
+      ],
+      "text": "losses in yield and quality. Traditional methods of disease identification rely heavily on subjective judgment"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        276.7,
+        540.0,
+        285.5
+      ],
+      "text": "by farmers or experts, which can lead to inefficiencies and missed opportunities for intervention. Recent"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        294.6,
+        540.0,
+        303.4
+      ],
+      "text": "advancements in machine learning and deep learning offer promising solutions for automating and improving"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        312.6,
+        243.4,
+        321.4
+      ],
+      "text": "the accuracy of plant disease detection."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        330.5,
+        540.0,
+        339.3
+      ],
+      "text": "This paper presents a comprehensive analysis of state-of-the-art Convolutional Neural Network (CNN)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        348.4,
+        540.0,
+        357.2
+      ],
+      "text": "models for classifying diseases in pumpkin plant leaves. Using a publicly available dataset of 2000 high-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        366.4,
+        540.0,
+        375.2
+      ],
+      "text": "resolution images, we evaluate the performance of several CNN architectures, including ResNet, DenseNet,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        384.3,
+        539.9,
+        393.1
+      ],
+      "text": "and EfficientNet, in recognizing five classes: healthy leaves and four common diseases—downy mildew, pow-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        402.2,
+        539.9,
+        411.0
+      ],
+      "text": "dery mildew, mosaic disease, and bacterial leaf spot. We fine-tuned these pretrained models and conducted"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        420.2,
+        539.9,
+        429.0
+      ],
+      "text": "hyperparameter optimization experiments. ResNet-34, DenseNet-121, and EfficientNet-B7 were identified as"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        438.1,
+        389.2,
+        446.9
+      ],
+      "text": "top-performing models, each excelling in different classes of leaf diseases."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        456.0,
+        539.9,
+        464.8
+      ],
+      "text": "Our analysis revealed DenseNet-121 as the optimal model when considering both accuracy and compu-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        474.0,
+        540.0,
+        482.8
+      ],
+      "text": "tational complexity achieving an overall accuracy of 86%. This study underscores the potential of CNNs in"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        491.9,
+        540.0,
+        500.7
+      ],
+      "text": "automating disease diagnosis for pumpkin plants, offering valuable insights that can contribute to enhancing"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        509.8,
+        323.5,
+        518.6
+      ],
+      "text": "agricultural productivity and minimizing economic losses."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        529.2,
+        535.5,
+        538.0
+      ],
+      "text": "Keywords:\nConvolutional neural network (CNN), Deep learning, Transfer learning, Pumpkin leaf disease,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        547.1,
+        303.2,
+        555.9
+      ],
+      "text": "Plant disease classification, Agricultural productivity"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        584.2,
+        149.8,
+        593.0
+      ],
+      "text": "1. Introduction"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        611.1,
+        540.0,
+        619.9
+      ],
+      "text": "Agriculture is a key component of the global economy, with significant advancements in recent years to"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        629.1,
+        540.0,
+        637.9
+      ],
+      "text": "meet the rising demand for food driven by population growth. This sector plays a vital role in boosting the"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        647.0,
+        408.4,
+        655.8
+      ],
+      "text": "economic growth of many countries (Bezabh et al. 2024, Mondal et al. 2023)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        82.9,
+        679.6,
+        170.8,
+        688.4
+      ],
+      "text": "∗Corresponding author."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        87.2,
+        690.9,
+        451.0,
+        698.1
+      ],
+      "text": "Email addresses: ay.khaldi@aui.ma (Aymane Khaldi), e.kalmoun@aui.ma (El Mostafa Kalmoun )"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        744.4,
+        540.0,
+        751.4
+      ],
+      "text": "Preprint submitted to Elsevier\nOctober 2, 2024"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 1,
+      "section": "1. Introduction",
+      "bbox": [
+        10.9,
+        211.2,
+        37.6,
+        570.0
+      ],
+      "text": "arXiv:2410.00062v1  [eess.IV]  29 Sep 2024"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        75.1,
+        539.9,
+        83.9
+      ],
+      "text": "Plant diseases caused by bacteria, fungi, viruses, mites, and pests significantly reduce crop yields each"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        93.0,
+        540.0,
+        101.8
+      ],
+      "text": "year, impacting production, growth, and economic stability. Around 40% of global crop yield is lost annually"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        111.0,
+        540.0,
+        119.8
+      ],
+      "text": "due to pests, resulting in a financial loss of $70 billion, while total losses from all plant diseases reach $220"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        128.9,
+        540.0,
+        137.7
+      ],
+      "text": "billion annually (United Nations 2021). Early and accurate detection of these diseases is crucial to prevent"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        146.8,
+        331.8,
+        155.6
+      ],
+      "text": "crop waste and reduce financial losses (Mondal et al. 2023)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        164.8,
+        540.0,
+        173.6
+      ],
+      "text": "The identification of crop diseases largely relies on farmers’ personal experience, which often lacks ob-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        182.7,
+        540.0,
+        191.5
+      ],
+      "text": "jectivity and leads to suboptimal outcomes (Han et al. 2012). Expert manual detection of plant diseases"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        200.6,
+        540.0,
+        209.4
+      ],
+      "text": "is time-consuming, costly, labor-intensive, and may involve destructive methods. Additionally, subjective"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        218.6,
+        540.0,
+        227.4
+      ],
+      "text": "judgments can result in missed opportunities for timely prevention or treatment (Shougang et al. 2016,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        236.5,
+        540.0,
+        245.3
+      ],
+      "text": "Sankaran et al. 2010). To address these limitations, along with recent advancements in computer vision,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        254.4,
+        539.9,
+        263.2
+      ],
+      "text": "various machine learning and deep learning models have been applied to plant disease recognition. These"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        272.4,
+        539.9,
+        281.2
+      ],
+      "text": "approaches enable automated, reliable, and non-destructive detection of plant diseases, helping to enhance"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        290.3,
+        540.1,
+        299.1
+      ],
+      "text": "and predict agricultural productivity (Jackulin & Murugavalli 2022, Harakannanavar et al. 2022, Kotwal"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        308.2,
+        201.9,
+        317.0
+      ],
+      "text": "et al. 2023, Dang et al. 2023)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        326.2,
+        540.0,
+        335.0
+      ],
+      "text": "Pumpkin is a widely cultivated and consumed vegetable across Asia, Europe, and North America (Hussain"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        344.1,
+        540.0,
+        352.9
+      ],
+      "text": "et al. 2022). Its production plays a crucial role in the agricultural goals of food sufficiency in developing"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        362.0,
+        540.0,
+        370.8
+      ],
+      "text": "countries. Identifying pumpkin diseases early is essential to prevent significant losses in both productivity"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        380.0,
+        540.0,
+        388.8
+      ],
+      "text": "and crop quality (Bezabh et al. 2024). However, recognizing pumpkin leaf diseases can be challenging by"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        397.9,
+        540.0,
+        406.7
+      ],
+      "text": "mere visual inspection. A deep learning approach, leveraging leaf color, can be instrumental in accurately"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        415.8,
+        305.7,
+        424.6
+      ],
+      "text": "detecting pumpkin plant diseases (Mithu et al. 2022)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        433.8,
+        539.9,
+        442.6
+      ],
+      "text": "Few studies have utilized machine and deep learning models for automating the recognition of pumpkin"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        451.7,
+        540.0,
+        460.5
+      ],
+      "text": "leaf diseases. For example, Gomathy et al. (2023) applied a feed-forward neural network classifier to detect"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        469.6,
+        540.0,
+        478.4
+      ],
+      "text": "pumpkin leaf disease in India, while Mithu et al. (2022) compared various machine learning models with"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        487.6,
+        540.0,
+        496.3
+      ],
+      "text": "non-state-of-the-art Convolutional Neural Networks (CNNs) for disease recognition. Bezabh et al. (2024)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        505.5,
+        540.0,
+        514.3
+      ],
+      "text": "developed a hybrid method combining LeNet and ResNet to classify pumpkin leaf and fruit rot diseases, and"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        523.4,
+        540.0,
+        532.2
+      ],
+      "text": "Sethy et al. (2019) used k-means and PCA for identifying downy mildew in pumpkin leaves. Despite these"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        541.3,
+        539.9,
+        550.1
+      ],
+      "text": "efforts, a comprehensive study on the effectiveness of state-of-the-art CNN models for pumpkin leaf disease"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        559.3,
+        158.4,
+        568.1
+      ],
+      "text": "detection is lacking."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        577.2,
+        540.0,
+        586.0
+      ],
+      "text": "This study aims to conduct a comparative analysis of several state-of-the-art CNN models, including"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        595.1,
+        540.0,
+        603.9
+      ],
+      "text": "ResNet, DenseNet, and EfficientNet, for classifying pumpkin leaves into healthy and four common dis-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        613.1,
+        540.0,
+        621.9
+      ],
+      "text": "eases—downy mildew, powdery mildew, mosaic disease, and bacterial leaf spot. To the best of our knowl-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        631.0,
+        540.0,
+        639.8
+      ],
+      "text": "edge, this is the first study to explore different CNN architectures for pumpkin leaf disease classification."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        648.9,
+        539.9,
+        657.7
+      ],
+      "text": "The rest of the paper is organized as follows: Section 2 describes the experimental setup, Section 3 presents"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        666.9,
+        472.7,
+        675.7
+      ],
+      "text": "the experimental results, and Section 4 concludes the study and sheds light int future work."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 2,
+      "section": "1. Introduction",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        75.1,
+        145.3,
+        83.9
+      ],
+      "text": "2. Experiment"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        102.0,
+        539.9,
+        110.8
+      ],
+      "text": "In this section, we present the pumpkin leaf disease dataset, as well as the pipeline used to perform the"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        119.9,
+        484.9,
+        128.7
+      ],
+      "text": "automatic recognition of leaf disease, finally, we present the metrics used for model evaluation."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        149.8,
+        166.1,
+        158.6
+      ],
+      "text": "2.1. Data Acquisition"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        170.7,
+        539.9,
+        179.5
+      ],
+      "text": "In this study, we used the publicly available \"Pumpkin Leaf Diseases\" dataset, which can be accessed"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        188.7,
+        540.0,
+        197.5
+      ],
+      "text": "from Kaggle via this link (Pumpkin Leaf Diseases). The dataset contains 2000 high-resolution RGB images"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        206.6,
+        540.0,
+        215.4
+      ],
+      "text": "of pumpkin leaves, with 400 images per class. It features both healthy leaves and four categories of diseased"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        224.5,
+        540.0,
+        233.3
+      ],
+      "text": "leaves: downy mildew, powdery mildew, mosaic disease, and bacterial leaf spot. Representative samples"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        242.5,
+        540.0,
+        251.3
+      ],
+      "text": "from each class are shown in Fig. 1. This dataset is intended for the study and identification of various"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        260.4,
+        428.4,
+        269.2
+      ],
+      "text": "pumpkin leaf diseases and for differentiating between healthy and diseased leaves."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        278.3,
+        540.0,
+        287.1
+      ],
+      "text": "For the experimental analysis, the dataset was divided into three subsets: (1) 80% as training set to"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        296.3,
+        540.0,
+        305.1
+      ],
+      "text": "optimize model parameters, (2) 10% as validation set to determine the best model configuration and prevent"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        314.2,
+        441.1,
+        323.0
+      ],
+      "text": "overfitting, and (3) 10% as test set to assess the model’s generalization performance."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        124.1,
+        532.3,
+        487.9,
+        540.2
+      ],
+      "text": "Figure 1: Visualization of four samples per class from the Pumpkin Leaf Diseases dataset."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        566.4,
+        183.5,
+        575.2
+      ],
+      "text": "2.2. Experimental Design"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        587.4,
+        540.0,
+        596.2
+      ],
+      "text": "In this study, we evaluated different architectures of state-of-the-art CNN models, including ResNet,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        605.3,
+        540.0,
+        614.1
+      ],
+      "text": "DenseNet, and EfficientNet, each with varying numbers of layers. All models were pretrained on the ImageNet"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        623.2,
+        539.9,
+        632.0
+      ],
+      "text": "dataset (Deng et al. 2009) and then fine-tuned for the specific task of pumpkin leaf disease classification."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        641.2,
+        539.9,
+        650.0
+      ],
+      "text": "To adapt these models for our 5-class problem, the classifier heads were modified accordingly, and the input"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        659.1,
+        540.0,
+        667.9
+      ],
+      "text": "images were resized to 224x224 and normalized using ImageNet statistics. The overall learning approach is"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        677.0,
+        152.6,
+        685.8
+      ],
+      "text": "depicted in Fig. 3."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        695.0,
+        540.0,
+        703.8
+      ],
+      "text": "To determine the optimal CNN configuration, we initially fixed the backbone to ResNet-50 and explored"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        709.3,
+        540.0,
+        721.7
+      ],
+      "text": "several hyperparameter settings: (1) Five different learning rates ranging from 10−2 to 10−6 with a step"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 3,
+      "section": "1. Introduction",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        75.1,
+        540.0,
+        83.9
+      ],
+      "text": "size of 10. (2) Two multi-step learning rate schedulers, one decreasing the learning rate by a factor of 10"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        92.4,
+        540.0,
+        101.8
+      ],
+      "text": "every 5 epochs and the other every 10 epochs. (3) Five batch sizes: {4, 8, 16, 32, 64}. (4) The use of data"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        111.0,
+        540.0,
+        119.8
+      ],
+      "text": "augmentation techniques combining color jittering, image shearing, and Gaussian blurring (Fig 2). Each"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        128.9,
+        540.0,
+        137.7
+      ],
+      "text": "model was trained for 50 epochs using the Adam optimizer with weight decay. To mitigate overfitting, the"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        146.8,
+        540.0,
+        155.6
+      ],
+      "text": "models were evaluated on the validation set after each epoch, on which the best model was saved. After"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        164.8,
+        426.9,
+        173.6
+      ],
+      "text": "selecting the optimal configuration, we trained and tested 17 different backbones."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        154.9,
+        262.6,
+        457.1,
+        270.5
+      ],
+      "text": "Figure 2: Visualization of the three transforms used in data augmentation."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        113.7,
+        485.5,
+        498.3,
+        493.4
+      ],
+      "text": "Figure 3: Workflow describing the learning approach used for pumpkin leaf disease recognition."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        519.0,
+        169.2,
+        527.8
+      ],
+      "text": "2.3. Model Evaluation"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        539.0,
+        540.0,
+        547.8
+      ],
+      "text": "To evaluate the overall performance of the model, we employed three metrics: precision (1) to measure"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        556.9,
+        539.9,
+        565.7
+      ],
+      "text": "the accuracy of the model in recognizing different pumpkin leaf diseases, recall (2) to assess the model’s"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        574.9,
+        540.0,
+        583.7
+      ],
+      "text": "effectiveness in retrieving instances of each disease, and accuracy (3), which indicates the proportion of"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        72.0,
+        592.8,
+        355.9,
+        601.6
+      ],
+      "text": "correctly classified images relative to the total number of images."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        260.9,
+        621.9,
+        540.0,
+        644.3
+      ],
+      "text": "Precision =\nTP\nTP+FP\n(1)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        267.0,
+        662.8,
+        540.0,
+        685.2
+      ],
+      "text": "Recall =\nTP\nTP+FN\n(2)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        238.5,
+        703.7,
+        540.0,
+        726.1
+      ],
+      "text": "Accuracy =\nTP+TN\nTP+FP+TN+FN\n(3)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 4,
+      "section": "1. Introduction",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "1. Introduction",
+      "bbox": [
+        86.9,
+        75.1,
+        520.5,
+        83.9
+      ],
+      "text": "Where: TP (True Positives), TN (True Negatives), FP (False Positives), and FN (False Negatives)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        111.0,
+        201.7,
+        119.8
+      ],
+      "text": "3. Results and Discussion"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        86.9,
+        137.9,
+        540.0,
+        146.7
+      ],
+      "text": "Table 1 shows the validation results of ResNet-50 using a multi-step learning rate scheduler with various"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        155.8,
+        540.0,
+        164.6
+      ],
+      "text": "decay rates and initial learning rates. The best model accuracy, 87.78%, was achieved with the scheduler"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        171.7,
+        540.0,
+        182.5
+      ],
+      "text": "decaying every five epochs and with an initial learning rate of 10−6.\nFig.\n4 illustrates the validation"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        191.7,
+        540.0,
+        200.5
+      ],
+      "text": "performance of ResNet-50 across different batch sizes (4, 8, 16, 32, 64). The highest accuracy, 87.78%, was"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        209.6,
+        540.0,
+        218.4
+      ],
+      "text": "achieved with a batch size of 8 images. Fig. 5 compares the validation accuracy of ResNet-50 trained with"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        227.5,
+        540.0,
+        236.3
+      ],
+      "text": "and without data augmentation. The best performance, 87.78%, was observed without any augmentation,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        245.5,
+        358.7,
+        254.3
+      ],
+      "text": "compared to 86.11% when augmentation techniques were applied."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        272.5,
+        540.0,
+        280.5
+      ],
+      "text": "Table 1: Accuracy of the ResNet-50 model evaluated on the validation set across two different learning rate schedulers"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        289.0,
+        366.4,
+        296.9
+      ],
+      "text": "and various initial values of learning rates using a batch size of 8 images."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        165.4,
+        306.2,
+        446.6,
+        315.0
+      ],
+      "text": "Learning rate scheduler\nInitial learning rate\nAccuracy (%)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        165.4,
+        360.4,
+        273.1,
+        369.2
+      ],
+      "text": "MultiStep after 5 epochs"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        357.4,
+        324.5,
+        446.6,
+        333.3
+      ],
+      "text": "0.01\n83.64"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        352.4,
+        342.4,
+        446.6,
+        351.2
+      ],
+      "text": "0.001\n85.56"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        347.4,
+        360.4,
+        446.6,
+        369.2
+      ],
+      "text": "0.0001\n86.33"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        337.5,
+        378.3,
+        446.6,
+        387.1
+      ],
+      "text": "0.00001\n87.78"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        337.5,
+        396.2,
+        446.6,
+        405.0
+      ],
+      "text": "0.000001\n53.89"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        165.4,
+        450.4,
+        278.1,
+        459.2
+      ],
+      "text": "MultiStep after 10 epochs"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        357.4,
+        414.6,
+        446.6,
+        423.4
+      ],
+      "text": "0.01\n83.89"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        352.4,
+        432.5,
+        446.6,
+        441.3
+      ],
+      "text": "0.001\n83.89"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        347.4,
+        450.4,
+        446.6,
+        459.2
+      ],
+      "text": "0.0001\n85.00"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        342.4,
+        468.4,
+        446.6,
+        477.2
+      ],
+      "text": "0.00001\n86.67"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        337.5,
+        486.3,
+        446.6,
+        495.1
+      ],
+      "text": "0.000001\n70.56"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        100.8,
+        707.7,
+        511.3,
+        715.6
+      ],
+      "text": "Figure 4: Accuracy of the ResNet-50 model evaluated on the validation set across various batch sizes."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 5,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        272.2,
+        540.1,
+        280.1
+      ],
+      "text": "Figure 5: Accuracy of the ResNet-50 model evaluated on the validation set and trained with and without data"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        288.6,
+        252.6,
+        296.5
+      ],
+      "text": "augmentation using a batch size of 8 images."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        86.9,
+        322.7,
+        540.0,
+        331.5
+      ],
+      "text": "Table 2 outlines the test results of various CNN backbones—ResNet, DenseNet, and EfficientNet—using"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        340.7,
+        541.4,
+        349.5
+      ],
+      "text": "the optimal configuration identified in earlier experiments. The top-performing models, ResNet-34, DenseNet-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        358.6,
+        540.0,
+        367.4
+      ],
+      "text": "121, and EfficientNet-B7, all achieved an accuracy of 86%. Despite sharing the same accuracy, their mem-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        376.5,
+        540.0,
+        385.3
+      ],
+      "text": "ory complexities differ: EfficientNet-B7 is the most resource-intensive with 5.32 GMac (Giga Multiply-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        394.5,
+        540.0,
+        403.3
+      ],
+      "text": "Accumulate Operations) and 66.35 million parameters, followed by ResNet-34 with 3.68 GMac and 21.80"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        412.4,
+        540.0,
+        421.2
+      ],
+      "text": "million parameters, and DenseNet-121 with 2.90 GMac and 7.98 million parameters. Fig. 6 plots the learn-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        430.3,
+        540.0,
+        439.1
+      ],
+      "text": "ing curves of these models over 50 epochs, with ResNet-34 converging faster, followed by DenseNet-121 and"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        448.3,
+        164.4,
+        457.1
+      ],
+      "text": "then EfficientNet-B7."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        686.5,
+        540.0,
+        694.4
+      ],
+      "text": "Figure 6: Learning curves showing the training process for the top three models: DenseNet-121, EfficientNet-B7, and"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        702.9,
+        116.0,
+        710.9
+      ],
+      "text": "ResNet-34."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 6,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        125.7,
+        77.3,
+        486.3,
+        85.2
+      ],
+      "text": "Table 2: Test results for the different evaluated backbones using a batch size of 8 images."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        144.5,
+        94.5,
+        482.0,
+        103.3
+      ],
+      "text": "Backbone\nAccuracy\nPrecision\nRecall\nGMac\nParams (M)"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        112.9,
+        482.0,
+        121.7
+      ],
+      "text": "ResNet-18\n84.00\n84.43\n84.00\n1.83\n11.69"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        130.8,
+        482.0,
+        139.6
+      ],
+      "text": "ResNet-34\n86.00\n86.81\n86.00\n3.68\n21.80"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        148.7,
+        482.0,
+        157.5
+      ],
+      "text": "ResNet-50\n84.50\n85.05\n84.50\n4.13\n25.56"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        166.7,
+        482.0,
+        175.5
+      ],
+      "text": "ResNet-101\n84.00\n84.22\n84.00\n7.87\n44.55"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        184.6,
+        482.0,
+        193.4
+      ],
+      "text": "ResNet-152\n85.50\n86.10\n85.50\n11.60\n60.19"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        202.5,
+        482.0,
+        211.3
+      ],
+      "text": "DenseNet-121\n86.00\n86.33\n86.00\n2.90\n7.98"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        220.5,
+        482.0,
+        229.2
+      ],
+      "text": "DenseNet-161\n85.50\n85.48\n85.50\n7.85\n28.68"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        238.4,
+        482.0,
+        247.2
+      ],
+      "text": "DenseNet-169\n85.00\n85.29\n85.00\n3.44\n14.15"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        256.3,
+        482.0,
+        265.1
+      ],
+      "text": "DenseNet-201\n85.00\n85.39\n85.00\n4.39\n20.01"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        274.3,
+        482.0,
+        283.0
+      ],
+      "text": "EfficientNet-B0\n82.50\n83.39\n82.50\n0.41\n5.29"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        292.2,
+        482.0,
+        301.0
+      ],
+      "text": "EfficientNet-B1\n81.00\n81.32\n81.00\n0.60\n7.79"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        310.1,
+        482.0,
+        318.9
+      ],
+      "text": "EfficientNet-B2\n84.50\n85.17\n84.50\n0.69\n9.11"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        328.0,
+        482.0,
+        336.8
+      ],
+      "text": "EfficientNet-B3\n82.50\n83.53\n82.50\n1.01\n12.23"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        346.0,
+        482.0,
+        354.8
+      ],
+      "text": "EfficientNet-B4\n72.50\n75.05\n72.50\n1.57\n19.34"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        363.9,
+        482.0,
+        372.7
+      ],
+      "text": "EfficientNet-B5\n84.00\n84.74\n84.00\n2.44\n30.39"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        381.8,
+        482.0,
+        390.6
+      ],
+      "text": "EfficientNet-B6\n84.00\n84.26\n84.00\n3.47\n43.04"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        130.0,
+        399.8,
+        482.0,
+        408.6
+      ],
+      "text": "EfficientNet-B7\n86.00\n86.32\n86.00\n5.32\n66.35"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        92.6,
+        689.1,
+        519.4,
+        697.0
+      ],
+      "text": "Figure 7: Evaluation of the top three models on the test data for different types of pumpkin leaf diseases."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 7,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        86.9,
+        75.1,
+        540.0,
+        83.9
+      ],
+      "text": "Fig. 7 presents the test performance of the top three models across different pumpkin leaf diseases. For"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        93.0,
+        540.0,
+        101.8
+      ],
+      "text": "bacterial leaf spot and mosaic disease, ResNet-34 achieved the highest accuracy at 90% and 95%, respectively."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        111.0,
+        540.0,
+        119.8
+      ],
+      "text": "EfficientNet-B7 excelled in the healthy leaf class with 90% accuracy. For downy mildew and powdery mildew,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        128.9,
+        540.0,
+        137.7
+      ],
+      "text": "EfficientNet-B7 and DenseNet-121 performed equally well, achieving 100% and 75% accuracy, respectively."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        146.8,
+        540.0,
+        155.6
+      ],
+      "text": "Considering both accuracy and computational complexity, DenseNet-121 emerges as the most optimal model."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        164.8,
+        540.0,
+        173.6
+      ],
+      "text": "Among the disease classes, powdery mildew proved the most difficult to identify, while downy mildew was"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        182.7,
+        120.2,
+        191.5
+      ],
+      "text": "the easiest."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        86.9,
+        200.6,
+        540.0,
+        209.4
+      ],
+      "text": "Fig.\n8 presents the confusion matrix for DenseNet-121, highlighting areas of misclassification.\nFor"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        218.6,
+        540.0,
+        227.4
+      ],
+      "text": "example, bacterial leaf spot was often confused with powdery mildew, as both present similar leaf spots."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        236.5,
+        540.0,
+        245.3
+      ],
+      "text": "Healthy leaf images were occasionally misclassified as bacterial leaf spot. There were also instances of overlap"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        254.4,
+        540.0,
+        263.2
+      ],
+      "text": "between downy mildew, powdery mildew, and mosaic disease, potentially due to images exhibiting symptoms"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        272.4,
+        159.0,
+        281.2
+      ],
+      "text": "of multiple diseases."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        584.9,
+        540.0,
+        592.8
+      ],
+      "text": "Figure 8: Confusion matrix displaying true and predicted pumpkin leaf disease class distributions on test data,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "3. Results and Discussion",
+      "bbox": [
+        72.0,
+        601.3,
+        184.8,
+        609.3
+      ],
+      "text": "generated by DenseNet-121."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        641.4,
+        141.4,
+        650.2
+      ],
+      "text": "4. Conclusion"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "4. Conclusion",
+      "bbox": [
+        86.9,
+        668.3,
+        540.0,
+        677.1
+      ],
+      "text": "In this study, we conducted a comprehensive analysis of state-of-the-art CNN models for classifying"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        686.3,
+        540.0,
+        695.1
+      ],
+      "text": "pumpkin leaf diseases. Using a publicly available dataset, we explored the performance of several CNN"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        704.2,
+        540.0,
+        713.0
+      ],
+      "text": "architectures, including ResNet, DenseNet, and EfficientNet. Our experimental results demonstrated that"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 8,
+      "section": "4. Conclusion",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "8"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        75.1,
+        540.0,
+        83.9
+      ],
+      "text": "different models excel in different disease classes, with ResNet-34 performing best for bacterial leaf spot"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        93.0,
+        540.0,
+        101.8
+      ],
+      "text": "and mosaic disease, and EfficientNet-B7 showing superior performance for the healthy leaf class. While,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        111.0,
+        539.9,
+        119.8
+      ],
+      "text": "DenseNet-121 emerged as the most optimal model when balancing both accuracy and computational com-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        128.9,
+        103.6,
+        137.7
+      ],
+      "text": "plexity."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        86.9,
+        146.8,
+        540.0,
+        155.6
+      ],
+      "text": "Despite achieving high accuracy in certain classes, challenges remain, particularly with the recognition of"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        164.8,
+        540.0,
+        173.6
+      ],
+      "text": "powdery mildew, which proved more difficult to classify. This highlights the need for further refinement of"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        182.7,
+        540.0,
+        191.5
+      ],
+      "text": "models or the incorporation of additional features to improve overall performance. The findings of this study"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        200.6,
+        539.9,
+        209.4
+      ],
+      "text": "can help guide future research in the automated identification of plant diseases and contribute to enhancing"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        218.6,
+        540.0,
+        227.4
+      ],
+      "text": "agricultural productivity through better disease management practices. Future work could focus on testing"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        236.5,
+        540.0,
+        245.3
+      ],
+      "text": "additional architectures, developing ensemble-based systems that combine predictions from various CNN"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        254.4,
+        477.3,
+        263.2
+      ],
+      "text": "models, or exploring other plant species to expand the applicability of the developed models."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        290.3,
+        244.8,
+        299.1
+      ],
+      "text": "Declaration of Competing Interest"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        86.9,
+        317.2,
+        540.0,
+        326.0
+      ],
+      "text": "The authors declare that they have no known competing financial interests or personal relationships that"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        335.1,
+        358.2,
+        343.9
+      ],
+      "text": "could have appeared to influence the work reported in this paper."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        371.0,
+        125.8,
+        379.8
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        397.9,
+        540.0,
+        406.7
+      ],
+      "text": "Bezabh, Y. A., Abuhayi, B. M., Ayalew, A. M., & Asegie, H. A. (2024). Classification of pumpkin disease"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        415.8,
+        402.6,
+        424.6
+      ],
+      "text": "by using a hybrid approach. Smart Agricultural Technology, 7, 100398."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        441.7,
+        540.1,
+        450.5
+      ],
+      "text": "Dang, L. M., Nadeem, M., Nguyen, T. N., Park, H. Y., Lee, O. N., Song, H.-K., & Moon, H. (2023). Vpbr:"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        459.7,
+        540.0,
+        468.5
+      ],
+      "text": "An automatic and low-cost vision-based biophysical properties recognition pipeline for pumpkin. Plants,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        477.6,
+        132.2,
+        486.4
+      ],
+      "text": "12, 2647."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        503.5,
+        540.1,
+        512.3
+      ],
+      "text": "Deng, J., Dong, W., Socher, R., Li, L.-J., Li, K., & Fei-Fei, L. (2009). Imagenet: A large-scale hierarchical"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        521.4,
+        540.0,
+        530.2
+      ],
+      "text": "image database. In 2009 IEEE conference on computer vision and pattern recognition (pp. 248–255)."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        539.4,
+        111.6,
+        548.2
+      ],
+      "text": "Ieee."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        565.3,
+        540.0,
+        574.1
+      ],
+      "text": "Gomathy, B., Nirmala, V., & Ramesh, S. (2023). Intelligent feed forward neural network classifier detects"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        583.2,
+        460.2,
+        592.0
+      ],
+      "text": "pumpkin leaf disease. In AIP Conference Proceedings. AIP Publishing volume 2764."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        609.1,
+        540.0,
+        617.9
+      ],
+      "text": "Han, D., Huang, X., & Fu, H. (2012). Measurement of plant leaf area based on image segmentation of color"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        627.0,
+        515.1,
+        635.8
+      ],
+      "text": "channel similarity. Transactions of the Chinese Society of Agricultural Engineering, 28, 179–183."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        652.9,
+        540.1,
+        661.7
+      ],
+      "text": "Harakannanavar, S. S., Rudagi, J. M., Puranikmath, V. I., Siddiqua, A., & Pramodhini, R. (2022). Plant"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        670.9,
+        540.0,
+        679.7
+      ],
+      "text": "leaf disease detection using computer vision and machine learning algorithms. Global Transitions Pro-"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        688.8,
+        183.6,
+        697.6
+      ],
+      "text": "ceedings, 3, 305–310."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 9,
+      "section": "4. Conclusion",
+      "bbox": [
+        303.5,
+        743.0,
+        308.5,
+        751.8
+      ],
+      "text": "9"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        75.1,
+        540.1,
+        83.9
+      ],
+      "text": "Hussain, A., Kausar, T., Sehar, S., Sarwar, A., Ashraf, A. H., Jamil, M. A., Noreen, S., Rafique, A., Iftikhar,"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        93.0,
+        540.0,
+        101.8
+      ],
+      "text": "K., Aslam, J. et al. (2022).\nUtilization of pumpkin, pumpkin powders, extracts, isolates, purified"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        111.0,
+        540.0,
+        119.8
+      ],
+      "text": "bioactives and pumpkin based functional food products: A key strategy to improve health in current"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        128.9,
+        427.9,
+        137.7
+      ],
+      "text": "post covid 19 period: An updated review. Applied Food Research, 2, 100241."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        154.8,
+        540.0,
+        163.6
+      ],
+      "text": "Jackulin, C., & Murugavalli, S. (2022). A comprehensive review on detection of plant disease using machine"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        172.7,
+        421.5,
+        181.5
+      ],
+      "text": "learning and deep learning approaches. Measurement: Sensors, 24, 100441."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        198.6,
+        540.1,
+        207.4
+      ],
+      "text": "Kotwal, J., Kashyap, R., & Pathan, S. (2023). Agricultural plant diseases identification: From traditional"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        216.6,
+        402.2,
+        225.4
+      ],
+      "text": "approach to deep learning. Materials Today: Proceedings, 80, 344–356."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        242.5,
+        540.0,
+        251.3
+      ],
+      "text": "Mithu, M. A., Momo, S. I., Hasan, M. M., Rahman, K. M., & Sattar, A. (2022). Pumpkin leaf disease"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        260.4,
+        540.0,
+        269.2
+      ],
+      "text": "detection: Convenience of cnn over traditional machine learning in terms of image classification. In"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        278.3,
+        507.8,
+        287.1
+      ],
+      "text": "Smart Systems: Innovations in Computing: Proceedings of SSIC 2021 (pp. 347–357). Springer."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        304.2,
+        540.0,
+        313.0
+      ],
+      "text": "Mondal, P., Banerjee, S., & Chaudhuri, S. S. (2023). Plant data survey: A comprehensive survey on plant"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        322.2,
+        540.0,
+        331.0
+      ],
+      "text": "disease detection database. In International Conference on Computer Vision and Robotics (pp. 427–"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        340.1,
+        157.3,
+        348.9
+      ],
+      "text": "438). Springer."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        366.0,
+        540.0,
+        374.8
+      ],
+      "text": "Sankaran, S., Mishra, A., Ehsani, R., & Davis, C. (2010). A review of advanced techniques for detecting"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        383.9,
+        383.1,
+        392.7
+      ],
+      "text": "plant diseases. Computers and electronics in agriculture, 72, 1–13."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        409.8,
+        540.0,
+        418.6
+      ],
+      "text": "Sethy, P. K., Bisoi, A., Panigrahi, G. R., & Behera, S. K. (2019). Detection and identification of downy mildew"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        427.8,
+        540.0,
+        436.6
+      ],
+      "text": "diseased leaf of cucurbita pepo (pumpkin) using digital image processing. In Emerging Technologies in"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        445.7,
+        540.0,
+        454.5
+      ],
+      "text": "Data Mining and Information Security: Proceedings of IEMIS 2018, Volume 3 (pp. 353–363). Springer."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        471.6,
+        540.0,
+        480.4
+      ],
+      "text": "Shougang, R., Haifei, L., Peisen, Y., Wei, X., & Huanliang, X. (2016). Segmentation algorithm of cucumber"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        489.5,
+        540.0,
+        498.3
+      ],
+      "text": "leaf disease image based on saliency detection. Nongye Jixie Xuebao/Transactions of the Chinese Society"
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        507.5,
+        225.6,
+        516.3
+      ],
+      "text": "of Agricultural Machinery, 47."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        72.0,
+        533.4,
+        540.0,
+        542.2
+      ],
+      "text": "United Nations (2021). Invasive pest spread another fallout from climate change, un-backed study finds."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        91.9,
+        551.3,
+        450.5,
+        560.4
+      ],
+      "text": "URL: https://news.un.org/en/story/2021/06/1093202 accessed: 17-Sep-2024."
+    },
+    {
+      "paper_id": "2410.00062",
+      "file_name": "2410.00062_Automated_Disease_Diagnosis_in_Pumpkin_P.pdf",
+      "page_number": 10,
+      "section": "4. Conclusion",
+      "bbox": [
+        301.0,
+        743.0,
+        311.0,
+        751.8
+      ],
+      "text": "10"
+    }
+  ]
+}

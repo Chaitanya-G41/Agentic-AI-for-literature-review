@@ -1,0 +1,1526 @@
+{
+  "paper_id": "2105.01999",
+  "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 16,
+  "figures_count": 2,
+  "figures": [
+    {
+      "figure_id": "FIG-2105.01999-P13-1",
+      "page_number": 13,
+      "file_path": "data/figures\\2105.01999\\fig_p13_1.png",
+      "dimensions": "3359x4017",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2105.01999-P13-3",
+      "page_number": 13,
+      "file_path": "data/figures\\2105.01999\\fig_p13_3.png",
+      "dimensions": "232x424",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 1,
+  "vector_graphs": [
+    {
+      "page_number": 13,
+      "drawing_path_count": 1703,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "tables_count": 0,
+  "tables": [],
+  "full_text": "1\n\nPredictive landscapes hidden beneath biological cellular automata \n \nLars Koopmans1,2 and Hyun Youk2-4\n\n1Program in Applied Physics, Delft University of Technology, Delft, The Netherlands \n2Department of Systems Biology, University of Massachusetts Chan Medical School, Worcester, USA \n3Program in Molecular Medicine, University of Massachusetts Chan Medical School, Worcester, USA \n4Corresponding author: hyun.youk@umassmed.edu \n \nAbstract \nTo celebrate Hans Frauenfelder's achievements, we examine energy(-like) \"landscapes\" for complex \nliving systems. Energy landscapes summarize all possible dynamics of some physical systems. Energy(-\nlike) landscapes can explain some biomolecular processes, including gene expression and, as \nFrauenfelder showed, protein folding. But energy-like landscapes and existing frameworks like statistical \nmechanics seem impractical for describing many living systems. Difficulties stem from living systems \nbeing high dimensional, nonlinear, and governed by many, tightly coupled constituents that are noisy. \nThe predominant modeling approach is devising differential equations that are tailored to each living \nsystem. This ad hoc approach faces the notorious “parameter problem”: models have numerous \nnonlinear, mathematical functions with unknown parameter values, even for describing just a few \nintracellular processes. One cannot measure many intracellular parameters or can only measure them \nas snapshots in time.  Another modeling approach uses cellular automata to represent living systems as \ndiscrete dynamical systems with binary variables. Quantitative (Hamiltonian-based) rules can dictate \ncellular automata (e.g., Cellular Potts Model). But numerous biological features, in current practice, are \nqualitatively described rather than quantitatively (e.g., gene is (highly) expressed or not (highly) \nexpressed). Cellular automata governed by verbal rules are useful representations for living systems and \ncan mitigate the parameter problem. However, they can yield complex dynamics that are difficult to \nunderstand because the automata-governing rules are not quantitative and much of the existing \nmathematical tools and theorems apply to continuous but not discrete dynamical systems. Recent studies \nfound ways to overcome this challenge. These studies either discovered or suggest an existence of \npredictive \"landscapes\" whose shapes are described by Lyapunov functions and yield “equations of \nmotion” for a \"pseudo-particle\". The pseudo-particle represents the entire cellular lattice and moves on \nthe landscape, thereby giving a low-dimensional representation of the cellular automata dynamics. We \noutline this promising modeling strategy. \n \nKeywords: Cellular automata; Energy landscapes; Dynamical systems; Multicellular dynamics; Spatial \npatterns; Cell-cell communication; Lyapunov functions \n \n \nIntroduction \nEnergy is both a fundamental concept and a practical tool. Often, students first encounter energy as a \nconstant of integration, as a conserved quantity (total energy), that arises from integrating Newton’s \nequation of motion. The integration also naturally defines the potential energy for a conservative force. \nThe total and potential energies constrain a classical particle's past and future motion. Even when the \nparticle dissipates energy, the potential energy landscape still lets us determine, at least in principle, the \nparticle’s past and future trajectories if we know the path-dependent dissipation function. Physics is a\n\n2\n\nquantitatively predictive science largely due to the predictive powers of energy landscapes, conserved \nquantities, and generally applicable principles such as energy minimizations or entropy maximizations \nthat guide the dynamics of physical systems. Coming up with similarly quantitative and predictive \ndescriptions of living systems remains challenging. In this sense, living systems (e.g., cell, tissue) share \nsimilar challenges as complex non-living systems whose dynamics are also difficult to describe and \npredict without large-scale computer simulations (e.g., highly heterogenous (amorphous) materials; \nEarth's climate).  \n \n \nLiving systems are difficult to model and when modeled, one often uses computer simulations or \nnumerical solutions of nonlinear, coupled equations whose parameters cannot be measured or uniquely \ndetermined. Indeed, living systems are often high dimensional, nonlinear, and governed by many, tightly \ncoupled constituents that are noisy. The predominant modeling approach, using differential equations \nthat are tailored to each living system, thus faces the notorious “parameter problem”: modeling just a few \nintracellular processes can involve numerous nonlinear, mathematical functions with unknown parameter \nvalues (e.g., three nonlinear, coupled equations with ten free parameters). One cannot measure many \nintracellular parameters or can only measure them as snapshots in time by chemically fixing the cells.  \nAs an example, even when a gene is regulated by just a handful of factors, we currently cannot \nanalytically understand, without exhaustive numerical simulations, the precise gene-expression \ndynamics for many gene networks in a single cell (i.e., how many copies of mRNAs and proteins will be \nproduced from each gene in a network as a function of time). The difficulty arises from the stochastic and \ndeterministic equations that describe gene-expression dynamics quickly becoming analytically intractable \nas one increases the number of genes or transcriptional regulators in the gene network. For example, a \nrealistic network of just four genes, with each one controlled by three or more transcription factors, can \nbe analytically intractable. Even for a handful of genes, there can be many mathematical functions as \ncandidates, many of which are nonlinear [1]. One can simulate the dynamics of gene networks and other \ncellular processes (e.g., metabolic fluxes). But even so, the numerical simulations are often based on \nmyriad parameters whose values cannot be uniquely inferred or measured in a living cell [2]. \nConsequently, one often creates, ad hoc, a numerical simulation that is tailored for a particular cellular \nprocess and then evaluates how sensitive the simulation is to large changes in the parameter values (i.e., \n\"parameter-sensitivity analysis\"). The situation that we now have is that each simulation of a cellular \nprocess can seem disjointed from the others. It is therefore of interest to look for other approaches to \nmodeling living systems and, more importantly, hidden principles that apply to multiple, seemingly \nunrelated, living systems. Such approaches may help us get around the ad hoc, brute-force simulations \nthat are typical in modeling living systems today. \n \n \nTraditional quantities of physics such as position, momentum, and energy are neither measurable \nnor the most sensible quantities to describe networks of genes and cellular processes. A more \nappropriate view of living systems and their chemical subsystems, such as gene networks, is that they \nare complex dynamical systems described by a set of reaction-rate (differential) equations. This is like \nviewing a system of particles as a dynamical system. Viewing particle mechanics as a dynamical system, \nafter the invention of Newtonian mechanics, led to the Hamilton's equation of motion. Hamilton's equation \nof motion recapitulated the Newtonian mechanics and showed a deeper, mathematical (geometric) \nstructure that underlies classical mechanics. Similarly, by viewing living systems as dynamical systems, \nwe can ask whether there exists a mathematical structure for dynamical systems that is generalizable to\n\n3\n\na large class of cellular processes. There has been notable progress in this direction, namely progress \non chemical networks. Notable examples include the theory of dissipative systems by Gregoire Nicolis, \nIlya Prigogine, and their co-workers [3]. Another notable example of progress on (bio)chemical systems \nhas been made by mathematicians such as Martin Feinberg, Friedrich Horn, and Roy Jackson who have \nbuilt and advanced the chemical reaction network theory [4]. The chemical reaction network theory makes \ngeneral statements, such as the number and stability of equilibrium (fixed) points of a dynamical system \nthat represents a network of chemical reactions. The theory does so with a graph representation of \nchemical reactions in which a node represents a chemical specie while a directed edge represents a \nchemical conversion. This theory also shows that functions like energy, a function that is non-increasing \nover time, exist for a set of chemical reactions whose graph structure satisfies certain criteria. This result \nis called the \"deficiency zero theorem\" [4]. Existing theories like the chemical reaction network theory \nprovide deep insights into chemical reactions. Although they can help us understand well-defined \nchemical reactions in test tubes, applying them to cellular processes has been challenging because: (1) \nwe often do not know the graph structure (connectivity) between the various molecular species inside a \ncell; (2) we know that the connections of such a graph would change over time in a cell but we do not \nknow how; and (3) we do not know how to relate a phenotype to a genotypic information such as the \nsteady-state expression levels of genes and their stability. Perhaps this last point is one of the most \ndifficult challenges for physics and biology: how to turn numbers into life.\n\nIn this perspective paper, we explore the idea that living systems are dynamical systems and \nwhether predictive landscapes like energy landscapes exist for describing these dynamical systems. We \nwill begin by reviewing, for both biologists and physicists, how energy landscapes describe non-living \n(physical) systems. We will then describe recent studies that viewed multicellular systems as dynamical \nsystems and used cellular automata to model how cells regulate each other's gene expression [5-7]. \nThese studies either discovered or suggest an existence of a predictive, energy-like landscape that \nproduces an \"equation of motion\" for spatial-pattern-forming dynamics in a field of finite numbers of cells \nas well as other predictive, statistical metrics for the cellular automaton dynamics. We will focus on \ncellular automata that follow verbal (qualitative) rules in which cells have discrete states rather than a \ncontinuum of states. Our focus on such cellular automata is due to a practical reason: much of the \nliterature in biology use qualitative descriptions of cellular processes. That is, much of the literature in \nbiology use qualitative statements to describe living processes that one wishes to model. For example, \na transcription factor either binds (strongly binds) or does not bind (weakly binds) to a particular location \non a chromosome. A gene is either expressed (highly expressed) or not expressed (lowly expressed) \n[8,9]. Such binary statements capture some of the most salient features of living systems in terms of \ndiscrete variables (i.e., variables with two or finitely more states). These binary statements are \napproximations of the real phenomena. Cellular automata easily capture these binary statements. The \nrules of cellular automata can be qualitative statements that do not require any knowledge of rate \nconstants, thus seemingly avoiding the \"parameters\" problem that plagues modeling of living systems \nwith differential equations. Several other approaches, without involving cellular automata, also mitigate \nthe parameters problem while still using a system of nonlinear equations [10,11]. But qualitative rules of \ncellular automata have the advantage of easily describing living systems, much of which are still \npredominantly studied qualitatively rather than quantitatively. The challenge then is to quantitatively \nunderstand biologically motivated cellular automata whose rules are written in verbal, binary statements. \nIt is challenging to predict dynamics of such cellular automata. For one, much of today's mathematical\n\n4\n\nmachineries are designed for continuous dynamical systems (e.g., complex analysis, differential \nequations, chemical reaction network theory). Relatively few mathematical tools and general theorems \nexist for analyzing cellular automata [12]. We will describe recent studies that show ways to overcome \nthese challenges. We will end this paper by suggesting ways of advancing our understanding of cellular \nautomata that model spatial patterning dynamics by cells that communicate with each other through \ndiffusible molecules.\n\nPredictive landscapes for a particle and a gene \nPotential energy landscapes in classical physics are useful because they simplify our analysis of a \nparticle's motion by turning a vector problem into a scalar problem. Specifically, a potential energy \nlandscape produces a vector field that dictates the force on a particle at every location. The vector field \nvisually exemplifies the predictive power of physics: if we know the particle’s current velocity and position, \nthen we can determine both its past and future trajectories. Analogously, one can also build predictive \nvector fields that describe gene-expression dynamics but only for sufficiently simple gene networks. Here, \na vector field represents changes in the amount of mRNA or proteins for each gene, with the \ndimensionality of the space (\"gene-expression space\") being equal to the number of genes in the network. \nA network of just four genes can be beyond our ability to visualize. For a network of three genes, the 3D \nspace can be visualized but the underlying vector field may be difficult to determine due to the nonlinearity \nof the equations that govern the gene regulatory network and the parameters that those equations use, \nwhose values may be difficult to determine.  \n \n \nA single scalar function (potential-energy function) produces vector fields that one can describe \nwith differential equations. However, dynamical systems that represent gene expression do not lead to \npotential-energy-type functions because they lack the time-reversal symmetry. Hence, there may be no \nreduction of a vector problem into a simpler scalar problem for an arbitrary gene network. Aside from the \ndirection of motion, potential energy landscapes reveal all possible equilibria of a particle and their \nstability. Similarly, vector fields that describe gene-expression dynamics also reveal equilibrium levels of \ngene expression (i.e., steady-state levels of mRNAs or proteins). These may be stable or unstable \nequilibria - they are fixed points of a dynamical system - just like the equilibrium positions of a physical \nparticle. Interestingly, one often finds more \"exotic\" fixed points for gene expression. For example, a fixed \npoint of a gene network dynamics can exhibit excitability whereby a small perturbation in expression level \nleads to an excursion far away from the fixed point in the phase space that lasts for a long time - the initial \nperturbation does not exponentially decay over time - before the system (gene expression levels) returns \nto the fixed point [13,14]. Similar phenomena also arise in physical oscillators and laser dynamics. One \nencounters such cases for gene expression dynamics because of the numerous, nonlinear functions that \ngovern the production and degradation of biomolecules. This highlights one of the main challenges of \ndesigning a common (not ad hoc) algorithm for modeling living systems: instead of a generic function, \nwe need to consider the specific rates and numerous mathematical functions even for a few biomolecular \nprocesses. Moreover, these mathematical functions are typically phenomenological in that they describe \n\"lumped\" actions of many players such as RNA polymerases and ribosomes. It is difficult to relate these \nphenomenological equations to established, traditional quantities from physics such as energy, entropy, \nand temperature. This situation presents another challenge for biological physicists who look for \ngeneralizable principles that underlie living systems [15].\n\n5\n\nTo describe the stochastic production and degradation of RNAs and proteins, one typically uses \na Master equation. But Master equations are difficult to solve. To make progress, one approximates the \nMaster equation with a Fokker-Planck equation. The steady-state solution to a Fokker-Plank equation \ncan yield an energy-like function [16-18]. But only in very special cases can one express the steady-state \nsolutions of Fokker-Planck equation in terms of a conservative flux. Concretely, in the case of a single \ngene that regulates its own expression with an autoregulatory positive feedback loop, the steady-state \ndistribution for the copy number of mRNAs is determined by an \"energy landscape\" that resembles a \ndouble-well potential, with each of the two wells corresponding to two stable, steady-state expression \nlevels. Ultimately, however, such a landscape from Fokker-Planck is not generalizable. For one, the \nlandscape only works for steady-state gene expression and one does not need a landscape formulation \nto determine the steady-state expression level. Finding the landscape also requires solving the Fokker-\nPlanck equation at a steady state, which is not analytically tractable in many situations. Recently, \nresearchers have proposed some promising approaches for deducing similar landscapes without needing \nto solve the Fokker-Planck equation. One of them involves sampling enough stochastic trajectories in the \ngene-expression space - generated by iteratively running Monte Carlo simulations of the Master equation \nfor the gene network - and then deducing the main features of an \"energy landscape\" that would produce \nthese trajectories [19].  Given that Fokker-Planck dynamics in high dimensions is generally not \ncomputationally tractable, this is a promising direction for deducing landscapes that produce predictive \nvector fields in a gene-expression space. \n \n \nFundamentally, however, it is not obvious that living systems conserve some quantity, essentially \nbecause they are out of thermal equilibrium. A deeper reason for conservation of energy arising as a \nconstant from integrating Newton's equation is that the system's Lagrangian is invariant under translation \nin time. This is just one application of Noether's theorem, which states that a particular symmetry in a \nsystem, such as time-translation invariance or rotational invariance, necessarily yields a conserved \nquantity such as energy (for time-translation invariance) and angular momentum (for rotational \ninvariance). It is unclear that there is any symmetry in biological processes such as gene expression or \nmetabolism. Hence, if there are conserved quantities that we could exploit to predict cellular dynamics, \nthen such quantities do not arise from any (obvious) symmetry in the system. In fact, living systems are \ndisordered systems with a clear (forward) direction in time. Hence it is difficult to define any helpful \nsymmetry to formulate a conserved quantity. Between the two challenges - the lack of any obvious \nsymmetry and being out of thermal equilibrium - researchers have made progress on the latter by \nexploiting the idea of quasi steady states. We turn to this in the next section.\n\nLandscapes for particles and genes with slow changes \nWhen describing macroscopic systems with many particles, specifying the position and velocity of each \nparticle is infeasible. Instead, in statistical physics, we can describe the collective behavior of particles in \na probabilistic sense. For example, if we have a box of ideal gas, we can define a phase space, \nrepresenting the position and moment of each particle, that captures every degree of freedom for the \nsystem.  Then, in thermal equilibrium, we can show from first principles that the particles' velocities are \ndistributed according to the Boltzmann distribution. However, if a system is not in thermal equilibrium, the \ntotal energy changes over time and we would need a different approach to analyze the system. One such\n\n6\n\napproach uses the potential energy landscape. For example, Potential Energy Landscape (PEL) has \nbeen successfully used to address a major challenge in condensed matter physics: explaining \namorphous solids such as glass-forming materials [20-24]. Next to the complexity that the irregular \npositions of the atoms bring, the slow liquid-like motion of the atoms on larger time scales leads to a non-\nequilibrium system. For such materials, one can define a PEL in terms of the position of the atoms and \ntheir interactions. This leads to a rugged, complex, high dimensional energy landscape [21-24]. This \nlandscape can then be drastically simplified by only describing its geometric, global properties such as \nany local minima that it has, the distance and barrier heights between the local minima, and the \nlandscape's curvature. Such a reduction in information allows one to successfully model glass-forming \nsystems and explain their macroscopic properties [20-24].  \n \n \nA more biologically relevant example of using energy landscapes to understand out-of-equilibrium \ndynamics is in protein folding [25-30]. After translated by ribosomes, the resulting polypeptide folds into \na specific three-dimensional shape to properly function in a cell. Reminiscent of the PEL approach, one \ncan define a free energy landscape for this folding process. The landscape, like PEL for glass-forming \nsystems, is also a rugged, funnel-shaped landscape with the native conformation corresponding to the \nbottom of the energy landscape. One can then apply this energy landscape to consider a protein to be \nadiabatically folding and thereby apply (quasi steady state) equilibrium thermodynamics to describe the \nfolding dynamics. This landscape view helps us understand the protein-folding dynamics and in \ncharacterizing all possible structures that a given sequence of peptides can form. Hans Frauenfelder, \nwhom our article honors as part of the journal's special issue, is one of the pioneers of this approach to \nunderstanding protein-folding dynamics [26-30]. \n \n \nDespite the success of statistical-physics approaches for studying protein-folding and molecular \ndynamics, it has been difficult to develop a similar approach for explaining living systems whose \nbehaviors are not obviously described in terms of physics quantities such as position, velocity, energy, \nand the likes. Gene-expression dynamics, whose more natural description is in terms of \nphenomenological variables such as the rates of production, degradation, binding, and unbinding, is just \none example that remains challenging to model without resorting to exhaustive numerical simulations in \nmany cases. Researchers have made some progress by using equilibrium statistical mechanics in which \none uses the binding energies of transcription factors to determine steady-state gene-expression levels \nin microbes [31-38]. The main reason for the success of this approach is that certain processes, such as \nthe binding and unbinding of a transcription factor at a target locus on DNA, occur much faster than the \nother processes involved in gene expression. Hence, one can assume that transcription factors obey an \nequilibrium (Boltzmann) distribution as a function of their binding energies. The challenge here is that \none usually cannot obtain the binding energies of transcription factors inside a cell, even for one gene. \nMoreover, not all gene-expression dynamics have clearly separable timescales. Nonetheless, using \nequilibrium statistical mechanics with a quasi-steady-state approximation is a promising approach to \nstudying gene-expression dynamics. \n \n \nPredictive landscapes for living systems beyond gene networks  \nFor cellular processes beyond gene expression dynamics in a cell, we do not yet know how and whether \nthe concept of energy or an energy-like function can play a useful role. In principle, one can define the\n\n7\n\nfree energy of individual molecules that are involved in gene expression (e.g., RNA polymerases). But it \nis unclear how knowing the free energy can simplify the analysis. When searching for energy or some \nother function like it, we’re really talking about Lyapunov functions. Lyapunov functions are mathematical \nfunctions that monotonically change (non-increasing or non-decreasing) over time. There is no general \nalgorithm for constructing a Lyapunov function for a dynamical system or for determining whether one \ncan even exist for a given system [39]. Thus, it is nontrivial to find a Lyapunov function, if it exists, for a \nliving system. Moreover, we do not yet know of a general algorithm for determining how a cell will behave \nover time. This is unsurprising since a cell can do many things and the mathematical function would need \nto be tailored for the cellular feature that one wishes to study. If we examine the examples of energy \nlandscapes for non-living systems, we see that potential energy is defined in terms of either physical \nlocation of a particle or, more generally, the coordinates that we can assign to each degree of freedom \nin a system. In a cell, it is generally unclear what the “degrees of freedom” are, how we would measure \nthese, and how these would be mathematically represented. In fact, it is not obvious that we can use \nmetrics from physics such as pressure, energy, and position to describe some of the most important \ncellular and organismal behaviors, many of which do not originate from mechanical means. The \ncombination of so many mechanical and chemical parts that lead to a phenotype can also blur the \ncontribution of each, even those that involve mechanical aspects of a cell that physicists are more familiar \nwith explaining. Although there may not be a conserved quantity for most cellular processes, there may \nstill be nontrivial, mathematical functions that can yield a predictive, \"equation of motion\" for the cellular \nprocess of interest. In our view, this is ultimately what a biological physicist can realistically hope for. \nRecent studies by our group have found such functions for cellular automata that self-organize spatial \npatterns. We describe these in the next section. \n \n \nPredictive landscapes for cellular automata that self-organize spatial patterns \nContinuous dynamical systems are described by differential equations. They are biologically relevant, \ninteresting, and pose many challenges. A less well explored approach is modeling living systems as \ndiscrete dynamical systems. There are also less mathematical tools for analyzing discrete dynamical \nsystems, such as those modeled by cellular automata, than there are for analyzing continuous dynamical \nsystems [12]. For example, the whole of mathematical (complex) analysis is more naturally suited for \nanalyzing continuous dynamical systems than discrete dynamical systems. Cellular automata are natural \nchoices for modeling discrete dynamics of multicellular systems as they use individual agents that each \nhave discrete states and interact with their nearest-neighboring cells. [40,41].   \n \n \nDiscrete systems are suitable for modeling living systems whose dynamics involve two or more \nprocesses that occur with differing timescales (i.e., fast and slow). This means that we can assume that \nthe faster processes equilibrate first and then the slower processes build on top of (or respond to) the \nalready-equilibrated, faster processes. As the slower processes change, however, they can perturb the \nquasi-steady states reached by the faster processes, causing the faster processes to exit their equilibria \nand then equilibrate in new states. This leads to a back-and-forth between the fast and slow processes, \ncausing the entire system to stay out of equilibrium for a long time, potentially forever. Such back-and-\nforth dynamics are common for living systems. These bidirectional feedbacks are often nonlinear in \nnature, making their analyses difficult. Multicellular systems frequently exhibit these back-and-forth \nbehaviors [42-45]. For example, cells can communicate with one another by secreting molecules that\n\n8\n\ndiffuse from one cell to another. The molecules can diffuse on a timescale that is shorter than the \ntimescale at which gene expression changes occurs due to a cell sensing the molecules. Hence, we can \nconsider the secreted molecules to reach a steady-state concentration and the cells reacting to it by, say, \nturning on or off gene expression after sensing the molecules. One of these genes may encode the \nsecreted molecule, meaning that the cells can, in turn, change the rate at which they secrete the \nmolecules or change the expression level of the receptor that senses the molecule. Such \"secrete-and-\nsense cells\" are ubiquitous in nature [42,44,45]. A cellular automaton is ideal for modeling such systems. \n \n \nA cellular automaton can be considered as a computer. It evolves over time by applying a pre-\ndefined algorithm to the initial configuration that we assign to the \"cells\" on a grid. We can consider the \ninitial configuration of the cellular lattice to be an \"input data\" for a computer program [40]. Cellular \nautomata reveal how iteratively applying the same rules can lead to complex dynamics. This is a deep \nnotion in computational theories and biology. Perhaps one of the most well-known cellular automata is \nJohn Conway's Game of Life [46]. The Game of Life has captured the attention of the public and scientists \nalike because it is Turing complete, meaning that anything that a computer can do can also be \nprogrammed into the initial configuration assigned to the Game of Life [47]. Loosely, Turing completeness \nmeans that anything can happen in the Game of Life if the user can determine the initial configuration \nthat will produce the desired dynamics. For modeling multicellular systems, one of the most widely used \ncellular automata is the Cellular Potts Model (CPM) [48,49]. In CPM, adjacent cells mechanically interact \nby exerting force on one another, through the cell-cell contacts. A Hamiltonian captures the cell-cell \ninteraction energies in a simplified and insightful way. The CPM then evolves over time with the rule that \nthe Hamiltonian must be non-increasing over time, leading to a final configuration of the tissue in which \nthe Hamiltonian takes on a locally minimal value. CPM is an example of a cellular automaton in which \nthe Hamiltonian is built in as the rule.  \n \n \nUnlike CPM, many cellular automata do not have a built-in Hamiltonian that dictates the dynamics. \nInstead, verbal (qualitative) rules dictate their temporal evolution as in the Game of Life. It is a priori \nunclear whether a predictive, energy-like landscape or any Lyapunov function exists for such cellular \nautomata and if so, how one might find them [39]. In a recent work, our group showed that such a \nlandscape exists for a cellular automaton that models spatial-patterning dynamics of a field of secrete-\nand-sense cells [6] (Fig. 1A). In this \"secrete-and-sense automaton\", cells communicate by secreting and \nsensing one type of diffusing molecule called a \"signaling molecule\" [5,6]. A cell can secrete multiple \ncopies of the signaling molecule and sense the concentration of the molecules on itself. The \nconcentration of the signaling molecule on a cell determines whether that cell turns on the expression of \na gene (if the concentration is above a certain threshold value) or turns off the expression (if the \nconcentration is below the threshold value). Thus, a cell can be in one of two states: \"ON\" or \"OFF\". With \nN cells, the cellular automaton can start with 2N possible states. When a cell is ON, then it secretes the \nsignaling molecule at a \"high\" rate whereas it secretes the signaling molecule at a \"low\" (basal) rate if the \ncell is OFF. Our group found that this cellular automaton always terminates with a configuration (spatial \nconfiguration of ON and OFF cells) that is more spatially ordered than the initial configuration [5,6] (Fig. \n1A - left box). Although a reaction-diffusion equation governs the steady-state concentration of the \nsignaling molecule on each cell, the temporal evolution of the cell states can be mapped onto verbal \nrules. This is because of the binary nature (high/low) of the secretion rate for the signaling molecule and \nthe fixed distances between the immotile cells. We can convert the reaction-diffusion equations into\n\n9\n\nverbal rules that dictate the cellular automaton such as, for example, \"a cell adopts an ON-state if at least \nfour of its nearest neighbor cells are in the ON-state\". Changing two control parameters of the system - \nthe threshold concentration K and the maximal secretion rate SON of the signaling molecule – alters these \nverbal rules (e.g., turning on a cell now requires three nearest neighbors as ON-cells, not four). In this \ncellular automaton, one can use a phase diagram that is determined as a function of K and SON to \nsummarize how these verbal rules that run the automaton change (e.g., a cell turns ON if there are at \nleast four nearest-neighbor cells that are ON) [5,6].\n\nIn the secrete-and-sense cellular automaton, we quantified the spatial order - how ordered the \nmulticellular configuration of ON and OFF cells is - by defining a weighted spatial autocorrelation function \ncalled the \"spatial index\" I [5,6]. The spatial patterns generated by the cellular automaton include stripes \nand islands formed by ON-cells clustered together, as seen in real secrete-and-sense cells in nature. \nMoreover, two \"macrostate variables\" simplify the description of the spatial-pattern-forming dynamics of \nthe cellular automaton: the fraction p of cells that have the gene of interest in the ON state and the spatial \nindex I. With these two macrostate variables, one no longer needs to keep track of which of the hundreds \nof cells in the lattice are ON and which are OFF. A trade-off, however, is that one now must resort to a \nprobabilistic description of the cellular automaton dynamics since each macrostate (p, I) can have \nnumerous (thousands or more) microstates (i.e., one of the 2N spatial configurations). Crucially, one can \nfind a predictive landscape that approximately describes how the cellular automaton evolves over time \nin the two-dimensional space spanned by p and I [6] (Fig. 1A - right box). One can visualize this \"pseudo-\nenergy landscape\" because it is a function only of the two macrostate variables: p, and I. The landscape, \nat once, reveals all possible final configurations and the probability with which the cellular automaton \nterminates at each configuration. The pseudo-energy landscape also reveals, to a good approximation, \nhow the multicellular configuration evolves over time. One can write the pseudo-energy function in terms \nof the microstate variables (i.e., the ON/OFF state of every cell). It then mathematically resembles a \nHamiltonian for a spin system with non-nearest neighbor interactions. In the cellular automaton, the \nstrength of the interaction between two communicating cells is defined by a \"signal strength\" function that \nis a function of the distance between the two cells (spins) and other parameters. One can rigorously \nprove that this function does not increase over time, thereby proving that the function is a Lyapunov \nfunction like physical energy [6]. But unlike a physical energy, the pseudo-energy function does not \nprovide a definite, stopping condition for the cellular automaton. Instead, there is a \"trapping probability\" \nassigned to each location on a landscape: the probability that the cellular automaton terminates for each \nvalue of (p, I). Intuitively, this means that the pseudo-energy landscape is adhesive, with the \nadhesiveness (trapping probability) shown as a heatmap color painted on the landscape (Fig. 1A - right \nbox). The shape (gradient) of the landscape represents the direction in which the particle, which \nrepresents the configuration of all cells - rolls down. This represents the temporal evolution of the \nmacrostates of the cellular automaton. These features make the pseudo-energy landscape useful to \nunderstand the dynamics of the secrete-and-sense cellular automaton. It provides a probabilistic view of \nthe dynamics because the macrostates - p and I - do not define the stopping condition of the cellular \nautomaton. Moreover, many microstates can belong to one macrostate (p, I). The reduction in dimensions \nfrom 2N to two (i.e., p and I) comes at the expense of relinquishing determinism for a probabilistic \ndescription. Finally, one can precisely determine how changing the verbal rules of the cellular automaton \nchanges the pseudo-energy landscape’s shape and the adhesiveness at each location of the landscape \n[6].\n\n10\n\nIn terms of one of the macrostate variables, the fraction p of cells that are ON, and given the \nlocation in the phase diagram (i.e., the values of K and SON), a mean-field approach lets one derive an \nanalytical formula for the total number of spatial configurations that a field of cells can have (i.e., the total \nnumber of terminal configurations of the cellular automaton). We first derived this formula, which we call \n\"multicellular entropy\", for the secrete-and-sense automaton with one type of molecule (i.e., with one cell \ntype and one type of secreted molecule [5]). We later generalized the multicellular entropy to secrete-\nand-sense automata involving any number of cell types and any number of secreted molecules (e.g., \nthree types of cells with two molecules whereby each cell type has a different K and SON for each molecule \ntype) [6]. For the simplest secrete-and-sense automaton, which has just one type of secreted molecule \nand one type of cell, all initial configurations lead to the cellular automaton eventually halting with a more \nspatially ordered configuration (e.g., clustered island of ON-cells).\n\nOne primarily uses energy landscapes to determine a system's equilibrium states. Turing showed \nthat there cannot be a general method that determines whether an arbitrary cellular automaton (computer \nprogram) will definitively halt [50]. This is known as the halting problem. It is thus likely that there cannot \nbe a general method that takes an arbitrary cellular automaton as an input and then constructs a \nmathematical function, like an energy landscape, that definitively predicts the configurations with which \nthe cellular automaton will terminate. At best, we can hope to give the probability of the automaton \nstopping for each configuration. The adhesive pseudo-energy landscape does this for the secrete-and-\nsense automaton with one type of signaling molecule. \n \n \nThe cellular automaton for secrete-and-sense cells that communicate with two distinct signaling \nmolecules display dynamics that markedly differ from those of the one-molecule cellular automaton. The \nmost interesting dynamics occur when the two molecules regulate each other's secretion. Most notably, \nthe cellular automaton with two molecules may not terminate at all or not terminate within a reasonable, \nobservable time on a computer whereas the cellular automaton with one molecule always terminates for \nany initial configuration. In particular, the two-molecule cellular automaton with just 100 to 200 cells can \nlead to a perpetually traveling wave (Fig. 1B - left box) or puddles of spiral waves that constantly changes \nover time until they start to periodically cycle through a set of states indefinitely. These \"dynamic spatial \npatterns\" self-organize from an initially disordered field of cells. Although a \"landscape\" has not yet been \nfound for these types of cellular automata, we found hints for its existence [7] (Fig. 1B). Specifically, the \nstart of any process by which the dynamic spatial patterns form seems to resemble a ball, representing \na cellular lattice configuration, rapidly rolling down a side of a bowl and landing on the bowl's a flat bottom \n(Fig. 1B - right box). Height of a bowl represents the amount of spatial order (quantified by the spatial \nindex I). A decreasing height represents an increasing spatial order. Hence the ball rapidly rolling down \nthe side of a bowl represents the cellular lattice quickly becoming more spatially ordered at the start of a \nprocess that generates a dynamic spatial pattern. After this stage of the process, the lattice configuration \nappears to erratically and randomly fluctuate without becoming either more or less spatially ordered. We \ncan think of these fluctuating dynamics to resemble a billiard ball bouncing around, erratically and \nrandomly, on the bowl's flat bottom. Eventually and seemingly without any warning, the lattice \nconfiguration undergoes a rapid becomes more spatially ordered and forms a traveling wave or some \nother highly organized, dynamical spatial pattern. This is as if the particle suddenly falls through a small \ncrack somewhere on the flat bottom after randomly bouncing around for a while (Fig. 1B - right box).\n\n11\n\nWhile this picture is not quantitative and is merely an analogy, we found several features in the two-\nmolecule cellular automata that strongly suggest some landscape like the bowl may underlie the two-\nmolecule cellular automata that generate dynamic spatial patterns [7].  \n \n \nOutlook \nCellular automata are useful in modeling discrete dynamics of living systems. As an example of its \nrelevance, experimentalists have recently discovered that the lizard skin uses a hexagonal lattice of cells \n(like the triangular lattice of cells in [5-7]) to pattern the skin color and that this real-life patterning \ndynamics is a cellular automaton [51]. Use of cellular automata in understanding living systems has a \nlong history, starting with Von Neumann's cellular automaton that yields self-replicating structures [52]. \nCommonly used cellular automata for modeling biological dynamics usually have built-in Hamiltonians \nthat dictate how the cells in the automata change their states over time. Minimizing this Hamiltonian over \ntime is imposed as a rule for the cellular automaton. This is the case in Cellular Potts Model [48,49]. \nMoreover, physicists have typically used cellular automata to model mechanical aspects of living systems \n(e.g., Vicsek model for motion of birds [53] and the CPM for mechanical shuffling of cells in a tissue \n[48,49]).  A relatively underexplored avenue of research is using cellular automata that do not have any \nbuilt-in Hamiltonians and are not describable by mechanical, electrical, or any other traditional quantities \nof physics (e.g., position, velocity, forces, energy). An example of this is the cellular automata for secrete-\nand-sense cells that regulate each other’s’ gene expression by secreting and sensing signaling molecules \n[5-7]. We believe that insights into biology can arise from studying this latter class of cellular automata \nwhich are governed by \"simple\" verbal rules. One of the major advantages of cellular automata with \nqualitative statements as rules that govern local cell-cell interactions is that much of the salient biological \nfeatures are verbally described as discreet (binary) approximations (e.g., transcription factor either \n(strongly) binds or does not (strongly) bind to a promoter) [7, 8]. Our viewpoint here is like that of others, \nincluding those who have recently described the advantages of discretizing (binarizing) features of \nbiomolecular networks to build models that reveal the essential features of living systems [54-57]. \nQualitative rules of cellular automata also do not require knowing the values of myriad parameters, many \nof which are difficult to ascertain in living systems. Cellular automata based on qualitative rules that do \nnot start out with a built-in Hamiltonian may unveil new connections between theories of computational \ncomplexity and biology. Some outstanding questions are: What are the classes of dynamics that can \narise for each type of biologically motivated rule in a cellular automaton? How do the cellular automaton \ndynamics change if we mutate each rule? Can objects such as pseudo-energy landscapes underlie \ncellular automaton dynamics as is the case for the secrete-and-sense cells? We expect that addressing \nthese questions for biologically motivated cellular automata will reveal a comprehensive classification of \nall possible cellular dynamics that can arise from local cell-cell interactions. Ultimately, we suspect that \nthis more abstract line of investigation may reveal deep links between living systems and theories of \ncomputation. \n \n \nAcknowledgements \nWe thank Robert Brewster for helpful comments. H.Y. was supported by the Netherlands Organisation \nfor Scientific Research (NWO) Vidi award (no. 680-47-544), CIFAR Catalyst Grant, and EMBO Young \nInvestigator Award.\n\n12\n\nCompliance with Ethical Standards: \nThe authors declare that they have complied with all ethical standards regarding this paper. \n \nCompeting interests \nThe authors declare no competing interests.\n\n13\n\nFig. 1. Predictive landscapes for cellular automata that self-organize spatial patterns via cell-cell communication.  \n(A) Left box: Cellular automaton in which each cell (circle) has two possible states (2 colors) and secretes one type of \nsignaling molecule that activates its own secretion [6]. This cellular automaton always terminates with a static configuration \nthat is more ordered than the initial configuration. Right box: Pseudo-energy landscape in which a ball represents the entire \ncellular lattice (shown in left box). The ball rolling down the landscape represents the temporal evolution of cellular automaton. \nThe landscape is sticky, causing the ball to stick with some probability at each location (shown in color bar) which represents \ncellular automaton halting.  \n(B) Left box: Cellular automaton in which each cell (circle) has four possible states (4 colors) and secretes two types of \nsignaling molecules, each of which either activates or represses the secretion of itself or the other molecule [7].  This cellular \nautomaton does not always terminate because it can form a never-ending (looping) dynamic spatial pattern such as a \nperpetually traveling wave (rightmost configuration in left box).  Right box: Hypothesized predictive landscape for this cellular \nautomaton.\n\n0\n\n0.2\n\n0.4\n\n0.6\n\n0.8\n\n1.0\n\nAdhesiveness\n(Halting probability)\n\nStatic spatial pattern\n\nDynamic spatial pattern\n\n(e.g., wave)\n\nDisordered\n\nDisordered\n\n?\n\nCellular automaton of secrete-and-sense cells\n\nwith one secreted molecule\n\nCellular automaton of secrete-and-sense cells\n\nwith two secreted molecules\n\nSpatial order\n\n% of cells ON\n\nPseudo energy\n\nDisordered\n\nDynamic spatial\n\npattern\n\nA\n\nB\n\n14\n\nReferences\n\n[1]  J. D. Murray, Mathematical biology: I: An introduction, Springer, 2004.  \n[2]  J. Cao, X. Qi and H. Zhao, \"Modeling gene regulation networks using ordinary differential\n\nequations,\" Methods Mol Biol, vol. 802, pp. 185-197, 2012.  \n[3] G. Nicolis and I. Prigogine, Self-organization in nonequilibrium systems: from dissipative\n\nstructures to order through fluctuations, Wiley, 1977. \n[4]  M. Feinberg, Foundations of chemical reaction network theory, Switzerland: Springer, 2019.  \n[5]  T. Maire and H. Youk, \"Molecular-level tuning of cellular autonomy controls the collective\n\nbehaviors of cell populations,\" Cell Systems, vol. 1, pp. 349-360, 2015.  \n[6]  E. Olimpio, Y. Dang and H. Youk, \"Statistical dynamics of spatial-order formation by\n\ncommunicating cells,\" iScience, vol. 2, pp. 27-40, 2018.  \n[7]  Y. Dang, D. Grundel and H. Youk, \"Cellular dialogues: cell-cell communication through diffusible\n\nmolecules yields dynamic spatial patterns,\" Cell Systems, vol. 10, pp. 1-17, 2020.  \n[8]  N. Taou, D. Corne and M. Lones, \"Investigating the use of boolean networks for the control of\n\ngene regulatory networks,\" J Comput Sci, vol. 26, pp. 147-156, 2018.  \n[9]  R. Somogyi and C. Sniegoski, \"Modeling the complexity of genetic networks: Understanding\n\nmultigenic and pleiotropic regulation,\" Complexity, vol. 1, pp. 45-63, 1996.  \n[10]  J. F. Apgar, D. K. Witmer, F. M. White and B. Tidor, \"Sloppy models, parameter uncertainty, and\n\nthe role of experimental design,\" Mol Biosyst, vol. 6, pp1890-1900, 2010. \n[11] F. Proulx-Giraldeau, T. J. Rademaker, and P. François, \"Untangling the hairball: fitness-based\n\nasymptotic reduction of biological networks,\" Biophys J, vol. 113, pp1893-1906, 2017. \n[12]  J. Jost, Dynamical systems: Examples of complex behaviour, Springer, 2005.  \n[13]  G. Suel, J. Garcia-Ojalvo, L. Liberman and M. Elowitz, \"An excitable gene regulatory circuit induces\n\ntransient cellular differentiation,\" Nature, vol. 440, pp. 545-550, 2006.  \n[14]  S. H. Strogatz, Nonlinear dynamics and chaos: with applications to physics, biology, chemistry,\n\nand engineering, Westview, 2015. \n[15] W. Bialek, Biophysics: searching for principles, Princeton, 2012. \n[16]  G. Balazsi, A. Van Oudenaarden and J. Collins, \"Cellular decision making and biological noise:\n\nfrom microbes to mammals,\" Cell, vol. 144, pp. 910-925, 2011.  \n[17] M. Tyler Guinn, Y. Wan, S. Levovitz, D. Yang, M. R. Rosner, and G. Balazsi, \"Observation and\n\ncontrol of gene expression noise: barrier crossing analogies between drug resistance and \nmetastasis,\" Front Genet, Vol. 11, 586726, 2020. \n[18] C. Li, and G. Balazsi, \"A landscape view on the interplay between EMT and cancer metastasis,\"\n\nNPJ Syst Biol Appl, Vol. 4, 34, 2018. \n[19]  H. Venkatachalapahty, S. Azarin and C. Sarkar, \"Trajectory-based energy landscapes of gene\n\nregulatory networks,\" Biophysical Journal, vol. 120, pp. 687-698, 2021.  \n[20] G. Parisi, \"Spin glasses and fragile glasses: Statics, dynamics, and complexity,\" Proc Natl Acad Sci\n\nUSA, vol 103, pp 7948-7955, 2006.\n\n15\n\n[21]  Z. Raza, B. Alling and I. Abrikosov, \"Computer simulations of glasses: The potential energy\n\nlandscape,\" J Phys Condens Matter, vol. 27, p. 293201, 2015.  \n[22]  P. Gupta and W. Kob, \"Basis glass states: New insights from the potential energy landscape,\" J\n\nNon-crystalline solids X, vol. 3, p. 100031, 2019.  \n[23]  A. Heuer, \"Exploring the potential energy landscape of glass-forming systems: from inherent\n\nstructures via metabasins to macroscopic transport,\" J Phys Condens Matter, vol. 20, p. 373101, \n2008.  \n[24]  B. Doliwa and A. Heuer, \"What does the potential energy landscape tell us about the dynamics of\n\nsupercooled liquids and glasses?,\" Phys Rev Lett, vol. 91, pp. 1-4, 2003.  \n[25]  T. Creighton, \"Protein folding,\" Biochem J, vol. 270, pp. 1-16, 1990.  \n[26]  H. Frauenfelder and D. Leeson, \"The energy landscape in non-biological and biological\n\nmolecules,\" Nat Struct Biol, vol. 5, pp. 757-759, 1998.  \n[27]  J. Onuchic, Z. Luthey-Schulten and P. Wolynes, \"Theory of protein folding: The energy landscape\n\nperspective,\" Annu Rev Phys Chem, vol. 48, pp. 545-600, 1997.  \n[28]  H. Frauenfelder, S. Sligar and P. Wolynes, \"The energy landscapes and motions of proteins,\"\n\nScience, vol. 254, pp. 1598-1603, 1991.  \n[29]  H. Frauenfelder, P. Wolynes and R. Austin, \"Biological physics,\" Rev Mod Phys, vol. 71, pp. S419-\n\nS430, 1999.  \n[30]  P. Fenimore, H. Frauenfelder, B. McMahon and R. Young, \"Proteins are paradigms of stochastic\n\ncomplexity,\" Physica A, vol. 351, pp. 1-13, 2005.  \n[31]  R. Brewster, F. Weinert, H. Garcia, D. Song, M. Rydenfelt and R. Phillips, \"The transcription factor\n\ntitration effect dictates level of gene expression,\" Cell, vol. 156, pp. 1312-1323, 2014.  \n[32]  F. Weinert, R. Brewster, M. Rydenfelt, R. Phillips and W. Kegel, \"Scaling of gene expression with\n\ntranscription-factor fugacity,\" Phys Rev Lett, vol. 113, p. 258101, 2014.  \n[33]  M. Ali, V. Parisutham, S. Choubey and R. Brewster, \"Inherent regulatory asymmetry emanating\n\nfrom network architecture in a prevalent autoregulatory motif,\" eLife, vol. 9, p. e56517, 2020.  \n[34]  M. Ali, S. Choubey, D. Das and R. Brewster, \"Probing mechanisms of transcription elongation\n\nthrough cell-to-cell variability of RNA polymerase,\" Biophys J, vol. 118, pp. 1769-1781, 2020.  \n[35]  H. Garcia and R. Phillips, \"Quantitative dissection of the simple repression input-output function,\"\n\nProc Natl Acad Sci USA, vol. 108, pp. 12173-12178, 2011.  \n[36]  L. Bintu, N. Buchler, H. Garcia, U. Gerland, T. Hwa, J. Kondev and R. Phillips, \"Transcriptional\n\nregulation by the numbers: models,\" Curr Opin Genet Dev, vol. 15, pp. 116-124, 2005.  \n[37]  N. Buchler, U. Gerland and T. Hwa, \"On schemes of combinatorial transcription logic,\" Proc Natl\n\nAcad Sci USA, vol. 100, pp. 5136-5141, 2003.  \n[38]  M. Abul Hassan Samee, T. Lydiard-Martin, K. Biette, B. Vincent, M. Bragdon, K. Eckenrode, Z.\n\nWunderlich, J. Estrada, S. Sinha and A. DePace, \"Quantitative measurement and thermodynamic \nmodeling of fused enhancers support a two-tiered mechanism for interpreting regulatory DNA,\" \nCell Reports, vol. 21, pp. 236-245, 2017.  \n[39]  C. Pukdeboon, \"A review of fundamentals of Lyapunov theory,\" J Appl Sci, vol. 10, pp. 55-61,\n\n2011.\n\n16\n\n[40]  A. Adamatzky and G. Martinez, Designing beauty: The art of cellular automata, 2016.  \n[41]  M. Alber, M. Kiskowski, J. Glazier and Y. Jiang, \"On cellular automaton approaches to modeling\n\nbiological cells,\" in Mathematical systems theory in biology, communications, computation, and \nfinance, New York, NY, Springer, 2003.  \n[42]  H. Daneshpour and H. Youk, \"Modeling cell-cell communication for immune systems across space\n\nand time,\" Current Opinion in Systems Biology, vol. 18, pp. 44-52, 2019.  \n[43]  E. Olimpio, D. Gomez-Alvarez and H. Youk, \"Progress toward quantitative design principles of\n\nmulticellular systems,\" in Systems biology, Wiley-VCH, 2017, pp. 341-365. \n[44]  B. Doganer, L. Yan and H. Youk, \"Autocrine signaling and quorum sensing: Extreme ends of a\n\ncommon spectrum,\" Trends in Cell Biology, vol. 26, pp. 262-271, 2016.  \n[45]  H. Youk and W. Lim, \"Secreting and sensing the same molecule allows cells to achieve versatile\n\nsocial behaviors,\" Science, vol. 343, p. 1242782, 2014.  \n[46]  E. Berlekamp, J. Conway and R. Guy, Winning ways for your mathematical plays (Vol 2), Academic\n\nPress, 1982.  \n[47]  P. Rendell, \"Turing universality of the Game of Life,\" in Collision-based computing, Springer, 2002,\n\npp. 513-539. \n[48]  F. Graner and J. Glazier, \"Simulation of biological cell sorting using a two-dimensional extended\n\nPotts model,\" Phys Rev Lett, vol. 69, pp. 2013-2017, 1992.  \n[49]  A. Marée, V. Grieneisen and P. Hogeweg, \"The cellular potts model and biophysical properties of\n\ncells, tissues, and morphogenesis,\" in Single-cell-based models in biology and medicine, 2007, pp. \n107-136. \n[50]  A. Turing, \"On computable numbers, with an application to the entscheidungsproblem,\" Proc\n\nLondon Math Soc, Vols. s2-43, pp. 544-546, 1938.  \n[51] L. Manukyan, S. A. Montandon, A. Fofonjka, S. Smirnov, and M. C. Milinkovitch, \"A living\n\nmesoscopic cellular automaton made of skin scales,\" Nature, vol. 544, pp.173-179, 2017. \n[52] J. Von Neumann, Theory of self-reproducing automata, University of Illinois Press, 1966 \n[53]  T. Vicsek, A. Czirok, E. Ben-Jacob, I. Cohen and O. Shochet, \"Novel type of phase transition in a\n\nsystem of self-driven particles,\" Phys Rev Lett, vol. 75, p. 1226, 1995.  \n[54] G. Yang, R. Albert, \"Modeling of molecular networks\", in \"The Dynamics of Biological Systems\",\n\npp35-62, Springer,  2019. \n[55] J. G. T. Zanudo, S. N. Steinway, and R. Albert, \"Discrete dynamic network modeling of oncogenic\n\nsignaling: mechanistic insights for personalized treatment of cancer\", Current Opinion in Systems \nBiology, vol. 9, pp.1-10, 2018. \n[56] X. Gan, and R. Albert, \"General method to find the attractors of discrete dynamic models of\n\nbiological systems,\" Phys Rev E, vol. 97, 042308, 2018. \n[57] P. Maheshwari, R. Albert, \"A framework to find the logic backbone of a biological network,\" BMC\n\nSystems Biology, vol. 11, pp. 1-18, 2017.",
+  "chunks": [
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "1"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        405.5,
+        110.4
+      ],
+      "text": "Predictive landscapes hidden beneath biological cellular automata \n \nLars Koopmans1,2 and Hyun Youk2-4"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        110.8,
+        561.7,
+        711.9
+      ],
+      "text": "1Program in Applied Physics, Delft University of Technology, Delft, The Netherlands \n2Department of Systems Biology, University of Massachusetts Chan Medical School, Worcester, USA \n3Program in Molecular Medicine, University of Massachusetts Chan Medical School, Worcester, USA \n4Corresponding author: hyun.youk@umassmed.edu \n \nAbstract \nTo celebrate Hans Frauenfelder's achievements, we examine energy(-like) \"landscapes\" for complex \nliving systems. Energy landscapes summarize all possible dynamics of some physical systems. Energy(-\nlike) landscapes can explain some biomolecular processes, including gene expression and, as \nFrauenfelder showed, protein folding. But energy-like landscapes and existing frameworks like statistical \nmechanics seem impractical for describing many living systems. Difficulties stem from living systems \nbeing high dimensional, nonlinear, and governed by many, tightly coupled constituents that are noisy. \nThe predominant modeling approach is devising differential equations that are tailored to each living \nsystem. This ad hoc approach faces the notorious “parameter problem”: models have numerous \nnonlinear, mathematical functions with unknown parameter values, even for describing just a few \nintracellular processes. One cannot measure many intracellular parameters or can only measure them \nas snapshots in time.  Another modeling approach uses cellular automata to represent living systems as \ndiscrete dynamical systems with binary variables. Quantitative (Hamiltonian-based) rules can dictate \ncellular automata (e.g., Cellular Potts Model). But numerous biological features, in current practice, are \nqualitatively described rather than quantitatively (e.g., gene is (highly) expressed or not (highly) \nexpressed). Cellular automata governed by verbal rules are useful representations for living systems and \ncan mitigate the parameter problem. However, they can yield complex dynamics that are difficult to \nunderstand because the automata-governing rules are not quantitative and much of the existing \nmathematical tools and theorems apply to continuous but not discrete dynamical systems. Recent studies \nfound ways to overcome this challenge. These studies either discovered or suggest an existence of \npredictive \"landscapes\" whose shapes are described by Lyapunov functions and yield “equations of \nmotion” for a \"pseudo-particle\". The pseudo-particle represents the entire cellular lattice and moves on \nthe landscape, thereby giving a low-dimensional representation of the cellular automata dynamics. We \noutline this promising modeling strategy. \n \nKeywords: Cellular automata; Energy landscapes; Dynamical systems; Multicellular dynamics; Spatial \npatterns; Cell-cell communication; Lyapunov functions \n \n \nIntroduction \nEnergy is both a fundamental concept and a practical tool. Often, students first encounter energy as a \nconstant of integration, as a conserved quantity (total energy), that arises from integrating Newton’s \nequation of motion. The integration also naturally defines the potential energy for a conservative force. \nThe total and potential energies constrain a classical particle's past and future motion. Even when the \nparticle dissipates energy, the potential energy landscape still lets us determine, at least in principle, the \nparticle’s past and future trajectories if we know the path-dependent dissipation function. Physics is a"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        564.7,
+        710.7
+      ],
+      "text": "quantitatively predictive science largely due to the predictive powers of energy landscapes, conserved \nquantities, and generally applicable principles such as energy minimizations or entropy maximizations \nthat guide the dynamics of physical systems. Coming up with similarly quantitative and predictive \ndescriptions of living systems remains challenging. In this sense, living systems (e.g., cell, tissue) share \nsimilar challenges as complex non-living systems whose dynamics are also difficult to describe and \npredict without large-scale computer simulations (e.g., highly heterogenous (amorphous) materials; \nEarth's climate).  \n \n \nLiving systems are difficult to model and when modeled, one often uses computer simulations or \nnumerical solutions of nonlinear, coupled equations whose parameters cannot be measured or uniquely \ndetermined. Indeed, living systems are often high dimensional, nonlinear, and governed by many, tightly \ncoupled constituents that are noisy. The predominant modeling approach, using differential equations \nthat are tailored to each living system, thus faces the notorious “parameter problem”: modeling just a few \nintracellular processes can involve numerous nonlinear, mathematical functions with unknown parameter \nvalues (e.g., three nonlinear, coupled equations with ten free parameters). One cannot measure many \nintracellular parameters or can only measure them as snapshots in time by chemically fixing the cells.  \nAs an example, even when a gene is regulated by just a handful of factors, we currently cannot \nanalytically understand, without exhaustive numerical simulations, the precise gene-expression \ndynamics for many gene networks in a single cell (i.e., how many copies of mRNAs and proteins will be \nproduced from each gene in a network as a function of time). The difficulty arises from the stochastic and \ndeterministic equations that describe gene-expression dynamics quickly becoming analytically intractable \nas one increases the number of genes or transcriptional regulators in the gene network. For example, a \nrealistic network of just four genes, with each one controlled by three or more transcription factors, can \nbe analytically intractable. Even for a handful of genes, there can be many mathematical functions as \ncandidates, many of which are nonlinear [1]. One can simulate the dynamics of gene networks and other \ncellular processes (e.g., metabolic fluxes). But even so, the numerical simulations are often based on \nmyriad parameters whose values cannot be uniquely inferred or measured in a living cell [2]. \nConsequently, one often creates, ad hoc, a numerical simulation that is tailored for a particular cellular \nprocess and then evaluates how sensitive the simulation is to large changes in the parameter values (i.e., \n\"parameter-sensitivity analysis\"). The situation that we now have is that each simulation of a cellular \nprocess can seem disjointed from the others. It is therefore of interest to look for other approaches to \nmodeling living systems and, more importantly, hidden principles that apply to multiple, seemingly \nunrelated, living systems. Such approaches may help us get around the ad hoc, brute-force simulations \nthat are typical in modeling living systems today. \n \n \nTraditional quantities of physics such as position, momentum, and energy are neither measurable \nnor the most sensible quantities to describe networks of genes and cellular processes. A more \nappropriate view of living systems and their chemical subsystems, such as gene networks, is that they \nare complex dynamical systems described by a set of reaction-rate (differential) equations. This is like \nviewing a system of particles as a dynamical system. Viewing particle mechanics as a dynamical system, \nafter the invention of Newtonian mechanics, led to the Hamilton's equation of motion. Hamilton's equation \nof motion recapitulated the Newtonian mechanics and showed a deeper, mathematical (geometric) \nstructure that underlies classical mechanics. Similarly, by viewing living systems as dynamical systems, \nwe can ask whether there exists a mathematical structure for dynamical systems that is generalizable to"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        562.0,
+        347.1
+      ],
+      "text": "a large class of cellular processes. There has been notable progress in this direction, namely progress \non chemical networks. Notable examples include the theory of dissipative systems by Gregoire Nicolis, \nIlya Prigogine, and their co-workers [3]. Another notable example of progress on (bio)chemical systems \nhas been made by mathematicians such as Martin Feinberg, Friedrich Horn, and Roy Jackson who have \nbuilt and advanced the chemical reaction network theory [4]. The chemical reaction network theory makes \ngeneral statements, such as the number and stability of equilibrium (fixed) points of a dynamical system \nthat represents a network of chemical reactions. The theory does so with a graph representation of \nchemical reactions in which a node represents a chemical specie while a directed edge represents a \nchemical conversion. This theory also shows that functions like energy, a function that is non-increasing \nover time, exist for a set of chemical reactions whose graph structure satisfies certain criteria. This result \nis called the \"deficiency zero theorem\" [4]. Existing theories like the chemical reaction network theory \nprovide deep insights into chemical reactions. Although they can help us understand well-defined \nchemical reactions in test tubes, applying them to cellular processes has been challenging because: (1) \nwe often do not know the graph structure (connectivity) between the various molecular species inside a \ncell; (2) we know that the connections of such a graph would change over time in a cell but we do not \nknow how; and (3) we do not know how to relate a phenotype to a genotypic information such as the \nsteady-state expression levels of genes and their stability. Perhaps this last point is one of the most \ndifficult challenges for physics and biology: how to turn numbers into life."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        349.4,
+        561.7,
+        710.7
+      ],
+      "text": "In this perspective paper, we explore the idea that living systems are dynamical systems and \nwhether predictive landscapes like energy landscapes exist for describing these dynamical systems. We \nwill begin by reviewing, for both biologists and physicists, how energy landscapes describe non-living \n(physical) systems. We will then describe recent studies that viewed multicellular systems as dynamical \nsystems and used cellular automata to model how cells regulate each other's gene expression [5-7]. \nThese studies either discovered or suggest an existence of a predictive, energy-like landscape that \nproduces an \"equation of motion\" for spatial-pattern-forming dynamics in a field of finite numbers of cells \nas well as other predictive, statistical metrics for the cellular automaton dynamics. We will focus on \ncellular automata that follow verbal (qualitative) rules in which cells have discrete states rather than a \ncontinuum of states. Our focus on such cellular automata is due to a practical reason: much of the \nliterature in biology use qualitative descriptions of cellular processes. That is, much of the literature in \nbiology use qualitative statements to describe living processes that one wishes to model. For example, \na transcription factor either binds (strongly binds) or does not bind (weakly binds) to a particular location \non a chromosome. A gene is either expressed (highly expressed) or not expressed (lowly expressed) \n[8,9]. Such binary statements capture some of the most salient features of living systems in terms of \ndiscrete variables (i.e., variables with two or finitely more states). These binary statements are \napproximations of the real phenomena. Cellular automata easily capture these binary statements. The \nrules of cellular automata can be qualitative statements that do not require any knowledge of rate \nconstants, thus seemingly avoiding the \"parameters\" problem that plagues modeling of living systems \nwith differential equations. Several other approaches, without involving cellular automata, also mitigate \nthe parameters problem while still using a system of nonlinear equations [10,11]. But qualitative rules of \ncellular automata have the advantage of easily describing living systems, much of which are still \npredominantly studied qualitatively rather than quantitatively. The challenge then is to quantitatively \nunderstand biologically motivated cellular automata whose rules are written in verbal, binary statements. \nIt is challenging to predict dynamics of such cellular automata. For one, much of today's mathematical"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.7,
+        158.0
+      ],
+      "text": "machineries are designed for continuous dynamical systems (e.g., complex analysis, differential \nequations, chemical reaction network theory). Relatively few mathematical tools and general theorems \nexist for analyzing cellular automata [12]. We will describe recent studies that show ways to overcome \nthese challenges. We will end this paper by suggesting ways of advancing our understanding of cellular \nautomata that model spatial patterning dynamics by cells that communicate with each other through \ndiffusible molecules."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        160.3,
+        561.8,
+        710.7
+      ],
+      "text": "Predictive landscapes for a particle and a gene \nPotential energy landscapes in classical physics are useful because they simplify our analysis of a \nparticle's motion by turning a vector problem into a scalar problem. Specifically, a potential energy \nlandscape produces a vector field that dictates the force on a particle at every location. The vector field \nvisually exemplifies the predictive power of physics: if we know the particle’s current velocity and position, \nthen we can determine both its past and future trajectories. Analogously, one can also build predictive \nvector fields that describe gene-expression dynamics but only for sufficiently simple gene networks. Here, \na vector field represents changes in the amount of mRNA or proteins for each gene, with the \ndimensionality of the space (\"gene-expression space\") being equal to the number of genes in the network. \nA network of just four genes can be beyond our ability to visualize. For a network of three genes, the 3D \nspace can be visualized but the underlying vector field may be difficult to determine due to the nonlinearity \nof the equations that govern the gene regulatory network and the parameters that those equations use, \nwhose values may be difficult to determine.  \n \n \nA single scalar function (potential-energy function) produces vector fields that one can describe \nwith differential equations. However, dynamical systems that represent gene expression do not lead to \npotential-energy-type functions because they lack the time-reversal symmetry. Hence, there may be no \nreduction of a vector problem into a simpler scalar problem for an arbitrary gene network. Aside from the \ndirection of motion, potential energy landscapes reveal all possible equilibria of a particle and their \nstability. Similarly, vector fields that describe gene-expression dynamics also reveal equilibrium levels of \ngene expression (i.e., steady-state levels of mRNAs or proteins). These may be stable or unstable \nequilibria - they are fixed points of a dynamical system - just like the equilibrium positions of a physical \nparticle. Interestingly, one often finds more \"exotic\" fixed points for gene expression. For example, a fixed \npoint of a gene network dynamics can exhibit excitability whereby a small perturbation in expression level \nleads to an excursion far away from the fixed point in the phase space that lasts for a long time - the initial \nperturbation does not exponentially decay over time - before the system (gene expression levels) returns \nto the fixed point [13,14]. Similar phenomena also arise in physical oscillators and laser dynamics. One \nencounters such cases for gene expression dynamics because of the numerous, nonlinear functions that \ngovern the production and degradation of biomolecules. This highlights one of the main challenges of \ndesigning a common (not ad hoc) algorithm for modeling living systems: instead of a generic function, \nwe need to consider the specific rates and numerous mathematical functions even for a few biomolecular \nprocesses. Moreover, these mathematical functions are typically phenomenological in that they describe \n\"lumped\" actions of many players such as RNA polymerases and ribosomes. It is difficult to relate these \nphenomenological equations to established, traditional quantities from physics such as energy, entropy, \nand temperature. This situation presents another challenge for biological physicists who look for \ngeneralizable principles that underlie living systems [15]."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.9,
+        579.9
+      ],
+      "text": "To describe the stochastic production and degradation of RNAs and proteins, one typically uses \na Master equation. But Master equations are difficult to solve. To make progress, one approximates the \nMaster equation with a Fokker-Planck equation. The steady-state solution to a Fokker-Plank equation \ncan yield an energy-like function [16-18]. But only in very special cases can one express the steady-state \nsolutions of Fokker-Planck equation in terms of a conservative flux. Concretely, in the case of a single \ngene that regulates its own expression with an autoregulatory positive feedback loop, the steady-state \ndistribution for the copy number of mRNAs is determined by an \"energy landscape\" that resembles a \ndouble-well potential, with each of the two wells corresponding to two stable, steady-state expression \nlevels. Ultimately, however, such a landscape from Fokker-Planck is not generalizable. For one, the \nlandscape only works for steady-state gene expression and one does not need a landscape formulation \nto determine the steady-state expression level. Finding the landscape also requires solving the Fokker-\nPlanck equation at a steady state, which is not analytically tractable in many situations. Recently, \nresearchers have proposed some promising approaches for deducing similar landscapes without needing \nto solve the Fokker-Planck equation. One of them involves sampling enough stochastic trajectories in the \ngene-expression space - generated by iteratively running Monte Carlo simulations of the Master equation \nfor the gene network - and then deducing the main features of an \"energy landscape\" that would produce \nthese trajectories [19].  Given that Fokker-Planck dynamics in high dimensions is generally not \ncomputationally tractable, this is a promising direction for deducing landscapes that produce predictive \nvector fields in a gene-expression space. \n \n \nFundamentally, however, it is not obvious that living systems conserve some quantity, essentially \nbecause they are out of thermal equilibrium. A deeper reason for conservation of energy arising as a \nconstant from integrating Newton's equation is that the system's Lagrangian is invariant under translation \nin time. This is just one application of Noether's theorem, which states that a particular symmetry in a \nsystem, such as time-translation invariance or rotational invariance, necessarily yields a conserved \nquantity such as energy (for time-translation invariance) and angular momentum (for rotational \ninvariance). It is unclear that there is any symmetry in biological processes such as gene expression or \nmetabolism. Hence, if there are conserved quantities that we could exploit to predict cellular dynamics, \nthen such quantities do not arise from any (obvious) symmetry in the system. In fact, living systems are \ndisordered systems with a clear (forward) direction in time. Hence it is difficult to define any helpful \nsymmetry to formulate a conserved quantity. Between the two challenges - the lack of any obvious \nsymmetry and being out of thermal equilibrium - researchers have made progress on the latter by \nexploiting the idea of quasi steady states. We turn to this in the next section."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        582.0,
+        561.9,
+        710.7
+      ],
+      "text": "Landscapes for particles and genes with slow changes \nWhen describing macroscopic systems with many particles, specifying the position and velocity of each \nparticle is infeasible. Instead, in statistical physics, we can describe the collective behavior of particles in \na probabilistic sense. For example, if we have a box of ideal gas, we can define a phase space, \nrepresenting the position and moment of each particle, that captures every degree of freedom for the \nsystem.  Then, in thermal equilibrium, we can show from first principles that the particles' velocities are \ndistributed according to the Boltzmann distribution. However, if a system is not in thermal equilibrium, the \ntotal energy changes over time and we would need a different approach to analyze the system. One such"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.8,
+        710.7
+      ],
+      "text": "approach uses the potential energy landscape. For example, Potential Energy Landscape (PEL) has \nbeen successfully used to address a major challenge in condensed matter physics: explaining \namorphous solids such as glass-forming materials [20-24]. Next to the complexity that the irregular \npositions of the atoms bring, the slow liquid-like motion of the atoms on larger time scales leads to a non-\nequilibrium system. For such materials, one can define a PEL in terms of the position of the atoms and \ntheir interactions. This leads to a rugged, complex, high dimensional energy landscape [21-24]. This \nlandscape can then be drastically simplified by only describing its geometric, global properties such as \nany local minima that it has, the distance and barrier heights between the local minima, and the \nlandscape's curvature. Such a reduction in information allows one to successfully model glass-forming \nsystems and explain their macroscopic properties [20-24].  \n \n \nA more biologically relevant example of using energy landscapes to understand out-of-equilibrium \ndynamics is in protein folding [25-30]. After translated by ribosomes, the resulting polypeptide folds into \na specific three-dimensional shape to properly function in a cell. Reminiscent of the PEL approach, one \ncan define a free energy landscape for this folding process. The landscape, like PEL for glass-forming \nsystems, is also a rugged, funnel-shaped landscape with the native conformation corresponding to the \nbottom of the energy landscape. One can then apply this energy landscape to consider a protein to be \nadiabatically folding and thereby apply (quasi steady state) equilibrium thermodynamics to describe the \nfolding dynamics. This landscape view helps us understand the protein-folding dynamics and in \ncharacterizing all possible structures that a given sequence of peptides can form. Hans Frauenfelder, \nwhom our article honors as part of the journal's special issue, is one of the pioneers of this approach to \nunderstanding protein-folding dynamics [26-30]. \n \n \nDespite the success of statistical-physics approaches for studying protein-folding and molecular \ndynamics, it has been difficult to develop a similar approach for explaining living systems whose \nbehaviors are not obviously described in terms of physics quantities such as position, velocity, energy, \nand the likes. Gene-expression dynamics, whose more natural description is in terms of \nphenomenological variables such as the rates of production, degradation, binding, and unbinding, is just \none example that remains challenging to model without resorting to exhaustive numerical simulations in \nmany cases. Researchers have made some progress by using equilibrium statistical mechanics in which \none uses the binding energies of transcription factors to determine steady-state gene-expression levels \nin microbes [31-38]. The main reason for the success of this approach is that certain processes, such as \nthe binding and unbinding of a transcription factor at a target locus on DNA, occur much faster than the \nother processes involved in gene expression. Hence, one can assume that transcription factors obey an \nequilibrium (Boltzmann) distribution as a function of their binding energies. The challenge here is that \none usually cannot obtain the binding energies of transcription factors inside a cell, even for one gene. \nMoreover, not all gene-expression dynamics have clearly separable timescales. Nonetheless, using \nequilibrium statistical mechanics with a quasi-steady-state approximation is a promising approach to \nstudying gene-expression dynamics. \n \n \nPredictive landscapes for living systems beyond gene networks  \nFor cellular processes beyond gene expression dynamics in a cell, we do not yet know how and whether \nthe concept of energy or an energy-like function can play a useful role. In principle, one can define the"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.7,
+        706.8
+      ],
+      "text": "free energy of individual molecules that are involved in gene expression (e.g., RNA polymerases). But it \nis unclear how knowing the free energy can simplify the analysis. When searching for energy or some \nother function like it, we’re really talking about Lyapunov functions. Lyapunov functions are mathematical \nfunctions that monotonically change (non-increasing or non-decreasing) over time. There is no general \nalgorithm for constructing a Lyapunov function for a dynamical system or for determining whether one \ncan even exist for a given system [39]. Thus, it is nontrivial to find a Lyapunov function, if it exists, for a \nliving system. Moreover, we do not yet know of a general algorithm for determining how a cell will behave \nover time. This is unsurprising since a cell can do many things and the mathematical function would need \nto be tailored for the cellular feature that one wishes to study. If we examine the examples of energy \nlandscapes for non-living systems, we see that potential energy is defined in terms of either physical \nlocation of a particle or, more generally, the coordinates that we can assign to each degree of freedom \nin a system. In a cell, it is generally unclear what the “degrees of freedom” are, how we would measure \nthese, and how these would be mathematically represented. In fact, it is not obvious that we can use \nmetrics from physics such as pressure, energy, and position to describe some of the most important \ncellular and organismal behaviors, many of which do not originate from mechanical means. The \ncombination of so many mechanical and chemical parts that lead to a phenotype can also blur the \ncontribution of each, even those that involve mechanical aspects of a cell that physicists are more familiar \nwith explaining. Although there may not be a conserved quantity for most cellular processes, there may \nstill be nontrivial, mathematical functions that can yield a predictive, \"equation of motion\" for the cellular \nprocess of interest. In our view, this is ultimately what a biological physicist can realistically hope for. \nRecent studies by our group have found such functions for cellular automata that self-organize spatial \npatterns. We describe these in the next section. \n \n \nPredictive landscapes for cellular automata that self-organize spatial patterns \nContinuous dynamical systems are described by differential equations. They are biologically relevant, \ninteresting, and pose many challenges. A less well explored approach is modeling living systems as \ndiscrete dynamical systems. There are also less mathematical tools for analyzing discrete dynamical \nsystems, such as those modeled by cellular automata, than there are for analyzing continuous dynamical \nsystems [12]. For example, the whole of mathematical (complex) analysis is more naturally suited for \nanalyzing continuous dynamical systems than discrete dynamical systems. Cellular automata are natural \nchoices for modeling discrete dynamics of multicellular systems as they use individual agents that each \nhave discrete states and interact with their nearest-neighboring cells. [40,41].   \n \n \nDiscrete systems are suitable for modeling living systems whose dynamics involve two or more \nprocesses that occur with differing timescales (i.e., fast and slow). This means that we can assume that \nthe faster processes equilibrate first and then the slower processes build on top of (or respond to) the \nalready-equilibrated, faster processes. As the slower processes change, however, they can perturb the \nquasi-steady states reached by the faster processes, causing the faster processes to exit their equilibria \nand then equilibrate in new states. This leads to a back-and-forth between the fast and slow processes, \ncausing the entire system to stay out of equilibrium for a long time, potentially forever. Such back-and-\nforth dynamics are common for living systems. These bidirectional feedbacks are often nonlinear in \nnature, making their analyses difficult. Multicellular systems frequently exhibit these back-and-forth \nbehaviors [42-45]. For example, cells can communicate with one another by secreting molecules that"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "8"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.8,
+        710.7
+      ],
+      "text": "diffuse from one cell to another. The molecules can diffuse on a timescale that is shorter than the \ntimescale at which gene expression changes occurs due to a cell sensing the molecules. Hence, we can \nconsider the secreted molecules to reach a steady-state concentration and the cells reacting to it by, say, \nturning on or off gene expression after sensing the molecules. One of these genes may encode the \nsecreted molecule, meaning that the cells can, in turn, change the rate at which they secrete the \nmolecules or change the expression level of the receptor that senses the molecule. Such \"secrete-and-\nsense cells\" are ubiquitous in nature [42,44,45]. A cellular automaton is ideal for modeling such systems. \n \n \nA cellular automaton can be considered as a computer. It evolves over time by applying a pre-\ndefined algorithm to the initial configuration that we assign to the \"cells\" on a grid. We can consider the \ninitial configuration of the cellular lattice to be an \"input data\" for a computer program [40]. Cellular \nautomata reveal how iteratively applying the same rules can lead to complex dynamics. This is a deep \nnotion in computational theories and biology. Perhaps one of the most well-known cellular automata is \nJohn Conway's Game of Life [46]. The Game of Life has captured the attention of the public and scientists \nalike because it is Turing complete, meaning that anything that a computer can do can also be \nprogrammed into the initial configuration assigned to the Game of Life [47]. Loosely, Turing completeness \nmeans that anything can happen in the Game of Life if the user can determine the initial configuration \nthat will produce the desired dynamics. For modeling multicellular systems, one of the most widely used \ncellular automata is the Cellular Potts Model (CPM) [48,49]. In CPM, adjacent cells mechanically interact \nby exerting force on one another, through the cell-cell contacts. A Hamiltonian captures the cell-cell \ninteraction energies in a simplified and insightful way. The CPM then evolves over time with the rule that \nthe Hamiltonian must be non-increasing over time, leading to a final configuration of the tissue in which \nthe Hamiltonian takes on a locally minimal value. CPM is an example of a cellular automaton in which \nthe Hamiltonian is built in as the rule.  \n \n \nUnlike CPM, many cellular automata do not have a built-in Hamiltonian that dictates the dynamics. \nInstead, verbal (qualitative) rules dictate their temporal evolution as in the Game of Life. It is a priori \nunclear whether a predictive, energy-like landscape or any Lyapunov function exists for such cellular \nautomata and if so, how one might find them [39]. In a recent work, our group showed that such a \nlandscape exists for a cellular automaton that models spatial-patterning dynamics of a field of secrete-\nand-sense cells [6] (Fig. 1A). In this \"secrete-and-sense automaton\", cells communicate by secreting and \nsensing one type of diffusing molecule called a \"signaling molecule\" [5,6]. A cell can secrete multiple \ncopies of the signaling molecule and sense the concentration of the molecules on itself. The \nconcentration of the signaling molecule on a cell determines whether that cell turns on the expression of \na gene (if the concentration is above a certain threshold value) or turns off the expression (if the \nconcentration is below the threshold value). Thus, a cell can be in one of two states: \"ON\" or \"OFF\". With \nN cells, the cellular automaton can start with 2N possible states. When a cell is ON, then it secretes the \nsignaling molecule at a \"high\" rate whereas it secretes the signaling molecule at a \"low\" (basal) rate if the \ncell is OFF. Our group found that this cellular automaton always terminates with a configuration (spatial \nconfiguration of ON and OFF cells) that is more spatially ordered than the initial configuration [5,6] (Fig. \n1A - left box). Although a reaction-diffusion equation governs the steady-state concentration of the \nsignaling molecule on each cell, the temporal evolution of the cell states can be mapped onto verbal \nrules. This is because of the binary nature (high/low) of the secretion rate for the signaling molecule and \nthe fixed distances between the immotile cells. We can convert the reaction-diffusion equations into"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        312.3,
+        756.7
+      ],
+      "text": "9"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.7,
+        187.0
+      ],
+      "text": "verbal rules that dictate the cellular automaton such as, for example, \"a cell adopts an ON-state if at least \nfour of its nearest neighbor cells are in the ON-state\". Changing two control parameters of the system - \nthe threshold concentration K and the maximal secretion rate SON of the signaling molecule – alters these \nverbal rules (e.g., turning on a cell now requires three nearest neighbors as ON-cells, not four). In this \ncellular automaton, one can use a phase diagram that is determined as a function of K and SON to \nsummarize how these verbal rules that run the automaton change (e.g., a cell turns ON if there are at \nleast four nearest-neighbor cells that are ON) [5,6]."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        189.3,
+        561.9,
+        710.7
+      ],
+      "text": "In the secrete-and-sense cellular automaton, we quantified the spatial order - how ordered the \nmulticellular configuration of ON and OFF cells is - by defining a weighted spatial autocorrelation function \ncalled the \"spatial index\" I [5,6]. The spatial patterns generated by the cellular automaton include stripes \nand islands formed by ON-cells clustered together, as seen in real secrete-and-sense cells in nature. \nMoreover, two \"macrostate variables\" simplify the description of the spatial-pattern-forming dynamics of \nthe cellular automaton: the fraction p of cells that have the gene of interest in the ON state and the spatial \nindex I. With these two macrostate variables, one no longer needs to keep track of which of the hundreds \nof cells in the lattice are ON and which are OFF. A trade-off, however, is that one now must resort to a \nprobabilistic description of the cellular automaton dynamics since each macrostate (p, I) can have \nnumerous (thousands or more) microstates (i.e., one of the 2N spatial configurations). Crucially, one can \nfind a predictive landscape that approximately describes how the cellular automaton evolves over time \nin the two-dimensional space spanned by p and I [6] (Fig. 1A - right box). One can visualize this \"pseudo-\nenergy landscape\" because it is a function only of the two macrostate variables: p, and I. The landscape, \nat once, reveals all possible final configurations and the probability with which the cellular automaton \nterminates at each configuration. The pseudo-energy landscape also reveals, to a good approximation, \nhow the multicellular configuration evolves over time. One can write the pseudo-energy function in terms \nof the microstate variables (i.e., the ON/OFF state of every cell). It then mathematically resembles a \nHamiltonian for a spin system with non-nearest neighbor interactions. In the cellular automaton, the \nstrength of the interaction between two communicating cells is defined by a \"signal strength\" function that \nis a function of the distance between the two cells (spins) and other parameters. One can rigorously \nprove that this function does not increase over time, thereby proving that the function is a Lyapunov \nfunction like physical energy [6]. But unlike a physical energy, the pseudo-energy function does not \nprovide a definite, stopping condition for the cellular automaton. Instead, there is a \"trapping probability\" \nassigned to each location on a landscape: the probability that the cellular automaton terminates for each \nvalue of (p, I). Intuitively, this means that the pseudo-energy landscape is adhesive, with the \nadhesiveness (trapping probability) shown as a heatmap color painted on the landscape (Fig. 1A - right \nbox). The shape (gradient) of the landscape represents the direction in which the particle, which \nrepresents the configuration of all cells - rolls down. This represents the temporal evolution of the \nmacrostates of the cellular automaton. These features make the pseudo-energy landscape useful to \nunderstand the dynamics of the secrete-and-sense cellular automaton. It provides a probabilistic view of \nthe dynamics because the macrostates - p and I - do not define the stopping condition of the cellular \nautomaton. Moreover, many microstates can belong to one macrostate (p, I). The reduction in dimensions \nfrom 2N to two (i.e., p and I) comes at the expense of relinquishing determinism for a probabilistic \ndescription. Finally, one can precisely determine how changing the verbal rules of the cellular automaton \nchanges the pseudo-energy landscape’s shape and the adhesiveness at each location of the landscape \n[6]."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "10"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.7,
+        259.7
+      ],
+      "text": "In terms of one of the macrostate variables, the fraction p of cells that are ON, and given the \nlocation in the phase diagram (i.e., the values of K and SON), a mean-field approach lets one derive an \nanalytical formula for the total number of spatial configurations that a field of cells can have (i.e., the total \nnumber of terminal configurations of the cellular automaton). We first derived this formula, which we call \n\"multicellular entropy\", for the secrete-and-sense automaton with one type of molecule (i.e., with one cell \ntype and one type of secreted molecule [5]). We later generalized the multicellular entropy to secrete-\nand-sense automata involving any number of cell types and any number of secreted molecules (e.g., \nthree types of cells with two molecules whereby each cell type has a different K and SON for each molecule \ntype) [6]. For the simplest secrete-and-sense automaton, which has just one type of secreted molecule \nand one type of cell, all initial configurations lead to the cellular automaton eventually halting with a more \nspatially ordered configuration (e.g., clustered island of ON-cells)."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        262.0,
+        561.7,
+        710.7
+      ],
+      "text": "One primarily uses energy landscapes to determine a system's equilibrium states. Turing showed \nthat there cannot be a general method that determines whether an arbitrary cellular automaton (computer \nprogram) will definitively halt [50]. This is known as the halting problem. It is thus likely that there cannot \nbe a general method that takes an arbitrary cellular automaton as an input and then constructs a \nmathematical function, like an energy landscape, that definitively predicts the configurations with which \nthe cellular automaton will terminate. At best, we can hope to give the probability of the automaton \nstopping for each configuration. The adhesive pseudo-energy landscape does this for the secrete-and-\nsense automaton with one type of signaling molecule. \n \n \nThe cellular automaton for secrete-and-sense cells that communicate with two distinct signaling \nmolecules display dynamics that markedly differ from those of the one-molecule cellular automaton. The \nmost interesting dynamics occur when the two molecules regulate each other's secretion. Most notably, \nthe cellular automaton with two molecules may not terminate at all or not terminate within a reasonable, \nobservable time on a computer whereas the cellular automaton with one molecule always terminates for \nany initial configuration. In particular, the two-molecule cellular automaton with just 100 to 200 cells can \nlead to a perpetually traveling wave (Fig. 1B - left box) or puddles of spiral waves that constantly changes \nover time until they start to periodically cycle through a set of states indefinitely. These \"dynamic spatial \npatterns\" self-organize from an initially disordered field of cells. Although a \"landscape\" has not yet been \nfound for these types of cellular automata, we found hints for its existence [7] (Fig. 1B). Specifically, the \nstart of any process by which the dynamic spatial patterns form seems to resemble a ball, representing \na cellular lattice configuration, rapidly rolling down a side of a bowl and landing on the bowl's a flat bottom \n(Fig. 1B - right box). Height of a bowl represents the amount of spatial order (quantified by the spatial \nindex I). A decreasing height represents an increasing spatial order. Hence the ball rapidly rolling down \nthe side of a bowl represents the cellular lattice quickly becoming more spatially ordered at the start of a \nprocess that generates a dynamic spatial pattern. After this stage of the process, the lattice configuration \nappears to erratically and randomly fluctuate without becoming either more or less spatially ordered. We \ncan think of these fluctuating dynamics to resemble a billiard ball bouncing around, erratically and \nrandomly, on the bowl's flat bottom. Eventually and seemingly without any warning, the lattice \nconfiguration undergoes a rapid becomes more spatially ordered and forms a traveling wave or some \nother highly organized, dynamical spatial pattern. This is as if the particle suddenly falls through a small \ncrack somewhere on the flat bottom after randomly bouncing around for a while (Fig. 1B - right box)."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "11"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        561.8,
+        710.7
+      ],
+      "text": "While this picture is not quantitative and is merely an analogy, we found several features in the two-\nmolecule cellular automata that strongly suggest some landscape like the bowl may underlie the two-\nmolecule cellular automata that generate dynamic spatial patterns [7].  \n \n \nOutlook \nCellular automata are useful in modeling discrete dynamics of living systems. As an example of its \nrelevance, experimentalists have recently discovered that the lizard skin uses a hexagonal lattice of cells \n(like the triangular lattice of cells in [5-7]) to pattern the skin color and that this real-life patterning \ndynamics is a cellular automaton [51]. Use of cellular automata in understanding living systems has a \nlong history, starting with Von Neumann's cellular automaton that yields self-replicating structures [52]. \nCommonly used cellular automata for modeling biological dynamics usually have built-in Hamiltonians \nthat dictate how the cells in the automata change their states over time. Minimizing this Hamiltonian over \ntime is imposed as a rule for the cellular automaton. This is the case in Cellular Potts Model [48,49]. \nMoreover, physicists have typically used cellular automata to model mechanical aspects of living systems \n(e.g., Vicsek model for motion of birds [53] and the CPM for mechanical shuffling of cells in a tissue \n[48,49]).  A relatively underexplored avenue of research is using cellular automata that do not have any \nbuilt-in Hamiltonians and are not describable by mechanical, electrical, or any other traditional quantities \nof physics (e.g., position, velocity, forces, energy). An example of this is the cellular automata for secrete-\nand-sense cells that regulate each other’s’ gene expression by secreting and sensing signaling molecules \n[5-7]. We believe that insights into biology can arise from studying this latter class of cellular automata \nwhich are governed by \"simple\" verbal rules. One of the major advantages of cellular automata with \nqualitative statements as rules that govern local cell-cell interactions is that much of the salient biological \nfeatures are verbally described as discreet (binary) approximations (e.g., transcription factor either \n(strongly) binds or does not (strongly) bind to a promoter) [7, 8]. Our viewpoint here is like that of others, \nincluding those who have recently described the advantages of discretizing (binarizing) features of \nbiomolecular networks to build models that reveal the essential features of living systems [54-57]. \nQualitative rules of cellular automata also do not require knowing the values of myriad parameters, many \nof which are difficult to ascertain in living systems. Cellular automata based on qualitative rules that do \nnot start out with a built-in Hamiltonian may unveil new connections between theories of computational \ncomplexity and biology. Some outstanding questions are: What are the classes of dynamics that can \narise for each type of biologically motivated rule in a cellular automaton? How do the cellular automaton \ndynamics change if we mutate each rule? Can objects such as pseudo-energy landscapes underlie \ncellular automaton dynamics as is the case for the secrete-and-sense cells? We expect that addressing \nthese questions for biologically motivated cellular automata will reveal a comprehensive classification of \nall possible cellular dynamics that can arise from local cell-cell interactions. Ultimately, we suspect that \nthis more abstract line of investigation may reveal deep links between living systems and theories of \ncomputation. \n \n \nAcknowledgements \nWe thank Robert Brewster for helpful comments. H.Y. was supported by the Netherlands Organisation \nfor Scientific Research (NWO) Vidi award (no. 680-47-544), CIFAR Catalyst Grant, and EMBO Young \nInvestigator Award."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "12"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        501.6,
+        158.0
+      ],
+      "text": "Compliance with Ethical Standards: \nThe authors declare that they have complied with all ethical standards regarding this paper. \n \nCompeting interests \nThe authors declare no competing interests."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "13"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        62.0,
+        413.5,
+        555.8,
+        549.0
+      ],
+      "text": "Fig. 1. Predictive landscapes for cellular automata that self-organize spatial patterns via cell-cell communication.  \n(A) Left box: Cellular automaton in which each cell (circle) has two possible states (2 colors) and secretes one type of \nsignaling molecule that activates its own secretion [6]. This cellular automaton always terminates with a static configuration \nthat is more ordered than the initial configuration. Right box: Pseudo-energy landscape in which a ball represents the entire \ncellular lattice (shown in left box). The ball rolling down the landscape represents the temporal evolution of cellular automaton. \nThe landscape is sticky, causing the ball to stick with some probability at each location (shown in color bar) which represents \ncellular automaton halting.  \n(B) Left box: Cellular automaton in which each cell (circle) has four possible states (4 colors) and secretes two types of \nsignaling molecules, each of which either activates or represses the secretion of itself or the other molecule [7].  This cellular \nautomaton does not always terminate because it can form a never-ending (looping) dynamic spatial pattern such as a \nperpetually traveling wave (rightmost configuration in left box).  Right box: Hypothesized predictive landscape for this cellular \nautomaton."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        460.3,
+        240.2,
+        464.3,
+        249.6
+      ],
+      "text": "0"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        460.3,
+        216.6,
+        470.2,
+        226.1
+      ],
+      "text": "0.2"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        460.3,
+        193.1,
+        470.2,
+        202.6
+      ],
+      "text": "0.4"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        460.3,
+        169.6,
+        470.2,
+        179.1
+      ],
+      "text": "0.6"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        460.3,
+        146.1,
+        470.2,
+        155.5
+      ],
+      "text": "0.8"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        459.7,
+        123.0,
+        469.6,
+        132.5
+      ],
+      "text": "1.0"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        472.3,
+        157.6,
+        490.3,
+        219.0
+      ],
+      "text": "Adhesiveness\n(Halting probability)"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        236.5,
+        153.2,
+        301.0,
+        162.7
+      ],
+      "text": "Static spatial pattern"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        237.4,
+        317.2,
+        311.9,
+        326.7
+      ],
+      "text": "Dynamic spatial pattern"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        256.1,
+        325.8,
+        293.3,
+        335.3
+      ],
+      "text": "(e.g., wave)"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        168.8,
+        153.2,
+        203.6,
+        162.7
+      ],
+      "text": "Disordered"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        133.5,
+        325.8,
+        168.3,
+        335.3
+      ],
+      "text": "Disordered"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        322.6,
+        337.2,
+        328.7,
+        351.8
+      ],
+      "text": "?"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        144.1,
+        128.4,
+        288.9,
+        137.9
+      ],
+      "text": "Cellular automaton of secrete-and-sense cells"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        173.4,
+        137.0,
+        259.7,
+        146.4
+      ],
+      "text": "with one secreted molecule"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        144.1,
+        294.4,
+        288.9,
+        303.9
+      ],
+      "text": "Cellular automaton of secrete-and-sense cells"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        172.0,
+        302.9,
+        261.0,
+        312.4
+      ],
+      "text": "with two secreted molecules"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        400.3,
+        215.0,
+        439.3,
+        245.1
+      ],
+      "text": "Spatial order"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        338.8,
+        215.5,
+        376.5,
+        252.2
+      ],
+      "text": "% of cells ON"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        347.0,
+        137.9,
+        356.5,
+        185.8
+      ],
+      "text": "Pseudo energy"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        354.5,
+        303.0,
+        389.3,
+        312.5
+      ],
+      "text": "Disordered"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        433.7,
+        395.4,
+        483.9,
+        404.8
+      ],
+      "text": "Dynamic spatial"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        447.7,
+        403.9,
+        469.9,
+        413.4
+      ],
+      "text": "pattern"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        125.1,
+        101.1,
+        133.7,
+        118.4
+      ],
+      "text": "A"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        124.7,
+        269.4,
+        133.4,
+        286.6
+      ],
+      "text": "B"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "14"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        72.9,
+        117.0,
+        102.0
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        104.1,
+        514.6,
+        136.5
+      ],
+      "text": "[1]  J. D. Murray, Mathematical biology: I: An introduction, Springer, 2004.  \n[2]  J. Cao, X. Qi and H. Zhao, \"Modeling gene regulation networks using ordinary differential"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        136.5,
+        510.4,
+        168.7
+      ],
+      "text": "equations,\" Methods Mol Biol, vol. 802, pp. 185-197, 2012.  \n[3] G. Nicolis and I. Prigogine, Self-organization in nonequilibrium systems: from dissipative"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        168.7,
+        533.8,
+        218.6
+      ],
+      "text": "structures to order through fluctuations, Wiley, 1977. \n[4]  M. Feinberg, Foundations of chemical reaction network theory, Switzerland: Springer, 2019.  \n[5]  T. Maire and H. Youk, \"Molecular-level tuning of cellular autonomy controls the collective"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        218.6,
+        487.2,
+        251.0
+      ],
+      "text": "behaviors of cell populations,\" Cell Systems, vol. 1, pp. 349-360, 2015.  \n[6]  E. Olimpio, Y. Dang and H. Youk, \"Statistical dynamics of spatial-order formation by"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        251.0,
+        547.2,
+        283.2
+      ],
+      "text": "communicating cells,\" iScience, vol. 2, pp. 27-40, 2018.  \n[7]  Y. Dang, D. Grundel and H. Youk, \"Cellular dialogues: cell-cell communication through diffusible"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        283.2,
+        538.5,
+        315.6
+      ],
+      "text": "molecules yields dynamic spatial patterns,\" Cell Systems, vol. 10, pp. 1-17, 2020.  \n[8]  N. Taou, D. Corne and M. Lones, \"Investigating the use of boolean networks for the control of"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        315.6,
+        528.2,
+        348.0
+      ],
+      "text": "gene regulatory networks,\" J Comput Sci, vol. 26, pp. 147-156, 2018.  \n[9]  R. Somogyi and C. Sniegoski, \"Modeling the complexity of genetic networks: Understanding"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        348.0,
+        547.1,
+        380.1
+      ],
+      "text": "multigenic and pleiotropic regulation,\" Complexity, vol. 1, pp. 45-63, 1996.  \n[10]  J. F. Apgar, D. K. Witmer, F. M. White and B. Tidor, \"Sloppy models, parameter uncertainty, and"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        380.1,
+        531.0,
+        412.5
+      ],
+      "text": "the role of experimental design,\" Mol Biosyst, vol. 6, pp1890-1900, 2010. \n[11] F. Proulx-Giraldeau, T. J. Rademaker, and P. François, \"Untangling the hairball: fitness-based"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        412.5,
+        558.8,
+        462.5
+      ],
+      "text": "asymptotic reduction of biological networks,\" Biophys J, vol. 113, pp1893-1906, 2017. \n[12]  J. Jost, Dynamical systems: Examples of complex behaviour, Springer, 2005.  \n[13]  G. Suel, J. Garcia-Ojalvo, L. Liberman and M. Elowitz, \"An excitable gene regulatory circuit induces"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        462.4,
+        540.6,
+        494.6
+      ],
+      "text": "transient cellular differentiation,\" Nature, vol. 440, pp. 545-550, 2006.  \n[14]  S. H. Strogatz, Nonlinear dynamics and chaos: with applications to physics, biology, chemistry,"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        494.6,
+        532.8,
+        544.5
+      ],
+      "text": "and engineering, Westview, 2015. \n[15] W. Bialek, Biophysics: searching for principles, Princeton, 2012. \n[16]  G. Balazsi, A. Van Oudenaarden and J. Collins, \"Cellular decision making and biological noise:"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        544.5,
+        526.9,
+        576.9
+      ],
+      "text": "from microbes to mammals,\" Cell, vol. 144, pp. 910-925, 2011.  \n[17] M. Tyler Guinn, Y. Wan, S. Levovitz, D. Yang, M. R. Rosner, and G. Balazsi, \"Observation and"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        576.9,
+        540.6,
+        624.0
+      ],
+      "text": "control of gene expression noise: barrier crossing analogies between drug resistance and \nmetastasis,\" Front Genet, Vol. 11, 586726, 2020. \n[18] C. Li, and G. Balazsi, \"A landscape view on the interplay between EMT and cancer metastasis,\""
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        624.0,
+        529.3,
+        656.1
+      ],
+      "text": "NPJ Syst Biol Appl, Vol. 4, 34, 2018. \n[19]  H. Venkatachalapahty, S. Azarin and C. Sarkar, \"Trajectory-based energy landscapes of gene"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        656.1,
+        550.6,
+        688.5
+      ],
+      "text": "regulatory networks,\" Biophysical Journal, vol. 120, pp. 687-698, 2021.  \n[20] G. Parisi, \"Spin glasses and fragile glasses: Statics, dynamics, and complexity,\" Proc Natl Acad Sci"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        80.7,
+        688.5,
+        251.1,
+        703.2
+      ],
+      "text": "USA, vol 103, pp 7948-7955, 2006."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "15"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        74.1,
+        518.7,
+        88.8
+      ],
+      "text": "[21]  Z. Raza, B. Alling and I. Abrikosov, \"Computer simulations of glasses: The potential energy"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        88.8,
+        540.1,
+        121.2
+      ],
+      "text": "landscape,\" J Phys Condens Matter, vol. 27, p. 293201, 2015.  \n[22]  P. Gupta and W. Kob, \"Basis glass states: New insights from the potential energy landscape,\" J"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        121.2,
+        532.8,
+        153.3
+      ],
+      "text": "Non-crystalline solids X, vol. 3, p. 100031, 2019.  \n[23]  A. Heuer, \"Exploring the potential energy landscape of glass-forming systems: from inherent"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        153.3,
+        556.3,
+        200.4
+      ],
+      "text": "structures via metabasins to macroscopic transport,\" J Phys Condens Matter, vol. 20, p. 373101, \n2008.  \n[24]  B. Doliwa and A. Heuer, \"What does the potential energy landscape tell us about the dynamics of"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        200.4,
+        501.0,
+        250.3
+      ],
+      "text": "supercooled liquids and glasses?,\" Phys Rev Lett, vol. 91, pp. 1-4, 2003.  \n[25]  T. Creighton, \"Protein folding,\" Biochem J, vol. 270, pp. 1-16, 1990.  \n[26]  H. Frauenfelder and D. Leeson, \"The energy landscape in non-biological and biological"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        250.3,
+        551.0,
+        282.7
+      ],
+      "text": "molecules,\" Nat Struct Biol, vol. 5, pp. 757-759, 1998.  \n[27]  J. Onuchic, Z. Luthey-Schulten and P. Wolynes, \"Theory of protein folding: The energy landscape"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        282.7,
+        529.7,
+        314.9
+      ],
+      "text": "perspective,\" Annu Rev Phys Chem, vol. 48, pp. 545-600, 1997.  \n[28]  H. Frauenfelder, S. Sligar and P. Wolynes, \"The energy landscapes and motions of proteins,\""
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        314.8,
+        547.0,
+        347.3
+      ],
+      "text": "Science, vol. 254, pp. 1598-1603, 1991.  \n[29]  H. Frauenfelder, P. Wolynes and R. Austin, \"Biological physics,\" Rev Mod Phys, vol. 71, pp. S419-"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        347.2,
+        545.9,
+        379.4
+      ],
+      "text": "S430, 1999.  \n[30]  P. Fenimore, H. Frauenfelder, B. McMahon and R. Young, \"Proteins are paradigms of stochastic"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        379.4,
+        554.3,
+        411.8
+      ],
+      "text": "complexity,\" Physica A, vol. 351, pp. 1-13, 2005.  \n[31]  R. Brewster, F. Weinert, H. Garcia, D. Song, M. Rydenfelt and R. Phillips, \"The transcription factor"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        411.8,
+        547.7,
+        444.2
+      ],
+      "text": "titration effect dictates level of gene expression,\" Cell, vol. 156, pp. 1312-1323, 2014.  \n[32]  F. Weinert, R. Brewster, M. Rydenfelt, R. Phillips and W. Kegel, \"Scaling of gene expression with"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        444.2,
+        543.9,
+        476.4
+      ],
+      "text": "transcription-factor fugacity,\" Phys Rev Lett, vol. 113, p. 258101, 2014.  \n[33]  M. Ali, V. Parisutham, S. Choubey and R. Brewster, \"Inherent regulatory asymmetry emanating"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        476.4,
+        542.8,
+        508.8
+      ],
+      "text": "from network architecture in a prevalent autoregulatory motif,\" eLife, vol. 9, p. e56517, 2020.  \n[34]  M. Ali, S. Choubey, D. Das and R. Brewster, \"Probing mechanisms of transcription elongation"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        508.8,
+        558.8,
+        540.9
+      ],
+      "text": "through cell-to-cell variability of RNA polymerase,\" Biophys J, vol. 118, pp. 1769-1781, 2020.  \n[35]  H. Garcia and R. Phillips, \"Quantitative dissection of the simple repression input-output function,\""
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        540.9,
+        529.5,
+        573.3
+      ],
+      "text": "Proc Natl Acad Sci USA, vol. 108, pp. 12173-12178, 2011.  \n[36]  L. Bintu, N. Buchler, H. Garcia, U. Gerland, T. Hwa, J. Kondev and R. Phillips, \"Transcriptional"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        573.3,
+        548.3,
+        605.5
+      ],
+      "text": "regulation by the numbers: models,\" Curr Opin Genet Dev, vol. 15, pp. 116-124, 2005.  \n[37]  N. Buchler, U. Gerland and T. Hwa, \"On schemes of combinatorial transcription logic,\" Proc Natl"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        605.5,
+        533.1,
+        637.9
+      ],
+      "text": "Acad Sci USA, vol. 100, pp. 5136-5141, 2003.  \n[38]  M. Abul Hassan Samee, T. Lydiard-Martin, K. Biette, B. Vincent, M. Bragdon, K. Eckenrode, Z."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        637.9,
+        552.4,
+        699.6
+      ],
+      "text": "Wunderlich, J. Estrada, S. Sinha and A. DePace, \"Quantitative measurement and thermodynamic \nmodeling of fused enhancers support a two-tiered mechanism for interpreting regulatory DNA,\" \nCell Reports, vol. 21, pp. 236-245, 2017.  \n[39]  C. Pukdeboon, \"A review of fundamentals of Lyapunov theory,\" J Appl Sci, vol. 10, pp. 55-61,"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 15,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        80.7,
+        699.6,
+        113.5,
+        714.2
+      ],
+      "text": "2011."
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        742.0,
+        315.5,
+        756.7
+      ],
+      "text": "16"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        74.1,
+        543.8,
+        106.5
+      ],
+      "text": "[40]  A. Adamatzky and G. Martinez, Designing beauty: The art of cellular automata, 2016.  \n[41]  M. Alber, M. Kiskowski, J. Glazier and Y. Jiang, \"On cellular automaton approaches to modeling"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        106.5,
+        558.2,
+        153.3
+      ],
+      "text": "biological cells,\" in Mathematical systems theory in biology, communications, computation, and \nfinance, New York, NY, Springer, 2003.  \n[42]  H. Daneshpour and H. Youk, \"Modeling cell-cell communication for immune systems across space"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        153.3,
+        536.2,
+        185.7
+      ],
+      "text": "and time,\" Current Opinion in Systems Biology, vol. 18, pp. 44-52, 2019.  \n[43]  E. Olimpio, D. Gomez-Alvarez and H. Youk, \"Progress toward quantitative design principles of"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        185.7,
+        532.1,
+        218.1
+      ],
+      "text": "multicellular systems,\" in Systems biology, Wiley-VCH, 2017, pp. 341-365. \n[44]  B. Doganer, L. Yan and H. Youk, \"Autocrine signaling and quorum sensing: Extreme ends of a"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        218.1,
+        544.2,
+        250.3
+      ],
+      "text": "common spectrum,\" Trends in Cell Biology, vol. 26, pp. 262-271, 2016.  \n[45]  H. Youk and W. Lim, \"Secreting and sensing the same molecule allows cells to achieve versatile"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        250.3,
+        557.9,
+        282.7
+      ],
+      "text": "social behaviors,\" Science, vol. 343, p. 1242782, 2014.  \n[46]  E. Berlekamp, J. Conway and R. Guy, Winning ways for your mathematical plays (Vol 2), Academic"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        282.7,
+        558.4,
+        314.9
+      ],
+      "text": "Press, 1982.  \n[47]  P. Rendell, \"Turing universality of the Game of Life,\" in Collision-based computing, Springer, 2002,"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        314.8,
+        546.6,
+        347.3
+      ],
+      "text": "pp. 513-539. \n[48]  F. Graner and J. Glazier, \"Simulation of biological cell sorting using a two-dimensional extended"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        347.2,
+        553.4,
+        379.4
+      ],
+      "text": "Potts model,\" Phys Rev Lett, vol. 69, pp. 2013-2017, 1992.  \n[49]  A. Marée, V. Grieneisen and P. Hogeweg, \"The cellular potts model and biophysical properties of"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        379.4,
+        555.8,
+        426.5
+      ],
+      "text": "cells, tissues, and morphogenesis,\" in Single-cell-based models in biology and medicine, 2007, pp. \n107-136. \n[50]  A. Turing, \"On computable numbers, with an application to the entscheidungsproblem,\" Proc"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        426.4,
+        511.9,
+        458.9
+      ],
+      "text": "London Math Soc, Vols. s2-43, pp. 544-546, 1938.  \n[51] L. Manukyan, S. A. Montandon, A. Fofonjka, S. Smirnov, and M. C. Milinkovitch, \"A living"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        458.8,
+        541.6,
+        508.8
+      ],
+      "text": "mesoscopic cellular automaton made of skin scales,\" Nature, vol. 544, pp.173-179, 2017. \n[52] J. Von Neumann, Theory of self-reproducing automata, University of Illinois Press, 1966 \n[53]  T. Vicsek, A. Czirok, E. Ben-Jacob, I. Cohen and O. Shochet, \"Novel type of phase transition in a"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        508.8,
+        545.1,
+        540.9
+      ],
+      "text": "system of self-driven particles,\" Phys Rev Lett, vol. 75, p. 1226, 1995.  \n[54] G. Yang, R. Albert, \"Modeling of molecular networks\", in \"The Dynamics of Biological Systems\","
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        540.9,
+        550.1,
+        573.3
+      ],
+      "text": "pp35-62, Springer,  2019. \n[55] J. G. T. Zanudo, S. N. Steinway, and R. Albert, \"Discrete dynamic network modeling of oncogenic"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        573.3,
+        553.7,
+        620.1
+      ],
+      "text": "signaling: mechanistic insights for personalized treatment of cancer\", Current Opinion in Systems \nBiology, vol. 9, pp.1-10, 2018. \n[56] X. Gan, and R. Albert, \"General method to find the attractors of discrete dynamic models of"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        56.7,
+        620.1,
+        554.7,
+        652.5
+      ],
+      "text": "biological systems,\" Phys Rev E, vol. 97, 042308, 2018. \n[57] P. Maheshwari, R. Albert, \"A framework to find the logic backbone of a biological network,\" BMC"
+    },
+    {
+      "paper_id": "2105.01999",
+      "file_name": "2105.01999_Predictive_landscapes_hidden_beneath_bio.pdf",
+      "page_number": 16,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.6,
+        652.5,
+        278.6,
+        681.9
+      ],
+      "text": "Systems Biology, vol. 11, pp. 1-18, 2017."
+    }
+  ]
+}

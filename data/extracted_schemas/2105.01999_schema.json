@@ -1,0 +1,22 @@
+{
+  "paper_id": "2105.01999",
+  "paper_title": "Predictive landscapes hidden beneath bio",
+  "authors": [
+    "hyun.youk"
+  ],
+  "venue": "N/A",
+  "core_problem": "Describing and predicting the dynamics of complex living systems using energy-like landscapes is challenging because living systems are high dimensional, nonlinear, noisy, and traditional modeling approaches (e.g., tailored differential equations) suffer from the 'parameter problem' (unknown, unmeasurable parameters).",
+  "methodology_summary": "Examines energy(-like) 'landscapes' to explain biomolecular processes (gene expression, protein folding), contrasting this with existing frameworks like statistical mechanics, and notes the use of differential equations and cellular automata as current modeling approaches.",
+  "datasets_eval": [
+    "N/A"
+  ],
+  "empirical_results": "Quantitative predictive science is largely due to energy landscapes, but achieving similarly quantitative and predictive descriptions for living systems remains challenging, similar to complex non-living systems (e.g., amorphous materials, Earth's climate).",
+  "explicit_limitations": "The predominant modeling approach using tailored differential equations faces the 'parameter problem' due to numerous nonlinear functions with unknown parameters, and intracellular parameters are often unmeasurable or only available as snapshots in time.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "The predominant modeling approach is devising differential"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

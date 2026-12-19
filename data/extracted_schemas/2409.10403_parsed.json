@@ -1,0 +1,2750 @@
+{
+  "paper_id": "2409.10403",
+  "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 13,
+  "figures_count": 5,
+  "figures": [
+    {
+      "figure_id": "FIG-2409.10403-P5-1",
+      "page_number": 5,
+      "file_path": "data/figures\\2409.10403\\fig_p5_1.png",
+      "dimensions": "1114x677",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2409.10403-P11-1",
+      "page_number": 11,
+      "file_path": "data/figures\\2409.10403\\fig_p11_1.png",
+      "dimensions": "483x323",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2409.10403-P11-2",
+      "page_number": 11,
+      "file_path": "data/figures\\2409.10403\\fig_p11_2.png",
+      "dimensions": "472x317",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2409.10403-P11-3",
+      "page_number": 11,
+      "file_path": "data/figures\\2409.10403\\fig_p11_3.png",
+      "dimensions": "495x335",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2409.10403-P11-4",
+      "page_number": 11,
+      "file_path": "data/figures\\2409.10403\\fig_p11_4.png",
+      "dimensions": "486x334",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 0,
+  "vector_graphs": [],
+  "tables_count": 3,
+  "tables": [
+    {
+      "table_id": "TAB-2409.10403-P8-1",
+      "page_number": 8,
+      "rows_count": 5,
+      "cols_count": 3,
+      "data": [
+        [
+          "Table 1: Datasets",
+          "",
+          ""
+        ],
+        [
+          "Number of samples / dataset CHIP -CTC",
+          "IMCS V2 NER\n- -",
+          "KUAKE QTR\n-"
+        ],
+        [
+          "Number of training samples 22962",
+          "2472",
+          "24174"
+        ],
+        [
+          "Number of validation samples 7682",
+          "833",
+          "2913"
+        ],
+        [
+          "Number of test samples 10000",
+          "811",
+          "5465"
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2409.10403-P10-1",
+      "page_number": 10,
+      "rows_count": 10,
+      "cols_count": 10,
+      "data": [
+        [
+          "",
+          "KUAKE QTR\n-",
+          "",
+          "",
+          "IMCS V2 NER\n- -",
+          "",
+          "",
+          "CHIP CTC\n-",
+          "",
+          ""
+        ],
+        [
+          "",
+          "P",
+          "R",
+          "F1",
+          "P",
+          "R",
+          "F1",
+          "P",
+          "R",
+          "F1"
+        ],
+        [
+          "SVM",
+          "053\n.",
+          "048\n.",
+          "049\n.",
+          "041\n.",
+          "040\n.",
+          "041\n.",
+          "045\n.",
+          "019\n.",
+          "023\n."
+        ],
+        [
+          "CNN",
+          "056\n.",
+          "050\n.",
+          "038\n.",
+          "065\n.",
+          "060\n.",
+          "065\n.",
+          "065\n.",
+          "061\n.",
+          "060\n."
+        ],
+        [
+          "RNN",
+          "075\n.",
+          "060\n.",
+          "062\n.",
+          "073\n.",
+          "070\n.",
+          "072\n.",
+          "071\n.",
+          "072\n.",
+          "071\n."
+        ],
+        [
+          "BiLSTM",
+          "085\n.",
+          "080\n.",
+          "082\n.",
+          "076\n.",
+          "082\n.",
+          "082\n.",
+          "085\n.",
+          "078\n.",
+          "074\n."
+        ],
+        [
+          "Attention",
+          "067\n.",
+          "050\n.",
+          "055\n.",
+          "069\n.",
+          "065\n.",
+          "067\n.",
+          "067\n.",
+          "080\n.",
+          "065\n."
+        ],
+        [
+          "BiRNN",
+          "082\n.",
+          "078\n.",
+          "079\n.",
+          "074\n.",
+          "072\n.",
+          "074\n.",
+          "074\n.",
+          "073\n.",
+          "074\n."
+        ],
+        [
+          "BERT",
+          "094\n.",
+          "090\n.",
+          "094\n.",
+          "096\n.",
+          "095\n.",
+          "096\n.",
+          "092\n.",
+          "091\n.",
+          "092\n."
+        ],
+        [
+          "Ours",
+          "096\n.",
+          "092\n.",
+          "094\n.",
+          "096\n.",
+          "094\n.",
+          "095\n.",
+          "094\n.",
+          "091\n.",
+          "093\n."
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2409.10403-P12-1",
+      "page_number": 12,
+      "rows_count": 9,
+      "cols_count": 4,
+      "data": [
+        [
+          "",
+          "P",
+          "R",
+          "F1"
+        ],
+        [
+          "Our method",
+          "093\n.",
+          "092\n.",
+          "091\n."
+        ],
+        [
+          "Remove knowledge",
+          "090\n.",
+          "088\n.",
+          "089\n."
+        ],
+        [
+          "Template 1",
+          "089\n.",
+          "084\n.",
+          "086\n."
+        ],
+        [
+          "Template 2",
+          "090\n.",
+          "082\n.",
+          "085\n."
+        ],
+        [
+          "Template 3",
+          "088\n.",
+          "084\n.",
+          "086\n."
+        ],
+        [
+          "Verbalizer 1",
+          "092\n.",
+          "091\n.",
+          "091\n."
+        ],
+        [
+          "Verbalizer 2",
+          "091\n.",
+          "090\n.",
+          "090\n."
+        ],
+        [
+          "Verbalizer 3",
+          "090\n.",
+          "087\n.",
+          "089\n."
+        ]
+      ]
+    }
+  ],
+  "full_text": "A Knowledge-Enhanced Disease Diagnosis Method Based on\n\nPrompt Learning and BERT Integration\n\nZhang Zheng Wu Hengyang\n\n(Shanghai Polytechnic University, School of computer and Information Engineering,\n\nShanghai 201209)\n\nAbstract\n\nThis paper proposes a knowledge-enhanced disease diagnosis method based on a prompt learning\nframework. The method retrieves structured knowledge from external knowledge graphs related to clinical\ncases, encodes it, and injects it into the prompt templates to enhance the language model’s understanding\nand reasoning capabilities for the task.\nWe conducted experiments on three public datasets: CHIP-\nCTC, IMCS-V2-NER, and KUAKE-QTR. The results show that the proposed method significantly\noutperforms existing models across multiple evaluation metrics, with an F1 score improvement of 2.4%\non the CHIP-CTC dataset, 3.1% on the IMCS-V2-NER dataset, and 4.2% on the KUAKE-QTR dataset.\nAdditionally, ablation studies confirmed the critical role of the knowledge injection module, as the removal\nof this module resulted in a significant drop in F1 score. The experimental results demonstrate that the\nproposed method not only effectively improves the accuracy of disease diagnosis but also enhances the\ninterpretability of the predictions, providing more reliable support and evidence for clinical diagnosis.\n\nKeywords: Knowledge Enhancement; Disease Diagnosis; Prompt Learning; BERT; Knowledge Graph\n\n1\nIntroduction\n\nDisease diagnosis is the process of systematically identifying and confirming a patient’s illness. It involves\nanalyzing the patient’s symptoms, medical history, physical examination results, and data obtained from\nvarious medical tests, such as laboratory tests and imaging studies. The purpose of disease diagnosis is to\ndetermine the cause of the illness, thereby guiding physicians in selecting appropriate treatment methods\nand increasing the patient’s chances of recovery. Disease diagnosis holds critical importance in medicine. It\nserves as the foundation for formulating treatment plans, allowing doctors to prescribe targeted treatment\nregimens and avoiding misdiagnosis and over-medication. Moreover, accurate diagnosis helps prevent further\ndeterioration and spread of diseases, particularly in the control of infectious diseases. On the other hand,\ndisease diagnosis can enhance the efficiency of medical resource utilization, reduce unnecessary tests and\ntreatments, and lower healthcare costs.\n\nInitially, people primarily relied on doctors’ experience and knowledge for diagnosis, using methods\nsuch as patient interviews, physical examinations, and laboratory tests.\nHowever, this simple and me-\nchanical approach clearly could not produce optimal diagnostic results. To address issues of subjectivity,\ntime consumption, and risks of misdiagnosis or missed diagnosis, knowledge engineering methods were later\nadopted[14]. These methods utilize rule-based matching techniques to determine text categories.However, in\nrecent years, with the rapid development of technologies such as big data and cloud computing, the internet\nhas experienced an explosive growth in information. The vast amount of textual data has posed significant\nchallenges to traditional classification methods. In response to this, efforts have been made to develop new\nalgorithms and models that integrate multi-source information, including clinical data, medical imaging, and\nbiomarkers, to enhance the accuracy and reliability of diagnoses.For example, Luo et al.[8] proposed a new\nmulti-modal heterogeneous graph model to represent medical data, which effectively addresses the challenge\n\n1\n\narXiv:2409.10403v1  [cs.CL]  16 Sep 2024\n\nof label allocation within the same cluster. This model enables more precise diagnostic targeting, improving\nthe accuracy of diagnosis.\n\nIn addition, with the rapid advancement of artificial intelligence and natural language processing tech-\nnologies, the use of deep learning models for text classification to assist in disease diagnosis has become\na significant area of research.Among them, the BERT model, as a powerful natural language processing\ntool, has demonstrated outstanding performance in many text classification tasks.Onan et al.[12]proposed\nan innovative hierarchical graph-based text classification framework, which captures the complex relation-\nships between nodes through a dynamic fusion mechanism of contextual node embeddings and the BERT\nmodel.Although these methods have shown good performance in terms of classification accuracy and stabil-\nity, they still face many challenges in practical applications. The main issues are related to poor structured\nreasoning and low efficiency in medical data annotation.\n\nTo address this issue, this paper proposes an integrated approach that combines pre-trained language\nmodels with knowledge graphs for extracting and processing structured knowledge from clinical texts, which\nis then applied to disease prediction tasks. Experimental results show that the proposed method achieves\nsuperior performance on public datasets for disease diagnosis.In addition, experiments have demonstrated\nthat knowledge injection based on prompt learning effectively guides language models in acquiring relevant\nmedical knowledge, thereby enhancing reasoning performance. Through this method, we achieved the con-\nversion from raw text to high-quality semantic vectors, and mapped these vector representations to specific\nvocabulary using a function.This method not only enhances the semantic representation capabilities of the\ntext but also provides rich contextual information and structured knowledge support for disease prediction,\nthereby improving the model’s performance and reliability in practical applications. The following sections\nof this paper will provide a detailed explanation of the implementation steps and experimental results.\n\n2\nRelated work\n\nThe continuous advancement of information technology has driven the development of intelligent clinical\ndecision support systems. The widespread application of machine learning models has significantly improved\nthe effectiveness of these systems, particularly in the field of disease prediction. The evolution of these models\nhas gone through several stages: from the early expert rule-based models, to models based on statistical\nanalysis and case-based reasoning, and finally to the current advanced models utilizing machine learning\nand deep learning techniques[6].At the same time, breakthroughs in the field of natural language processing\n(NLP) have introduced innovative tools and techniques, opening up new perspectives for disease diagnosis\nand providing unprecedented possibilities.\n\n2.1\nDisease Diagnosis\n\nIn these early disease diagnosis methods, rule-based research primarily relied on the analysis of medical\nliterature and case data. Expert rule-based disease diagnosis methods involved the collection of expert di-\nagnostic experiences to form disease diagnosis pathways, thus creating expert systems. A typical example\nof such an expert system is the MYCIN expert system[18], developed by Shortliffe in 1976, which became a\nfoundational model for many subsequent expert systems in the medical field.However, many techniques are\nunable to explain the processes involved in disease monitoring and data inference. To address this, Aami and\nSarfraz[1] proposed a fuzzy rule-based diabetes classification system, which combines fuzzy logic with the\ncosine amplitude method. They developed two fuzzy classifiers, and the proposed model demonstrated high\npredictive accuracy.Sanz et al. [16]further developed a new approach based on the Fuzzy Rule-Based Classi-\nfication System (FRBCS) by integrating it with Interval-Valued Fuzzy Sets (IV-FRBCS). They validated the\napplicability and effectiveness of this method in medical diagnostic classification problems, demonstrating\nits potential in improving diagnostic accuracy in complex medical scenarios.With the accumulation of large-\nscale clinical data, statistical analysis has become an important method for disease diagnosis. Researchers\nuse statistical analysis to uncover potential correlations between patient characteristics and medical indica-\ntors, thereby providing new perspectives and approaches for disease prediction and diagnosis. As a result,\n\n2\n\nstatistically based disease diagnosis methods have become increasingly significant in medical research and\npractice.Lv et al. [10]developed a multi-classification and disease diagnosis model based on methods such\nas multinational logistic regression and discriminant analysis, focusing on factors like sleep quality. This\nclassification model can be utilized during the early stages of disease diagnosis to categorize different dis-\neases, aiding in the initial diagnostic process.Yadav et al.[4]discussed statistical modeling and prediction\ntechniques for various infectious diseases, addressing the issue of single-variable data related to infectious\ndiseases. They proposed fitting time series models and making predictions based on the best-fit model,\noffering a more accurate approach to forecasting the spread and development of infectious diseases.\n\nRecently, neural network-based disease diagnosis methods have emerged and gradually become a hot topic\nof research. Researchers are focused on developing new algorithms and models that integrate multi-source\ninformation, such as clinical data, medical imaging, and biomarkers, to enhance the accuracy and reliability\nof diagnoses. These advancements aim to improve diagnostic capabilities by leveraging the power of deep\nlearning in processing complex medical data.Wang and Li employed machine learning methods, combined\nwith large-scale clinical databases, to develop a statistical-based disease prediction model. This model suc-\ncessfully achieved diagnostic predictions for multiple diseases, offering new insights into personalized disease\ndiagnosis. Their approach represents a significant advancement in tailoring diagnoses to individual patient\ndata.On the other hand, to address the challenge of assigning specific stages in the diagnosis of clinical dis-\neases with long courses and staging characteristics, Ma et al.[11] proposed a gout staging diagnosis method\nbased on deep reinforcement learning. They first used a candidate binary classification model library to ac-\ncurately diagnose gout, and then refined the binary classification results by applying predefined medical rules\nfor gout diagnosis. Additionally, some scholars have integrated diagnostic rules into deep neural networks\nfor bladder cancer staging, significantly mitigating the drawback of cancer staging methods based on deep\nconvolutional neural networks that tend to overlook clinicians’ domain knowledge and expertise.Additionally,\nto address the impact of imbalanced medical record samples on the training and predictive performance of\ndisease prediction models, the academic community has proposed various solutions for training models on\nsmall and imbalanced datasets [11-12]. These methods aim to improve model robustness and accuracy when\nfaced with limited or skewed data distributions, which is a common challenge in medical data analysis.\n\nHowever, despite the numerous advantages brought by neural network-based disease diagnosis methods,\nthere are still some shortcomings. First, the aforementioned methods often require large amounts of labeled\ndata for training, and annotating medical data typically demands significant time and effort from expert\nphysicians, making it costly and time-consuming. Second, due to the complexity and diversity of medical\ndata, existing machine learning models may struggle to adapt well to various diseases and clinical scenarios,\nleading to insufficient generalization capability of the models.Through further reading and research, it was\nfound that many scholars have proposed different improvement methods to address this challenge.For exam-\nple, Luo et al.[9] first proposed a new multi-modal heterogeneous graph model to represent medical data,\nwhich helps address the label allocation challenges within the same cluster, enabling more precise target-\ning of desired medical information.At the same time, R.D. et al. proposed a domain knowledge-enhanced\nmulti-label classification (DKEC) method for electronic health records, addressing the issue of previous work\nneglecting the incorporation of domain knowledge from medical guidelines. They introduced a label atten-\ntion mechanism and a simple yet effective group training method based on label similarity[3].This method\ngreatly improves applicability to minority (tail) class label distributions.\n\n2.2\nApplication of the BERT Model in Disease Diagnosis\n\nBERT (Bidirectional Encoder Representations from Transformers), proposed by Google in 2018, is an ad-\nvanced pre-trained natural language processing (NLP) model. This model has achieved state-of-the-art re-\nsults in various NLP tasks, including but not limited to text classification, named entity recognition (NER),\nand question-answering systems (QA).Recently, the research community has begun exploring the potential\nof the BERT model in the medical field. By integrating multi-source information such as clinical texts and\nmedical literature, the BERT model can absorb and learn rich medical knowledge, thereby providing more\nprecise auxiliary information in the disease diagnosis process. The bidirectional contextual modeling capa-\n\n3\n\nbility of the BERT model gives it a significant advantage in understanding the complex contexts of medical\ntexts, offering comprehensive informational support for disease diagnosis.\n\nIn the research on medical named entity recognition algorithms, Tian et al. [19]first proposed a method\nbased on pre-trained language models. This method utilizes the BERT model to generate sentence-level\nfeature vector representations of short text data and combines it with recurrent neural networks (RNN) and\ntransfer learning models to classify medical short texts.Onan et al.[13] proposed an innovative hierarchical\ngraph-based text classification framework to enhance the performance of text classification tasks.\nThis\nframework effectively captures the complex relationships between nodes in the hierarchical graph through a\ndynamic fusion mechanism of contextual node embeddings and the BERT model.Xu et al.[20] developed a\nmedical text classification model (CMNN) that combines BERT, convolutional neural networks (CNN), and\nbidirectional long short-term memory networks (BiLSTM) to address the efficiency and accuracy challenges\nin medical text classification. This model showed improvements in evaluation metrics such as accuracy,\nprecision, recall, and F1 score compared to traditional deep learning models.\n\nAs advanced NLP technologies gradually penetrate the medical field, the BioBERT model has emerged.\nThis model is specifically optimized for the biomedical domain, demonstrating significant advantages in the\nunderstanding and processing of medical texts.Sharaf et al.[17]provided a detailed analysis and overview of\na systematic BioBERT fine-tuning method aimed at meeting the unique needs of the healthcare field. This\napproach includes annotating data for medical entity recognition and classification tasks, as well as applying\nspecialized preprocessing techniques to handle the complexity of biomedical texts.\n\nRecently, pre-trained language models have achieved significant success in many question-answering\ntasks[19-20].\nHowever, while these models encompass a wide range of knowledge, they perform poorly\nin structured reasoning. Additionally, considering the previously mentioned issues, such as the low efficiency\nof medical data annotation, these limitations pose further challenges.This paper aims to enhance structured\nreasoning using knowledge graphs and leverage the BERT model’s outstanding performance in text classifica-\ntion tasks. The primary focus of this research is on how to effectively utilize language models and knowledge\ngraphs for reasoning, thereby achieving the goal of significantly improving disease prediction accuracy.\n\n3\nTask formulation\n\nGiven clinical information and electronic medical records of a patient, where wi represents the i-th word in\nthe text and N represents the total number of words, this research aims to predict the disease type ˆy that\nthe patient has based on the content of x.Therefore, this task can be represented as learning a model f(·)\nwith parameters θ.Given an input x, f(x; θ) outputs a predicted result ˆy ∈Y. Here, Y is the set of labels for\nall candidate disease types.\n\nThis paper utilizes prompt learning to accomplish the task, converting it from a classification problem\ninto a language modeling problem. The original classification problem is formulated as fitting Y = P(X; θ).\nThe transformed language modeling problem is formulated as fitting Y = (T(X); θ), where T(X) represents\nthe prompt template used to encapsulate the original text into a new input.\n\n4\nMethodology\n\n4.1\nKnowledge Retrieval\n\nClinical texts contain many conceptual and structured forms of knowledge, such as symptoms, diagnoses,\nand treatment plans. Knowledge retrieval is capable of identifying and extracting key medical concepts and\nrelationships.For example, “Type 2 diabetes” is a common chronic disease, characterized primarily by persis-\ntently elevated blood glucose levels. The diagnostic criteria include fasting blood glucose and HbA1c levels.\nCommon symptoms include excessive thirst, hunger, frequent urination, weight loss, and fatigue.Through\nknowledge retrieval, it can extract structured knowledge such as causes, related complications, risk factors,\n\n4\n\nFigure 1: Method Structure Diagram\n\nand more. This type of knowledge plays an important auxiliary role in disease prediction. Therefore, this\npaper utilizes the following methods to achieve knowledge retrieval from the text:\n\nGiven the clinical text x of a patient, we process x by performing tasks such as tokenization and part-\nof-speech tagging, resulting in a set of vocabulary x = {w1, w2, . . . , wn}. First, we apply the named entity\nrecognition (NER) model fNER to identify the set of entities Ex = {e1, e2, . . . em}.\n\nEx →fNER(x)\n(1)\n\nLet the knowledge graph be G = (V, E), where the entity set is V = {v1, v2, ..vk}.\nV may include\nentities such as “Type 2 diabetes,” “hyperglycemia,” “insulin,” “weight gain,” etc. The edge set E may\ninclude relationships such as “is symptom,” “used for treatment,” “causes,” and others.Next, for each entity\nei extracted from the text, we find the corresponding entity vi in the knowledge graph. The key to this\nmatching process is determining whether ei and vi represent the same or similar concepts. This process\ncan be implemented using a similarity function sim = (ei, vi).\nThe entities ei and vi are considered a\nmatch when sim = (ei, vi) reaches a certain threshold θ. When the conditions ∀ei ∈Ex, ∃vi ∈GE and\n∀ei ∈Ex, ∃vi ∈GE : sim (ei, vi) ≥θ are satisfied, they are considered to represent the same or related\nentities.\n\nNext, for each pair of matched entities, we search for all possible reasoning paths P in the knowledge\ngraph.\nRelationships in the knowledge graph can be represented in the form of triples (vi, r, vj), where\nvi, vj ∈G are entities, and r ∈GR is the relationship. The goal of inference is to find possible paths P from\nentity vi to vj.\n\nP (vi, v) = {(vi, r1, vi1) , (vi1, r2, vi) , . . . , (vin, rn, vj)}\n(2)\n\nFor each pair of matched entities (vi, vj), collect all possible reasoning paths P (vi, vj), thereby obtaining\nstructured knowledge between entities extracted from clinical texts. This knowledge is then utilized for\nfurther analysis and applications, such as disease prediction and relationship inference.For example, the\nentity extracted from the text et = “type 2 diabetes”, and the next step is to find the matching entity in\nthe knowledge graph vt = “Type 2 Diabetes”. If the similarity function sim (et, vk) ≥θ, they are considered\na match.Finding the path P: (“Type 2 Diabetes”, “causes”, “High Blood Sugar”) →(“High Blood Sugar”,\n“leads to”, “Kidney Disease”). Next, collect and record the path, constructing the reasoning chain from\n“Type 2 Diabetes” to “Kidney Disease”.\n\nPaths (vi, vj) = Uall valid P (vi, vj)\n(3)\n\nNext, we will represent the structured knowledge along these reasoning paths.\n\n5\n\n4.2\nKnowledge Representation\n\nThe reasoning paths from the collection are concatenated into a single text sequence. This concatenated\ntext is then represented as a vector k using a model.\n\n(1) Reasoning Path Representation\nEach reasoning path P (gi, gj) is converted into a readable text sequence, with each path consisting of a se-\nries of triples (gi, r, gj). These triples can be transformed into text, where each triple is expressed in the form of\n“Entity 1 reaches Entity 2 through Relationship.”For example, given a reasoning path (g1, r1, g2) , (g2, r2, g3),\nit can be converted into the text: “Entity g1 reaches Entity g2 through Relationship r1, and g2 reaches En-\ntity g3 through Relationship r2. ”Assuming the knowledge graph contains the following triples: (“Type 2\nDiabetes”, “causes”, “High Blood Sugar”), (“High Blood Sugar” , “leads to” , “Kidney Disease”), the con-\nversion to text would be: “Type 2 Diabetes reaches High Blood Sugar through causes, and reaches Kidney\nDisease through leads to.”\n\nAfter converting the path into text, the pre-trained BERT model M is used to transform the text Tp into\na vector representation kp.\n\n(2) Text Vectorization Model Selection (BERT)\nThe input text Tp is first tokenized by BERT, splitting the input text into smaller subword units. For\nexample, the input text “Type 2 diabetes passed causes to high blood sugar, pass leads to Kidney disease”\nmight be tokenized into subwords like “Type 2”, “diabetes”, “pass”, “causes”, “to”, “Kidney disease”, “to”,\nand so on.Subsequently, each token is converted into an ID from BERT’s vocabulary. After tokenization,\nthe next step involves encoding, where the token ID sequence is transformed into embedding vectors. These\nembedding vectors are then fed into BERT’s multi-layer Transformer encoder, effectively capturing the\ncontextual relationships and dependencies between the tokens. The formula for this process is as follows:\n\nfBERT : xp = fBERT (TP)\n(4)\n\nWhere:\n\nTp is the input text sequence.\nxp is the text vector representation output by the BERT model.\nThe function fBERT transforms the text sequence Tp into its vector representation xp. Here, xp contains\nthe semantic information of the input text Tp.\n\nThe BERT model outputs the vector representation of the text Tp as:\n\nkp = M (xp)\n(5)\n\nHere, xp is the vector representation obtained by processing the input text sequence Tp through the\nBERT model. It captures the semantic information of the input text.M is an additional mapping function\nthat takes xp as input and further processes it. kp is the final text vector representation obtained after\nprocessing by the mapping function M.\n\n(3) Output Vector Extraction\nIn the text vectorization model selection mentioned earlier, we used the BERT model to convert the\ninput text sequence Tp into the vector representation xp. During this process, we typically choose to use\nthe special token[CLS], and its corresponding vector is used as the overall representation of the entire input\ntext. This comprehensive representation is denoted as kp[0].\n\n4.3\nPrompt Template\n\n(1) Construction of Prompt Template\n\nTo effectively utilize the BERT model for text vectorization, we first need to preprocess the original\ninput text x to construct a proper prompt template Template (x) that meets the input format requirements\nof the BERT model.This prompt template will generate a text x′ that contains special tokens and specific\nvocabulary.The text x′ contains special tokens such as [MASK], soft tokens, and other relevant vocabulary.\n\n6\n\nThese elements help the model focus on specific parts of the input and guide the prediction process, enhancing\nthe performance of tasks like classification or inference.\n\nFor example:\nOriginal input text x: “Type 2 diabetes is a chronic metabolic disease.”\nPrompt template Template (x): “Type 2 diabetes is a[MASK]type[SOFT]disease.”\nGenerated preprocessed text x′: “Type 2 diabetes is a[MASK]type[SOFT]disease.”\n(2)Expression of Template Conversion\n\nx′ = Template (x) = [w1, soft, w2, mask , w3, . . .]\n(6)\n\nHere, wi represents either words from the original text or other words added based on the context.\nSuppose we want to convert the original text x into the template x′. This can be achieved by inserting\nspecial tokens and soft labels. A specific example is as follows:\n\nOriginal input text x: “Type 2 diabetes is a chronic metabolic disease.”\nConverted preprocessed text x′: “Type 2 diabetes is a[MASK]type[SOFT]disease.”\nIt can be represented as:\n\nx′ = Template (x) = [“Type 2 diabetes”, soft, “is a”, mask, “type”, soft, “disease”.]\n\n(3) Vector Representation and Processing\nUsing the pre-trained model M , the preprocessed text x′ is transformed into a set of vectors {k1, ksoft , k2, kmask , k3, . . .}.\nEach vector ki corresponds to a word or token in the preprocessed text x′, where:\n\nksoft is the vector corresponding to the soft token.\nkmask is the vector corresponding to the mask token.\nFor example, for the original input text x: “Type 2 diabetes is a chronic metabolic disease.”, the generated\nvector set can be explained as follows:\n\nk1 : The vector corresponding to the first word in the original text, “Type 2 diabetes”.\nksoft : The vector corresponding to the soft token.\nk2 : The vector corresponding to the second word in the original text, “is a”.\nkmask : The vector corresponding to the mask token.\nk3 : The vector corresponding to the third word in the original text, “disease”.\nOther vectors follow similarly, with each vector representing the respective words or tokens in the pre-\nprocessed text.\n\n(4) Vector Processing\nThe formula for replacing the original ksoft vector with the average of ksoft and other related vectors ki\nis as follows:\n\nknew\n\nsoft =\n1\nn + 1\n\nksoft +\n\nn\nX\n\ni=1\n\nki\n\n!\n\n(7)\n\nWhere: knew\n\nsoft is the updated ksoft vector,\nksoft is the original soft token vector,\nki represents related vectors (e.g., corresponding to related tokens or words),\nn is the number of related vectors used in the calculation.\nFinally, after replacing the original ksoft with knew\n\nsoft , we obtain the updated vector set:\n\nn\n\nk1, knew\n\nsoft , k2, kmask , k3, . . .\n\no\n\n,\nwhich will be used in the next steps of the model processing.\n\n4.4\nPrediction\n\nThe text x′ containing the mask and the new soft token is input into a pre-trained language model for\nforward inference. This produces representations for each token. The representation at the mask position is\nthen used for a verbalizer prediction.\n\n7\n\nGiven the modified input x′, it is formalized as:\n\nx′ = [w1, softnew , w2, mask , w3, . . .]\n(8)\n\nFeed x′ into the pre-trained language model M, and perform forward inference to obtain the vector\nrepresentations for each token:\n\n{k1, knew\n\nsoft , k2, kmask , k3, . . .}\n(9)\n\nExtract the representation kmask of the mask token from the model output.\nUse a verbalizer function V to map kmask to a specific vocabulary term. The Verbalizer V is a mapping\nfrom the vector space to the vocabulary, typically used to convert the model’s predicted vector into a specific\nword.\n\npredicted word = V (kmask )\n(10)\n\nThe specific steps are as follows:\n(1) Calculate the similarity between kmask and the embedding vectors of each word in the vocabulary to\nobtain a probability distribution. For example, if the embedding vector for each word in the vocabulary is\nei, then the probability distribution is given by:\n\nsimilarity = kmask · ei\n(11)\n\n(2) Based on the computed similarities, select the word with the highest probability as the prediction\nresult.\n\n5\nExperimental settings\n\n5.1\nDatasets\n\nIn this paper, experiments were conducted on the CHIP-CTC, IMCS-V2-NER, and KUAKE-QTR datasets.\nCHIP-CTC, one of the experimental datasets, originates from a bench-marking task released at the CHIP2019\nconference. All text data is sourced from real clinical trials, including 22,962 entries in the training set,\n7,682 entries in the validation set, and 10,000 entries in the test set. The dataset is available at https:\n//github.com/zonghui0228/chip2019task3.\n\nThe IMCS-V2-NER dataset, used as another experimental dataset, comes from the Named Entity Recog-\nnition task in the IMCS2 dataset developed by the School of Data Science at Fudan University. It includes\n2,472 entries in the training set, 833 entries in the validation set, and 811 entries in the test set. The dataset\nis available at https://github.com/lemuria-wchen/imcs21.\n\nThe KUAKE-QTR dataset, used as another experimental dataset, includes 24,174 entries in the training\nset, 2,913 entries in the validation set, and 5,465 entries in the test set. The dataset is available at https:\n//tianchi.aliyun.com/dataset/95414.\n\nTable 1: Datasets\nNumber of samples / dataset\nCHIP-CTC\nIMCS-V2-NER\nKUAKE-QTR\nNumber of training samples\n22962\n2472\n24174\nNumber of validation samples\n7682\n833\n2913\nNumber of test samples\n10000\n811\n5465\n\n8\n\n5.2\nBaseline\n\nWhen evaluating our proposed method, we established a comprehensive set of baseline models to ensure\nrigorous and fair comparison. These baselines were selected to represent robust benchmarks in the field,\nincluding both traditional machine learning algorithms and advanced deep learning techniques.\n\nSVM: Support Vector Machines (SVM) differentiate between classes by finding the optimal hyperplane,\neffectively handling both linearly separable and non-linearly separable problems. This classifier uses kernel\ntechniques to process text data, enabling efficient identification and classification of complex text patterns\nin tasks such as sentiment analysis and spam detection.\n\nCNN: Convolutional Neural Networks (CNNs) extract local features from text data using convolutional\nlayers in text classification tasks. These local features capture key semantic information within sentences or\ndocuments, helping the model understand and classify the text content. This ability of CNNs is particularly\nwell-suited for scenarios where quick and effective identification of key information from text is required.\n\nRNN: Recurrent Neural Networks (RNNs) are particularly well-suited for text classification tasks due to\ntheir ability to process sequential text data and capture long-term dependencies between words. This allows\nRNNs to understand contextual information within the text, leading to more accurate predictions of text\ncategories, such as sentiment or topic classification.\n\nBiLSTM: Bidirectional Long Short-Term Memory (BiLSTM) networks combine both forward and back-\nward LSTMs, allowing them to consider both preceding and succeeding contextual information in the text.\nThis structure makes BiLSTMs particularly effective for text classification tasks as they can capture tem-\nporal dependencies in the text data comprehensively. By doing so, BiLSTMs provide a deeper semantic\nunderstanding, resulting in higher accuracy across various text classification scenarios.\n\nAttention: In text classification tasks, the Attention mechanism enables the model to focus on key parts\nof the text, enhancing its understanding of the overall content’s importance. By assigning different weights\nto various words or phrases, it emphasizes the information most influential for the classification task.\n\nBiRNN: Bidirectional Recurrent Neural Networks (BiRNN) combine both forward and backward RNNs,\nallowing them to consider contextual information from both directions in a text sequence. This structure\nenables BiRNNs to better capture long-term dependencies in text data, thereby enhancing classification\nperformance.\nIt is particularly well-suited for tasks that require a comprehensive understanding of text\nsemantics, such as sentiment analysis and topic classification.\n\nBERT: BERT (Bidirectional Encoder Representations from Transformers) plays a crucial role in text\nclassification tasks. By utilizing pre-trained models to understand the semantics and context of text, and\nthrough fine-tuning techniques, BERT can capture rich textual features and improve classification accu-\nracy. Its bidirectional encoding and context-aware capabilities enable BERT to excel across various text\nclassification scenarios.\n\nThe inclusion of these baselines aims to provide a clear reference point for evaluating the performance\nof our new method. By comparing with these established models, we aim to demonstrate the advancements\nof our approach relative to existing solutions. Bench-marking against these well-established models helps\nhighlight scenarios where our method offers superior performance, thereby validating its effectiveness and\nefficiency in addressing the problem at hand.\n\n6\nResults and Analysis\n\nThis section presents our experimental results and provides an analysis of these results.\nTo ensure the\nreliability of the experiments, we repeated each experiment three times and used the average values as the\nfinal results.\n\n6.1\nComparison Experiments\n\nThe results indicate that as the complexity of the models increases, the accuracy improves accordingly across\ndifferent datasets. SVM, as a classical machine learning model, can handle linearly separable data, but it\n\n9\n\nTable 2: Comparison Experiment Results\nKUAKE-QTR\nIMCS-V2-NER\nCHIP-CTC\nP\nR\nF1\nP\nR\nF1\nP\nR\nF1\nSVM\n0.53\n0.48\n0.49\n0.41\n0.40\n0.41\n0.45\n0.19\n0.23\nCNN\n0.56\n0.50\n0.38\n0.65\n0.60\n0.65\n0.65\n0.61\n0.60\nRNN\n0.75\n0.60\n0.62\n0.73\n0.70\n0.72\n0.71\n0.72\n0.71\nBiLSTM\n0.85\n0.80\n0.82\n0.76\n0.82\n0.82\n0.85\n0.78\n0.74\nAttention\n0.67\n0.50\n0.55\n0.69\n0.65\n0.67\n0.67\n0.80\n0.65\nBiRNN\n0.82\n0.78\n0.79\n0.74\n0.72\n0.74\n0.74\n0.73\n0.74\nBERT\n0.94\n0.90\n0.94\n0.96\n0.95\n0.96\n0.92\n0.91\n0.92\nOurs\n0.96\n0.92\n0.94\n0.96\n0.94\n0.95\n0.94\n0.91\n0.93\n\nstruggles to capture more complex relationships when datasets have intricate features and patterns. CNN\nperforms better than SVM on the CHIP-CTC, IMCS-V2-NER, and KUAKE-QTR datasets, as it excels\nat extracting local key information compared to SVM.The experimental results indicate that although the\naccuracy improves compared to SVM, the overall performance remains relatively low. CNNs show limited\neffectiveness in handling natural language tasks, particularly in capturing long-range dependencies. The\nAttention mechanism proves to be more effective at focusing on crucial parts of the input sequence, thereby\nenhancing the model’s performance with sequential data. Compared to CNNs, Attention provides greater\nflexibility in highlighting key aspects of the data, resulting in improved accuracy. Additionally, BiRNNs ex-\nhibit significantly improved performance across various datasets. Unlike traditional RNNs, BiRNNs utilize\ntwo separate RNNs—forward RNN and backward RNN—to process the input sequence, which contributes\nto their superior performance.BiRNN addresses the limitation of traditional RNNs, which can only utilize\npast context and cannot leverage future context. By incorporating bidirectional processing, BiRNNs offer\nenhanced context understanding and feature extraction capabilities. The bidirectional feature extraction\nenables BiRNNs to better capture complex patterns and semantic relationships within sequences, thus im-\nproving the model’s predictive performance.\n\nIn comparison, BiLSTM further enhances these capabilities by employing LSTM units with gating mech-\nanisms that effectively mitigate the vanishing gradient problem. This allows BiLSTM to capture long-range\ndependencies and bidirectional context more effectively. Experimental results demonstrate that BiLSTM\nachieves higher accuracy than BiRNN, highlighting its advantages in handling complex sequence processing\ntasks.Compared to BiLSTM and other models, BERT leverages the self-attention mechanism in the Trans-\nformer architecture to simultaneously consider both left and right context information. Trained on extensive\ncorpora and fine-tuned for specific tasks, BERT’s multi-layer self-attention mechanism captures deeper and\nmore nuanced features. This results in superior feature extraction capabilities compared to RNNs, BiRNNs,\nand BiLSTMs, making BERT more effective in understanding and processing complex textual data.\n\nFrom the last row of the table, it is evident that our method achieved the best performance across all four\ndatasets. This demonstrates the feasibility and effectiveness of our approach. Furthermore, it highlights the\nsignificant impact of integrating medical knowledge into the model through the prompt-learning framework,\nwhich notably enhances model performance.\n\n6.2\nAblation Study\n\nThis section aims to analyze the effectiveness of each module in our proposed method. To achieve this, we\nfirst remove the knowledge representation component from our method.As seen in the first row of Table 3,\nremoving the knowledge representation results in a significant drop of 0.2 in the F1 score. This is because\nknowledge representation is a core component of our method, which injects structured knowledge obtained\nfrom the knowledge graph into the language model, thereby enhancing the model’s understanding of medical\ndomain knowledge and improving performance on medical diagnostic tasks.\n\nSubsequently, we modified the prompt template, changing it to: “The characteristics of Type 2 Diabetes\n\n10\n\nFigure 2: Performance of Different Benchmark Mod-\nels and the Proposed Model on the KUAKE-QTR\nDataset\n\nFigure 3: Performance of Different Benchmark Mod-\nels and the Proposed Model on the IMCS-V2-NER\nDataset\n\nFigure 4: Performance of Different Benchmark Mod-\nels and the Proposed Model on the CHIP-CTC\nDataset\n\nFigure 5:\nAccuracy Comparison of Eight Models\nAcross Three Datasets\n\ninclude [MASK] nature, and it is also manifested as [SOFT] disease.”From rows 2 to 4 of Table 3, it can be\nobserved that the prompt template used in our method achieves the best performance, while other prompt\ntemplates do not perform as well. We believe this may be due to the presence of excessive or irrelevant words\nin the prompt templates, which could introduce noise into the language model’s reasoning process.\n\nFinally, we experimented with the impact of different prediction words on the model’s inference results.\nAs shown in the last three rows of the table, inappropriate prediction words can severely mislead the model’s\nreasoning, leading to a significant decrease in the final disease diagnosis results.\n\n6.3\nModel Interpretability Study\n\nThis section aims to analyze the interpretability of the model.\nUnlike general text classification tasks,\nin disease diagnosis tasks, users are additionally concerned with the interpretability of the results.\nAn\nunexplainable prediction result is unacceptable to users. Therefore, we conduct an analysis of the model’s\ninterpretability, using clinical case examples from Table X.It can be observed that during the knowledge\nretrieval phase, the following knowledge was extracted from the clinical case: “Type 2 diabetes is a common\nchronic disease,” “its main feature is persistently elevated blood sugar levels,” “polydipsia, polyphagia, and\n\n11\n\nTable 3: Ablation Experiment Results\n\nP\nR\nF1\nOur method\n0.93\n0.92\n0.91\nRemove knowledge\n0.90\n0.88\n0.89\nTemplate 1\n0.89\n0.84\n0.86\nTemplate 2\n0.90\n0.82\n0.85\nTemplate 3\n0.88\n0.84\n0.86\nVerbalizer 1\n0.92\n0.91\n0.91\nVerbalizer 2\n0.91\n0.90\n0.90\nVerbalizer 3\n0.90\n0.87\n0.89\n\npolyuria are common symptoms,” and “high blood sugar can lead to kidney disease.” From this knowledge,\nwe can identify the key pieces of information from the clinical case that are related to the final prediction\nresult. In other words, we can clearly understand which pieces of knowledge led the model to make the\ncurrent prediction.\n\n7\nConclusion\n\nIn this paper, we propose a knowledge-enhanced disease diagnosis method based on a prompt learning\nframework. This method leverages an external knowledge graph to retrieve relevant knowledge from clinical\ncases and then encodes this structured knowledge into prompt templates. By incorporating this encoded\nknowledge, the language model’s understanding of the task is improved, resulting in more accurate disease\ndiagnosis outcomes. Experimental results demonstrate that the proposed method effectively enhances the\nperformance of language models in disease diagnosis tasks. Additionally, the model exhibits strong inter-\npretability, providing users with supporting evidence related to the diagnostic results.\n\nIn the future, we will explore additional methods for knowledge injection.\nAdditionally, we plan to\ninvestigate more advanced knowledge editing techniques to integrate medical knowledge into the reasoning\nprocess of language models.\n\nReferences\n\n[1] K.M. Aamir, L. Sarfraz, M. Ramzan, et al. A fuzzy rule-based system for classification of diabetes.\n\nSensors, 21(23):8095, 2021.\n\n[2] P. Branco, L. Torgo, and R.P. Ribeiro. A survey of predictive modeling on imbalanced domains. ACM\n\nComputing Surveys, 49(2):31, 2016.\n\n[3] X.R. Ge, R.D. Williams, and J.A. Stankovic. Dkec: domain knowledge enhanced multi-label classifica-\n\ntion for electronic health record. arXiv preprint arXiv:2310.07059, 2023.\n\n[4] S. Ghimire and H.N. Dhungana. Statistical modeling for the prediction of infectious disease dissemina-\n\ntion with special reference to covid-19 spread. Front Public Health, 9:1–3, 2021.\n\n[5] H. He and E.A. Garcia. Learning from imbalanced data. IEEE Transactions on Knowledge and Data\n\nEngineering, 21(9):1263–1284, 2009.\n\n[6] M. Hu, J. Yang, Y. Yang, X. Chen, Y. Sun, X. Shen, X. Wang, T. Yu, Y. Mei, L. Xiao, and W. Cheng.\n\nDisease prediction model based on dynamic sampling and transfer learning.\nJournal of Computer\nResearch and Development, 42(10):2339–2354, 2019.\n\n12\n\n[7] W.X. Liao, B. Zeng, et al. An improved aspect-category sentiment analysis model for text sentiment\n\nanalysis based on roberta. Applied Intelligence, 51(6):3522–3533, 2021.\n\n[8] F. Luo, Y. Zhang, and X.L. Wang. Imas++: an intelligent medical analysis system enhanced with deep\n\ngraph neural networks. In Proceedings of the 30th ACM International Conference on Information &\nKnowledge Management, pages 4754–4758, USA, 2021. ACM Press.\n\n[9] F. Luo, Y. Zhang, and X.L. Wang. Imas++: an intelligent medical analysis system enhanced with deep\n\ngraph neural networks. In Proceedings of the 30th ACM International Conference on Information &\nKnowledge Management, pages 4754–4758, USA, 2021. ACM Press.\n\n[10] X. L¨u, Q. Chen, Z. Zhao, et al. Research on sleep quality evaluation and disease diagnosis based on\n\nstatistical classification models. Value Engineering, 37(22):273–275, 2018.\n\n[11] C. Ma, C.G. Pan, Z. Ye, et al. Gout staging diagnosis method based on deep reinforcement learning.\n\nProcesses, 11(8):2450, 2023.\n\n[12] Aytu˘g Onan. Hierarchical graph-based text classification framework with contextual node embedding\n\nand bert-based dynamic fusion. J. King Saud Univ. Comput. Inf. Sci., 35:101610, 2023.\n\n[13] Aytu˘g Onan. Hierarchical graph-based text classification framework with contextual node embedding\n\nand bert-based dynamic fusion. J. King Saud Univ. Comput. Inf. Sci., 35:101610, 2023.\n\n[14] C. Qu and J. Bi.\nApplication of association rules based on apriori algorithm in disease diagnosis.\nInformation and Computer (Theoretical Edition), 2015(16):8–9+11, 2015.\n\n[15] C. Raffel, N. Shazeer, et al. Exploring the limits of transfer learning with a unified text-to-text trans-\n\nformer. Journal of Machine Learning Research, 21(2):1–14, 2020.\n\n[16] J.A. Sanz, M. Galar, A. Jurio, et al. Medical diagnosis of cardiovascular diseases using an interval-valued\n\nfuzzy rule-based classification system. Applied Soft Computing, 20:103–111, 2014.\n\n[17] Shyni Sharaf and V.S. Anoop. An analysis on large language models in healthcare: A case study of\n\nbiobert. ArXiv, abs/2310.07282:n. pag., 2023.\n\n[18] E.H. Shortliffe. Computer-based medical consultations: Mycin. Elsevier, 85(6):243–260, 1976.\n\n[19] H. Tian and C. Xu. Research on medical short text classification algorithm based on bert model. Journal\n\nof Ili Normal University (Natural Science Edition), 15(04):50–57, 2021.\n\n[20] L. Xu, D. Li, H. Zhang, et al. Research on medical text classification based on neural networks. Computer\n\nEngineering and Science, 45(06):1116–1122, 2023.\n\n13",
+  "chunks": [
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.4,
+        130.0,
+        515.6,
+        145.3
+      ],
+      "text": "A Knowledge-Enhanced Disease Diagnosis Method Based on"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        166.0,
+        151.9,
+        446.0,
+        167.2
+      ],
+      "text": "Prompt Learning and BERT Integration"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        234.6,
+        184.5,
+        377.4,
+        195.1
+      ],
+      "text": "Zhang Zheng Wu Hengyang"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        90.9,
+        208.6,
+        521.2,
+        219.2
+      ],
+      "text": "(Shanghai Polytechnic University, School of computer and Information Engineering,"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        260.8,
+        220.5,
+        351.2,
+        231.1
+      ],
+      "text": "Shanghai 201209)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        285.7,
+        258.5,
+        326.3,
+        266.4
+      ],
+      "text": "Abstract"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        96.9,
+        274.1,
+        515.2,
+        391.6
+      ],
+      "text": "This paper proposes a knowledge-enhanced disease diagnosis method based on a prompt learning\nframework. The method retrieves structured knowledge from external knowledge graphs related to clinical\ncases, encodes it, and injects it into the prompt templates to enhance the language model’s understanding\nand reasoning capabilities for the task.\nWe conducted experiments on three public datasets: CHIP-\nCTC, IMCS-V2-NER, and KUAKE-QTR. The results show that the proposed method significantly\noutperforms existing models across multiple evaluation metrics, with an F1 score improvement of 2.4%\non the CHIP-CTC dataset, 3.1% on the IMCS-V2-NER dataset, and 4.2% on the KUAKE-QTR dataset.\nAdditionally, ablation studies confirmed the critical role of the knowledge injection module, as the removal\nof this module resulted in a significant drop in F1 score. The experimental results demonstrate that the\nproposed method not only effectively improves the accuracy of disease diagnosis but also enhances the\ninterpretability of the predictions, providing more reliable support and evidence for clinical diagnosis."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        400.9,
+        536.1,
+        409.8
+      ],
+      "text": "Keywords: Knowledge Enhancement; Disease Diagnosis; Prompt Learning; BERT; Knowledge Graph"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        430.8,
+        185.1,
+        443.6
+      ],
+      "text": "1\nIntroduction"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        455.7,
+        540.1,
+        572.1
+      ],
+      "text": "Disease diagnosis is the process of systematically identifying and confirming a patient’s illness. It involves\nanalyzing the patient’s symptoms, medical history, physical examination results, and data obtained from\nvarious medical tests, such as laboratory tests and imaging studies. The purpose of disease diagnosis is to\ndetermine the cause of the illness, thereby guiding physicians in selecting appropriate treatment methods\nand increasing the patient’s chances of recovery. Disease diagnosis holds critical importance in medicine. It\nserves as the foundation for formulating treatment plans, allowing doctors to prescribe targeted treatment\nregimens and avoiding misdiagnosis and over-medication. Moreover, accurate diagnosis helps prevent further\ndeterioration and spread of diseases, particularly in the control of infectious diseases. On the other hand,\ndisease diagnosis can enhance the efficiency of medical resource utilization, reduce unnecessary tests and\ntreatments, and lower healthcare costs."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        575.2,
+        540.1,
+        703.6
+      ],
+      "text": "Initially, people primarily relied on doctors’ experience and knowledge for diagnosis, using methods\nsuch as patient interviews, physical examinations, and laboratory tests.\nHowever, this simple and me-\nchanical approach clearly could not produce optimal diagnostic results. To address issues of subjectivity,\ntime consumption, and risks of misdiagnosis or missed diagnosis, knowledge engineering methods were later\nadopted[14]. These methods utilize rule-based matching techniques to determine text categories.However, in\nrecent years, with the rapid development of technologies such as big data and cloud computing, the internet\nhas experienced an explosive growth in information. The vast amount of textual data has posed significant\nchallenges to traditional classification methods. In response to this, efforts have been made to develop new\nalgorithms and models that integrate multi-source information, including clinical data, medical imaging, and\nbiomarkers, to enhance the accuracy and reliability of diagnoses.For example, Luo et al.[8] proposed a new\nmulti-modal heterogeneous graph model to represent medical data, which effectively addresses the challenge"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "1"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        10.9,
+        213.4,
+        37.6,
+        560.0
+      ],
+      "text": "arXiv:2409.10403v1  [cs.CL]  16 Sep 2024"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        93.2,
+        540.0,
+        114.0
+      ],
+      "text": "of label allocation within the same cluster. This model enables more precise diagnostic targeting, improving\nthe accuracy of diagnosis."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        117.1,
+        540.1,
+        221.6
+      ],
+      "text": "In addition, with the rapid advancement of artificial intelligence and natural language processing tech-\nnologies, the use of deep learning models for text classification to assist in disease diagnosis has become\na significant area of research.Among them, the BERT model, as a powerful natural language processing\ntool, has demonstrated outstanding performance in many text classification tasks.Onan et al.[12]proposed\nan innovative hierarchical graph-based text classification framework, which captures the complex relation-\nships between nodes through a dynamic fusion mechanism of contextual node embeddings and the BERT\nmodel.Although these methods have shown good performance in terms of classification accuracy and stabil-\nity, they still face many challenges in practical applications. The main issues are related to poor structured\nreasoning and low efficiency in medical data annotation."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        224.7,
+        540.1,
+        353.1
+      ],
+      "text": "To address this issue, this paper proposes an integrated approach that combines pre-trained language\nmodels with knowledge graphs for extracting and processing structured knowledge from clinical texts, which\nis then applied to disease prediction tasks. Experimental results show that the proposed method achieves\nsuperior performance on public datasets for disease diagnosis.In addition, experiments have demonstrated\nthat knowledge injection based on prompt learning effectively guides language models in acquiring relevant\nmedical knowledge, thereby enhancing reasoning performance. Through this method, we achieved the con-\nversion from raw text to high-quality semantic vectors, and mapped these vector representations to specific\nvocabulary using a function.This method not only enhances the semantic representation capabilities of the\ntext but also provides rich contextual information and structured knowledge support for disease prediction,\nthereby improving the model’s performance and reliability in practical applications. The following sections\nof this paper will provide a detailed explanation of the implementation steps and experimental results."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        373.4,
+        190.4,
+        386.2
+      ],
+      "text": "2\nRelated work"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        398.3,
+        540.1,
+        490.8
+      ],
+      "text": "The continuous advancement of information technology has driven the development of intelligent clinical\ndecision support systems. The widespread application of machine learning models has significantly improved\nthe effectiveness of these systems, particularly in the field of disease prediction. The evolution of these models\nhas gone through several stages: from the early expert rule-based models, to models based on statistical\nanalysis and case-based reasoning, and finally to the current advanced models utilizing machine learning\nand deep learning techniques[6].At the same time, breakthroughs in the field of natural language processing\n(NLP) have introduced innovative tools and techniques, opening up new perspectives for disease diagnosis\nand providing unprecedented possibilities."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        507.8,
+        206.5,
+        518.4
+      ],
+      "text": "2.1\nDisease Diagnosis"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        527.6,
+        540.1,
+        703.8
+      ],
+      "text": "In these early disease diagnosis methods, rule-based research primarily relied on the analysis of medical\nliterature and case data. Expert rule-based disease diagnosis methods involved the collection of expert di-\nagnostic experiences to form disease diagnosis pathways, thus creating expert systems. A typical example\nof such an expert system is the MYCIN expert system[18], developed by Shortliffe in 1976, which became a\nfoundational model for many subsequent expert systems in the medical field.However, many techniques are\nunable to explain the processes involved in disease monitoring and data inference. To address this, Aami and\nSarfraz[1] proposed a fuzzy rule-based diabetes classification system, which combines fuzzy logic with the\ncosine amplitude method. They developed two fuzzy classifiers, and the proposed model demonstrated high\npredictive accuracy.Sanz et al. [16]further developed a new approach based on the Fuzzy Rule-Based Classi-\nfication System (FRBCS) by integrating it with Interval-Valued Fuzzy Sets (IV-FRBCS). They validated the\napplicability and effectiveness of this method in medical diagnostic classification problems, demonstrating\nits potential in improving diagnostic accuracy in complex medical scenarios.With the accumulation of large-\nscale clinical data, statistical analysis has become an important method for disease diagnosis. Researchers\nuse statistical analysis to uncover potential correlations between patient characteristics and medical indica-\ntors, thereby providing new perspectives and approaches for disease prediction and diagnosis. As a result,"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        93.2,
+        540.1,
+        185.7
+      ],
+      "text": "statistically based disease diagnosis methods have become increasingly significant in medical research and\npractice.Lv et al. [10]developed a multi-classification and disease diagnosis model based on methods such\nas multinational logistic regression and discriminant analysis, focusing on factors like sleep quality. This\nclassification model can be utilized during the early stages of disease diagnosis to categorize different dis-\neases, aiding in the initial diagnostic process.Yadav et al.[4]discussed statistical modeling and prediction\ntechniques for various infectious diseases, addressing the issue of single-variable data related to infectious\ndiseases. They proposed fitting time series models and making predictions based on the best-fit model,\noffering a more accurate approach to forecasting the spread and development of infectious diseases."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        188.8,
+        540.1,
+        412.9
+      ],
+      "text": "Recently, neural network-based disease diagnosis methods have emerged and gradually become a hot topic\nof research. Researchers are focused on developing new algorithms and models that integrate multi-source\ninformation, such as clinical data, medical imaging, and biomarkers, to enhance the accuracy and reliability\nof diagnoses. These advancements aim to improve diagnostic capabilities by leveraging the power of deep\nlearning in processing complex medical data.Wang and Li employed machine learning methods, combined\nwith large-scale clinical databases, to develop a statistical-based disease prediction model. This model suc-\ncessfully achieved diagnostic predictions for multiple diseases, offering new insights into personalized disease\ndiagnosis. Their approach represents a significant advancement in tailoring diagnoses to individual patient\ndata.On the other hand, to address the challenge of assigning specific stages in the diagnosis of clinical dis-\neases with long courses and staging characteristics, Ma et al.[11] proposed a gout staging diagnosis method\nbased on deep reinforcement learning. They first used a candidate binary classification model library to ac-\ncurately diagnose gout, and then refined the binary classification results by applying predefined medical rules\nfor gout diagnosis. Additionally, some scholars have integrated diagnostic rules into deep neural networks\nfor bladder cancer staging, significantly mitigating the drawback of cancer staging methods based on deep\nconvolutional neural networks that tend to overlook clinicians’ domain knowledge and expertise.Additionally,\nto address the impact of imbalanced medical record samples on the training and predictive performance of\ndisease prediction models, the academic community has proposed various solutions for training models on\nsmall and imbalanced datasets [11-12]. These methods aim to improve model robustness and accuracy when\nfaced with limited or skewed data distributions, which is a common challenge in medical data analysis."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        416.0,
+        540.1,
+        580.2
+      ],
+      "text": "However, despite the numerous advantages brought by neural network-based disease diagnosis methods,\nthere are still some shortcomings. First, the aforementioned methods often require large amounts of labeled\ndata for training, and annotating medical data typically demands significant time and effort from expert\nphysicians, making it costly and time-consuming. Second, due to the complexity and diversity of medical\ndata, existing machine learning models may struggle to adapt well to various diseases and clinical scenarios,\nleading to insufficient generalization capability of the models.Through further reading and research, it was\nfound that many scholars have proposed different improvement methods to address this challenge.For exam-\nple, Luo et al.[9] first proposed a new multi-modal heterogeneous graph model to represent medical data,\nwhich helps address the label allocation challenges within the same cluster, enabling more precise target-\ning of desired medical information.At the same time, R.D. et al. proposed a domain knowledge-enhanced\nmulti-label classification (DKEC) method for electronic health records, addressing the issue of previous work\nneglecting the incorporation of domain knowledge from medical guidelines. They introduced a label atten-\ntion mechanism and a simple yet effective group training method based on label similarity[3].This method\ngreatly improves applicability to minority (tail) class label distributions."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        597.9,
+        416.4,
+        608.5
+      ],
+      "text": "2.2\nApplication of the BERT Model in Disease Diagnosis"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        617.7,
+        540.1,
+        698.3
+      ],
+      "text": "BERT (Bidirectional Encoder Representations from Transformers), proposed by Google in 2018, is an ad-\nvanced pre-trained natural language processing (NLP) model. This model has achieved state-of-the-art re-\nsults in various NLP tasks, including but not limited to text classification, named entity recognition (NER),\nand question-answering systems (QA).Recently, the research community has begun exploring the potential\nof the BERT model in the medical field. By integrating multi-source information such as clinical texts and\nmedical literature, the BERT model can absorb and learn rich medical knowledge, thereby providing more\nprecise auxiliary information in the disease diagnosis process. The bidirectional contextual modeling capa-"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 3,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        93.2,
+        540.1,
+        114.0
+      ],
+      "text": "bility of the BERT model gives it a significant advantage in understanding the complex contexts of medical\ntexts, offering comprehensive informational support for disease diagnosis."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        117.1,
+        540.1,
+        245.5
+      ],
+      "text": "In the research on medical named entity recognition algorithms, Tian et al. [19]first proposed a method\nbased on pre-trained language models. This method utilizes the BERT model to generate sentence-level\nfeature vector representations of short text data and combines it with recurrent neural networks (RNN) and\ntransfer learning models to classify medical short texts.Onan et al.[13] proposed an innovative hierarchical\ngraph-based text classification framework to enhance the performance of text classification tasks.\nThis\nframework effectively captures the complex relationships between nodes in the hierarchical graph through a\ndynamic fusion mechanism of contextual node embeddings and the BERT model.Xu et al.[20] developed a\nmedical text classification model (CMNN) that combines BERT, convolutional neural networks (CNN), and\nbidirectional long short-term memory networks (BiLSTM) to address the efficiency and accuracy challenges\nin medical text classification. This model showed improvements in evaluation metrics such as accuracy,\nprecision, recall, and F1 score compared to traditional deep learning models."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        248.6,
+        540.1,
+        317.2
+      ],
+      "text": "As advanced NLP technologies gradually penetrate the medical field, the BioBERT model has emerged.\nThis model is specifically optimized for the biomedical domain, demonstrating significant advantages in the\nunderstanding and processing of medical texts.Sharaf et al.[17]provided a detailed analysis and overview of\na systematic BioBERT fine-tuning method aimed at meeting the unique needs of the healthcare field. This\napproach includes annotating data for medical entity recognition and classification tasks, as well as applying\nspecialized preprocessing techniques to handle the complexity of biomedical texts."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        320.3,
+        540.0,
+        400.9
+      ],
+      "text": "Recently, pre-trained language models have achieved significant success in many question-answering\ntasks[19-20].\nHowever, while these models encompass a wide range of knowledge, they perform poorly\nin structured reasoning. Additionally, considering the previously mentioned issues, such as the low efficiency\nof medical data annotation, these limitations pose further challenges.This paper aims to enhance structured\nreasoning using knowledge graphs and leverage the BERT model’s outstanding performance in text classifica-\ntion tasks. The primary focus of this research is on how to effectively utilize language models and knowledge\ngraphs for reasoning, thereby achieving the goal of significantly improving disease prediction accuracy."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        422.0,
+        215.9,
+        434.7
+      ],
+      "text": "3\nTask formulation"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        446.8,
+        540.0,
+        503.5
+      ],
+      "text": "Given clinical information and electronic medical records of a patient, where wi represents the i-th word in\nthe text and N represents the total number of words, this research aims to predict the disease type ˆy that\nthe patient has based on the content of x.Therefore, this task can be represented as learning a model f(·)\nwith parameters θ.Given an input x, f(x; θ) outputs a predicted result ˆy ∈Y. Here, Y is the set of labels for\nall candidate disease types."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        506.6,
+        540.0,
+        551.3
+      ],
+      "text": "This paper utilizes prompt learning to accomplish the task, converting it from a classification problem\ninto a language modeling problem. The original classification problem is formulated as fitting Y = P(X; θ).\nThe transformed language modeling problem is formulated as fitting Y = (T(X); θ), where T(X) represents\nthe prompt template used to encapsulate the original text into a new input."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        572.4,
+        188.9,
+        585.1
+      ],
+      "text": "4\nMethodology"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        597.9,
+        224.8,
+        608.5
+      ],
+      "text": "4.1\nKnowledge Retrieval"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        617.6,
+        540.1,
+        686.2
+      ],
+      "text": "Clinical texts contain many conceptual and structured forms of knowledge, such as symptoms, diagnoses,\nand treatment plans. Knowledge retrieval is capable of identifying and extracting key medical concepts and\nrelationships.For example, “Type 2 diabetes” is a common chronic disease, characterized primarily by persis-\ntently elevated blood glucose levels. The diagnostic criteria include fasting blood glucose and HbA1c levels.\nCommon symptoms include excessive thirst, hunger, frequent urination, weight loss, and fatigue.Through\nknowledge retrieval, it can extract structured knowledge such as causes, related complications, risk factors,"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 4,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        224.7,
+        290.0,
+        387.3,
+        298.9
+      ],
+      "text": "Figure 1: Method Structure Diagram"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        319.0,
+        540.1,
+        339.8
+      ],
+      "text": "and more. This type of knowledge plays an important auxiliary role in disease prediction. Therefore, this\npaper utilizes the following methods to achieve knowledge retrieval from the text:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        342.9,
+        540.0,
+        377.1
+      ],
+      "text": "Given the clinical text x of a patient, we process x by performing tasks such as tokenization and part-\nof-speech tagging, resulting in a set of vocabulary x = {w1, w2, . . . , wn}. First, we apply the named entity\nrecognition (NER) model fNER to identify the set of entities Ex = {e1, e2, . . . em}."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        275.7,
+        384.5,
+        540.0,
+        395.4
+      ],
+      "text": "Ex →fNER(x)\n(1)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        402.9,
+        540.0,
+        507.9
+      ],
+      "text": "Let the knowledge graph be G = (V, E), where the entity set is V = {v1, v2, ..vk}.\nV may include\nentities such as “Type 2 diabetes,” “hyperglycemia,” “insulin,” “weight gain,” etc. The edge set E may\ninclude relationships such as “is symptom,” “used for treatment,” “causes,” and others.Next, for each entity\nei extracted from the text, we find the corresponding entity vi in the knowledge graph. The key to this\nmatching process is determining whether ei and vi represent the same or similar concepts. This process\ncan be implemented using a similarity function sim = (ei, vi).\nThe entities ei and vi are considered a\nmatch when sim = (ei, vi) reaches a certain threshold θ. When the conditions ∀ei ∈Ex, ∃vi ∈GE and\n∀ei ∈Ex, ∃vi ∈GE : sim (ei, vi) ≥θ are satisfied, they are considered to represent the same or related\nentities."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        511.0,
+        540.0,
+        557.2
+      ],
+      "text": "Next, for each pair of matched entities, we search for all possible reasoning paths P in the knowledge\ngraph.\nRelationships in the knowledge graph can be represented in the form of triples (vi, r, vj), where\nvi, vj ∈G are entities, and r ∈GR is the relationship. The goal of inference is to find possible paths P from\nentity vi to vj."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        192.3,
+        558.3,
+        540.0,
+        568.6
+      ],
+      "text": "P (vi, v) = {(vi, r1, vi1) , (vi1, r2, vi) , . . . , (vin, rn, vj)}\n(2)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        574.6,
+        540.1,
+        667.1
+      ],
+      "text": "For each pair of matched entities (vi, vj), collect all possible reasoning paths P (vi, vj), thereby obtaining\nstructured knowledge between entities extracted from clinical texts. This knowledge is then utilized for\nfurther analysis and applications, such as disease prediction and relationship inference.For example, the\nentity extracted from the text et = “type 2 diabetes”, and the next step is to find the matching entity in\nthe knowledge graph vt = “Type 2 Diabetes”. If the similarity function sim (et, vk) ≥θ, they are considered\na match.Finding the path P: (“Type 2 Diabetes”, “causes”, “High Blood Sugar”) →(“High Blood Sugar”,\n“leads to”, “Kidney Disease”). Next, collect and record the path, constructing the reasoning chain from\n“Type 2 Diabetes” to “Kidney Disease”."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        234.3,
+        676.6,
+        540.0,
+        687.0
+      ],
+      "text": "Paths (vi, vj) = Uall valid P (vi, vj)\n(3)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        694.9,
+        427.2,
+        703.8
+      ],
+      "text": "Next, we will represent the structured knowledge along these reasoning paths."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 5,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        91.8,
+        260.2,
+        102.4
+      ],
+      "text": "4.2\nKnowledge Representation"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        111.6,
+        540.0,
+        132.4
+      ],
+      "text": "The reasoning paths from the collection are concatenated into a single text sequence. This concatenated\ntext is then represented as a vector k using a model."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        135.5,
+        540.0,
+        240.0
+      ],
+      "text": "(1) Reasoning Path Representation\nEach reasoning path P (gi, gj) is converted into a readable text sequence, with each path consisting of a se-\nries of triples (gi, r, gj). These triples can be transformed into text, where each triple is expressed in the form of\n“Entity 1 reaches Entity 2 through Relationship.”For example, given a reasoning path (g1, r1, g2) , (g2, r2, g3),\nit can be converted into the text: “Entity g1 reaches Entity g2 through Relationship r1, and g2 reaches En-\ntity g3 through Relationship r2. ”Assuming the knowledge graph contains the following triples: (“Type 2\nDiabetes”, “causes”, “High Blood Sugar”), (“High Blood Sugar” , “leads to” , “Kidney Disease”), the con-\nversion to text would be: “Type 2 Diabetes reaches High Blood Sugar through causes, and reaches Kidney\nDisease through leads to.”"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        243.1,
+        540.0,
+        264.8
+      ],
+      "text": "After converting the path into text, the pre-trained BERT model M is used to transform the text Tp into\na vector representation kp."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        267.0,
+        540.1,
+        359.5
+      ],
+      "text": "(2) Text Vectorization Model Selection (BERT)\nThe input text Tp is first tokenized by BERT, splitting the input text into smaller subword units. For\nexample, the input text “Type 2 diabetes passed causes to high blood sugar, pass leads to Kidney disease”\nmight be tokenized into subwords like “Type 2”, “diabetes”, “pass”, “causes”, “to”, “Kidney disease”, “to”,\nand so on.Subsequently, each token is converted into an ID from BERT’s vocabulary. After tokenization,\nthe next step involves encoding, where the token ID sequence is transformed into embedding vectors. These\nembedding vectors are then fed into BERT’s multi-layer Transformer encoder, effectively capturing the\ncontextual relationships and dependencies between the tokens. The formula for this process is as follows:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        253.7,
+        372.6,
+        540.0,
+        383.3
+      ],
+      "text": "fBERT : xp = fBERT (TP)\n(4)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        394.5,
+        103.3,
+        403.4
+      ],
+      "text": "Where:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        406.5,
+        540.0,
+        452.1
+      ],
+      "text": "Tp is the input text sequence.\nxp is the text vector representation output by the BERT model.\nThe function fBERT transforms the text sequence Tp into its vector representation xp. Here, xp contains\nthe semantic information of the input text Tp."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        454.3,
+        391.4,
+        464.6
+      ],
+      "text": "The BERT model outputs the vector representation of the text Tp as:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        279.2,
+        476.2,
+        540.0,
+        486.6
+      ],
+      "text": "kp = M (xp)\n(5)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        498.1,
+        540.1,
+        542.8
+      ],
+      "text": "Here, xp is the vector representation obtained by processing the input text sequence Tp through the\nBERT model. It captures the semantic information of the input text.M is an additional mapping function\nthat takes xp as input and further processes it. kp is the final text vector representation obtained after\nprocessing by the mapping function M."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        546.0,
+        540.1,
+        603.5
+      ],
+      "text": "(3) Output Vector Extraction\nIn the text vectorization model selection mentioned earlier, we used the BERT model to convert the\ninput text sequence Tp into the vector representation xp. During this process, we typically choose to use\nthe special token[CLS], and its corresponding vector is used as the overall representation of the entire input\ntext. This comprehensive representation is denoted as kp[0]."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        620.3,
+        207.2,
+        630.9
+      ],
+      "text": "4.3\nPrompt Template"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        640.0,
+        236.7,
+        648.9
+      ],
+      "text": "(1) Construction of Prompt Template"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        652.0,
+        540.0,
+        696.7
+      ],
+      "text": "To effectively utilize the BERT model for text vectorization, we first need to preprocess the original\ninput text x to construct a proper prompt template Template (x) that meets the input format requirements\nof the BERT model.This prompt template will generate a text x′ that contains special tokens and specific\nvocabulary.The text x′ contains special tokens such as [MASK], soft tokens, and other relevant vocabulary."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 6,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        93.2,
+        540.0,
+        114.0
+      ],
+      "text": "These elements help the model focus on specific parts of the input and guide the prediction process, enhancing\nthe performance of tasks like classification or inference."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        117.1,
+        448.1,
+        173.8
+      ],
+      "text": "For example:\nOriginal input text x: “Type 2 diabetes is a chronic metabolic disease.”\nPrompt template Template (x): “Type 2 diabetes is a[MASK]type[SOFT]disease.”\nGenerated preprocessed text x′: “Type 2 diabetes is a[MASK]type[SOFT]disease.”\n(2)Expression of Template Conversion"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        196.2,
+        182.7,
+        540.0,
+        196.6
+      ],
+      "text": "x′ = Template (x) = [w1, soft, w2, mask , w3, . . .]\n(6)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        208.8,
+        540.0,
+        241.5
+      ],
+      "text": "Here, wi represents either words from the original text or other words added based on the context.\nSuppose we want to convert the original text x into the template x′. This can be achieved by inserting\nspecial tokens and soft labels. A specific example is as follows:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        244.6,
+        447.7,
+        277.4
+      ],
+      "text": "Original input text x: “Type 2 diabetes is a chronic metabolic disease.”\nConverted preprocessed text x′: “Type 2 diabetes is a[MASK]type[SOFT]disease.”\nIt can be represented as:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        122.6,
+        286.3,
+        489.3,
+        299.3
+      ],
+      "text": "x′ = Template (x) = [“Type 2 diabetes”, soft, “is a”, mask, “type”, soft, “disease”.]"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        312.4,
+        599.0,
+        346.6
+      ],
+      "text": "(3) Vector Representation and Processing\nUsing the pre-trained model M , the preprocessed text x′ is transformed into a set of vectors {k1, ksoft , k2, kmask , k3, . . .}.\nEach vector ki corresponds to a word or token in the preprocessed text x′, where:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        348.2,
+        540.0,
+        392.9
+      ],
+      "text": "ksoft is the vector corresponding to the soft token.\nkmask is the vector corresponding to the mask token.\nFor example, for the original input text x: “Type 2 diabetes is a chronic metabolic disease.”, the generated\nvector set can be explained as follows:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        396.1,
+        540.0,
+        476.6
+      ],
+      "text": "k1 : The vector corresponding to the first word in the original text, “Type 2 diabetes”.\nksoft : The vector corresponding to the soft token.\nk2 : The vector corresponding to the second word in the original text, “is a”.\nkmask : The vector corresponding to the mask token.\nk3 : The vector corresponding to the third word in the original text, “disease”.\nOther vectors follow similarly, with each vector representing the respective words or tokens in the pre-\nprocessed text."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        479.7,
+        539.5,
+        512.5
+      ],
+      "text": "(4) Vector Processing\nThe formula for replacing the original ksoft vector with the average of ksoft and other related vectors ki\nis as follows:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        237.8,
+        520.0,
+        256.9,
+        530.9
+      ],
+      "text": "knew"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        243.0,
+        515.3,
+        297.7,
+        537.8
+      ],
+      "text": "soft =\n1\nn + 1"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        308.5,
+        522.1,
+        339.5,
+        532.4
+      ],
+      "text": "ksoft +"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        341.7,
+        511.7,
+        356.1,
+        525.5
+      ],
+      "text": "n\nX"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        342.5,
+        535.9,
+        355.4,
+        542.1
+      ],
+      "text": "i=1"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        357.8,
+        522.1,
+        365.8,
+        531.8
+      ],
+      "text": "ki"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        366.3,
+        511.6,
+        374.2,
+        517.9
+      ],
+      "text": "!"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        527.3,
+        522.1,
+        540.0,
+        530.9
+      ],
+      "text": "(7)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        547.2,
+        126.9,
+        557.6
+      ],
+      "text": "Where: knew"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        548.7,
+        422.3,
+        606.9
+      ],
+      "text": "soft is the updated ksoft vector,\nksoft is the original soft token vector,\nki represents related vectors (e.g., corresponding to related tokens or words),\nn is the number of related vectors used in the calculation.\nFinally, after replacing the original ksoft with knew"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        286.9,
+        596.5,
+        450.5,
+        608.2
+      ],
+      "text": "soft , we obtain the updated vector set:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        454.3,
+        592.0,
+        461.0,
+        598.4
+      ],
+      "text": "n"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        461.0,
+        595.0,
+        494.2,
+        606.3
+      ],
+      "text": "k1, knew"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        480.2,
+        596.5,
+        572.2,
+        608.2
+      ],
+      "text": "soft , k2, kmask , k3, . . ."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        572.2,
+        592.0,
+        578.9,
+        598.4
+      ],
+      "text": "o"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        596.5,
+        581.6,
+        619.8
+      ],
+      "text": ",\nwhich will be used in the next steps of the model processing."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        637.4,
+        163.9,
+        648.1
+      ],
+      "text": "4.4\nPrediction"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        653.6,
+        540.1,
+        690.0
+      ],
+      "text": "The text x′ containing the mask and the new soft token is input into a pre-trained language model for\nforward inference. This produces representations for each token. The representation at the mask position is\nthen used for a verbalizer prediction."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 7,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        91.3,
+        294.9,
+        102.0
+      ],
+      "text": "Given the modified input x′, it is formalized as:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        223.6,
+        111.0,
+        540.0,
+        124.9
+      ],
+      "text": "x′ = [w1, softnew , w2, mask , w3, . . .]\n(8)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        133.4,
+        540.0,
+        157.8
+      ],
+      "text": "Feed x′ into the pre-trained language model M, and perform forward inference to obtain the vector\nrepresentations for each token:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        245.4,
+        158.9,
+        283.4,
+        170.7
+      ],
+      "text": "{k1, knew"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        269.8,
+        160.4,
+        540.0,
+        172.2
+      ],
+      "text": "soft , k2, kmask , k3, . . .}\n(9)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        178.9,
+        540.0,
+        223.6
+      ],
+      "text": "Extract the representation kmask of the mask token from the model output.\nUse a verbalizer function V to map kmask to a specific vocabulary term. The Verbalizer V is a mapping\nfrom the vector space to the vocabulary, typically used to convert the model’s predicted vector into a specific\nword."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        245.2,
+        226.7,
+        540.0,
+        237.0
+      ],
+      "text": "predicted word = V (kmask )\n(10)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        244.6,
+        540.1,
+        290.2
+      ],
+      "text": "The specific steps are as follows:\n(1) Calculate the similarity between kmask and the embedding vectors of each word in the vocabulary to\nobtain a probability distribution. For example, if the embedding vector for each word in the vocabulary is\nei, then the probability distribution is given by:"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        258.5,
+        301.8,
+        540.0,
+        312.7
+      ],
+      "text": "similarity = kmask · ei\n(11)"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        324.3,
+        540.0,
+        345.1
+      ],
+      "text": "(2) Based on the computed similarities, select the word with the highest probability as the prediction\nresult."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        366.2,
+        250.7,
+        378.9
+      ],
+      "text": "5\nExperimental settings"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        391.7,
+        153.3,
+        402.3
+      ],
+      "text": "5.1\nDatasets"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        411.4,
+        540.1,
+        468.4
+      ],
+      "text": "In this paper, experiments were conducted on the CHIP-CTC, IMCS-V2-NER, and KUAKE-QTR datasets.\nCHIP-CTC, one of the experimental datasets, originates from a bench-marking task released at the CHIP2019\nconference. All text data is sourced from real clinical trials, including 22,962 entries in the training set,\n7,682 entries in the validation set, and 10,000 entries in the test set. The dataset is available at https:\n//github.com/zonghui0228/chip2019task3."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        471.2,
+        540.1,
+        516.2
+      ],
+      "text": "The IMCS-V2-NER dataset, used as another experimental dataset, comes from the Named Entity Recog-\nnition task in the IMCS2 dataset developed by the School of Data Science at Fudan University. It includes\n2,472 entries in the training set, 833 entries in the validation set, and 811 entries in the test set. The dataset\nis available at https://github.com/lemuria-wchen/imcs21."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        519.0,
+        540.0,
+        552.1
+      ],
+      "text": "The KUAKE-QTR dataset, used as another experimental dataset, includes 24,174 entries in the training\nset, 2,913 entries in the validation set, and 5,465 entries in the test set. The dataset is available at https:\n//tianchi.aliyun.com/dataset/95414."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        133.6,
+        574.0,
+        478.4,
+        628.9
+      ],
+      "text": "Table 1: Datasets\nNumber of samples / dataset\nCHIP-CTC\nIMCS-V2-NER\nKUAKE-QTR\nNumber of training samples\n22962\n2472\n24174\nNumber of validation samples\n7682\n833\n2913\nNumber of test samples\n10000\n811\n5465"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 8,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "8"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        91.8,
+        151.3,
+        102.4
+      ],
+      "text": "5.2\nBaseline"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        111.6,
+        540.0,
+        144.3
+      ],
+      "text": "When evaluating our proposed method, we established a comprehensive set of baseline models to ensure\nrigorous and fair comparison. These baselines were selected to represent robust benchmarks in the field,\nincluding both traditional machine learning algorithms and advanced deep learning techniques."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        147.4,
+        540.1,
+        192.2
+      ],
+      "text": "SVM: Support Vector Machines (SVM) differentiate between classes by finding the optimal hyperplane,\neffectively handling both linearly separable and non-linearly separable problems. This classifier uses kernel\ntechniques to process text data, enabling efficient identification and classification of complex text patterns\nin tasks such as sentiment analysis and spam detection."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        195.3,
+        540.1,
+        240.0
+      ],
+      "text": "CNN: Convolutional Neural Networks (CNNs) extract local features from text data using convolutional\nlayers in text classification tasks. These local features capture key semantic information within sentences or\ndocuments, helping the model understand and classify the text content. This ability of CNNs is particularly\nwell-suited for scenarios where quick and effective identification of key information from text is required."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        243.1,
+        540.1,
+        287.8
+      ],
+      "text": "RNN: Recurrent Neural Networks (RNNs) are particularly well-suited for text classification tasks due to\ntheir ability to process sequential text data and capture long-term dependencies between words. This allows\nRNNs to understand contextual information within the text, leading to more accurate predictions of text\ncategories, such as sentiment or topic classification."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        290.9,
+        540.1,
+        347.6
+      ],
+      "text": "BiLSTM: Bidirectional Long Short-Term Memory (BiLSTM) networks combine both forward and back-\nward LSTMs, allowing them to consider both preceding and succeeding contextual information in the text.\nThis structure makes BiLSTMs particularly effective for text classification tasks as they can capture tem-\nporal dependencies in the text data comprehensively. By doing so, BiLSTMs provide a deeper semantic\nunderstanding, resulting in higher accuracy across various text classification scenarios."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        350.7,
+        540.1,
+        383.4
+      ],
+      "text": "Attention: In text classification tasks, the Attention mechanism enables the model to focus on key parts\nof the text, enhancing its understanding of the overall content’s importance. By assigning different weights\nto various words or phrases, it emphasizes the information most influential for the classification task."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        386.5,
+        540.1,
+        443.2
+      ],
+      "text": "BiRNN: Bidirectional Recurrent Neural Networks (BiRNN) combine both forward and backward RNNs,\nallowing them to consider contextual information from both directions in a text sequence. This structure\nenables BiRNNs to better capture long-term dependencies in text data, thereby enhancing classification\nperformance.\nIt is particularly well-suited for tasks that require a comprehensive understanding of text\nsemantics, such as sentiment analysis and topic classification."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        446.3,
+        540.1,
+        503.0
+      ],
+      "text": "BERT: BERT (Bidirectional Encoder Representations from Transformers) plays a crucial role in text\nclassification tasks. By utilizing pre-trained models to understand the semantics and context of text, and\nthrough fine-tuning techniques, BERT can capture rich textual features and improve classification accu-\nracy. Its bidirectional encoding and context-aware capabilities enable BERT to excel across various text\nclassification scenarios."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        506.1,
+        540.0,
+        562.8
+      ],
+      "text": "The inclusion of these baselines aims to provide a clear reference point for evaluating the performance\nof our new method. By comparing with these established models, we aim to demonstrate the advancements\nof our approach relative to existing solutions. Bench-marking against these well-established models helps\nhighlight scenarios where our method offers superior performance, thereby validating its effectiveness and\nefficiency in addressing the problem at hand."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        583.8,
+        243.9,
+        596.6
+      ],
+      "text": "6\nResults and Analysis"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        608.7,
+        540.0,
+        641.4
+      ],
+      "text": "This section presents our experimental results and provides an analysis of these results.\nTo ensure the\nreliability of the experiments, we repeated each experiment three times and used the average values as the\nfinal results."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        659.1,
+        251.7,
+        669.7
+      ],
+      "text": "6.1\nComparison Experiments"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        678.9,
+        540.0,
+        699.7
+      ],
+      "text": "The results indicate that as the complexity of the models increases, the accuracy improves accordingly across\ndifferent datasets. SVM, as a classical machine learning model, can handle linearly separable data, but it"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 9,
+      "section": "Abstract",
+      "bbox": [
+        303.5,
+        724.8,
+        308.5,
+        733.7
+      ],
+      "text": "9"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        151.6,
+        100.1,
+        460.4,
+        228.7
+      ],
+      "text": "Table 2: Comparison Experiment Results\nKUAKE-QTR\nIMCS-V2-NER\nCHIP-CTC\nP\nR\nF1\nP\nR\nF1\nP\nR\nF1\nSVM\n0.53\n0.48\n0.49\n0.41\n0.40\n0.41\n0.45\n0.19\n0.23\nCNN\n0.56\n0.50\n0.38\n0.65\n0.60\n0.65\n0.65\n0.61\n0.60\nRNN\n0.75\n0.60\n0.62\n0.73\n0.70\n0.72\n0.71\n0.72\n0.71\nBiLSTM\n0.85\n0.80\n0.82\n0.76\n0.82\n0.82\n0.85\n0.78\n0.74\nAttention\n0.67\n0.50\n0.55\n0.69\n0.65\n0.67\n0.67\n0.80\n0.65\nBiRNN\n0.82\n0.78\n0.79\n0.74\n0.72\n0.74\n0.74\n0.73\n0.74\nBERT\n0.94\n0.90\n0.94\n0.96\n0.95\n0.96\n0.92\n0.91\n0.92\nOurs\n0.96\n0.92\n0.94\n0.96\n0.94\n0.95\n0.94\n0.91\n0.93"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        253.7,
+        540.1,
+        429.9
+      ],
+      "text": "struggles to capture more complex relationships when datasets have intricate features and patterns. CNN\nperforms better than SVM on the CHIP-CTC, IMCS-V2-NER, and KUAKE-QTR datasets, as it excels\nat extracting local key information compared to SVM.The experimental results indicate that although the\naccuracy improves compared to SVM, the overall performance remains relatively low. CNNs show limited\neffectiveness in handling natural language tasks, particularly in capturing long-range dependencies. The\nAttention mechanism proves to be more effective at focusing on crucial parts of the input sequence, thereby\nenhancing the model’s performance with sequential data. Compared to CNNs, Attention provides greater\nflexibility in highlighting key aspects of the data, resulting in improved accuracy. Additionally, BiRNNs ex-\nhibit significantly improved performance across various datasets. Unlike traditional RNNs, BiRNNs utilize\ntwo separate RNNs—forward RNN and backward RNN—to process the input sequence, which contributes\nto their superior performance.BiRNN addresses the limitation of traditional RNNs, which can only utilize\npast context and cannot leverage future context. By incorporating bidirectional processing, BiRNNs offer\nenhanced context understanding and feature extraction capabilities. The bidirectional feature extraction\nenables BiRNNs to better capture complex patterns and semantic relationships within sequences, thus im-\nproving the model’s predictive performance."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        433.0,
+        540.1,
+        537.5
+      ],
+      "text": "In comparison, BiLSTM further enhances these capabilities by employing LSTM units with gating mech-\nanisms that effectively mitigate the vanishing gradient problem. This allows BiLSTM to capture long-range\ndependencies and bidirectional context more effectively. Experimental results demonstrate that BiLSTM\nachieves higher accuracy than BiRNN, highlighting its advantages in handling complex sequence processing\ntasks.Compared to BiLSTM and other models, BERT leverages the self-attention mechanism in the Trans-\nformer architecture to simultaneously consider both left and right context information. Trained on extensive\ncorpora and fine-tuned for specific tasks, BERT’s multi-layer self-attention mechanism captures deeper and\nmore nuanced features. This results in superior feature extraction capabilities compared to RNNs, BiRNNs,\nand BiLSTMs, making BERT more effective in understanding and processing complex textual data."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        540.6,
+        540.1,
+        585.3
+      ],
+      "text": "From the last row of the table, it is evident that our method achieved the best performance across all four\ndatasets. This demonstrates the feasibility and effectiveness of our approach. Furthermore, it highlights the\nsignificant impact of integrating medical knowledge into the model through the prompt-learning framework,\nwhich notably enhances model performance."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        603.0,
+        193.0,
+        613.6
+      ],
+      "text": "6.2\nAblation Study"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        622.7,
+        540.1,
+        691.4
+      ],
+      "text": "This section aims to analyze the effectiveness of each module in our proposed method. To achieve this, we\nfirst remove the knowledge representation component from our method.As seen in the first row of Table 3,\nremoving the knowledge representation results in a significant drop of 0.2 in the F1 score. This is because\nknowledge representation is a core component of our method, which injects structured knowledge obtained\nfrom the knowledge graph into the language model, thereby enhancing the model’s understanding of medical\ndomain knowledge and improving performance on medical diagnostic tasks."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        86.9,
+        694.5,
+        540.0,
+        703.3
+      ],
+      "text": "Subsequently, we modified the prompt template, changing it to: “The characteristics of Type 2 Diabetes"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 10,
+      "section": "Abstract",
+      "bbox": [
+        301.0,
+        724.8,
+        311.0,
+        733.7
+      ],
+      "text": "10"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        255.7,
+        296.7,
+        288.5
+      ],
+      "text": "Figure 2: Performance of Different Benchmark Mod-\nels and the Proposed Model on the KUAKE-QTR\nDataset"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        315.4,
+        256.0,
+        540.0,
+        288.8
+      ],
+      "text": "Figure 3: Performance of Different Benchmark Mod-\nels and the Proposed Model on the IMCS-V2-NER\nDataset"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        454.9,
+        296.7,
+        487.6
+      ],
+      "text": "Figure 4: Performance of Different Benchmark Mod-\nels and the Proposed Model on the CHIP-CTC\nDataset"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        315.4,
+        462.0,
+        540.0,
+        482.8
+      ],
+      "text": "Figure 5:\nAccuracy Comparison of Eight Models\nAcross Three Datasets"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        508.7,
+        540.0,
+        553.4
+      ],
+      "text": "include [MASK] nature, and it is also manifested as [SOFT] disease.”From rows 2 to 4 of Table 3, it can be\nobserved that the prompt template used in our method achieves the best performance, while other prompt\ntemplates do not perform as well. We believe this may be due to the presence of excessive or irrelevant words\nin the prompt templates, which could introduce noise into the language model’s reasoning process."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        556.5,
+        540.0,
+        589.3
+      ],
+      "text": "Finally, we experimented with the impact of different prediction words on the model’s inference results.\nAs shown in the last three rows of the table, inappropriate prediction words can severely mislead the model’s\nreasoning, leading to a significant decrease in the final disease diagnosis results."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        606.9,
+        274.1,
+        617.5
+      ],
+      "text": "6.3\nModel Interpretability Study"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        626.7,
+        540.1,
+        695.3
+      ],
+      "text": "This section aims to analyze the interpretability of the model.\nUnlike general text classification tasks,\nin disease diagnosis tasks, users are additionally concerned with the interpretability of the results.\nAn\nunexplainable prediction result is unacceptable to users. Therefore, we conduct an analysis of the model’s\ninterpretability, using clinical case examples from Table X.It can be observed that during the knowledge\nretrieval phase, the following knowledge was extracted from the clinical case: “Type 2 diabetes is a common\nchronic disease,” “its main feature is persistently elevated blood sugar levels,” “polydipsia, polyphagia, and"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 11,
+      "section": "Abstract",
+      "bbox": [
+        301.0,
+        724.8,
+        311.0,
+        733.7
+      ],
+      "text": "11"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        222.6,
+        100.1,
+        389.4,
+        109.0
+      ],
+      "text": "Table 3: Ablation Experiment Results"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        220.3,
+        111.8,
+        391.7,
+        216.7
+      ],
+      "text": "P\nR\nF1\nOur method\n0.93\n0.92\n0.91\nRemove knowledge\n0.90\n0.88\n0.89\nTemplate 1\n0.89\n0.84\n0.86\nTemplate 2\n0.90\n0.82\n0.85\nTemplate 3\n0.88\n0.84\n0.86\nVerbalizer 1\n0.92\n0.91\n0.91\nVerbalizer 2\n0.91\n0.90\n0.90\nVerbalizer 3\n0.90\n0.87\n0.89"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        241.7,
+        540.1,
+        286.4
+      ],
+      "text": "polyuria are common symptoms,” and “high blood sugar can lead to kidney disease.” From this knowledge,\nwe can identify the key pieces of information from the clinical case that are related to the final prediction\nresult. In other words, we can clearly understand which pieces of knowledge led the model to make the\ncurrent prediction."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        307.5,
+        173.5,
+        320.2
+      ],
+      "text": "7\nConclusion"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        332.4,
+        540.0,
+        412.9
+      ],
+      "text": "In this paper, we propose a knowledge-enhanced disease diagnosis method based on a prompt learning\nframework. This method leverages an external knowledge graph to retrieve relevant knowledge from clinical\ncases and then encodes this structured knowledge into prompt templates. By incorporating this encoded\nknowledge, the language model’s understanding of the task is improved, resulting in more accurate disease\ndiagnosis outcomes. Experimental results demonstrate that the proposed method effectively enhances the\nperformance of language models in disease diagnosis tasks. Additionally, the model exhibits strong inter-\npretability, providing users with supporting evidence related to the diagnostic results."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        416.0,
+        540.1,
+        448.8
+      ],
+      "text": "In the future, we will explore additional methods for knowledge injection.\nAdditionally, we plan to\ninvestigate more advanced knowledge editing techniques to integrate medical knowledge into the reasoning\nprocess of language models."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        469.9,
+        147.5,
+        482.6
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        494.7,
+        540.0,
+        503.6
+      ],
+      "text": "[1] K.M. Aamir, L. Sarfraz, M. Ramzan, et al. A fuzzy rule-based system for classification of diabetes."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        506.7,
+        211.0,
+        515.5
+      ],
+      "text": "Sensors, 21(23):8095, 2021."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        526.6,
+        540.0,
+        535.4
+      ],
+      "text": "[2] P. Branco, L. Torgo, and R.P. Ribeiro. A survey of predictive modeling on imbalanced domains. ACM"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        538.6,
+        246.9,
+        547.4
+      ],
+      "text": "Computing Surveys, 49(2):31, 2016."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        558.5,
+        540.1,
+        567.3
+      ],
+      "text": "[3] X.R. Ge, R.D. Williams, and J.A. Stankovic. Dkec: domain knowledge enhanced multi-label classifica-"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        570.4,
+        409.0,
+        579.3
+      ],
+      "text": "tion for electronic health record. arXiv preprint arXiv:2310.07059, 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        590.4,
+        540.1,
+        599.2
+      ],
+      "text": "[4] S. Ghimire and H.N. Dhungana. Statistical modeling for the prediction of infectious disease dissemina-"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        602.3,
+        439.4,
+        611.2
+      ],
+      "text": "tion with special reference to covid-19 spread. Front Public Health, 9:1–3, 2021."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        622.2,
+        540.0,
+        631.1
+      ],
+      "text": "[5] H. He and E.A. Garcia. Learning from imbalanced data. IEEE Transactions on Knowledge and Data"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        634.2,
+        249.3,
+        643.0
+      ],
+      "text": "Engineering, 21(9):1263–1284, 2009."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        654.1,
+        540.1,
+        663.0
+      ],
+      "text": "[6] M. Hu, J. Yang, Y. Yang, X. Chen, Y. Sun, X. Shen, X. Wang, T. Yu, Y. Mei, L. Xiao, and W. Cheng."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        666.1,
+        540.0,
+        686.9
+      ],
+      "text": "Disease prediction model based on dynamic sampling and transfer learning.\nJournal of Computer\nResearch and Development, 42(10):2339–2354, 2019."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 12,
+      "section": "Abstract",
+      "bbox": [
+        301.0,
+        724.8,
+        311.0,
+        733.7
+      ],
+      "text": "12"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        93.2,
+        540.0,
+        102.0
+      ],
+      "text": "[7] W.X. Liao, B. Zeng, et al. An improved aspect-category sentiment analysis model for text sentiment"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        105.1,
+        401.1,
+        114.0
+      ],
+      "text": "analysis based on roberta. Applied Intelligence, 51(6):3522–3533, 2021."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        125.1,
+        540.1,
+        133.9
+      ],
+      "text": "[8] F. Luo, Y. Zhang, and X.L. Wang. Imas++: an intelligent medical analysis system enhanced with deep"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        137.0,
+        540.0,
+        157.8
+      ],
+      "text": "graph neural networks. In Proceedings of the 30th ACM International Conference on Information &\nKnowledge Management, pages 4754–4758, USA, 2021. ACM Press."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        77.0,
+        168.9,
+        540.1,
+        177.8
+      ],
+      "text": "[9] F. Luo, Y. Zhang, and X.L. Wang. Imas++: an intelligent medical analysis system enhanced with deep"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        180.9,
+        540.0,
+        201.7
+      ],
+      "text": "graph neural networks. In Proceedings of the 30th ACM International Conference on Information &\nKnowledge Management, pages 4754–4758, USA, 2021. ACM Press."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        212.7,
+        540.0,
+        221.6
+      ],
+      "text": "[10] X. L¨u, Q. Chen, Z. Zhao, et al. Research on sleep quality evaluation and disease diagnosis based on"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        224.7,
+        413.3,
+        233.5
+      ],
+      "text": "statistical classification models. Value Engineering, 37(22):273–275, 2018."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        244.6,
+        540.1,
+        253.5
+      ],
+      "text": "[11] C. Ma, C.G. Pan, Z. Ye, et al. Gout staging diagnosis method based on deep reinforcement learning."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        256.6,
+        213.2,
+        265.4
+      ],
+      "text": "Processes, 11(8):2450, 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        276.5,
+        540.1,
+        285.3
+      ],
+      "text": "[12] Aytu˘g Onan. Hierarchical graph-based text classification framework with contextual node embedding"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        288.5,
+        475.9,
+        297.3
+      ],
+      "text": "and bert-based dynamic fusion. J. King Saud Univ. Comput. Inf. Sci., 35:101610, 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        308.4,
+        540.1,
+        317.2
+      ],
+      "text": "[13] Aytu˘g Onan. Hierarchical graph-based text classification framework with contextual node embedding"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        320.3,
+        475.9,
+        329.2
+      ],
+      "text": "and bert-based dynamic fusion. J. King Saud Univ. Comput. Inf. Sci., 35:101610, 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        340.3,
+        540.1,
+        361.1
+      ],
+      "text": "[14] C. Qu and J. Bi.\nApplication of association rules based on apriori algorithm in disease diagnosis.\nInformation and Computer (Theoretical Edition), 2015(16):8–9+11, 2015."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        372.1,
+        540.1,
+        381.0
+      ],
+      "text": "[15] C. Raffel, N. Shazeer, et al. Exploring the limits of transfer learning with a unified text-to-text trans-"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        384.1,
+        376.8,
+        392.9
+      ],
+      "text": "former. Journal of Machine Learning Research, 21(2):1–14, 2020."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        404.0,
+        540.1,
+        412.9
+      ],
+      "text": "[16] J.A. Sanz, M. Galar, A. Jurio, et al. Medical diagnosis of cardiovascular diseases using an interval-valued"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        416.0,
+        447.7,
+        424.8
+      ],
+      "text": "fuzzy rule-based classification system. Applied Soft Computing, 20:103–111, 2014."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        435.9,
+        540.1,
+        444.8
+      ],
+      "text": "[17] Shyni Sharaf and V.S. Anoop. An analysis on large language models in healthcare: A case study of"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        447.9,
+        291.9,
+        456.7
+      ],
+      "text": "biobert. ArXiv, abs/2310.07282:n. pag., 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        467.8,
+        501.9,
+        476.6
+      ],
+      "text": "[18] E.H. Shortliffe. Computer-based medical consultations: Mycin. Elsevier, 85(6):243–260, 1976."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        487.7,
+        540.0,
+        496.6
+      ],
+      "text": "[19] H. Tian and C. Xu. Research on medical short text classification algorithm based on bert model. Journal"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        499.7,
+        403.5,
+        508.5
+      ],
+      "text": "of Ili Normal University (Natural Science Edition), 15(04):50–57, 2021."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        72.0,
+        519.6,
+        540.0,
+        528.4
+      ],
+      "text": "[20] L. Xu, D. Li, H. Zhang, et al. Research on medical text classification based on neural networks. Computer"
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        92.5,
+        531.5,
+        309.3,
+        540.4
+      ],
+      "text": "Engineering and Science, 45(06):1116–1122, 2023."
+    },
+    {
+      "paper_id": "2409.10403",
+      "file_name": "2409.10403_A_Knowledge-Enhanced_Disease_Diagnosis_M.pdf",
+      "page_number": 13,
+      "section": "Abstract",
+      "bbox": [
+        301.0,
+        724.8,
+        311.0,
+        733.7
+      ],
+      "text": "13"
+    }
+  ]
+}

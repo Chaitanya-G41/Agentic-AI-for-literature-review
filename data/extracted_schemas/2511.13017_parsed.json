@@ -1,0 +1,2147 @@
+{
+  "paper_id": "2511.13017",
+  "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 7,
+  "figures_count": 0,
+  "figures": [],
+  "vector_graphs_count": 0,
+  "vector_graphs": [],
+  "tables_count": 0,
+  "tables": [],
+  "full_text": "Prospects for a Solid-State Nuclear Clock\n\nSteven M. Girvin1, ∗and Leo Radzihovsky2, †\n\n1Yale Quantum Institute, PO Box 208 334, 17 Hillhouse Ave, New Haven, CT 06520-8263, USA\n2Department of Physics and Center for Theory of Quantum Matter,\nUniversity of Colorado, Boulder, CO 80309, USA\n\nMotivated by recent experimental breakthroughs toward a realization of a solid-state Thorium-\n229 nuclear clock, we review the technology, basic physics motivation, and limitations of the present\ngeneration of atomic clocks. We then discuss prospects for a new generation of clocks based on\nan anomalous low-energy 8.4 eV nuclear transition in Th-229, with an extremely long lifetime of\n641 seconds when doped into CaF2 crystals. To realize such solid-state nuclear clocks one must\nconfront basic nuclear, AMO, and solid state physics questions. Key challenges are understanding\nand minimizing the effects of inhomogeneous broadening, associated with strains and electric field\ngradients due to both the Th dopants and intrinsic crystal defects.\n\nI.\nINTRODUCTION AND MOTIVATION\n\nAn exciting new development in the quest for ever\ngreater precision in measurement of time and frequency\nis the possibility of replacing current atomic clocks with\na nuclear clock based on anomalously low-energy nuclear\nisomeric excitation lines in 229Th [1–4]. Typical electro-\nmagnetic excitations of nuclei correspond to x-ray and\nγ-ray energies (104 −106 eV). However, 229Th has long\nbeen expected to have a very low-energy excitation some-\nwhere below ∼20 eV. After a decades-long search, recent\nbreakthrough experiments [2, 3] have finally located the\nextremely narrow optical resonance of the nucleus in the\nvacuum ultraviolet region near 8.4 eV and directly ex-\ncited it with laser light. While this excitation energy is an\norder of magnitude higher than that of optical clocks, it\nis still within the reach of modern (state of the art) lasers.\nIndeed, a recent experiment [4] based on a precision\noptical comb (with coherent high-harmonic generation)\nhas directly connected the frequency of UV laser light\nnear 8.4 eV to the JILA 87Sr clock and has determined\nthe 229Th absolute excitation frequency (of the center of\na particular (Ig, 5/2) →(Iiso, 3/2) spectral line within\nthe multiplet of transitions) to be 2, 020, 407, 298.727(4)\nMHz.\n\nAs we will discuss below, this nuclear isomeric transi-\ntion has numerous advantages for use in precision time-\nkeeping and quantum sensing, provided that complica-\ntions associated with having the nuclei in a solid-state\nhost can be overcome:\n\n• The clock ‘ticks’ faster because the isomeric tran-\nsition frequency is high relative to traditional mi-\ncrowave and optical clocks.\n\n• The transition matrix element is extremely weak,\nleading to a long lifetime for the excited state to\nspontaneously emit a photon (in free space) of\n\n∗steven.girvin@yale.edu\n† radzihov@colorado.edu\n\nT1 ∼2, 000s. [The index of refraction in the CaF2\nhost crystal lowers the speed of light and thus in-\ncreases the density of states for photons, reducing\nthe measured lifetime [4] to ∼641 ± 4 s.] One thus\nexpects an extremely narrow (a few millihertz out\nof ∼2 petahertz) intrinsic spectral width, which\nwould yield extremely good frequency resolution.\n\n• The nucleus is very small in size, and its energy lev-\nels are only weakly perturbed by stray electric fields\nand other spurious effects that lead to systematic\nerrors in traditional atomic clocks.\n\n• Small numbers of Th3+ ions can be stored and\nmanipulated in an ion trap (using now-standard\ntechnology), providing a very clean environment to\nminimize spurious effects.\n\n• Huge numbers of Th4+ ions can be incorporated\ninto solid-state crystals, offering potentially enor-\nmous increases in signal-to-noise ratios for precision\nmeasurements (if systematic errors due to spuri-\nous solid-state effects, discussed below, can be con-\ntrolled).\n\nIt took many decades of effort to eliminate the sources\nof systematic errors in optical clocks [5, 6]. If the same\ncan be achieved for a nuclear clock, we can anticipate\nbreakthroughs in GPS, metrology, and the exploration\nof fundamental physics through tabletop experiments.\nExtreme precision in the measurement of time and fre-\nquency could potentially one day be used for the detec-\ntion of primordial gravitational waves and perhaps even\nallow us to explore quantum effects in gravity.\n\nThe exceptionally low nuclear isomeric excitation en-\nergy of ∼8.4 eV in 229Th is the result of an accidental\ncancellation between two very large energy scales (both\nof which are on the order of ∼50 keV): the decrease\nin Coulomb energy and the increase in strong-force en-\nergy as the nucleons rearrange upon ground-to-isomer\nstate excitation. The large values of these energies and\ntheir near cancelation make the 229Th nucleus an ex-\ncellent testing ground to look for time variation in the\nfine structure constant (which would affect the Coulomb\n\narXiv:2511.13017v1  [physics.atom-ph]  17 Nov 2025\n\n2\n\nenergy) or to search for interactions with dark matter\n(which might affect the strong-force energy).\nRef. [7]\nshows that 229Th has sensitivities to these ‘beyond Stan-\ndard Model’ effects, which are enhanced by four orders\nof magnitude due to the large but canceling energy scales\ninvolved in the nuclear excitation.\n\nII.\nBRIEF BACKGROUND ON ATOMIC\n\nCLOCKS\n\nAtomic clocks suffer from three classes of limitations:\n\n• The first is the finite lifetime T1 of the excited\natomic state due to spontaneous emission of pho-\ntons.\nThe time-frequency uncertainty relation\nguarantees that this produces a finite linewidth\nfor the transition that is not less than δω =\n1\n2T1 .\nThis can be remedied by selecting a quasi-forbidden\n(i.e., not electric-dipole-allowed) atomic transition,\nwhich thus has a long T1.\n\n• The second is\n√\n\nN shot noise associated with the\nfinite number (typically N ∼104 −105) of atoms\nthat are being interrogated.\n\n• The third class of limitations consists of a myriad\nof subtle systematic perturbations resulting from\nstray electric and magnetic fields, black-body radi-\nation, and many-body effects associated with weak\ninteractions among the atoms (e.g., dipolar cou-\npling).\nSuch effects can cause dephasing of the\nclock transition (homogeneous broadening) as well\nas inhomogeneous broadening because of frequency\nshifts that vary with the positions of individual\natoms. It has taken a substantial effort over the\nlast decade to find ways to suppress systematic er-\nrors associated with many-body effects in optical\natomic clocks so that the number of atoms can be\nscaled up to reduce the shot noise.\nSuch many-\nbody effects are expected to be smaller in nuclear\nclocks due to the small size of the nucleus.\n\nThe microwave excitation of Cs, associated with the\nhyperfine interaction, has long been used to construct\nextremely precise atomic clocks (∼10−16 at 1 second,\nwhich corresponds to losing 1 second in 100 million\nyears!) and is currently used to define the second in the\nSI system of units. The lifetime of the Cs excited hyper-\nfine state is effectively infinite in practical experiments;\ntherefore, the frequency uncertainty is limited by the in-\nterrogation time (∼1 s in ‘fountain’ clocks).\nModern\natomic clocks [5, 6] based on optical transitions in atoms\nheld (for long periods) in optical lattices have interroga-\ntion times limited by the spontaneous emission lifetime\nof the excited state.\nOptical transitions possess much\nhigher frequencies but typically have much shorter spon-\ntaneous emission lifetimes of tens of nanoseconds. How-\never, by using states with quasi-forbidden optical transi-\ntions, long lifetimes (T1 ∼10 −100 s) can be achieved.\n\nThe combination of a high oscillation frequency and a\nlong lifetime provides optical clocks with a significant\nnatural advantage in timekeeping. 87Sr optical clocks [6]\nare approaching precisions of 10−20 and are so precise\nthat the gravitational redshift associated with a height\ndifference as small as ∼1 mm can be measured [8]. As\ndiscussed above, the nuclear 229Th transition near 8.4 eV\nis another order of magnitude higher in frequency and has\nan even longer lifetime of T1 ∼641 ± 4 s, thus holding\ngreat promise for next generation clocks.\n\nEmbedding 229Th in a solid-state host (such as CaF2\ncrystal) offers the possibility of increasing N by as much\nas 10 to 15 orders of magnitude compared to typical\natomic clocks, which would dramatically improve the sig-\nnal to noise ratio (which scales as\n\n√\n\nN). A key challenge\nis to characterize, understand, and reduce significant sys-\ntematic errors and inhomogeneous broadening of the nu-\nclear clock transition that the solid-state host introduces.\nThe radius of the charge distribution of a nucleus is about\nfive orders of magnitude smaller than that of the electron\ncloud in an atom, making nuclear excitation frequencies\nmuch less sensitive to external perturbations than elec-\ntronic excitation frequencies.\nNevertheless, at the ex-\ntreme levels of precision needed to outperform atomic\nclocks, even tiny solid-state effects at the 10−11 level can\nbe quite serious, as we shall describe in more detail below.\n\nIn order to understand the systematic errors associated\nwith solid-state effects, we first need to understand the\nnuclear physics of 229Th, which we address in the next\nsection.\n\nIII.\nTHE NUCLEAR PHYSICS OF 229TH\n\nThe long lifetime (∼641 ± 4 s in the CaF2 host mate-\nrial) for the spontaneous emission of a photon by the\nisomeric state of 229Th is a result of the tiny size of\nthe nucleus and the fact that the transition is electric-\ndipole forbidden.\nThe transition is of mixed magnetic\ndipole (M1) and electric quadrupole (E2) character [4],\nresulting in a very weak matrix element for spontaneous\nphoton emission, which is beneficial for minimizing the\nlinewidth; however, it also makes the transition very dif-\nficult to drive with a laser.\n\nA key feature to understand is that it is essential to\nwork with highly ionized Th atoms (charge states 3+ or\n4+) because the electron ionization energy of the lower\ncharge states is less than 8.4 eV. Otherwise, the small\noverlap of the valence electrons with the nucleus induces\na direct relaxation of the isomeric state to the ground\nstate, with simultaneous ejection of a valence electron\nfrom the atom. This decay channel in non-ionized Th\nthen dramatically shortens the excited state lifetime from\n∼641 s down to ≈7 ± 1 µs [9].\n\nEarly theoretical [10, 11] and experimental [12] inves-\ntigations are underway to study Th3+ ions held in an\nion-trap. However, to date, experiments have been con-\nducted mainly with thin films or bulk crystals of CaF2\n\n3\n\ndoped with Th4+ ions.\nCaF2 is a widely used optical\nmaterial that has a band gap larger than 8.4 eV (the\nindirect band gap is 11.8 eV and the direct band gap is\n12.1 eV), making it transparent to the VUV light used to\nexcite the nuclei and to the light spontaneously emitted\nby the nuclei (which is used to detect successful exci-\ntation). This also makes direct isomeric nuclear decay\nthrough electron excitation into the conduction band en-\nergetically forbidden, thereby maintaining the intrinsic\nlong T1 time.\n\nThe ground state of 229Th has a nuclear spin quan-\ntum number Ig =\n5\n2, while the excited isomeric state\nhas spin Iiso = 3\n\n2. Both states of the nucleus are non-\nspherical and have the shape of a symmetric top (i.e.,\na spheroid), implying that both nuclear states carry an\nelectric quadrupole moment that can couple to electric\nfield gradients at the position of the nucleus (see the Ap-\npendix for a detailed derivation). The degree of shape\ndistortion and the charge radius are slightly different for\nthe two I states [4].\nThe quadrupolar coupling splits\nthe two states into multiplets, with energy splittings on\nthe order of 100 MHz.\nThis can be advantageous for\ncombined optical, NQR, and NMR resonances for the\npurposes of quantum control and readout of the nuclear\nqubit. It is important to develop readout methods that\nare much faster than simply monitoring the fluorescence\nemission from the Th ions, which is very slow due to the\nlong T1 time scale.\n\nIV.\nSOLID STATE EFFECTS\n\nComplex nuclear physics controls the ∆EI = 8.4 eV\nsplitting between thorium’s 6-fold degenerate nuclear\nground state characterized by spin quantum number\nIg = 5\n\n2 and the 4-fold degenerate excited isomeric state\nwith spin Iiso = 3\n\n2. Once thorium is doped into the CaF2\ncrystal, the nucleus is exposed to numerous perturba-\ntions controlled by solid-state physics. As was revealed\nin the experiments[4, 13], which we highlight in the fol-\nlowing section, the most important of these arise from\nthe local electric field gradients interacting with the nu-\nclear quadrupolar moment. As derived in the Appendix,\nthis is characterized by the quadrupolar coupling Hamil-\ntonian, ˆHQ = e ˆQµνVµν, which in the crystal’s frame is\ngiven by,\n\nˆHQ =\neQIVzz\n4I(2I −1)[3I2\nz −I(I + 1) + η(ˆI2\n\nx −ˆI2\n\ny)].\n(1)\n\nHere, QI is the electric quadrupole moment, I is the nu-\nclear spin quantum number, −Vzz is the zz component of\nthe electric field gradient tensor, and η = (Vxx−Vyy)\n\nVzz\nis an\nasymmetry parameter for the electric field gradient in the\nplane transverse to z, quantifying the breaking of tetrag-\nonal symmetry. To include the ground-isomer ∆EI = 8.4\neV splitting, the full Hamiltonian is ˆHTh229\n\nI\n= EI + ˆHQ.\nThe quadrupolar coupling perturbation ˆHQ is straight-\nforwardly diagonalized[14, 15] (noting that η couples to\n\nˆI2\n\n+ + ˆI2\n\n−, with the selection rule ∆Iz = ±2), generically\nsplitting the ground Ig = 5/2 and isomer Iiso = 3/2 nu-\nclear states into 3 doublet lines, |Iz| = 5/2, 3/2, 1/2 and\n2 doublet lines, |Iz| = 3/2, 1/2.\nThe detailed nature of the above splitting depends\non the location of Th within the CaF2 unit cell, and\nthe configuration of the screening charges.\nFor Th4+\n\noccupying the body-center, the configuration has cubic\nsymmetry and hence a vanishing electric field gradient\nVzz = η = 0. This may explain the observation of an\napparently unsplit line reported in low-resolution mea-\nsurements by Hiraki et al. [16]. For all other configura-\ntions, we expect non-zero quadrupolar splitting and these\nauthors observed other lines corresponding to substan-\ntial quadrupolar splittings. Recent high resolution mea-\nsurements of the quadrupolar splitting [4] have obtained\nVzz ≈109.1(7) V/˚A\n\n2. This paper used a different type\nof sample preparation compared to Hiraki et al., and did\nnot see evidence of an unsplit line from the putative sites\nwith cubic symmetry.\n\nV.\nDISCUSSION OF RECENT PRECISION\n\nMEASUREMENT RESULTS\n\nHaving outlined the motivation, background, and chal-\nlenges associated with the new generation of nuclear\nclocks based on 229Th transitions, we now discuss in more\ndetail the breakthroughs made in three recent papers.\n\nA.\nFrequency ratio of the 229Th nuclear isomeric\ntransition and the 87Sr atomic clock, Zhang et al.\n\n2024\n\nThe paper by Zhang et al. [4] reports the first direct\nfrequency measurement of the 229Th nuclear clock tran-\nsition, connecting it with very high precision to the 87Sr\noptical atomic clock and reporting the 5 quadrupole split-\nting transitions, as well as its effective average transi-\ntion frequency (i.e., corresponding to the Ig = 5/2 →\nIiso = 3/2 transition free of the electrical field gradient)\nνTh = 2, 020, 407, 384.335(2) MHz (8.3557335(8) eV) and\nνTh/νSr = 4.707072615078(5).\nThe measurement im-\nproved the precision of the 229Th transition frequency by\nsix orders of magnitude compared to earlier estimates.\nThis realizes the first direct frequency ratio between a\nnuclear and an electronic transition, marking a milestone\ntoward a nuclear optical clock and launching a new era of\ntimekeeping and table-top tests of fundamental physics.\n\nThe authors used an optical frequency comb locked\nto the ultra-stable JILA strontium optical-lattice clock,\nfollowed by coherent seventh harmonic generation, to\ndirectly excite the 229Th transition in a CaF2 crystal.\nWith this technique, the experiment resolved five dis-\ntinct hyperfine lines of quadrupolar splitting of the nu-\nclear ground state to isomer excitation at 8.4 eV (149\nnm). The splitting is associated with the interaction of\n\n4\n\nthe thorium nuclear electric quadrupole Qij with the lo-\ncal electric field gradients Vij = −∂iEj of the crystal lat-\ntice. The corresponding quadrupolar Hamiltonian ˆH =\ne ˆQijVij gives 6 levels (3 doublets, |Iz| = 5/2, 3/2, 1/2)\nfor the ground Ig = 5/2 nuclear state and 4 levels for\nthe excited isomer Iiso = 3/2 nuclear state (2 doublets,\n|Iz| = 3/2, 1/2).\n\nFrom these splittings, the authors extracted several\nkey parameters, including (i) the ratio of the spectro-\nscopic quadrupole moments between the isomeric and\nground states, Qiso/Qg = 0.57003(1), (ii) the average\nfield gradient in the crystal of Vzz = 109.1(7)V/˚A\n\n2, and\n(iii) the excited-state lifetime of T1 = 641 ± 4 seconds,\nwhich is consistent with previous findings. Notably, the\nspectroscopic line widths were found to be ∼300 kHz\n(reduced in new samples more recently to 20 kHz [17]),\nsome 8 orders of magnitude wider than the expected in-\ntrinsic width 1/(2T1). This excess linewidth is thought\nto be associated with inhomogeneous broadening due to\nimpurity-induced local crystal strains and field gradients,\nwhich we discuss below. The authors found that the line\ncenters remained stable over two weeks of data collec-\ntion, demonstrating a remarkable environmental stabil-\nity, which is a key requirement for a robust clock.\n\nB.\nTemperature Sensitivity of Thorium-229\nSolid-State Nuclear Clock, Higgins et al. Phys. Rev.\n\nLett. 134 (11): 113801 (2025)\n\nIn this paper [13], the authors make precise measure-\nments of the temperature dependence of the transition\nfrequency of the nuclear transition in a CaF2 host crys-\ntal.\nImportantly, they find that one of the lines in\nthe quadrupolar multiplet (the Iz = ±5/2 →Iz =\n±3/2 transition) exhibits weak temperature dependence,\nmeaning that with adequate temperature control, tem-\nperature fluctuations will not limit the clock stability.\nFor example, a 5 µK control over temperature would cor-\nrespond to 10−18 fractional frequency uncertainty.\n\nWe can understand this effect from a number of subtle\ncontributions to the temperature dependence of the tran-\nsition frequency.\nNaively, one might expect thermally\nexcited phonons to have a significant effect.\nHowever,\nthe phonons that modulate the atomic positions (and\nhence the quadrupolar splittings) are very high in fre-\nquency compared to the narrow linewidth and are ex-\npected to almost completely average out. Residual an-\nharmonicities (phonon-phonon interactions) lead to the\nthermal expansion of the lattice with increasing tempera-\nture, which lowers the electric field gradients and, hence,\nthe quadrupolar splitting. The associated change in the\nsplitting causes some of the lines to move up and others\nto move down in frequency. At the same time, the lattice\nexpansion (and possibly other effects not yet determined)\nslightly reduces the electron density ρ(0) at the position\nof the 229Th nucleus. As mentioned in the Appendix, this\nelectron density contributes to the electric field gradient\n\nthrough the Poisson equation, ∇2V = −1\n\nϵ0 ρ(0). This, in\nturn, creates a monopole shift in the line center towards\nhigher frequency. It happens that the two effects approxi-\nmately cancel each other for the Iz = ±5/2 →Iz = ±3/2\ntransition, which results in the observed very weak tem-\nperature dependence for the transition frequency.\n\nC.\nFrequency reproducibility of solid-state Th-229\nnuclear clocks, Ooi et al., arXiv:2507.01180 [Nature\n\n(in press)]\n\nMore detailed temperature measurements by the same\nauthors in this most recent work [17] have actually found\na temperature at which the transition frequency is a min-\nimum, meaning that it is only second-order sensitive to\ntemperature fluctuations. Operating at this temperature\n(∼190 K) greatly reduces demands on the temperature\ncontrol system for a given frequency stability.\n\nBy comparing different samples, the authors demon-\nstrate that the line width is linear in the concentration\nof 229Th, indicating that the doping itself contributes\nto the mechanical strains and charge inhomogeneities in\nthe host crystal. Intrinsic strains are the likely source of\nresidual inhomogeneous line broadening of the order 20\nkHz observed in the limit of low doping [17]. Although\nthis is only one part in 1011 of the optical transition fre-\nquency of the nucleus, it is vastly larger than the ultimate\nlinewidth limit set by the finite lifetime of the isomeric\nstate\n1\n2T1 ∼10−3 Hz.\nThis work looked at the stability of the line center\nfrequency relative to the JILA 87Sr clock over a much\nlonger period (nearly one year) and found no systematic\ndrift, which indeed bodes well for the future of nuclear\nclocks.\n\nVI.\nDISCUSSION AND OPEN QUESTIONS\n\nAs described above, based on the 641 second lifetime\n[4], the intrinsic 8.4 eV nuclear spectral lines in thorium\nare expected to be extremely narrow, on the order of\na couple of milli-Hertz. Yet, when doped into a CaF2\ncrystal, these lines exhibit a width of tens of kilo-Hertz.\nA detailed understanding of this 8 orders of magnitude\nof inhomogeneous broadening (relative to the intrinsic\nlinewidth)– spatially random shifts in quadrupolar split-\nting frequencies δωn – and its potential mitigation remain\nkey challenges to the realization of a solid-state nuclear\nclock.\n\nAs is typical for all realistic crystals, CaF2 is character-\nized by many sources of heterogeneity, including vacan-\ncies and interstitials, dislocations and grain-boundaries,\nleading to random strain fields. In addition, there are\nrandom electric fields (and hence field gradients) asso-\nciated with charged impurities. These lead to a random\ndistribution of quadrupolar splittings that are almost cer-\ntainly responsible for the dominant contributions to the\n\n5\n\naforementioned inhomogeneous broadening of the 229Th\nline shape, which appears to be Lorentzian, unusual for\ninhomogeneous broadening, and with a width that grows\nlinearly with Th dopant concentration [17]. Stoneham\n[18] presents an argument for the origin of the wings of\nthe frequency distribution that fall off slowly (∼(δω)−2\n\nas in a Lorentzian) due to the 1/r3 power law dependence\nof the electric field gradient on the distance of an impu-\nrity from the Th nucleus.\nRare events in which there\nis an impurity close to the Th nucleus account for the\nlong tail in the frequency distribution.\nIn addition to\nquadrupolar splitting, there is, as mentioned above, a\nsmall monopolar contribution to the broadening of the\ntransition frequency associated with inhomogeneities in\nthe local electron density at the position of the 229Th\nions [13].\n\nThese disorder effects are exacerbated by the fact that\nthe 229Th ions must be doped into the CaF2 crystal.\nThere is little firm understanding at this point about the\nsites at which the Th ions tend to sit and what the config-\nuration of compensating charges is in the neighborhood\nof these sites. Hiraki et al. [16] have suggested, based\non DFT calculations and the observed large quadrupo-\nlar splitting, that an important charge configuration is\npairs of Th4+ ions relatively close together. Much more\nwork is needed on first-principles calculations to help us\nunderstand the most probable atom configurations and\nthe details of the inhomogeneities that determine the\nlinewidths.\n\nA complicating factor is that the electric field gradients\nat the 229Th positions are not easy to compute. Simple\npoint-charge models for an ionic crystal with defects do\nnot necessarily work because of complications from Stern-\nheimer anti-screening [19–21]: the electric fields polarize\nthe electron cloud around the Th nucleus in a way that\ncan dramatically enhance the quadrupolar splitting by\n1-2 orders of magnitude. These effects will need to be\ncarefully taken into account in any first-principles cal-\nculations. Another crucial task for experimenters is to\nunderstand whether there are different sample prepara-\ntion or annealing methods that can sharply reduce the\ninhomogeneously broadened line widths by many orders\nof magnitude.\n\nThe 229Th nuclear transition is, by ordinary standards,\nextremely insensitive to external perturbations.\nHow-\never, by today’s exacting standards for atomic clocks,\nmuch work remains to be done to assemble a large col-\nlection of 229Th4+ ions within a very homogeneous envi-\nronment to realize the dream of a compact highly precise\nnuclear clock. If this challenge can be overcome (as it\nwas in the history of atomic clocks) there will be great\nopportunities for both fundamental research and practi-\ncal applications.\n\nAcknowledgments. We thank members of the Ye nu-\nclear clock group, Emil Pellett, and especially Jun Ye and\nTian Ooi for discussions. SMG thanks Vidvuds Ozolins\nfor discussions and acknowledges support from JILA as\na Visiting Fellow and support from Yale University. This\n\nwork was supported by the Simons Investigator Award\nto LR from the James Simons Foundation.\n\nVII.\nAPPENDIX: DERIVATION OF THE\nQUADRUPOLAR COUPLING\n\nAny nucleus having a spin greater than 1/2 is permit-\nted (but not required) by the Wigner-Eckhart theorem\nto have an electric quadrupole moment. For the case of a\nsymmetric top, the intrinsic quadrupole moment of the\ncharge distribution is defined by a single scalar number\ncomputed in the body frame of the nucleus (i.e., with the\nsymmetry axis of the nucleus aligned with the z axis of\nthe coordinate system) by the integral\n\neQ =\n\nZ\n\nd3r ρ(⃗r)(3z2 −r2).\n(2)\n\nThe ground state of 229Th has a nuclear spin I = 5/2 and\na spectroscopic quadrupole moment eQ0 ≈3.11e-barn,\nwhile the excited isomer state has a spin I = 3/2 and a\nquadrupole moment eQ1 ≈1.74e-barn (where 1 barn ≡\n10−28m2 = 100fm2).\nSuch nuclear quadrupolar moments couple to electric-\nfield gradients in solid-state hosts and have long been\nobserved through nuclear quadrupolar resonance (NQR)\nand NMR techniques. The quadrupolar contribution to\nthe electrostatic potential energy of the nucleus in the\npresence of a local potential V (⃗r) in the laboratory frame\nis given by\n\nU = 1\n\n2eqµνVµν,\n(3)\n\nwhere summation over repeated Greek indices is as-\nsumed, and\n\nVµν = ∂µ∂νV (⃗r)|⃗r=⃗0.\n(4)\n\nThe nuclear electric quadrupole tensor in the laboratory\nframe (not the body frame) is given by\n\neqµν =\n\nZ\n\nd3r rµrν ρ(⃗r).\n(5)\n\nIf we work in a laboratory frame in which Vµν is diagonal,\nthen\n\nU = e\n\n2[Vzzqzz + Vxxqxx + Vyyqyy].\n(6)\n\nAssuming (though this is not quite correct) that there are\nno other charges present that overlap the nuclear charge,\nthe Laplace equation gives Vµµ = 0 (summation over µ\nimplied), and we can write\n\nU = e\n\n4Vzz[3qzz −{qxx + qyy + qzz} + η(qxx −qyy)], (7)\n\nwhere\n\nη = (Vxx −Vyy)\n\nVzz\n\n.\n(8)\n\n6\n\nIncluding the electron charge density ρ(0) at the posi-\ntion of the nucleus, the Laplace equation is replaced by\nthe Poisson equation Vµµ = −1\n\nϵ0 ρ(0). This introduces a\nsmall (but significant) monopole shift in the transition\nfrequency, which we will neglect here.\n\nThe Wigner-Eckart theorem tells us that, within a sin-\ngle spin multiplet, the quantum operator representing the\nquadrupole moment can always be written solely in terms\nof the spin operators\n\neqµν = eC(I)\n\n2\n[IµIν + IνIµ],\n(9)\n\nwhere symmetrization is included to enforce hermiticity,\nand C(I) is a constant that depends only on the total\nspin quantum number. Using this theorem, we can write\nthe quantum operator for the quadrupolar term in the\nHamiltonian as\n\nU = eC(I)\n\n4\nVzz[3I2\n\nz −I(I + 1) + η(I2\n\nx −I2\n\ny)].\n(10)\n\nIt can be shown [Slichter [21], Eq. (10.50)] that the\nconstant C(I) is related to the body-frame charge distri-\nbution in such a way that, in the maximum weight state\n(Iz = I),\n\nQI = C(I)[3I2\n\nz −I(I + 1)],\n(11)\n\nC(I) =\nQI\nI(2I −1).\n(12)\n\nHence, we finally arrive at the following convenient form:\n\nU =\neQIVzz\n4I(2I −1)[3I2\nz −I(I + 1) + η(I2\n\nx −I2\n\ny)].\n(13)\n\nThe diagonalization of this Hamiltonian gives the 2I + 1\neigenvalues of the spin multiplet due to the quadrupo-\nlar interaction, clearly doubly-degenerate with respect\nto time-reverse doublets ±Iz. Since the Hamiltonian is\ntraceless, there is no mean shift of the levels relative to\nthe unperturbed Hamiltonian. (Note that this is not true\n\nwhen the Laplace equation is invalid due to electronic\ncharge overlapping the nucleus. Also note that the body\nframe quadrupole moment QI depends on the isomeric\nstate and hence on I.)\n\nTo get a sense of the scale of the quadrupole splitting,\nlet us consider the Th nucleus at a site with cubic sym-\nmetry (hence no quadrupolar splitting). We perturb this\nwith an additional charge of strength Ze at a distance\nR from the Th nucleus. If we neglect dielectric screen-\ning (probably valid for small R but not for large R), the\nquadrupolar energy scale is\n\nU0(R) =\nQIZe2\n\n2(4πϵ0)R3 .\n(14)\n\nTaking Z = 4 and the radius to be one lattice constant,\nR ≈5˚A, yields\n\nVzz =\n2Ze\n4πϵ0R3 ∼1 V/˚A\n2,\n(15)\n\nwhich is two orders of magnitude smaller than the exper-\nimental value (inferred from the measured quadrupolar\nsplitting). However, it is quite possible that Sternheimer\nanti-screening [19–21] (associated with the polarization\nof core electrons near the nucleus) can enhance the elec-\ntric field gradients by as much as two orders of magni-\ntude.\nHiraki et al. [16] used DFT calculations to find\na nuclear configuration yielding Vzz ≈95 V/˚A\n\n2, with\nan asymmetry parameter of η ≈0.6. A high-precision\noptical comb measurement by Zhang et al. [4] found\nVzz ≈109.1(7) V/˚A\n\n2, with an asymmetry parameter of\nη ≈0.59163(5). Hiraki et al. [16] have presented elec-\ntronic structure calculations and experimental evidence\nfor the existence of pairs of closely spaced 229Th defects\nthat are consistent with the observed value of Vzz.\nIt\nseems surprising that two Z = 4 defects would sit so\nclose together, but Hiraki et al. show that, in addition to\napproximately giving the correct Vzz, this pair of defects\nwould also approximately produce the observed value of\nthe asymmetry parameter η inferred from the measured\nquadrupole splitting.\n\n[1] E. Peik and Chr. Tamm.\nNuclear laser spectroscopy\nof the 3.5 ev transition in th-229. Europhysics Letters,\n61(2):181, Jan 2003.\n[2] J. Tiedau, M. V. Okhapkin, K. Zhang, J. Thielk-\n\ning, G. Zitzer, E. Peik, F. Schaden, T. Pronebner,\nI. Morawetz, L. Toscani De Col, F. Schneider, A. Leit-\nner, M. Pressler, G. A. Kazakov, K. Beeks, T. Sikorsky,\nand T. Schumm. Laser excitation of the th-229 nucleus.\nPhys. Rev. Lett., 132:182501, Apr 2024.\n[3] R. Elwell, Christian Schneider, Justin Jeet, J. E. S.\n\nTerhune, H. W. T. Morgan, A. N. Alexandrova, H. B.\nTran Tan, Andrei Derevianko, and Eric R. Hudson. Laser\nexcitation of the 229Th nuclear isomeric transition in a\nsolid-state host. Phys. Rev. Lett., 133:013201, Jul 2024.\n\n[4] Chuankun Zhang, Tian Ooi, Jacob S. Higgins, Jack F.\n\nDoyle, Lars von der Wense, Kjeld Beeks, Adrian Leitner,\nGeorgy A. Kazakov, Peng Li, Peter G. Thirolf, Thorsten\nSchumm, and Jun Ye. Frequency ratio of the 229mTh\nnuclear isomeric transition and the 87Sr atomic clock.\nNature, 633(8028):63–70, September 2024.\n[5] Andrew D. Ludlow, Martin M. Boyd, Jun Ye, E. Peik,\n\nand P. O. Schmidt. Optical atomic clocks. Rev. Mod.\nPhys., 87:637–701, 2015.\n[6] Alexander Aeppli, Kyungtae Kim, William Warfield,\n\nMarianna S. Safronova, and Jun Ye. Clock with 8×10−19\n\nsystematic uncertainty. Phys. Rev. Lett., 133:023401, Jul\n2024.\n[7] Kjeld Beeks,\nGeorgy A. Kazakov,\nFabian Schaden,\n\n7\n\nIra Morawetz, Luca Toscani De Col, Thomas Riebner,\nMichael Bartokos, Tomas Sikorsky, Thorsten Schumm,\nChuankun Zhang, Tian Ooi, Jacob S. Higgins, Jack F.\nDoyle, Jun Ye, and Marianna S. Safronova.\nFine-\nstructure constant sensitivity of the Th-229 nuclear clock\ntransition. Nature Communications, 16(1):9147, October\n2025.\n[8] Tobias Bothwell, Colin J. Kennedy, Alexander Aeppli,\n\nDhruv Kedar, John M. Robinson, Eric Oelker, Alexan-\nder Staron, and Jun Ye. Resolving the gravitational red-\nshift across a millimetre-scale atomic sample.\nNature,\n602(7897):420–424, February 2022.\n[9] Benedict Seiferle, Lars von der Wense, and Peter G. Thi-\n\nrolf. Lifetime measurement of the 229Th nuclear isomer.\nPhys. Rev. Lett., 118:042501, Jan 2017.\n[10] Jingbo\nWang,\nHaixing\nMiao,\nShiqian\nDing,\nand\nDong\nE.\nLiu.\nDirect\nnuclear-level\nqubits\nusing\ntrapped th-229 ions:\nA platform for entanglement\nand universal quantum information processing, 2025.\narXiv:2508.10626,https://arxiv.org/abs/2508.10626.\n[11] K. Beloy. Trap-induced ac zeeman shift of the thorium-\n\n229 nuclear clock frequency. Phys. Rev. Lett., 130:103201,\nMar 2023.\n[12] A Yamaguchi, Y Shigekawa, H Haba, M Wada, and\n\nH Katori.\nTrapping of triply charged thorium-229 for\na nuclear clock. Journal of Physics: Conference Series,\n2889(1):012041, nov 2024.\n[13] Jacob S. Higgins, Tian Ooi, Jack F. Doyle, Chuankun\n\nZhang, Jun Ye, Kjeld Beeks, Tomas Sikorsky, and\nThorsten\nSchumm.\nTemperature\nsensitivity\nof\na\nthorium-229 solid-state nuclear clock. Phys. Rev. Lett.,\n134:113801, Mar 2025.\n[14] Peter Zory.\nNuclear electric-field gradient determina-\n\ntion utilizing the m¨ossbauer effect (fe57).\nPhys. Rev.,\n140:A1401–A1407, Nov 1965.\n[15] E. Gerdau, J. Wolf, H. Winkler, and J. Braunsfurth.\n\nQuadrupole interaction of 181ta in hf compounds. Pro-\nceedings of the Royal Society of London. Series A, Math-\nematical and Physical Sciences, 311:197–206, 1969.\n[16] Takahiro Hiraki, Takahiko Masuda, Sayuri Takatori,\n\nFabian Schaden, Michael Bartokos, Kjeld Beeks, Yuta\nFukunaga, Andreas Gr¨uneis, Ming Guan, Georgy Kaza-\nkov, Thomas LaGrange, Adrian Leitner, Ira Morawetz,\nRyoichiro Ogake, Koichi Okai, Martin Pimon, Martin\nPressler, Thomas Riebner, Noboru Sasao, Felix Schnei-\nder, Thorsten Schumm, Kotaro Shimizu, Luca Toscani\nde Col, Tomas Sikorsky, Akihiro Yoshimi, and Koji\nYoshimura.\nLaser m¨ossbauer spectroscopy of\n229th,\n2025. arXiv:2509.00041, https://arxiv.org/abs/2509.\n00041.\n[17] Tian Ooi, Jack F. Doyle, Chuankun Zhang, Jacob S. Hig-\n\ngins, Jun Ye, Kjeld Beeks, Tomas Sikorsky, and Thorsten\nSchumm.\nFrequency reproducibility of solid-state th-\n229 nuclear clocks, 2025. https://arxiv.org/abs/2507.\n01180 [Nature (in press)].\n[18] A. M. Stoneham. Shapes of inhomogeneously broadened\n\nresonance lines in solids.\nRev. Mod. Phys., 41:82–108,\nJan 1969.\n[19] R. Sternheimer. On nuclear quadrupole moments. Phys.\n\nRev., 84:244–253, Oct 1951.\n[20] R. M. Sternheimer. Shielding and antishielding effects for\n\nvarious ions and atomic systems. Phys. Rev., 146:140–\n160, Jun 1966.\n[21] Charles P. Slichter. Principles of Magnetic Resonance.\n\nSpringer, https://link.springer.com/book/10.1007/\n978-3-662-09441-9, 1990.",
+  "chunks": [
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        185.1,
+        53.7,
+        431.1,
+        64.4
+      ],
+      "text": "Prospects for a Solid-State Nuclear Clock"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        205.0,
+        77.1,
+        410.6,
+        87.9
+      ],
+      "text": "Steven M. Girvin1, ∗and Leo Radzihovsky2, †"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        108.4,
+        91.9,
+        507.7,
+        122.6
+      ],
+      "text": "1Yale Quantum Institute, PO Box 208 334, 17 Hillhouse Ave, New Haven, CT 06520-8263, USA\n2Department of Physics and Center for Theory of Quantum Matter,\nUniversity of Colorado, Boulder, CO 80309, USA"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        108.8,
+        131.5,
+        507.4,
+        212.7
+      ],
+      "text": "Motivated by recent experimental breakthroughs toward a realization of a solid-state Thorium-\n229 nuclear clock, we review the technology, basic physics motivation, and limitations of the present\ngeneration of atomic clocks. We then discuss prospects for a new generation of clocks based on\nan anomalous low-energy 8.4 eV nuclear transition in Th-229, with an extremely long lifetime of\n641 seconds when doped into CaF2 crystals. To realize such solid-state nuclear clocks one must\nconfront basic nuclear, AMO, and solid state physics questions. Key challenges are understanding\nand minimizing the effects of inhomogeneous broadening, associated with strains and electric field\ngradients due to both the Th dopants and intrinsic crystal defects."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        73.1,
+        235.9,
+        280.0,
+        243.9
+      ],
+      "text": "I.\nINTRODUCTION AND MOTIVATION"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        261.2,
+        299.1,
+        522.1
+      ],
+      "text": "An exciting new development in the quest for ever\ngreater precision in measurement of time and frequency\nis the possibility of replacing current atomic clocks with\na nuclear clock based on anomalously low-energy nuclear\nisomeric excitation lines in 229Th [1–4]. Typical electro-\nmagnetic excitations of nuclei correspond to x-ray and\nγ-ray energies (104 −106 eV). However, 229Th has long\nbeen expected to have a very low-energy excitation some-\nwhere below ∼20 eV. After a decades-long search, recent\nbreakthrough experiments [2, 3] have finally located the\nextremely narrow optical resonance of the nucleus in the\nvacuum ultraviolet region near 8.4 eV and directly ex-\ncited it with laser light. While this excitation energy is an\norder of magnitude higher than that of optical clocks, it\nis still within the reach of modern (state of the art) lasers.\nIndeed, a recent experiment [4] based on a precision\noptical comb (with coherent high-harmonic generation)\nhas directly connected the frequency of UV laser light\nnear 8.4 eV to the JILA 87Sr clock and has determined\nthe 229Th absolute excitation frequency (of the center of\na particular (Ig, 5/2) →(Iiso, 3/2) spectral line within\nthe multiplet of transitions) to be 2, 020, 407, 298.727(4)\nMHz."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        525.0,
+        299.1,
+        579.7
+      ],
+      "text": "As we will discuss below, this nuclear isomeric transi-\ntion has numerous advantages for use in precision time-\nkeeping and quantum sensing, provided that complica-\ntions associated with having the nuclei in a solid-state\nhost can be overcome:"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.9,
+        590.2,
+        299.1,
+        623.0
+      ],
+      "text": "• The clock ‘ticks’ faster because the isomeric tran-\nsition frequency is high relative to traditional mi-\ncrowave and optical clocks."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.9,
+        633.8,
+        299.1,
+        666.6
+      ],
+      "text": "• The transition matrix element is extremely weak,\nleading to a long lifetime for the excited state to\nspontaneously emit a photon (in free space) of"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        55.3,
+        703.1,
+        147.1,
+        721.8
+      ],
+      "text": "∗steven.girvin@yale.edu\n† radzihov@colorado.edu"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        341.9,
+        234.6,
+        562.1,
+        312.8
+      ],
+      "text": "T1 ∼2, 000s. [The index of refraction in the CaF2\nhost crystal lowers the speed of light and thus in-\ncreases the density of states for photons, reducing\nthe measured lifetime [4] to ∼641 ± 4 s.] One thus\nexpects an extremely narrow (a few millihertz out\nof ∼2 petahertz) intrinsic spectral width, which\nwould yield extremely good frequency resolution."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        333.0,
+        322.9,
+        562.1,
+        367.1
+      ],
+      "text": "• The nucleus is very small in size, and its energy lev-\nels are only weakly perturbed by stray electric fields\nand other spurious effects that lead to systematic\nerrors in traditional atomic clocks."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        333.0,
+        374.7,
+        562.2,
+        421.5
+      ],
+      "text": "• Small numbers of Th3+ ions can be stored and\nmanipulated in an ion trap (using now-standard\ntechnology), providing a very clean environment to\nminimize spurious effects."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        333.0,
+        429.0,
+        562.1,
+        498.8
+      ],
+      "text": "• Huge numbers of Th4+ ions can be incorporated\ninto solid-state crystals, offering potentially enor-\nmous increases in signal-to-noise ratios for precision\nmeasurements (if systematic errors due to spuri-\nous solid-state effects, discussed below, can be con-\ntrolled)."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        509.8,
+        562.2,
+        610.3
+      ],
+      "text": "It took many decades of effort to eliminate the sources\nof systematic errors in optical clocks [5, 6]. If the same\ncan be achieved for a nuclear clock, we can anticipate\nbreakthroughs in GPS, metrology, and the exploration\nof fundamental physics through tabletop experiments.\nExtreme precision in the measurement of time and fre-\nquency could potentially one day be used for the detec-\ntion of primordial gravitational waves and perhaps even\nallow us to explore quantum effects in gravity."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        613.0,
+        562.1,
+        725.0
+      ],
+      "text": "The exceptionally low nuclear isomeric excitation en-\nergy of ∼8.4 eV in 229Th is the result of an accidental\ncancellation between two very large energy scales (both\nof which are on the order of ∼50 keV): the decrease\nin Coulomb energy and the increase in strong-force en-\nergy as the nucleons rearrange upon ground-to-isomer\nstate excitation. The large values of these energies and\ntheir near cancelation make the 229Th nucleus an ex-\ncellent testing ground to look for time variation in the\nfine structure constant (which would affect the Coulomb"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        10.9,
+        178.2,
+        37.6,
+        613.8
+      ],
+      "text": "arXiv:2511.13017v1  [physics.atom-ph]  17 Nov 2025"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        55.1,
+        299.1,
+        121.3
+      ],
+      "text": "energy) or to search for interactions with dark matter\n(which might affect the strong-force energy).\nRef. [7]\nshows that 229Th has sensitivities to these ‘beyond Stan-\ndard Model’ effects, which are enhanced by four orders\nof magnitude due to the large but canceling energy scales\ninvolved in the nuclear excitation."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        73.8,
+        146.0,
+        279.3,
+        154.0
+      ],
+      "text": "II.\nBRIEF BACKGROUND ON ATOMIC"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        154.6,
+        156.5,
+        198.5,
+        164.5
+      ],
+      "text": "CLOCKS"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        64.0,
+        181.4,
+        296.3,
+        190.3
+      ],
+      "text": "Atomic clocks suffer from three classes of limitations:"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.9,
+        198.9,
+        299.1,
+        289.9
+      ],
+      "text": "• The first is the finite lifetime T1 of the excited\natomic state due to spontaneous emission of pho-\ntons.\nThe time-frequency uncertainty relation\nguarantees that this produces a finite linewidth\nfor the transition that is not less than δω =\n1\n2T1 .\nThis can be remedied by selecting a quasi-forbidden\n(i.e., not electric-dipole-allowed) atomic transition,\nwhich thus has a long T1."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.9,
+        290.1,
+        152.2,
+        308.0
+      ],
+      "text": "• The second is\n√"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        78.9,
+        299.1,
+        299.1,
+        330.9
+      ],
+      "text": "N shot noise associated with the\nfinite number (typically N ∼104 −105) of atoms\nthat are being interrogated."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.9,
+        339.9,
+        299.1,
+        521.7
+      ],
+      "text": "• The third class of limitations consists of a myriad\nof subtle systematic perturbations resulting from\nstray electric and magnetic fields, black-body radi-\nation, and many-body effects associated with weak\ninteractions among the atoms (e.g., dipolar cou-\npling).\nSuch effects can cause dephasing of the\nclock transition (homogeneous broadening) as well\nas inhomogeneous broadening because of frequency\nshifts that vary with the positions of individual\natoms. It has taken a substantial effort over the\nlast decade to find ways to suppress systematic er-\nrors associated with many-body effects in optical\natomic clocks so that the number of atoms can be\nscaled up to reduce the shot noise.\nSuch many-\nbody effects are expected to be smaller in nuclear\nclocks due to the small size of the nucleus."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        531.3,
+        299.1,
+        725.0
+      ],
+      "text": "The microwave excitation of Cs, associated with the\nhyperfine interaction, has long been used to construct\nextremely precise atomic clocks (∼10−16 at 1 second,\nwhich corresponds to losing 1 second in 100 million\nyears!) and is currently used to define the second in the\nSI system of units. The lifetime of the Cs excited hyper-\nfine state is effectively infinite in practical experiments;\ntherefore, the frequency uncertainty is limited by the in-\nterrogation time (∼1 s in ‘fountain’ clocks).\nModern\natomic clocks [5, 6] based on optical transitions in atoms\nheld (for long periods) in optical lattices have interroga-\ntion times limited by the spontaneous emission lifetime\nof the excited state.\nOptical transitions possess much\nhigher frequencies but typically have much shorter spon-\ntaneous emission lifetimes of tens of nanoseconds. How-\never, by using states with quasi-forbidden optical transi-\ntions, long lifetimes (T1 ∼10 −100 s) can be achieved."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        55.1,
+        562.1,
+        167.1
+      ],
+      "text": "The combination of a high oscillation frequency and a\nlong lifetime provides optical clocks with a significant\nnatural advantage in timekeeping. 87Sr optical clocks [6]\nare approaching precisions of 10−20 and are so precise\nthat the gravitational redshift associated with a height\ndifference as small as ∼1 mm can be measured [8]. As\ndiscussed above, the nuclear 229Th transition near 8.4 eV\nis another order of magnitude higher in frequency and has\nan even longer lifetime of T1 ∼641 ± 4 s, thus holding\ngreat promise for next generation clocks."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        168.6,
+        562.1,
+        224.9
+      ],
+      "text": "Embedding 229Th in a solid-state host (such as CaF2\ncrystal) offers the possibility of increasing N by as much\nas 10 to 15 orders of magnitude compared to typical\natomic clocks, which would dramatically improve the sig-\nnal to noise ratio (which scales as"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        465.7,
+        207.0,
+        474.0,
+        216.4
+      ],
+      "text": "√"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        216.0,
+        562.1,
+        350.9
+      ],
+      "text": "N). A key challenge\nis to characterize, understand, and reduce significant sys-\ntematic errors and inhomogeneous broadening of the nu-\nclear clock transition that the solid-state host introduces.\nThe radius of the charge distribution of a nucleus is about\nfive orders of magnitude smaller than that of the electron\ncloud in an atom, making nuclear excitation frequencies\nmuch less sensitive to external perturbations than elec-\ntronic excitation frequencies.\nNevertheless, at the ex-\ntreme levels of precision needed to outperform atomic\nclocks, even tiny solid-state effects at the 10−11 level can\nbe quite serious, as we shall describe in more detail below."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        354.0,
+        562.1,
+        397.2
+      ],
+      "text": "In order to understand the systematic errors associated\nwith solid-state effects, we first need to understand the\nnuclear physics of 229Th, which we address in the next\nsection."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        337.0,
+        423.0,
+        542.1,
+        432.7
+      ],
+      "text": "III.\nTHE NUCLEAR PHYSICS OF 229TH"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        449.6,
+        562.1,
+        562.1
+      ],
+      "text": "The long lifetime (∼641 ± 4 s in the CaF2 host mate-\nrial) for the spontaneous emission of a photon by the\nisomeric state of 229Th is a result of the tiny size of\nthe nucleus and the fact that the transition is electric-\ndipole forbidden.\nThe transition is of mixed magnetic\ndipole (M1) and electric quadrupole (E2) character [4],\nresulting in a very weak matrix element for spontaneous\nphoton emission, which is beneficial for minimizing the\nlinewidth; however, it also makes the transition very dif-\nficult to drive with a laser."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        565.2,
+        562.1,
+        677.2
+      ],
+      "text": "A key feature to understand is that it is essential to\nwork with highly ionized Th atoms (charge states 3+ or\n4+) because the electron ionization energy of the lower\ncharge states is less than 8.4 eV. Otherwise, the small\noverlap of the valence electrons with the nucleus induces\na direct relaxation of the isomeric state to the ground\nstate, with simultaneous ejection of a valence electron\nfrom the atom. This decay channel in non-ionized Th\nthen dramatically shortens the excited state lifetime from\n∼641 s down to ≈7 ± 1 µs [9]."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        680.3,
+        562.1,
+        724.4
+      ],
+      "text": "Early theoretical [10, 11] and experimental [12] inves-\ntigations are underway to study Th3+ ions held in an\nion-trap. However, to date, experiments have been con-\nducted mainly with thin films or bulk crystals of CaF2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        51.5,
+        299.1,
+        168.6
+      ],
+      "text": "doped with Th4+ ions.\nCaF2 is a widely used optical\nmaterial that has a band gap larger than 8.4 eV (the\nindirect band gap is 11.8 eV and the direct band gap is\n12.1 eV), making it transparent to the VUV light used to\nexcite the nuclei and to the light spontaneously emitted\nby the nuclei (which is used to detect successful exci-\ntation). This also makes direct isomeric nuclear decay\nthrough electron excitation into the conduction band en-\nergetically forbidden, thereby maintaining the intrinsic\nlong T1 time."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        168.2,
+        299.1,
+        204.3
+      ],
+      "text": "The ground state of 229Th has a nuclear spin quan-\ntum number Ig =\n5\n2, while the excited isomeric state\nhas spin Iiso = 3"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        194.0,
+        299.1,
+        376.2
+      ],
+      "text": "2. Both states of the nucleus are non-\nspherical and have the shape of a symmetric top (i.e.,\na spheroid), implying that both nuclear states carry an\nelectric quadrupole moment that can couple to electric\nfield gradients at the position of the nucleus (see the Ap-\npendix for a detailed derivation). The degree of shape\ndistortion and the charge radius are slightly different for\nthe two I states [4].\nThe quadrupolar coupling splits\nthe two states into multiplets, with energy splittings on\nthe order of 100 MHz.\nThis can be advantageous for\ncombined optical, NQR, and NMR resonances for the\npurposes of quantum control and readout of the nuclear\nqubit. It is important to develop readout methods that\nare much faster than simply monitoring the fluorescence\nemission from the Th ions, which is very slow due to the\nlong T1 time scale."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        103.0,
+        399.0,
+        250.1,
+        406.9
+      ],
+      "text": "IV.\nSOLID STATE EFFECTS"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        423.9,
+        299.1,
+        468.6
+      ],
+      "text": "Complex nuclear physics controls the ∆EI = 8.4 eV\nsplitting between thorium’s 6-fold degenerate nuclear\nground state characterized by spin quantum number\nIg = 5"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        458.3,
+        299.1,
+        481.5
+      ],
+      "text": "2 and the 4-fold degenerate excited isomeric state\nwith spin Iiso = 3"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        471.1,
+        299.1,
+        583.1
+      ],
+      "text": "2. Once thorium is doped into the CaF2\ncrystal, the nucleus is exposed to numerous perturba-\ntions controlled by solid-state physics. As was revealed\nin the experiments[4, 13], which we highlight in the fol-\nlowing section, the most important of these arise from\nthe local electric field gradients interacting with the nu-\nclear quadrupolar moment. As derived in the Appendix,\nthis is characterized by the quadrupolar coupling Hamil-\ntonian, ˆHQ = e ˆQµνVµν, which in the crystal’s frame is\ngiven by,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        68.7,
+        589.7,
+        239.9,
+        612.1
+      ],
+      "text": "ˆHQ =\neQIVzz\n4I(2I −1)[3I2\nz −I(I + 1) + η(ˆI2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        235.2,
+        593.9,
+        261.7,
+        607.7
+      ],
+      "text": "x −ˆI2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        257.0,
+        596.4,
+        299.1,
+        607.2
+      ],
+      "text": "y)].\n(1)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        619.4,
+        299.1,
+        652.9
+      ],
+      "text": "Here, QI is the electric quadrupole moment, I is the nu-\nclear spin quantum number, −Vzz is the zz component of\nthe electric field gradient tensor, and η = (Vxx−Vyy)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        644.1,
+        299.1,
+        698.8
+      ],
+      "text": "Vzz\nis an\nasymmetry parameter for the electric field gradient in the\nplane transverse to z, quantifying the breaking of tetrag-\nonal symmetry. To include the ground-isomer ∆EI = 8.4\neV splitting, the full Hamiltonian is ˆHTh229"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        687.4,
+        299.1,
+        723.5
+      ],
+      "text": "I\n= EI + ˆHQ.\nThe quadrupolar coupling perturbation ˆHQ is straight-\nforwardly diagonalized[14, 15] (noting that η couples to"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        52.6,
+        326.2,
+        64.0
+      ],
+      "text": "ˆI2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.4,
+        52.6,
+        349.9,
+        66.4
+      ],
+      "text": "+ + ˆI2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        54.6,
+        562.1,
+        133.0
+      ],
+      "text": "−, with the selection rule ∆Iz = ±2), generically\nsplitting the ground Ig = 5/2 and isomer Iiso = 3/2 nu-\nclear states into 3 doublet lines, |Iz| = 5/2, 3/2, 1/2 and\n2 doublet lines, |Iz| = 3/2, 1/2.\nThe detailed nature of the above splitting depends\non the location of Th within the CaF2 unit cell, and\nthe configuration of the screening charges.\nFor Th4+"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        135.6,
+        562.1,
+        251.8
+      ],
+      "text": "occupying the body-center, the configuration has cubic\nsymmetry and hence a vanishing electric field gradient\nVzz = η = 0. This may explain the observation of an\napparently unsplit line reported in low-resolution mea-\nsurements by Hiraki et al. [16]. For all other configura-\ntions, we expect non-zero quadrupolar splitting and these\nauthors observed other lines corresponding to substan-\ntial quadrupolar splittings. Recent high resolution mea-\nsurements of the quadrupolar splitting [4] have obtained\nVzz ≈109.1(7) V/˚A"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        237.3,
+        562.1,
+        284.7
+      ],
+      "text": "2. This paper used a different type\nof sample preparation compared to Hiraki et al., and did\nnot see evidence of an unsplit line from the putative sites\nwith cubic symmetry."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        330.6,
+        311.0,
+        548.5,
+        319.0
+      ],
+      "text": "V.\nDISCUSSION OF RECENT PRECISION"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        370.6,
+        321.5,
+        508.5,
+        329.4
+      ],
+      "text": "MEASUREMENT RESULTS"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        346.7,
+        562.2,
+        389.9
+      ],
+      "text": "Having outlined the motivation, background, and chal-\nlenges associated with the new generation of nuclear\nclocks based on 229Th transitions, we now discuss in more\ndetail the breakthroughs made in three recent papers."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        323.4,
+        414.5,
+        555.7,
+        434.6
+      ],
+      "text": "A.\nFrequency ratio of the 229Th nuclear isomeric\ntransition and the 87Sr atomic clock, Zhang et al."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        428.9,
+        437.1,
+        450.2,
+        445.1
+      ],
+      "text": "2024"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        462.3,
+        562.1,
+        631.6
+      ],
+      "text": "The paper by Zhang et al. [4] reports the first direct\nfrequency measurement of the 229Th nuclear clock tran-\nsition, connecting it with very high precision to the 87Sr\noptical atomic clock and reporting the 5 quadrupole split-\nting transitions, as well as its effective average transi-\ntion frequency (i.e., corresponding to the Ig = 5/2 →\nIiso = 3/2 transition free of the electrical field gradient)\nνTh = 2, 020, 407, 384.335(2) MHz (8.3557335(8) eV) and\nνTh/νSr = 4.707072615078(5).\nThe measurement im-\nproved the precision of the 229Th transition frequency by\nsix orders of magnitude compared to earlier estimates.\nThis realizes the first direct frequency ratio between a\nnuclear and an electronic transition, marking a milestone\ntoward a nuclear optical clock and launching a new era of\ntimekeeping and table-top tests of fundamental physics."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        634.5,
+        562.2,
+        723.5
+      ],
+      "text": "The authors used an optical frequency comb locked\nto the ultra-stable JILA strontium optical-lattice clock,\nfollowed by coherent seventh harmonic generation, to\ndirectly excite the 229Th transition in a CaF2 crystal.\nWith this technique, the experiment resolved five dis-\ntinct hyperfine lines of quadrupolar splitting of the nu-\nclear ground state to isomer excitation at 8.4 eV (149\nnm). The splitting is associated with the interaction of"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        55.1,
+        299.1,
+        135.5
+      ],
+      "text": "the thorium nuclear electric quadrupole Qij with the lo-\ncal electric field gradients Vij = −∂iEj of the crystal lat-\ntice. The corresponding quadrupolar Hamiltonian ˆH =\ne ˆQijVij gives 6 levels (3 doublets, |Iz| = 5/2, 3/2, 1/2)\nfor the ground Ig = 5/2 nuclear state and 4 levels for\nthe excited isomer Iiso = 3/2 nuclear state (2 doublets,\n|Iz| = 3/2, 1/2)."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        137.4,
+        299.1,
+        196.7
+      ],
+      "text": "From these splittings, the authors extracted several\nkey parameters, including (i) the ratio of the spectro-\nscopic quadrupole moments between the isomeric and\nground states, Qiso/Qg = 0.57003(1), (ii) the average\nfield gradient in the crystal of Vzz = 109.1(7)V/˚A"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        182.2,
+        299.1,
+        332.7
+      ],
+      "text": "2, and\n(iii) the excited-state lifetime of T1 = 641 ± 4 seconds,\nwhich is consistent with previous findings. Notably, the\nspectroscopic line widths were found to be ∼300 kHz\n(reduced in new samples more recently to 20 kHz [17]),\nsome 8 orders of magnitude wider than the expected in-\ntrinsic width 1/(2T1). This excess linewidth is thought\nto be associated with inhomogeneous broadening due to\nimpurity-induced local crystal strains and field gradients,\nwhich we discuss below. The authors found that the line\ncenters remained stable over two weeks of data collec-\ntion, demonstrating a remarkable environmental stabil-\nity, which is a key requirement for a robust clock."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        57.1,
+        359.0,
+        295.9,
+        377.4
+      ],
+      "text": "B.\nTemperature Sensitivity of Thorium-229\nSolid-State Nuclear Clock, Higgins et al. Phys. Rev."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        109.8,
+        379.9,
+        243.3,
+        387.8
+      ],
+      "text": "Lett. 134 (11): 113801 (2025)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        405.1,
+        299.1,
+        517.0
+      ],
+      "text": "In this paper [13], the authors make precise measure-\nments of the temperature dependence of the transition\nfrequency of the nuclear transition in a CaF2 host crys-\ntal.\nImportantly, they find that one of the lines in\nthe quadrupolar multiplet (the Iz = ±5/2 →Iz =\n±3/2 transition) exhibits weak temperature dependence,\nmeaning that with adequate temperature control, tem-\nperature fluctuations will not limit the clock stability.\nFor example, a 5 µK control over temperature would cor-\nrespond to 10−18 fractional frequency uncertainty."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        519.9,
+        299.1,
+        723.5
+      ],
+      "text": "We can understand this effect from a number of subtle\ncontributions to the temperature dependence of the tran-\nsition frequency.\nNaively, one might expect thermally\nexcited phonons to have a significant effect.\nHowever,\nthe phonons that modulate the atomic positions (and\nhence the quadrupolar splittings) are very high in fre-\nquency compared to the narrow linewidth and are ex-\npected to almost completely average out. Residual an-\nharmonicities (phonon-phonon interactions) lead to the\nthermal expansion of the lattice with increasing tempera-\nture, which lowers the electric field gradients and, hence,\nthe quadrupolar splitting. The associated change in the\nsplitting causes some of the lines to move up and others\nto move down in frequency. At the same time, the lattice\nexpansion (and possibly other effects not yet determined)\nslightly reduces the electron density ρ(0) at the position\nof the 229Th nucleus. As mentioned in the Appendix, this\nelectron density contributes to the electric field gradient"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        53.3,
+        500.2,
+        64.0
+      ],
+      "text": "through the Poisson equation, ∇2V = −1"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        55.1,
+        562.1,
+        121.3
+      ],
+      "text": "ϵ0 ρ(0). This, in\nturn, creates a monopole shift in the line center towards\nhigher frequency. It happens that the two effects approxi-\nmately cancel each other for the Iz = ±5/2 →Iz = ±3/2\ntransition, which results in the observed very weak tem-\nperature dependence for the transition frequency."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        319.4,
+        148.1,
+        559.7,
+        166.5
+      ],
+      "text": "C.\nFrequency reproducibility of solid-state Th-229\nnuclear clocks, Ooi et al., arXiv:2507.01180 [Nature"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        416.0,
+        169.0,
+        463.1,
+        177.0
+      ],
+      "text": "(in press)]"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        194.3,
+        562.1,
+        271.9
+      ],
+      "text": "More detailed temperature measurements by the same\nauthors in this most recent work [17] have actually found\na temperature at which the transition frequency is a min-\nimum, meaning that it is only second-order sensitive to\ntemperature fluctuations. Operating at this temperature\n(∼190 K) greatly reduces demands on the temperature\ncontrol system for a given frequency stability."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        274.9,
+        562.1,
+        455.9
+      ],
+      "text": "By comparing different samples, the authors demon-\nstrate that the line width is linear in the concentration\nof 229Th, indicating that the doping itself contributes\nto the mechanical strains and charge inhomogeneities in\nthe host crystal. Intrinsic strains are the likely source of\nresidual inhomogeneous line broadening of the order 20\nkHz observed in the limit of low doping [17]. Although\nthis is only one part in 1011 of the optical transition fre-\nquency of the nucleus, it is vastly larger than the ultimate\nlinewidth limit set by the finite lifetime of the isomeric\nstate\n1\n2T1 ∼10−3 Hz.\nThis work looked at the stability of the line center\nfrequency relative to the JILA 87Sr clock over a much\nlonger period (nearly one year) and found no systematic\ndrift, which indeed bodes well for the future of nuclear\nclocks."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        329.8,
+        482.8,
+        549.3,
+        490.7
+      ],
+      "text": "VI.\nDISCUSSION AND OPEN QUESTIONS"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        508.1,
+        562.2,
+        631.5
+      ],
+      "text": "As described above, based on the 641 second lifetime\n[4], the intrinsic 8.4 eV nuclear spectral lines in thorium\nare expected to be extremely narrow, on the order of\na couple of milli-Hertz. Yet, when doped into a CaF2\ncrystal, these lines exhibit a width of tens of kilo-Hertz.\nA detailed understanding of this 8 orders of magnitude\nof inhomogeneous broadening (relative to the intrinsic\nlinewidth)– spatially random shifts in quadrupolar split-\nting frequencies δωn – and its potential mitigation remain\nkey challenges to the realization of a solid-state nuclear\nclock."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        634.5,
+        562.1,
+        723.5
+      ],
+      "text": "As is typical for all realistic crystals, CaF2 is character-\nized by many sources of heterogeneity, including vacan-\ncies and interstitials, dislocations and grain-boundaries,\nleading to random strain fields. In addition, there are\nrandom electric fields (and hence field gradients) asso-\nciated with charged impurities. These lead to a random\ndistribution of quadrupolar splittings that are almost cer-\ntainly responsible for the dominant contributions to the"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        53.6,
+        299.1,
+        121.3
+      ],
+      "text": "aforementioned inhomogeneous broadening of the 229Th\nline shape, which appears to be Lorentzian, unusual for\ninhomogeneous broadening, and with a width that grows\nlinearly with Th dopant concentration [17]. Stoneham\n[18] presents an argument for the origin of the wings of\nthe frequency distribution that fall off slowly (∼(δω)−2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        120.2,
+        299.1,
+        235.8
+      ],
+      "text": "as in a Lorentzian) due to the 1/r3 power law dependence\nof the electric field gradient on the distance of an impu-\nrity from the Th nucleus.\nRare events in which there\nis an impurity close to the Th nucleus account for the\nlong tail in the frequency distribution.\nIn addition to\nquadrupolar splitting, there is, as mentioned above, a\nsmall monopolar contribution to the broadening of the\ntransition frequency associated with inhomogeneities in\nthe local electron density at the position of the 229Th\nions [13]."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        240.1,
+        299.1,
+        386.4
+      ],
+      "text": "These disorder effects are exacerbated by the fact that\nthe 229Th ions must be doped into the CaF2 crystal.\nThere is little firm understanding at this point about the\nsites at which the Th ions tend to sit and what the config-\nuration of compensating charges is in the neighborhood\nof these sites. Hiraki et al. [16] have suggested, based\non DFT calculations and the observed large quadrupo-\nlar splitting, that an important charge configuration is\npairs of Th4+ ions relatively close together. Much more\nwork is needed on first-principles calculations to help us\nunderstand the most probable atom configurations and\nthe details of the inhomogeneities that determine the\nlinewidths."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        390.6,
+        299.1,
+        548.4
+      ],
+      "text": "A complicating factor is that the electric field gradients\nat the 229Th positions are not easy to compute. Simple\npoint-charge models for an ionic crystal with defects do\nnot necessarily work because of complications from Stern-\nheimer anti-screening [19–21]: the electric fields polarize\nthe electron cloud around the Th nucleus in a way that\ncan dramatically enhance the quadrupolar splitting by\n1-2 orders of magnitude. These effects will need to be\ncarefully taken into account in any first-principles cal-\nculations. Another crucial task for experimenters is to\nunderstand whether there are different sample prepara-\ntion or annealing methods that can sharply reduce the\ninhomogeneously broadened line widths by many orders\nof magnitude."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        551.1,
+        299.1,
+        664.6
+      ],
+      "text": "The 229Th nuclear transition is, by ordinary standards,\nextremely insensitive to external perturbations.\nHow-\never, by today’s exacting standards for atomic clocks,\nmuch work remains to be done to assemble a large col-\nlection of 229Th4+ ions within a very homogeneous envi-\nronment to realize the dream of a compact highly precise\nnuclear clock. If this challenge can be overcome (as it\nwas in the history of atomic clocks) there will be great\nopportunities for both fundamental research and practi-\ncal applications."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        668.8,
+        299.1,
+        723.5
+      ],
+      "text": "Acknowledgments. We thank members of the Ye nu-\nclear clock group, Emil Pellett, and especially Jun Ye and\nTian Ooi for discussions. SMG thanks Vidvuds Ozolins\nfor discussions and acknowledges support from JILA as\na Visiting Fellow and support from Yale University. This"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        55.1,
+        562.1,
+        75.4
+      ],
+      "text": "work was supported by the Simons Investigator Award\nto LR from the James Simons Foundation."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        336.0,
+        100.1,
+        543.2,
+        118.5
+      ],
+      "text": "VII.\nAPPENDIX: DERIVATION OF THE\nQUADRUPOLAR COUPLING"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        135.5,
+        562.1,
+        224.5
+      ],
+      "text": "Any nucleus having a spin greater than 1/2 is permit-\nted (but not required) by the Wigner-Eckhart theorem\nto have an electric quadrupole moment. For the case of a\nsymmetric top, the intrinsic quadrupole moment of the\ncharge distribution is defined by a single scalar number\ncomputed in the body frame of the nucleus (i.e., with the\nsymmetry axis of the nucleus aligned with the z axis of\nthe coordinate system) by the integral"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        380.7,
+        240.6,
+        403.8,
+        249.4
+      ],
+      "text": "eQ ="
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        406.5,
+        233.5,
+        412.1,
+        239.9
+      ],
+      "text": "Z"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        418.2,
+        235.9,
+        562.1,
+        249.4
+      ],
+      "text": "d3r ρ(⃗r)(3z2 −r2).\n(2)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        264.6,
+        562.2,
+        401.0
+      ],
+      "text": "The ground state of 229Th has a nuclear spin I = 5/2 and\na spectroscopic quadrupole moment eQ0 ≈3.11e-barn,\nwhile the excited isomer state has a spin I = 3/2 and a\nquadrupole moment eQ1 ≈1.74e-barn (where 1 barn ≡\n10−28m2 = 100fm2).\nSuch nuclear quadrupolar moments couple to electric-\nfield gradients in solid-state hosts and have long been\nobserved through nuclear quadrupolar resonance (NQR)\nand NMR techniques. The quadrupolar contribution to\nthe electrostatic potential energy of the nucleus in the\npresence of a local potential V (⃗r) in the laboratory frame\nis given by"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        406.6,
+        409.5,
+        434.0,
+        425.0
+      ],
+      "text": "U = 1"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        429.0,
+        416.2,
+        562.1,
+        431.9
+      ],
+      "text": "2eqµνVµν,\n(3)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        438.8,
+        562.1,
+        459.1
+      ],
+      "text": "where summation over repeated Greek indices is as-\nsumed, and"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        394.4,
+        469.1,
+        562.1,
+        481.0
+      ],
+      "text": "Vµν = ∂µ∂νV (⃗r)|⃗r=⃗0.\n(4)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        489.0,
+        562.1,
+        509.3
+      ],
+      "text": "The nuclear electric quadrupole tensor in the laboratory\nframe (not the body frame) is given by"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        388.9,
+        525.4,
+        418.3,
+        535.7
+      ],
+      "text": "eqµν ="
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        421.1,
+        518.4,
+        426.6,
+        524.7
+      ],
+      "text": "Z"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        432.7,
+        523.4,
+        562.1,
+        535.7
+      ],
+      "text": "d3r rµrν ρ(⃗r).\n(5)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        549.8,
+        562.1,
+        570.1
+      ],
+      "text": "If we work in a laboratory frame in which Vµν is diagonal,\nthen"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        366.3,
+        573.9,
+        393.5,
+        589.4
+      ],
+      "text": "U = e"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        388.6,
+        580.6,
+        562.1,
+        596.3
+      ],
+      "text": "2[Vzzqzz + Vxxqxx + Vyyqyy].\n(6)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        603.8,
+        562.1,
+        647.0
+      ],
+      "text": "Assuming (though this is not quite correct) that there are\nno other charges present that overlap the nuclear charge,\nthe Laplace equation gives Vµµ = 0 (summation over µ\nimplied), and we can write"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        322.4,
+        653.8,
+        349.6,
+        669.4
+      ],
+      "text": "U = e"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        344.8,
+        660.0,
+        562.1,
+        676.3
+      ],
+      "text": "4Vzz[3qzz −{qxx + qyy + qzz} + η(qxx −qyy)], (7)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        683.2,
+        342.5,
+        692.1
+      ],
+      "text": "where"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        402.6,
+        699.0,
+        472.5,
+        715.2
+      ],
+      "text": "η = (Vxx −Vyy)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        440.2,
+        713.2,
+        453.9,
+        722.9
+      ],
+      "text": "Vzz"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        473.7,
+        706.3,
+        562.1,
+        715.2
+      ],
+      "text": ".\n(8)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        55.1,
+        299.1,
+        88.4
+      ],
+      "text": "Including the electron charge density ρ(0) at the posi-\ntion of the nucleus, the Laplace equation is replaced by\nthe Poisson equation Vµµ = −1"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        78.0,
+        299.1,
+        111.2
+      ],
+      "text": "ϵ0 ρ(0). This introduces a\nsmall (but significant) monopole shift in the transition\nfrequency, which we will neglect here."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        114.2,
+        299.1,
+        157.4
+      ],
+      "text": "The Wigner-Eckart theorem tells us that, within a sin-\ngle spin multiplet, the quantum operator representing the\nquadrupole moment can always be written solely in terms\nof the spin operators"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        117.3,
+        169.5,
+        176.0,
+        186.6
+      ],
+      "text": "eqµν = eC(I)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        160.8,
+        176.3,
+        299.1,
+        192.0
+      ],
+      "text": "2\n[IµIν + IνIµ],\n(9)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        201.6,
+        299.1,
+        256.3
+      ],
+      "text": "where symmetrization is included to enforce hermiticity,\nand C(I) is a constant that depends only on the total\nspin quantum number. Using this theorem, we can write\nthe quantum operator for the quadrupolar term in the\nHamiltonian as"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        72.5,
+        266.5,
+        120.2,
+        282.1
+      ],
+      "text": "U = eC(I)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        105.0,
+        271.2,
+        152.8,
+        289.0
+      ],
+      "text": "4\nVzz[3I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        148.0,
+        271.2,
+        231.2,
+        284.6
+      ],
+      "text": "z −I(I + 1) + η(I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        226.4,
+        271.2,
+        253.0,
+        284.6
+      ],
+      "text": "x −I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        248.2,
+        273.3,
+        299.1,
+        284.0
+      ],
+      "text": "y)].\n(10)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        299.5,
+        299.1,
+        344.2
+      ],
+      "text": "It can be shown [Slichter [21], Eq. (10.50)] that the\nconstant C(I) is related to the body-frame charge distri-\nbution in such a way that, in the maximum weight state\n(Iz = I),"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        122.3,
+        353.9,
+        185.7,
+        366.3
+      ],
+      "text": "QI = C(I)[3I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        180.9,
+        355.4,
+        299.1,
+        367.2
+      ],
+      "text": "z −I(I + 1)],\n(11)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        114.0,
+        370.2,
+        299.1,
+        392.6
+      ],
+      "text": "C(I) =\nQI\nI(2I −1).\n(12)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        404.7,
+        299.1,
+        413.6
+      ],
+      "text": "Hence, we finally arrive at the following convenient form:"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        69.8,
+        425.1,
+        233.8,
+        447.5
+      ],
+      "text": "U =\neQIVzz\n4I(2I −1)[3I2\nz −I(I + 1) + η(I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        229.1,
+        429.8,
+        255.7,
+        443.1
+      ],
+      "text": "x −I2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        250.9,
+        431.8,
+        299.1,
+        442.6
+      ],
+      "text": "y)].\n(13)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        459.7,
+        299.1,
+        525.8
+      ],
+      "text": "The diagonalization of this Hamiltonian gives the 2I + 1\neigenvalues of the spin multiplet due to the quadrupo-\nlar interaction, clearly doubly-degenerate with respect\nto time-reverse doublets ±Iz. Since the Hamiltonian is\ntraceless, there is no mean shift of the levels relative to\nthe unperturbed Hamiltonian. (Note that this is not true"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        55.1,
+        562.1,
+        98.3
+      ],
+      "text": "when the Laplace equation is invalid due to electronic\ncharge overlapping the nucleus. Also note that the body\nframe quadrupole moment QI depends on the isomeric\nstate and hence on I.)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        101.0,
+        562.2,
+        178.5
+      ],
+      "text": "To get a sense of the scale of the quadrupole splitting,\nlet us consider the Th nucleus at a site with cubic sym-\nmetry (hence no quadrupolar splitting). We perturb this\nwith an additional charge of strength Ze at a distance\nR from the Th nucleus. If we neglect dielectric screen-\ning (probably valid for small R but not for large R), the\nquadrupolar energy scale is"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        394.8,
+        189.2,
+        472.2,
+        207.2
+      ],
+      "text": "U0(R) =\nQIZe2"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        436.0,
+        197.4,
+        562.1,
+        214.0
+      ],
+      "text": "2(4πϵ0)R3 .\n(14)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        224.6,
+        562.1,
+        244.9
+      ],
+      "text": "Taking Z = 4 and the radius to be one lattice constant,\nR ≈5˚A, yields"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        384.2,
+        255.8,
+        562.1,
+        279.1
+      ],
+      "text": "Vzz =\n2Ze\n4πϵ0R3 ∼1 V/˚A\n2,\n(15)"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        282.3,
+        562.1,
+        375.6
+      ],
+      "text": "which is two orders of magnitude smaller than the exper-\nimental value (inferred from the measured quadrupolar\nsplitting). However, it is quite possible that Sternheimer\nanti-screening [19–21] (associated with the polarization\nof core electrons near the nucleus) can enhance the elec-\ntric field gradients by as much as two orders of magni-\ntude.\nHiraki et al. [16] used DFT calculations to find\na nuclear configuration yielding Vzz ≈95 V/˚A"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        361.1,
+        562.1,
+        412.7
+      ],
+      "text": "2, with\nan asymmetry parameter of η ≈0.6. A high-precision\noptical comb measurement by Zhang et al. [4] found\nVzz ≈109.1(7) V/˚A"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        398.2,
+        562.1,
+        525.8
+      ],
+      "text": "2, with an asymmetry parameter of\nη ≈0.59163(5). Hiraki et al. [16] have presented elec-\ntronic structure calculations and experimental evidence\nfor the existence of pairs of closely spaced 229Th defects\nthat are consistent with the observed value of Vzz.\nIt\nseems surprising that two Z = 4 defects would sit so\nclose together, but Hiraki et al. show that, in addition to\napproximately giving the correct Vzz, this pair of defects\nwould also approximately produce the observed value of\nthe asymmetry parameter η inferred from the measured\nquadrupole splitting."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        58.6,
+        571.6,
+        299.1,
+        611.0
+      ],
+      "text": "[1] E. Peik and Chr. Tamm.\nNuclear laser spectroscopy\nof the 3.5 ev transition in th-229. Europhysics Letters,\n61(2):181, Jan 2003.\n[2] J. Tiedau, M. V. Okhapkin, K. Zhang, J. Thielk-"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        58.6,
+        613.5,
+        299.1,
+        673.7
+      ],
+      "text": "ing, G. Zitzer, E. Peik, F. Schaden, T. Pronebner,\nI. Morawetz, L. Toscani De Col, F. Schneider, A. Leit-\nner, M. Pressler, G. A. Kazakov, K. Beeks, T. Sikorsky,\nand T. Schumm. Laser excitation of the th-229 nucleus.\nPhys. Rev. Lett., 132:182501, Apr 2024.\n[3] R. Elwell, Christian Schneider, Justin Jeet, J. E. S."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        72.3,
+        676.2,
+        299.1,
+        715.6
+      ],
+      "text": "Terhune, H. W. T. Morgan, A. N. Alexandrova, H. B.\nTran Tan, Andrei Derevianko, and Eric R. Hudson. Laser\nexcitation of the 229Th nuclear isomeric transition in a\nsolid-state host. Phys. Rev. Lett., 133:013201, Jul 2024."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.6,
+        571.6,
+        562.1,
+        579.6
+      ],
+      "text": "[4] Chuankun Zhang, Tian Ooi, Jacob S. Higgins, Jack F."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.6,
+        582.1,
+        562.1,
+        642.3
+      ],
+      "text": "Doyle, Lars von der Wense, Kjeld Beeks, Adrian Leitner,\nGeorgy A. Kazakov, Peng Li, Peter G. Thirolf, Thorsten\nSchumm, and Jun Ye. Frequency ratio of the 229mTh\nnuclear isomeric transition and the 87Sr atomic clock.\nNature, 633(8028):63–70, September 2024.\n[5] Andrew D. Ludlow, Martin M. Boyd, Jun Ye, E. Peik,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.6,
+        644.8,
+        562.2,
+        673.7
+      ],
+      "text": "and P. O. Schmidt. Optical atomic clocks. Rev. Mod.\nPhys., 87:637–701, 2015.\n[6] Alexander Aeppli, Kyungtae Kim, William Warfield,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        335.3,
+        674.2,
+        561.6,
+        684.2
+      ],
+      "text": "Marianna S. Safronova, and Jun Ye. Clock with 8×10−19"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.6,
+        686.7,
+        562.1,
+        715.6
+      ],
+      "text": "systematic uncertainty. Phys. Rev. Lett., 133:023401, Jul\n2024.\n[7] Kjeld Beeks,\nGeorgy A. Kazakov,\nFabian Schaden,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        557.1,
+        29.2,
+        562.1,
+        38.1
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        58.6,
+        55.8,
+        299.1,
+        137.0
+      ],
+      "text": "Ira Morawetz, Luca Toscani De Col, Thomas Riebner,\nMichael Bartokos, Tomas Sikorsky, Thorsten Schumm,\nChuankun Zhang, Tian Ooi, Jacob S. Higgins, Jack F.\nDoyle, Jun Ye, and Marianna S. Safronova.\nFine-\nstructure constant sensitivity of the Th-229 nuclear clock\ntransition. Nature Communications, 16(1):9147, October\n2025.\n[8] Tobias Bothwell, Colin J. Kennedy, Alexander Aeppli,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        58.6,
+        139.5,
+        299.1,
+        189.3
+      ],
+      "text": "Dhruv Kedar, John M. Robinson, Eric Oelker, Alexan-\nder Staron, and Jun Ye. Resolving the gravitational red-\nshift across a millimetre-scale atomic sample.\nNature,\n602(7897):420–424, February 2022.\n[9] Benedict Seiferle, Lars von der Wense, and Peter G. Thi-"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        190.1,
+        299.1,
+        273.0
+      ],
+      "text": "rolf. Lifetime measurement of the 229Th nuclear isomer.\nPhys. Rev. Lett., 118:042501, Jan 2017.\n[10] Jingbo\nWang,\nHaixing\nMiao,\nShiqian\nDing,\nand\nDong\nE.\nLiu.\nDirect\nnuclear-level\nqubits\nusing\ntrapped th-229 ions:\nA platform for entanglement\nand universal quantum information processing, 2025.\narXiv:2508.10626,https://arxiv.org/abs/2508.10626.\n[11] K. Beloy. Trap-induced ac zeeman shift of the thorium-"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        275.5,
+        299.1,
+        304.4
+      ],
+      "text": "229 nuclear clock frequency. Phys. Rev. Lett., 130:103201,\nMar 2023.\n[12] A Yamaguchi, Y Shigekawa, H Haba, M Wada, and"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        306.9,
+        299.1,
+        346.2
+      ],
+      "text": "H Katori.\nTrapping of triply charged thorium-229 for\na nuclear clock. Journal of Physics: Conference Series,\n2889(1):012041, nov 2024.\n[13] Jacob S. Higgins, Tian Ooi, Jack F. Doyle, Chuankun"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        54.0,
+        348.7,
+        299.1,
+        398.5
+      ],
+      "text": "Zhang, Jun Ye, Kjeld Beeks, Tomas Sikorsky, and\nThorsten\nSchumm.\nTemperature\nsensitivity\nof\na\nthorium-229 solid-state nuclear clock. Phys. Rev. Lett.,\n134:113801, Mar 2025.\n[14] Peter Zory.\nNuclear electric-field gradient determina-"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        54.1,
+        562.1,
+        84.7
+      ],
+      "text": "tion utilizing the m¨ossbauer effect (fe57).\nPhys. Rev.,\n140:A1401–A1407, Nov 1965.\n[15] E. Gerdau, J. Wolf, H. Winkler, and J. Braunsfurth."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        85.5,
+        562.1,
+        126.5
+      ],
+      "text": "Quadrupole interaction of 181ta in hf compounds. Pro-\nceedings of the Royal Society of London. Series A, Math-\nematical and Physical Sciences, 311:197–206, 1969.\n[16] Takahiro Hiraki, Takahiko Masuda, Sayuri Takatori,"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        129.0,
+        562.1,
+        241.6
+      ],
+      "text": "Fabian Schaden, Michael Bartokos, Kjeld Beeks, Yuta\nFukunaga, Andreas Gr¨uneis, Ming Guan, Georgy Kaza-\nkov, Thomas LaGrange, Adrian Leitner, Ira Morawetz,\nRyoichiro Ogake, Koichi Okai, Martin Pimon, Martin\nPressler, Thomas Riebner, Noboru Sasao, Felix Schnei-\nder, Thorsten Schumm, Kotaro Shimizu, Luca Toscani\nde Col, Tomas Sikorsky, Akihiro Yoshimi, and Koji\nYoshimura.\nLaser m¨ossbauer spectroscopy of\n229th,\n2025. arXiv:2509.00041, https://arxiv.org/abs/2509.\n00041.\n[17] Tian Ooi, Jack F. Doyle, Chuankun Zhang, Jacob S. Hig-"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        244.1,
+        562.1,
+        293.9
+      ],
+      "text": "gins, Jun Ye, Kjeld Beeks, Tomas Sikorsky, and Thorsten\nSchumm.\nFrequency reproducibility of solid-state th-\n229 nuclear clocks, 2025. https://arxiv.org/abs/2507.\n01180 [Nature (in press)].\n[18] A. M. Stoneham. Shapes of inhomogeneously broadened"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        296.4,
+        562.1,
+        325.3
+      ],
+      "text": "resonance lines in solids.\nRev. Mod. Phys., 41:82–108,\nJan 1969.\n[19] R. Sternheimer. On nuclear quadrupole moments. Phys."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        327.8,
+        562.2,
+        346.2
+      ],
+      "text": "Rev., 84:244–253, Oct 1951.\n[20] R. M. Sternheimer. Shielding and antishielding effects for"
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        317.0,
+        348.7,
+        562.1,
+        377.6
+      ],
+      "text": "various ions and atomic systems. Phys. Rev., 146:140–\n160, Jun 1966.\n[21] Charles P. Slichter. Principles of Magnetic Resonance."
+    },
+    {
+      "paper_id": "2511.13017",
+      "file_name": "2511.13017_Prospects_for_a_Solid-State_Nuclear_Cloc.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        335.3,
+        380.1,
+        562.1,
+        398.8
+      ],
+      "text": "Springer, https://link.springer.com/book/10.1007/\n978-3-662-09441-9, 1990."
+    }
+  ]
+}
