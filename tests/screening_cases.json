@@ -1,0 +1,143 @@
+{
+  "papers": [
+    {
+      "arxiv_id": "1901.06610",
+      "title": "Hierarchical Attentional Hybrid Neural Networks for Document Classification",
+      "abstract": "Comprehensive empirical and theoretical investigation.",
+      "published_year": 2019
+    },
+    {
+      "arxiv_id": "1909.06684",
+      "title": "3D Kidneys and Kidney Tumor Semantic Segmentation",
+      "abstract": "Tedious, error-prone, and expert-dependent manual delineation of kidneys and kidney tumors in 3D CT scans for monitoring disease progression and treatment planning. An end-to-end boundary aware fully Convolutional Neural Network (CNN) with an encoder-decoder architecture, featuring a dedicated boundary branch supervised by edge-aware loss terms.",
+      "published_year": 2019
+    },
+    {
+      "arxiv_id": "2009.12188",
+      "title": "Brain Tumor Segmentation using 3D-CNNs",
+      "abstract": "High memory consumption in 3D-CNNs for brain tumor segmentation in 3D MRIs, and the lack of uncertainty information in most existing methods, which is critical for medical diagnosis. Proposes a 3D encoder-decoder architecture based on V-Net [6], trained with patching techniques to reduce memory consumption and handle unbalanced data. Introduces voxel-wise uncertainty (epistemic and aleatoric) using test-time dropout and data-augmentation, respectively.",
+      "published_year": 2020
+    },
+    {
+      "arxiv_id": "2011.02840",
+      "title": "DR-Unet104 for Multimodal MRI brain tumor",
+      "abstract": "Accurate lesion segmentation in brain MRIs, specifically for brain tumors (gliomas), which is a challenging task due to high variation in tumor size, shape, position, and inconsistent intensity/contrast across modalities. Proposes a 2D deep residual Unet with 104 convolutional layers (DR-Unet104). Enhancements include adding a 'bottleneck' residual block to the Unet encoder and applying dropout (specifically 0.2) after each convolution block stack for regularization.",
+      "published_year": 2020
+    },
+    {
+      "arxiv_id": "2205.13273",
+      "title": "Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks",
+      "abstract": "Comprehensive empirical and theoretical investigation.",
+      "published_year": 2022
+    },
+    {
+      "arxiv_id": "2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "abstract": "LLMs' abilities for reasoning (e.g., chain-of-thought) and acting (e.g., action plan generation) have been studied separately, lacking synergy for general task solving. ReAct interleaves reasoning traces and task-specific actions, allowing reasoning traces to track/update action plans and handle exceptions, while actions interface with external sources (e.g., Wikipedia API, knowledge bases).",
+      "published_year": 2022
+    },
+    {
+      "arxiv_id": "2302.04761",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "abstract": "Language models exhibit remarkable abilities to solve new tasks from few examples or textual instructions, especially at scale, but paradoxically struggle with basic functionality such as arithmetic or factual lookup where much simpler and smaller models excel. Inherent limitations include inability to access up-to-date information on recent events, tendency to hallucinate facts, difficulties in understanding low-resource languages, lack of mathematical skills to perform precise calculations, and unawareness of the progression of time. Toolformer is trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. Training is self-supervised and requires nothing more than a handful of demonstrations for each API. A range of tools is incorporated including a calculator, a Q&A system, a search engine, a translation system, and a calendar.",
+      "published_year": 2023
+    },
+    {
+      "arxiv_id": "2305.10601",
+      "title": "Tree of Thoughts: Deliberate Reasoning with Large Language Models",
+      "abstract": "Large Language Models are confined to token-level, left-to-right decision-making, which limits their ability to perform tasks requiring exploration, strategic lookahead, or non-trivial planning. Introduction of the \"Tree of Thoughts\" (ToT) framework, which generalizes Chain of Thought by enabling exploration over coherent units of text (\"thoughts\") as intermediate steps, allowing LMs to perform deliberate decision making, consider multiple reasoning paths, and backtrack.",
+      "published_year": 2023
+    },
+    {
+      "arxiv_id": "2411.01896",
+      "title": "MBDRes-U-Net: Multi-Scale Lightweight Bra Tumor Segmentation",
+      "abstract": "The increasing computational burden of deep learning methods in medical imaging, specifically achieving good brain tumor segmentation performance with a lightweight model. Proposes the MBDRes-U-Net model using a three-dimensional (3D) U-Net codec framework, integrating multibranch residual blocks and fused attention to enrich feature expression and improve segmentation accuracy while maintaining a lightweight architecture.",
+      "published_year": 2024
+    },
+    {
+      "arxiv_id": "2501.00669",
+      "title": "Leaf diseases detection using deep learn",
+      "abstract": "Current methods for detecting leaf diseases are ineffective, slow, and often require human intervention, leading to negative impacts on crop yields. Utilizing deep learning methods, specifically improving existing methodologies like Convolutional Neural Networks (CNNs), to achieve more accurate detection and identification of leaf diseases.",
+      "published_year": 2025
+    },
+    {
+      "arxiv_id": "2501.03305",
+      "title": "Plant Leaf Disease Detection and Classification",
+      "abstract": "Plant diseases are a serious stumbling block in agricultural production in Bangladesh, and human detection from infected leaves is often impossible. A better Convolutional Neural Network (CNN) model was proposed for the detection and classification of leaf diseases using deep-learning techniques.",
+      "published_year": 2025
+    },
+    {
+      "arxiv_id": "2501.07923",
+      "title": "Aviation Safety Enhancement via NLP Deep Learning for Flight Phase Classification",
+      "abstract": "The need for precise and systematic analysis of safety occurrences during different flight phases from safety reports to enhance aviation safety. Employing Natural Language Processing (NLP) and Deep Learning models, including LSTM, CNN, Bidirectional LSTM (BLSTM), and simple Recurrent Neural Networks (sRNN), to classify flight phases from safety reports.",
+      "published_year": 2025
+    },
+    {
+      "arxiv_id": "1905.07002",
+      "title": "Towards Automatic Generation of Shareable Clinical Notes",
+      "abstract": "Patient privacy concerns hinder the open dissemination of invaluable large-scale clinical data, and existing de-identification methods are susceptible to adversarial attacks. Proposing to automatically generate synthetic clinical notes using generative models trained on real de-identified records, specifically focusing on unstructured natural language data from clinical notes.",
+      "published_year": 2019
+    },
+    {
+      "arxiv_id": "2302.04725",
+      "title": "Lightweight Transformers for Clinical NLP",
+      "abstract": "Existing specialized pre-trained language models (like BioBERT and BioClinicalBERT) for medical NLP are often overparameterized and resource-intensive. Development of efficient lightweight clinical transformers using Knowledge Distillation (KD) and continual learning, with parameter counts ranging from 15 million to 65 million.",
+      "published_year": 2023
+    },
+    {
+      "arxiv_id": "1905.05918",
+      "title": "A Neural Network-Evolutionary Computational Framework for Remaining Useful Life Estimation of Mechanical Systems",
+      "abstract": "Comprehensive empirical and theoretical investigation.",
+      "published_year": 2019
+    }
+  ],
+  "queries": [
+    {
+      "split": "development",
+      "query": "brain tumor segmentation",
+      "include": [
+        "2009.12188",
+        "2011.02840",
+        "2411.01896"
+      ],
+      "maybe": [
+        "1909.06684"
+      ],
+      "rubric": "Delineation of brain tumors qualifies. Kidney segmentation is adjacent."
+    },
+    {
+      "split": "held-out",
+      "query": "recognizing illness in crop foliage",
+      "include": [
+        "2501.00669",
+        "2501.03305"
+      ],
+      "maybe": [],
+      "rubric": "Plant leaf diagnosis qualifies. Human diagnosis is outside scope."
+    },
+    {
+      "split": "held-out",
+      "query": "language models using external tools",
+      "include": [
+        "2210.03629",
+        "2302.04761"
+      ],
+      "maybe": [
+        "2305.10601"
+      ],
+      "rubric": "Tool use qualifies. Reasoning alone is adjacent."
+    },
+    {
+      "split": "held-out",
+      "query": "clinical natural language processing",
+      "include": [
+        "1905.07002",
+        "2302.04725"
+      ],
+      "maybe": [
+        "1901.06610"
+      ],
+      "rubric": "Clinical text processing qualifies. Generic document classification is adjacent."
+    }
+  ]
+}
