@@ -3334,8 +3334,7 @@ def generate_literature_review(schemas, summaries, comp_analysis, gap_analysis, 
         sys_inst = "You are an expert scientific researcher. Write an exhaustive, rigorous, publication-quality literature survey in Markdown."
 
         llm_text = llm.generate_text(prompt, system_instruction=sys_inst, max_tokens=16384)
-
-        if llm_text and len(llm_text) > 400:
+        if llm_text and len(llm_text) > 400 and not re.search(r"\[\s*N/A\s*\]", llm_text, re.I):
             report_markdown = embed_all_visuals_in_report(llm_text, paper_visuals, diagrams)
             print("   [GENUINE-LLM] Literature Review report synthesized successfully via [ONE PROMPT ONLY] with diagrams & visuals!")
 
@@ -3343,7 +3342,28 @@ def generate_literature_review(schemas, summaries, comp_analysis, gap_analysis, 
     for paper in schemas:
         cell = lambda value: str(value).replace("|", "\\|").replace("\n", " ")
         quantitative_table += f"| [{_get_val(paper, 'paper_id', '')}] | {cell('; '.join(_get_val(paper, 'datasets_eval', []) or []))} | {cell(_get_val(paper, 'empirical_results', 'Not reported'))} | See reported results; no inferred ranking |\n"
-    references = "\n".join(f"- [{_get_val(p, 'paper_id', '')}] {_get_val(p, 'paper_title', '')}. {_get_val(p, 'venue', 'Not reported')}" for p in schemas)
+    def reference(paper):
+        fields = [
+            ", ".join(_get_val(paper, "authors", []) or []),
+            _get_val(paper, "paper_title", ""),
+            _get_val(paper, "venue", ""),
+            _get_val(paper, "year", ""),
+        ]
+        if _get_val(paper, "doi", None):
+            fields.append("DOI " + _get_val(paper, "doi", ""))
+        details = ". ".join(str(value) for value in fields if value and value != "N/A")
+        return f"- [{_get_val(paper, 'paper_id', '')}] {details}"
+
+    references = "\n".join(reference(paper) for paper in schemas)
+    if report_markdown:
+        heading = re.search(r"(?im)^## 6\. References[^\n]*", report_markdown)
+        if heading:
+            remainder = report_markdown[heading.end():]
+            following = re.search(r"(?m)^(?:## |\x60\x60\x60mermaid)", remainder)
+            suffix = remainder[following.start():] if following else ""
+            report_markdown = report_markdown[:heading.end()] + "\n\n" + references + "\n\n" + suffix
+        else:
+            report_markdown += "\n\n## 6. References & Grounded Citation Anchors\n\n" + references + "\n"
 
     # Fallback template if offline or LLM unavailable
     if not report_markdown:

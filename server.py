@@ -18,6 +18,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from dotenv import load_dotenv
+from src.paper_identity import pdf_id, read_schema, store_upload
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(BASE_DIR, ".env"))
@@ -116,13 +117,14 @@ def get_evaluation_report():
         report_text = f.read()
 
     # Citation integrity: count grounded [PAPER_ID] citations in the report
-    citation_refs = re.findall(r'\[(\d{4}\.\d{4,5})\]', report_text)
+    from eval_benchmark import citation_ids
+    citation_refs = citation_ids(report_text, _get_active_corpus_ids())
     schema_files = glob.glob(os.path.join(SCHEMAS_DIR, "*_schema.json"))
     valid_ids = set()
     for sf in schema_files:
         try:
             with open(sf, "r", encoding="utf-8") as f:
-                d = json.load(f)
+                d = read_schema(f)
                 pid = d.get("paper_id", "")
                 if pid:
                     valid_ids.add(pid)
@@ -223,13 +225,13 @@ def get_corpus():
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
     if active_ids:
         active_set = set(active_ids)
-        pdf_files = [p for p in pdf_files if os.path.basename(p).split("_")[0] in active_set]
+        pdf_files = [p for p in pdf_files if pdf_id(p) in active_set]
 
     papers = []
 
     for pdf_path in pdf_files:
         filename = os.path.basename(pdf_path)
-        paper_id = filename.split("_")[0]
+        paper_id = pdf_id(filename)
         
         parsed_file = os.path.join(SCHEMAS_DIR, f"{paper_id}_parsed.json")
         schema_file = os.path.join(SCHEMAS_DIR, f"{paper_id}_schema.json")
@@ -243,9 +245,9 @@ def get_corpus():
             "is_extracted": os.path.exists(schema_file),
             "is_summarized": os.path.exists(summary_file),
             "generation_mode": "UNKNOWN",
-            "title": filename.replace(".pdf", "").replace("_", " "),
+            "title": filename.removeprefix(paper_id + "_").removesuffix(".pdf").replace("_", " "),
             "authors": [],
-            "year": 2023,
+            "year": None,
             "core_problem": "",
             "methodology": "",
             "limitations": "",
@@ -256,7 +258,8 @@ def get_corpus():
         if os.path.exists(schema_file):
             try:
                 with open(schema_file, "r", encoding="utf-8") as f:
-                    s_data = json.load(f)
+                    s_data = read_schema(f)
+                    meta.update({key: s_data.get(key) for key in ("year", "doi", "arxiv_id")})
                     meta["title"] = s_data.get("paper_title") or meta["title"]
                     meta["authors"] = s_data.get("authors") or []
                     meta["core_problem"] = s_data.get("core_problem") or ""
@@ -294,7 +297,7 @@ def get_paper_detail(paper_id: str):
     if os.path.exists(schema_file):
         try:
             with open(schema_file, "r", encoding="utf-8") as f:
-                result["schema"] = json.load(f)
+                result["schema"] = read_schema(f)
         except Exception as e:
             result["schema_error"] = str(e)
 
@@ -312,7 +315,7 @@ def get_paper_detail(paper_id: str):
         except Exception as e:
             result["summary_error"] = str(e)
 
-    matches = glob.glob(os.path.join(PDF_DIR, f"{paper_id}*.pdf"))
+    matches = [p for p in glob.glob(os.path.join(PDF_DIR, "*.pdf")) if pdf_id(p) == paper_id]
     if matches:
         result["pdf_filename"] = os.path.basename(matches[0])
 
@@ -324,8 +327,8 @@ def stream_pdf(filename: str):
     """Streams PDF directly for in-browser rendering with highlighter provenance."""
     pdf_path = os.path.join(PDF_DIR, filename)
     if not os.path.exists(pdf_path):
-        matches = glob.glob(os.path.join(PDF_DIR, f"{filename}*.pdf"))
-        if matches:
+        matches = [p for p in glob.glob(os.path.join(PDF_DIR, "*.pdf")) if pdf_id(p) == filename]
+        if len(matches) == 1:
             pdf_path = matches[0]
         else:
             raise HTTPException(status_code=404, detail="PDF not found")
@@ -398,7 +401,7 @@ def _load_paper_schemas(active_ids: Optional[List[str]] = None) -> List[Any]:
     for sf in schema_files:
         try:
             with open(sf, "r", encoding="utf-8") as s_file:
-                raw_data = json.load(s_file)
+                raw_data = read_schema(s_file)
                 loaded_schemas.append(PaperSchema(**raw_data))
         except json.JSONDecodeError as jde:
             print(f"[SchemaLoader] Malformed JSON in schema file '{sf}': {jde}")
@@ -909,7 +912,7 @@ def _get_active_corpus_ids() -> List[str]:
     if not os.path.exists(PDF_DIR):
         return []
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
-    return [os.path.basename(p).split("_")[0] for p in pdf_files]
+    return [pdf_id(p) for p in pdf_files]
 
 
 @app.post("/api/clear-corpus")
@@ -953,7 +956,7 @@ def run_extraction_agent_api():
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
     if active_ids:
         active_set = set(active_ids)
-        pdf_files = [p for p in pdf_files if os.path.basename(p).split("_")[0] in active_set]
+        pdf_files = [p for p in pdf_files if pdf_id(p) in active_set]
 
     os.makedirs(SCHEMAS_DIR, exist_ok=True)
     extracted_schemas = []
@@ -965,7 +968,7 @@ def run_extraction_agent_api():
             for s_path in existing_schemas:
                 try:
                     with open(s_path, "r", encoding="utf-8") as f:
-                        extracted_schemas.append(json.load(f))
+                        extracted_schemas.append(read_schema(f))
                 except Exception:
                     pass
             return {
@@ -978,7 +981,7 @@ def run_extraction_agent_api():
 
     for pdf_path in pdf_files:
         pdf_name = os.path.basename(pdf_path)
-        paper_id = pdf_name.split("_")[0]
+        paper_id = pdf_id(pdf_name)
         schema_file = os.path.join(SCHEMAS_DIR, f"{paper_id}_schema.json")
 
         # Skip if schema already exists — LLM call not needed
@@ -986,9 +989,9 @@ def run_extraction_agent_api():
             skipped.append(paper_id)
             try:
                 with open(schema_file, "r", encoding="utf-8") as f:
-                    extracted_schemas.append(json.load(f))
-            except Exception:
-                pass
+                    extracted_schemas.append(read_schema(f))
+            except ValueError as error:
+                raise HTTPException(status_code=409, detail=str(error)) from error
             continue
 
         parsed_doc = parse_pdf_file(pdf_path)
@@ -1070,7 +1073,7 @@ def run_research_gap_agent_api():
     schemas = []
     for s_file in schema_files:
         with open(s_file, "r", encoding="utf-8") as f:
-            schemas.append(PaperSchema(**json.load(f)))
+            schemas.append(PaperSchema(**read_schema(f)))
 
     if not schemas:
         raise HTTPException(status_code=400, detail="No schemas found for research gap analysis.")
@@ -1113,7 +1116,7 @@ def run_report_agent_api():
     schemas = []
     for s_file in schema_files:
         with open(s_file, "r", encoding="utf-8") as f:
-            schemas.append(PaperSchema(**json.load(f)))
+            schemas.append(PaperSchema(**read_schema(f)))
 
     summaries = []
     for sum_file in summary_files:
@@ -1179,11 +1182,8 @@ async def upload_pdf(request: Request, filename: Optional[str] = Query(None)):
     if not fname.lower().endswith(".pdf"):
         fname += ".pdf"
 
-    dest = os.path.join(PDF_DIR, os.path.basename(fname))
-    with open(dest, "wb") as f:
-        f.write(content)
-
-    paper_id = os.path.basename(fname).split("_")[0].replace(".pdf", "")
+    dest = store_upload(PDF_DIR, fname, content)
+    paper_id = pdf_id(dest)
     active_file = os.path.join(DATA_DIR, "active_review.json")
     try:
         active_ids = []
@@ -1199,10 +1199,10 @@ async def upload_pdf(request: Request, filename: Optional[str] = Query(None)):
                 "count": len(active_ids),
                 "timestamp": datetime.now(timezone.utc).isoformat()
             }, af, indent=2)
-    except Exception:
-        pass
+    except (OSError, ValueError) as error:
+        raise HTTPException(status_code=500, detail="Could not save review membership") from error
 
-    return {"status": "ok", "filename": os.path.basename(fname), "size": len(content)}
+    return {"status": "ok", "paper_id": paper_id, "filename": dest.name, "size": len(content)}
 
 
 # Serve static built frontend if available

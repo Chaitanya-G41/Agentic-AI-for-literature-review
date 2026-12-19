@@ -6,6 +6,7 @@ Ingests paper schemas & parsed text to produce grounded, hallucination-free summ
 
 import os
 import json
+from src.paper_identity import read_schema
 import re
 from typing import List, Dict, Any, Optional
 from pydantic import BaseModel, Field, field_validator
@@ -84,11 +85,10 @@ class ComprehensivePaperSummary(BaseModel):
 
 def load_parsed_context(paper_id: str, schema_dir: str = "data/extracted_schemas") -> Dict[str, str]:
     """Finds matching _parsed.json for a paper_id and extracts grounded text blocks."""
-    parsed_files = [f for f in os.listdir(schema_dir) if f.startswith(paper_id) and f.endswith("_parsed.json")]
-    if not parsed_files:
+    parsed_path = os.path.join(schema_dir, f"{paper_id}_parsed.json")
+    if not os.path.isfile(parsed_path):
         return {"intro": "", "methods": "", "results": "", "limitations": "", "full_snippet": ""}
 
-    parsed_path = os.path.join(schema_dir, parsed_files[0])
     with open(parsed_path, "r", encoding="utf-8") as f:
         parsed_json = json.load(f)
 
@@ -124,8 +124,7 @@ def generate_grounded_heuristic_summary(schema_dict: Dict[str, Any], context: Di
     authors = schema_dict.get("authors", ["Research Authors"])
     venue = schema_dict.get("venue", "arXiv / Peer-Reviewed Venue")
     
-    first_author = authors[0].split()[-1] if authors and authors[0] else "Authors"
-    citation_tag = f"[{first_author} et al., {venue}]"
+    citation_tag = f"[{paper_id}]"
 
     prob_text = schema_dict.get("core_problem", "") or context.get("intro", "")[:300] or f"Core research questions and investigative focus in {title}."
     meth_text = schema_dict.get("methodology_summary", "") or context.get("methods", "")[:400] or f"Proposed technical methodology and framework architecture for {title}."
@@ -249,7 +248,7 @@ def run_summarizer_agent(schema_path: str, output_dir: str = "data/summaries", l
     """
     os.makedirs(output_dir, exist_ok=True)
     with open(schema_path, "r", encoding="utf-8") as f:
-        schema_dict = json.load(f)
+        schema_dict = read_schema(f)
 
     paper_id = schema_dict.get("paper_id", "unknown")
     schema_dir = os.path.dirname(schema_path)
@@ -295,6 +294,7 @@ def run_summarizer_agent(schema_path: str, output_dir: str = "data/summaries", l
                     if isinstance(res_json, list) and len(res_json) > 0 and isinstance(res_json[0], dict):
                         res_json = res_json[0]
                     res_json["summary_source"] = f"{llm.last_provider or 'LLM'} ({llm.last_used_model or 'default'})"
+                    res_json.update(paper_id=paper_id, grounded_citation=f"[{paper_id}]")
                     summary_obj = ComprehensivePaperSummary(**res_json)
                     print(f"   [GENUINE-LLM] Summarization succeeded for {paper_id} using {summary_obj.summary_source}!")
                 except Exception as e:
@@ -335,7 +335,7 @@ def process_all_schemas(schema_dir: str = "data/extracted_schemas", output_dir: 
 
     schema_files = [f for f in os.listdir(schema_dir) if f.endswith("_schema.json")]
     if target_paper_ids:
-        schema_files = [f for f in schema_files if any(pid in f for pid in target_paper_ids)]
+        schema_files = [f for f in schema_files if f.removesuffix("_schema.json") in target_paper_ids]
 
     print("==================================================")
     print("Step 3: Running Grounded Summarizer Agent")

@@ -388,7 +388,7 @@ def generate_heuristic_comparative_analysis(
     for pid in paper_ids:
         s = summaries[pid]
         title = s.get("paper_title", pid)
-        citation = s.get("grounded_citation", f"[{pid}]")
+        citation = f"[{pid}]"
         
         meth = s.get("proposed_methodology", {})
         results = s.get("empirical_results", {})
@@ -502,7 +502,7 @@ def generate_heuristic_comparative_analysis(
             lim_text = str(limits.get("stated_limitations", "") or "") + " " + str(limits.get("failure_modes", "") or "")
             if re.search(t_def["regex"], lim_text, re.IGNORECASE):
                 matching_pids.append(pid)
-                matching_cits.append(s.get("grounded_citation", f"[{pid}]"))
+                matching_cits.append(f"[{pid}]")
         
         # Only create a cross-paper theme if at least 2 papers support it, or keep meaningful themes
         if len(matching_pids) >= 2 or (matching_pids and len(paper_ids) <= 3):
@@ -528,7 +528,7 @@ def generate_heuristic_comparative_analysis(
                 limitation_themes.append(LimitationTheme(
                     theme=f"Empirical Constraints in [{pid}]",
                     paper_ids=[pid],
-                    citations=[s.get("grounded_citation", f"[{pid}]")],
+                    citations=[f"[{pid}]"],
                     description=stated[:200],
                     frequency=1
                 ))
@@ -575,7 +575,7 @@ def generate_heuristic_comparative_analysis(
         # Column 1: Paper & Citation
         p_title = sanitize_cell(m_row.paper_title)
         p_cit = sanitize_cell(m_row.grounded_citation)
-        col1 = f"**{p_title}**<br>`{p_cit}`"
+        col1 = f"**{p_title}**<br>{p_cit}"
 
         # Column 2: Architecture Paradigm
         p_paradigm = sanitize_cell(m_row.paradigm)

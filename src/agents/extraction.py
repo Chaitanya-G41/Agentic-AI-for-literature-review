@@ -7,9 +7,13 @@ import os
 import json
 import re
 from pydantic import BaseModel, Field, field_validator
+from src.paper_identity import missing_id, read_schema
 
 class PaperSchema(BaseModel):
     paper_id: str = Field(description="Unique paper ID or arXiv ID")
+    doi: str | None = None
+    arxiv_id: str | None = None
+    year: str | None = None
     paper_title: str = Field(description="Title of the research paper")
     authors: list[str] = Field(default=[], description="List of author names")
     venue: str = Field(default="arXiv / Conference", description="Publication venue e.g. ICLR, NeurIPS, ACL")
@@ -113,6 +117,7 @@ def extract_candidate_blocks(parsed_json):
 
     # Extract clean title from parsed_json
     title = parsed_json.get("file_name", "Unknown Paper").replace(".pdf", "").replace("_parsed.json", "")
+    title = title.removeprefix(str(parsed_json.get("paper_id")) + "_")
     lines = [ln.strip() for ln in full_text.splitlines() if ln.strip()]
     if lines:
         first_line = lines[0]
@@ -218,7 +223,9 @@ def run_extraction_agent(parsed_json_path, output_dir="data/extracted_schemas", 
     with open(parsed_json_path, "r", encoding="utf-8") as f:
         parsed_json = json.load(f)
 
-    paper_id = parsed_json.get("paper_id", "unknown")
+    paper_id = parsed_json.get("paper_id")
+    if missing_id(paper_id):
+        raise ValueError("Missing ingestion ID in parsed document")
     candidates = extract_candidate_blocks(parsed_json)
 
     from src.agents.llm_manager import GeminiLLMManager
@@ -245,7 +252,7 @@ def run_extraction_agent(parsed_json_path, output_dir="data/extracted_schemas", 
             try:
                 if isinstance(schema_dict, list) and len(schema_dict) > 0 and isinstance(schema_dict[0], dict):
                     schema_dict = schema_dict[0]
-                schema_dict["paper_id"] = schema_dict.get("paper_id") or paper_id
+                schema_dict["paper_id"] = paper_id
                 schema_dict["generation_mode"] = "GENUINE_LLM"
                 schema_dict["model_name"] = f"{llm.last_provider or 'LLM'} ({llm.last_used_model or 'default'})"
                 extracted_schema = PaperSchema(**schema_dict)
@@ -276,8 +283,8 @@ def run_extraction_agent(parsed_json_path, output_dir="data/extracted_schemas", 
         extracted_schema = PaperSchema(
             paper_id=paper_id,
             paper_title=candidates['title'].replace("_", " "),
-            authors=["Research Authors"],
-            venue="arXiv / Peer-Reviewed Venue",
+            authors=parsed_json.get("authors") or [],
+            venue=parsed_json.get("venue") or "Not reported",
             core_problem=candidates['core_problem'],
             methodology_summary=candidates['method_context'][:350] if candidates['method_context'] else f"Proposed technical methodology and experimental framework for {candidates['title']}.",
             datasets_eval=candidates['datasets'],
@@ -299,6 +306,17 @@ def run_extraction_agent(parsed_json_path, output_dir="data/extracted_schemas", 
         if not extracted_schema.pipeline_steps:
             extracted_schema.pipeline_steps = pipeline_steps[:5]
 
+    if parsed_json.get("title") and parsed_json["title"] != parsed_json.get("file_name"):
+        extracted_schema.paper_title = parsed_json["title"]
+    elif missing_id(extracted_schema.paper_title):
+        extracted_schema.paper_title = candidates["title"]
+    if parsed_json.get("authors"):
+        extracted_schema.authors = parsed_json["authors"]
+    extracted_schema.doi = parsed_json.get("doi")
+    extracted_schema.year = str(parsed_json.get("year") or "") or None
+    extracted_schema.arxiv_id = parsed_json.get("arxiv_id") or (
+        paper_id if re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", paper_id) else None
+    )
     output_filename = f"{paper_id}_schema.json"
     output_filepath = os.path.join(output_dir, output_filename)
     with open(output_filepath, "w", encoding="utf-8") as f:
@@ -342,13 +360,9 @@ class SchemaExtractionAgent:
     def load_schema(self, paper_id: str):
         pid = paper_id.split("_")[0].replace(".pdf", "")
         schema_path = os.path.join(self.output_dir, f"{pid}_schema.json")
-        if not os.path.exists(schema_path):
-            candidates = [os.path.join(self.output_dir, f) for f in os.listdir(self.output_dir) if f.startswith(pid) and f.endswith("_schema.json")]
-            if candidates:
-                schema_path = candidates[0]
         if os.path.exists(schema_path):
             with open(schema_path, "r", encoding="utf-8") as f:
-                data = json.load(f)
+                data = read_schema(f)
             return PaperSchema(**data)
         return None
 
