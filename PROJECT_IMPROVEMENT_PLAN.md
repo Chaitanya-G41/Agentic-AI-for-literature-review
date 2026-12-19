@@ -14,6 +14,12 @@ Start here because corpus membership, comparison rows and diagram links all depe
 
 ## 2. Let the user build one corpus from both sources
 
+Implemented locally on the working branch. Search and upload now add papers to the shared selection in both ingestion screens. A separate Generate action uses that selection. Review membership is saved atomically under a file lock, and the topic survives imports. Remove and Start new review retain PDFs locally. Changed membership or topic invalidates generated comparison, gap, report and diagram files.
+
+Exact duplicate PDF bytes keep one paper with both source references. A differing arXiv version requires confirmation. Failed downloads are reported and cannot create placeholder PDFs. Empty selections remain empty through API reloads and pipeline entry points.
+
+Verification covered both import orders, concurrent uploads, duplicate sources, version confirmation, partial failures, HTTP selection changes, PDF access and report input scope. The combined unittest suites passed 26 tests. The frontend production build passed. External arXiv retrieval and browser clicks were not exercised in these automated checks.
+
 **Observed.** The ingestion drawer calls `/api/clear-corpus` before downloading an arXiv selection. The download handler also deletes PDFs outside the selection and replaces the active list. Uploads append an ID but overwrite the review query with “Custom Uploaded Corpus.” Changing only the tabs would leave the data-loss behavior in place.
 
 **Change.** Keep search and upload as two ways to add papers to a single editable list. Show title, source and inclusion status. Preserve the topic. Make removing a paper a membership change and make starting a new review an explicit action. Update membership only after a successful import. Merge concurrent additions safely. Keep exact duplicates once, retain both source references, and ask the user about uncertain matches such as different paper versions. All agents should consume the same saved selection.
