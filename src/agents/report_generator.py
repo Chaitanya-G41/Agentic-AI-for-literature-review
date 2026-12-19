@@ -2280,40 +2280,22 @@ def _build_grounded_research_gaps(paper_meta: List[Dict[str, Any]], corpus_topic
         # Technique and introductory problem statements are intentionally excluded so that
         # methodology-only or problem-description-only keyword matches cannot create a synthesized gap.
         # Papers without extractable evidence (no limitation_quote) are excluded from the count.
-        matching_pids = []
-        matching_evidence = {}  # pid -> actual quoted limitation excerpt
-        for r in paper_meta:
-            # Only use limitation_quote: the verbatim extracted limitation sentence(s).
-            lim_quote = str(r.get("limitation_quote", "") or "").strip()
-            if not lim_quote or not r.get("has_limitation", False):
-                # No actual evidence excerpt available — this paper cannot contribute to a synthesized gap.
+        matching_evidence = {}
+        for record in paper_meta:
+            quote = (record.get("limitation_quote") or "").strip()
+            if not record.get("has_limitation") or not _is_valid_limitation_statement(quote):
                 continue
-            lim_lower = lim_quote.lower()
-            matched_kws = [k for k in f_dim["keywords"] if k in lim_lower]
-            # Require keyword match within the limitation excerpt.
-            if len(matched_kws) >= 1:
-                matching_pids.append(r["pid"])
-                matching_evidence[r["pid"]] = lim_quote  # preserve verbatim excerpt
+            if any(re.search(r"\b" + re.escape(term), quote, re.I) for term in f_dim["keywords"]):
+                matching_evidence[record["pid"]] = quote
 
-        # Strict synthesis gate: at least 2 papers must each have individually traceable
-        # limitation evidence with >= 2 keyword hits. No placeholder evidence is emitted.
-        if len(matching_pids) >= 2:
-            evidence_parts = []
-            for p in matching_pids[:3]:
-                ev = matching_evidence.get(p, "")
-                # Only include papers that have an actual quoted excerpt — no placeholders.
-                if ev:
-                    evidence_parts.append(f"[{p}]: \"{clean_snippet(ev, 20)}\"")
-                # If ev is somehow empty here (should not occur given the guard above), skip.
-            # Double-check: re-filter to only evidenced papers and require >= 2.
-            evidenced_pids = [p for p in matching_pids[:3] if matching_evidence.get(p)]
-            if len(evidenced_pids) < 2:
-                continue  # Cannot generate gap without 2 individually evidenced papers.
+        evidenced_pids = list(matching_evidence)
+        if len(evidenced_pids) >= 2:
+            evidence_parts = [f'[{pid}]: "{quote}"' for pid, quote in matching_evidence.items()]
             gaps.append({
                 "gap_id": f"GAP-SYN-{syn_idx:02d}",
                 "type": "synthesized_frontier_gap",
                 "title": f"{f_dim['title']} in {clean_snippet(corpus_topic, 4)}",
-                "explanation": f"Cross-paper synthesis across [{', '.join(evidenced_pids)}] reveals that {f_dim['desc']}.",
+                "explanation": f"Cross-paper synthesis across [{', '.join(evidenced_pids)}] groups reported limitations concerning {f_dim['category'].lower()}.",
                 "observed_limitation": f"Author-stated limitations in [{', '.join(evidenced_pids)}] share common operational constraints regarding {f_dim['category'].lower()}.",
                 "limitation_summary": f"{f_dim['title']} — evidenced in [{', '.join(evidenced_pids)}].",
                 "future_opportunity": f_dim["opp"],
@@ -2322,7 +2304,7 @@ def _build_grounded_research_gaps(paper_meta: List[Dict[str, Any]], corpus_topic
                 "confidence_level": f"Moderate (Keyword-matched across {len(evidenced_pids)} author-stated limitations; verify in primary text)",
                 "reasoning": (
                     f"Keyword analysis restricted to author-stated limitation excerpts of "
-                    f"{', '.join(evidenced_pids)} identifies >= 2 keyword matches per paper "
+                    f"{', '.join(evidenced_pids)} identifies at least one matching term per paper "
                     f"for dimension '{f_dim['title']}'. Evidence is traceable to individual "
                     f"limitation sections, not inferred from methodology or introduction."
                 )
@@ -3106,12 +3088,15 @@ def generate_research_gaps_flowchart(comp_analysis=None, gap_analysis=None, sche
             lines.append(f"    {lim_node} --> {gap_node}")
             lines.append(f"    {gap_node} --> {opp_node}")
 
+        if not any(g.get("type") == "synthesized_frontier_gap" for g in active_gaps):
+            lines.append('    DIAG["No shared limitation was identified across two distinct selected papers. Individual findings are shown."]')
+
         # Connect shared paper evidence between synthesized and individual gaps if present
         for idx, g_syn in enumerate(active_gaps):
             if g_syn.get("type") == "synthesized_frontier_gap" or "SYN" in g_syn.get("gap_id", ""):
                 syn_papers = set(g_syn.get("supporting_papers", []))
                 for g_ind in active_gaps:
-                    if g_ind.get("gap_id") != g_syn.get("gap_id"):
+                    if g_ind.get("type") != "synthesized_frontier_gap":
                         ind_papers = set(g_ind.get("supporting_papers", []))
                         if syn_papers & ind_papers:
                             lines.append(f'    LIM_{sanitize_mermaid_id(g_ind["gap_id"])} -. "Shared evidence" .-> GAP_{sanitize_mermaid_id(g_syn["gap_id"])}')
