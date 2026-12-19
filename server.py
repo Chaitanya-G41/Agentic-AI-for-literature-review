@@ -57,7 +57,7 @@ if os.path.exists(FIGURES_DIR):
 class ScreeningRequest(BaseModel):
     query: str
     max_candidates: int = 25
-    recency_weight: float = 0.20
+    recency_weight: float = 0.0
     inclusion_criteria: Optional[str] = ""
     exclusion_criteria: Optional[str] = ""
     max_results: Optional[int] = None
