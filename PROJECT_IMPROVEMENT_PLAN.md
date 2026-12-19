@@ -26,15 +26,12 @@ Verification covered both import orders, concurrent uploads, duplicate sources, 
 
 **Acceptance.** Add uploads then arXiv papers, repeat in reverse order, remove one, reload and generate a comparison. The topic and selected IDs agree across the UI, extraction and report. A failed download must preserve earlier selections and be visible to the user.
 
+
 ## 3. Improve relevance screening against examples we can judge
 
-**Observed.** The current scorer combines concept and phrase matches with recency. The drawer also has fallback selection paths that can select all candidates when none qualify. A poor final corpus can originate in search, ranking, or automatic selection.
+**Phase 3 result.** A frozen local benchmark compares the previous scorer, BM25, MiniLM embeddings and BM25 plus MiniLM reciprocal-rank fusion on one development query and three held-out queries. The hybrid ranked all six labelled relevant papers in the first three results across held-out queries. BM25 remains the offline fallback when the local encoder is unavailable. Recency defaults to zero and can be enabled explicitly. Both ingestion screens preselect only Include decisions.
 
-**Decision.** Before choosing a model, freeze candidate lists for several real queries, including synonyms, ambiguous terms, older relevant work and papers sharing only generic words. Label candidates include, maybe or exclude with a short reason. Separately record known relevant papers missing from retrieval.
-
-**Compare on identical candidates.** Keep the current scorer as baseline. Try BM25 on titles and abstracts for precise terms, then a hybrid combining BM25 ranks with embedding similarity for paraphrases. Consider a cross-encoder reranker on the shortlist only if gains justify its latency. Treat recency as an explicit preference. Show why a paper was suggested and preserve manual overrides.
-
-**Acceptance.** Compare precision among the first ten, recall of labelled relevant candidates, missed known papers and runtime on held-out queries. Show representative wins and regressions before selecting a method. If all candidates are excluded, the default selection is empty. Users can still deliberately include a paper.
+**Reproduction.** Run `python -B tests/benchmark_screening.py`. The benchmark reports precision and recall at cutoffs, plus median warm CPU latency. Model loading is excluded from the timing. Live retrieval recall and independent reviewer agreement remain future evaluation work.
 
 ## 4. Diagnose diagram failures and verify the comparison matrix
 
@@ -43,6 +40,8 @@ Verification covered both import orders, concurrent uploads, duplicate sources, 
 **Change.** Trace one example from selected IDs through evidence, comparison rows, diagram data, generated Mermaid and browser rendering. Validate node IDs independently of display labels. Show a specific explanation if there is insufficient evidence. Remove paper-specific benchmark assignments and the unconditional performance claim in `src/agents/comparative.py`; derive comparisons from the selected papers' evidence.
 
 **Acceptance.** Two local papers without DOIs sharing a documented limitation produce a linked diagram when the relevant evidence is available. Two unrelated papers produce an explanation. Test repeated titles, missing metadata, punctuation, and a review with no reported benchmarks. Check the rendered diagram as well as the generated text.
+
+**Phase 4 result.** The deterministic comparison matrix now attributes benchmarks from each selected summary. Cross-paper gap links use distinct paper IDs and recorded limitation excerpts. When only individual findings qualify, the chart explains the missing cross-paper link. Regression fixtures cover a familiar arXiv ID with no benchmark, local IDs, repeated titles, punctuation and missing metadata. Both shared and independent evidence charts rendered as SVGs in headless Edge using the installed frontend Mermaid bundle.
 
 ## 5. Clean the repository after checking ownership and dependencies
 
