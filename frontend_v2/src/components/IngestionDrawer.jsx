@@ -372,10 +372,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
             ) : (
               /* Regular Ingestion Tabs */
               <div className={styles.body}>
-                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
-                  query={query} setQuery={setQuery}
-                  onChanged={() => { onRefreshData?.() }}
-                  onGenerate={() => runFullPipeline()} />
+
                 {importing && <p role="status">Adding papers…</p>}
                 {importError && <p role="alert">{importError}</p>}
                 <div className={styles.tabsRow}>
@@ -710,6 +707,10 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
                     <Layers size={14} /> Load 12 Standard Agentic AI Papers
                   </button>
                 </div>
+                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
+                  query={query} setQuery={setQuery}
+                  onChanged={() => { onRefreshData?.() }}
+                  onGenerate={() => runFullPipeline()} />
               </div>
             )}
           </motion.aside>
