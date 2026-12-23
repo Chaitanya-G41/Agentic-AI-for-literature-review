@@ -331,10 +331,7 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
           </div>
         ) : (
           <>
-                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
-                  query={query} setQuery={setQuery}
-                  onChanged={() => {  }}
-                  onGenerate={() => runPipelineWithStep()} />
+
                 {importing && <p role="status">Adding papers…</p>}
                 {importError && <p role="alert">{importError}</p>}
             <div className={styles.tabBar}>
@@ -637,6 +634,10 @@ export default function WelcomeScreen({ onStartReview, onLoadBenchmark, existing
                 )}
               </div>
             )}
+                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
+                  query={query} setQuery={setQuery}
+                  onChanged={() => {  }}
+                  onGenerate={() => runPipelineWithStep()} />
           </>
         )}
       </div>
