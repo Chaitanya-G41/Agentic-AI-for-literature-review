@@ -54,6 +54,9 @@ export default function CorpusSelection({ revision, busy, query, setQuery, onGen
     finally { setSaving(false) }
   }
   return <section className={styles.panel} aria-label="Selected corpus">
+    <button className={styles.generateButton} disabled={busy || saving || !papers.length} onClick={async () => {
+      if (await update({ query })) onGenerate()
+    }}>Generate review from selected papers</button>
     <h3>Selected papers ({papers.length})</h3>
     <label>Review topic <input value={query} disabled={busy || saving}
       onChange={e => setQuery(e.target.value)} /></label>
@@ -63,9 +66,7 @@ export default function CorpusSelection({ revision, busy, query, setQuery, onGen
       <button disabled={busy || saving} onClick={() => update({ paper_id: p.paper_id, included: false })}>Remove</button>
     </div>)}
     {error && <p role="alert">{error}</p>}
-    <button disabled={busy || saving || !papers.length} onClick={async () => {
-      if (await update({ query })) onGenerate()
-    }}>Generate review from selected papers</button>
+
     <button disabled={busy || saving} onClick={async () => {
       if (!window.confirm('Start a new review with an empty selection? Your PDFs remain stored locally.')) return
       setSaving(true)
