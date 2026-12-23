@@ -247,7 +247,10 @@ def run_extraction_agent(parsed_json_path, output_dir="data/extracted_schemas", 
         paper_id, paper_title, authors, venue, core_problem, methodology_summary, datasets_eval, empirical_results, explicit_limitations
         """
         sys_inst = "You are an expert NLP Research Extraction Agent. Extract clean JSON matching the requested paper schema."
-        schema_dict = llm.generate_structured_json(prompt, system_instruction=sys_inst, response_schema=PaperSchema)
+        schema_dict = llm.generate_structured_json(
+            prompt, system_instruction=sys_inst, response_schema=PaperSchema,
+            timeout=30.0, max_retries=1,
+        )
         if schema_dict:
             try:
                 if isinstance(schema_dict, list) and len(schema_dict) > 0 and isinstance(schema_dict[0], dict):
