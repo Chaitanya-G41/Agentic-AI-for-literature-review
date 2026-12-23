@@ -1,0 +1,1351 @@
+{
+  "paper_id": "2404.18731",
+  "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 11,
+  "figures_count": 9,
+  "figures": [
+    {
+      "figure_id": "FIG-2404.18731-P3-1",
+      "page_number": 3,
+      "file_path": "data/figures\\2404.18731\\fig_p3_1.png",
+      "dimensions": "362x362",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P5-1",
+      "page_number": 5,
+      "file_path": "data/figures\\2404.18731\\fig_p5_1.png",
+      "dimensions": "742x547",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P6-1",
+      "page_number": 6,
+      "file_path": "data/figures\\2404.18731\\fig_p6_1.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P6-2",
+      "page_number": 6,
+      "file_path": "data/figures\\2404.18731\\fig_p6_2.png",
+      "dimensions": "1377x1381",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P6-3",
+      "page_number": 6,
+      "file_path": "data/figures\\2404.18731\\fig_p6_3.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P7-1",
+      "page_number": 7,
+      "file_path": "data/figures\\2404.18731\\fig_p7_1.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P7-2",
+      "page_number": 7,
+      "file_path": "data/figures\\2404.18731\\fig_p7_2.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P7-3",
+      "page_number": 7,
+      "file_path": "data/figures\\2404.18731\\fig_p7_3.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.18731-P7-4",
+      "page_number": 7,
+      "file_path": "data/figures\\2404.18731\\fig_p7_4.png",
+      "dimensions": "512x512",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 1,
+  "vector_graphs": [
+    {
+      "page_number": 8,
+      "drawing_path_count": 19,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "tables_count": 1,
+  "tables": [
+    {
+      "table_id": "TAB-2404.18731-P8-1",
+      "page_number": 8,
+      "rows_count": 4,
+      "cols_count": 3,
+      "data": [
+        [
+          "Methods",
+          "Spleen RKid LKid Gall Eso Liv Sto Aor IVC Veins Pan RAG LAG",
+          "AVG"
+        ],
+        [
+          "From Scratch\nViT3D-B [4]\nnnFormer [12]\nUnetTR++ [12]",
+          "0890208926087690476304891094470747508207 0773 0617506442056630469907084\n. . . . . . . . . . . . . .\n0945808862093680652907622096170835908909080800759707787070200660508162\n. . . . . . . . . . . . . .\n0949409190093620707507718095950851508928083140769107742072560681708328\n. . . . . . . . . . . . . .",
+          ""
+        ],
+        [
+          "Pretrained\nViT3D-L[4]",
+          "0955609582094140520605352098980802508811082980664906916060880504507603\n. . . . . . . . . . . . . .",
+          ""
+        ],
+        [
+          "Ours",
+          "08398083640799004780064890926406860077700710605007055830405404089\n. . . . . . . . . . . . .",
+          "06596\n."
+        ]
+      ]
+    }
+  ],
+  "full_text": "Real Time Multi Organ Classification on\n\nComputed Tomography Images\n\nHalid Ziya Yerebakan1\n\n, Yoshihisa Shinagawa1\n\n, and Gerardo Hermosillo Valadez1\n\nSiemens Medical Solutions Malvern, USA\n\nhttp://siemens-healthineers.com\nhalid.yerebakan@siemens-healthineers.com\n\nAbstract. Organ segmentation is a fundamental task in medical imag-\ning since it is useful for many clinical automation pipelines. However,\nsome tasks do not require full segmentation. Instead, a classifier can\nidentify the selected organ without segmenting the entire volume. In this\nstudy, we demonstrate a classifier based method to obtain organ labels in\nreal time by using a large context size with a sparse data sampling strat-\negy. Although our method operates as an independent classifier at query\nlocations, it can generate full segmentations by querying grid locations\nat any resolution, offering faster performance than segmentation algo-\nrithms. We compared our method with existing segmentation techniques,\ndemonstrating its superior runtime potential for practical applications in\nmedical imaging.\n\n1\nIntroduction\n\nMedical image segmentation has been a long-standing research topic within the\nhealthcare and medical imaging communities, aimed at enhancing radiology\nworkflows through automation. Compared to landmarking and bounding box\ndetection methods, segmentation provides more granular information. This is\nbeneficial for storing the anatomical locations of findings in structured databases,\nquantifying abnormalities, radiotherapy planning, calculating doses, comparing\nlongitudinal studies, visualizing imaging data, or filtering the operating region\nfor CAD algorithms. Therefore, it is desirable to have fast and accurate segmen-\ntation algorithms in our medical vision pipelines.\n\nThe field of medical image segmentation has significantly evolved, transi-\ntioning from traditional methodologies to advanced deep learning algorithms\nand thereby achieving improvements in both the quality and speed of segmenta-\ntion processes. A notable development in this domain has been the introduction\nof U-net and its variants, which leverage feature pyramid structures to combine\nglobal and local information, enhancing robustness and achieving higher resolu-\ntion masks [11]. This approach has not only proved beneficial for medical image\nsegmentation but has also found applicability in a broad range of segmentation\ntasks across general computer vision.\n\narXiv:2404.18731v3  [cs.CV]  9 Jan 2025\n\n2\nYerebakan et al.\n\nRecent advancements have introduced transformer architectures to overcome\nthe limitations of convolutional networks’ receptive fields, thus enabling superior\nsegmentation outcomes in medical images[9, 8]. These methods harness token-to-\ntoken interactions across the entire field of view within small patches to capture\nlong-range information. However, the architecture change introduces quadratic\ncomplexity in relation to the field of view, posing challenges for computational\nefficiency.\n\nIndependent classifiers are not commonly used for medical image segmenta-\ntion due to the inefficiency of repetitive sliding window computations and the\nirregular masks they produce. However, they can quickly obtain organ labels\nwithout scanning the entire image. We demonstrate a method to reduce the\ncomputational burden of classifier-based segmentation using a data engineering\nstrategy that involves sparse sampling of intensities with a wide field of view\nin a hierarchical grid, similar to Yerebakan et al. [18]. This approach allows a\nclassifier to label query locations with less data while maintaining segmentation\nlevel accuracy. Applying the classifier to a regular grid at any resolution provides\nfull-volume segmentation, and a refinement operation improves mask granular-\nity at edges. This architecture avoids significant computation and storage costs,\nmaking practical applications like storing annotated findings with organ labels\nfeasible. Our experiments on the BTCV dataset show that classifying a single\npoint takes about 0.92 ms, and fine-level segmentation takes around 10 s without\nadditional GPU hardware.\n\n1.1\nRelated Work\n\nIdentifying organs in medical images can be approached through various meth-\nods. Landmarking techniques provide quick estimates but lack precision for spe-\ncific organ labeling at arbitrary positions [5]. Object detection methods define\nbounding boxes but struggle with precise boundaries. Atlas-based segmentation\nwill be robust thanks to registration but computationally demanding and im-\npractical for real-time applications. Even semantic feature matching strategies\nfail to achieve real-time processing under 100ms [18, 2, 16].\n\nU-Net, introduced by Ronneberger et al. [11, 6], has long been a baseline for\nsegmentation algorithms, utilizing multiple image resolutions to balance global\nand local details. Various studies have modified U-Net to enhance performance\n[19]. Our method employs a similar multi-resolution strategy but uses a sampler\nfunction to select raw data intensities. This sampling mechanism allows the\ncreation of independent descriptors at voxel locations, allowing rapid point-wise\nclassifications without resampling the image volume.\n\nRecently, transformers have gained popularity in medical imaging. UnetTr\n[9] outperformed U-Net on the BTCV dataset, with further improvements in\nefficiency and accuracy seen in SwinUnetTR [3]. Despite these advancements,\ncomputational time remains a challenge for real-time applications, even with\nGPU hardware.\n\nFoundational models, similar to Large Language Models in NLP, are gaining\ntraction in medical vision. Vox2Vec [7] offers unsupervised learning from image\n\nReal Time Multi Organ Classification on Computed Tomography Images\n3\n\ndata, while other studies focus on pretraining self-supervised models for better\nsegmentation accuracy [4]. These methods create voxel-level vectors for classifi-\ncation, but still require processing large subvolumes even for a single point.\n\nThe datasets and pretrained models for medical image segmentation are ex-\npanding. One notable dataset for classification is MedMNIST [17], which serves\nas an educational benchmark. However, its real-world application is limited due\nto the varying size of regions of interest. Another notable dataset, the Total\nSegmentator Dataset, includes 1,204 images of 117 organs [14], and the model\nis available in the Monai library. The algorithm runs in about 30 seconds on a\nGPU and several minutes on a CPU. Competitions like the Flare challenge aim\nfor fast segmentation, with top methods reported to achieve around 10 seconds\nruntime on a GPU [10]. This demonstrates the gap in utilizing segmentation\nmethods for user-interfacing medical imaging applications.\n\n2\nOur Method\n\nOur method consists of two steps. First, we perform multi-resolution sparse\nsampling around the point of interest and then apply a deep neural network\nclassifier to the collected descriptor. This process assigns an organ label to the\nselected point in the volumetric image.\n\n2.1\nSparse Sampling Image Intensities\n\n(a) Sampling Offsets For Descriptor\n(b) Decoding Image From A Descriptor\n\nFig. 1: Descriptor Definition and Decoding\n\nThe resampling step is very common in medical image segmentation pipelines.\nDespite being basic, it is still time-consuming for interactive use and requires\n\n4\nYerebakan et al.\n\nextra memory. Instead of resampling the image, our method defines a sampler\nfunction with fixed millimeter offsets. Then, descriptors are simply the image\nintensities at those offset locations. This sampler works only on selected query\npoints, significantly reducing the required computation for any point of interest\nin the image.\n\nThe organ label at a point of interest depends on the intensity values near the\npoint itself. Additionally, context is crucial for disambiguating similar-looking\nsoft tissue types. Therefore, instead of sampling with a single resolution and a\nlimited subvolume, we use different regular grids at various resolutions to capture\na large area hierarchically. Thanks to the consistency of the human body, similar\nanatomical locations generate similar descriptors. The fixed offsets function like\ndistance sensors, encoding location.\n\nThe sampler offsets are in millimeters and are adjusted to voxel offsets once\nthe image is loaded, by dividing by voxel spacing and rounding. If the offset\nlocations are outside the image volume, they are assigned a value of 0 for the\ncorresponding dimension, ensuring all descriptors are in the same vector space.\nDuring runtime, descriptor computation involves only memory lookup opera-\ntions. Memory positions are determined by adding offsets to the current voxel.\n\nIn our experiments, we utilized 2D+3D grids for sampling. The 2D part\nconsists of 3 orthogonal planes defined at a 4mm resolution by a 27x27 grid.\nThe 3D part comprises six three-dimensional grids at resolutions of 2, 3, 5,\n12, 28, and 64 mm, respectively, with 9x9x9 grid sizes, considering some slice\nthicknesses in CT images. The spacing increases with non-integer multipliers to\navoid sampling the same locations in different resolution grids. The selection of a\nsize 9 grid allows both 2D and 3D to be present in the same picture, simplifying\ndebugging. We named this approach 3.5D sampling since it contains more than\n3D information.\nExemplary sampling grids in a single slice given a point are shown in Figure\n1a, where bright dots are the sampling locations. The hierarchical nature of the\nsampling allows for a very large field of view with granular detail in the center.\nThese descriptors can be decoded back into an 81x81 2D image as seen in Figure\n1b, by placing every 27x27 block in 9 different places. In this figure, the upper\nleft corner is reserved for the 2D portion of the descriptor with three orthogonal\nplanes, and the other parts are 3D slices at different resolutions with 9x9x9 grids.\nThe total dimension of the descriptor becomes 6561. As seen in the figure, the\nquery location belongs to the heart.\n\nWhile other descriptor definitions are possible, for the sake of simple decoding\nfor visualization, we used this 9x9x9x9 descriptor definition described here. The\norgan label is defined as the segmentation label at the query point.\n\n2.2\nClassification\n\nWe have chosen a 1D residual feedforward network as the classifier in this work.\nThis approach is faster because there is only one forward pass per sampled\npoint, and it does not have translation invariance since translation will change\nthe organ labels in the center of sampling. The classifier outputs the organ label\n\nReal Time Multi Organ Classification on Computed Tomography Images\n5\n\nprobabilities given the sparsely sampled flat 1D descriptor at that point. Resid-\nual connections are implemented using two-layer linear blocks interleaved with\nnormalization. After the initial projection, we use the same number of hidden\ndimensions until the final classifier layer. Since the full descriptor is passed as a\n1D input, all resolutions are fused in the middle layers. The model architecture is\nvisualized in Figure 2. Swish activation functions are used after the linear layers.\nProjection is the most computational part of the classifier due to 6561×nhidden\nnumber of parameters where nhidden is smaller than the initial descriptor size.\n\nFig. 2: 1D Residual Network on Sampled Intensities\n\n2.3\nSegmentation\n\nThe classifier provides functionality to obtain the organ label for any query lo-\ncation. Thus, it is possible to compute a segmentation mask by independently\nquerying all voxels. However, querying every location in the image is computa-\ntionally expensive. Instead, we can use a hierarchical grid with multiple resolu-\ntions to obtain faster results.\n\nWe used a high-level 8mm sparse grid to create a coarse segmentation mask\nby filling the 8mm subvolumes with predicted labels as shown in an example in\nFigure 3a where each intensity represents a different organ label. However, masks\nare not accurate near edges due to low resolution. Since errors are happening\non the edges, we could further refine the resolution in those regions hierarchi-\ncally. To achieve this, we have checked all points in the segmentation mask with\nhigher resolution grid and added points into the task queue to query if the neigh-\nbors have different labels, as shown in Figure 3b. For each level, we have some\nsmoothing on the edges by thresholding a majority of 20 within 27 neighbors to\n\n6\nYerebakan et al.\n\n(a) Coarse Segmentation\n(b) Edge Refinement\n(c) Fine Details\n\nFig. 3: Classifier based segmentation enables segmentation in any resolution thus\nallowing multiple steps of refinement for fine segmentation\n\nprevent excessive computation. Thus, the cost of classification in high resolution\nat nearly homogeneous points would be eliminated. We reduced the spacing to\n2mm with this approach.\nAn example generated mask is shown in Figure 3c. Thanks to points being\ncompletely independent of each other, there is a massive parallelization potential.\n\n3\nExperiments\n\nWe have experimented with our method on the public BTCV dataset, which\ncontains a total of 30 images with 13 abdominal organ labels. We trained with\n24 cases and used 6 cases for validation, following the official split for evaluation,\nsimilar to other studies. The data is accessible online 1.\n\nFor the training dataset generation, we have sampled random locations glob-\nally and random locations from each class. The latter provides some balancing to\nlabels, which could be adjusted. In our experiments, we have used 100k examples\nper training image, of which 10% belong to the balanced set. The corresponding\nclassifier label is obtained from the center voxel of the mask image. The image\ndescriptors are divided by 128 and clipped between -4 and 4.\n\nWe have used 8 layers of neural network with 128 dimensions mostly consid-\nering performance constraints. Our initial learning rate is 3e-4, with cosine decay\nreducing the learning rate down to 1e-6. L1-L2 regularization is used with 1e-5\ncoefficient in addition to 0.25 drop out ratio. The model is trained for 100 epochs\non standard cross-entropy loss. We did not add any data augmentation. In fact,\nrandom flips are against the positional priors of the human body if images are\nloaded correctly, especially in the abdomen region, but small random rotations\ncould be helpful.\n\nOnce the model is trained, it is converted to C++ counterpart to reduce\nlatency. We have used OpenMP parallelization for different query points for\n\n1 https://www.synapse.org/#!Synapse:syn3193805/wiki/217789\n\nReal Time Multi Organ Classification on Computed Tomography Images\n7\n\n(a) Image Slice\n(b) Ground Truth Mask\n\n(c) Coarse Segmentation\n(d) Fine Mask\n\nFig. 4: Qualitative Results on BTCV dataset\n\nsegmentation part of the experiment. Time has measured on 6 core - 12 thread\nXeon CPU.\n\nIn the classification part, we had 1000 calls to validation set in random loca-\ntions and compared against ground truth. Total time is measured for each case,\nand average time is calculated. The average time per query is 0.92±0.01 mil-\nliseconds. With this speed, we are able to obtain 97.4% accuracy with a macro\naverage 86.76% F1 score, including background class in the classification task.\nThe classifier speed is similar across different volumes since volume size does not\nhave a direct impact on descriptor size.\n\nIn the segmentation part, we first obtained coarse segmentation for full vol-\nume. An example 2D slice is shown in Figure 4b. The average coarse segmen-\ntation speed is 5.24±0.9s per volume. Segmentation is also refined in the edges\nusing the same classifier. The speed, in this case, is an average of 9.51±2.72s\n\n8\nYerebakan et al.\n\non the CPU. We measured dice scores and compared them against recently\npublished studies on BTCV dataset. In terms of runtime speed, Shaker et. al.\n[12] reports GPU time of 62.4 seconds while being the most efficient algorithm\ntherein. The results are shown in Table 1.\n\nTable 1: Dice Score Averages on Multi Organ Segmentation on BTCV validation\n\nMethods\nSpleen RKid\nLKid\nGall\nEso\nLiv\nSto\nAor\nIVC\nVeins\nPan\nRAG\nLAG\nAVG\nFrom Scratch\nViT3D-B [4]\n0.8902 0.8926 0.8769 0.4763 0.4891 0.9447 0.7475 0.8207 0.773 0.6175 0.6442 0.5663 0.4699 0.7084\nnnFormer [12]\n0.9458 0.8862 0.9368 0.6529 0.7622 0.9617 0.8359 0.8909 0.8080 0.7597 0.7787 0.7020 0.6605 0.8162\nUnetTR++ [12] 0.9494 0.9190 0.9362 0.7075 0.7718 0.9595 0.8515 0.8928 0.8314 0.7691 0.7742 0.7256 0.6817 0.8328\nPretrained\nViT3D-L[4]\n0.9556 0.9582 0.9414 0.5206 0.5352 0.9898 0.8025 0.8811 0.8298 0.6649 0.6916 0.6088 0.5045 0.7603\nOurs\n0.8398 0.8364 0.7990 0.4780 0.6489 0.9264 0.6860 0.7770 0.7106 0.5007 0.5583 0.4054 0.4089 0.6596\n\nOur algorithm, on average, reaches a dice score of 65.96 without any aug-\nmentation or additional training data. Despite being lower as compared to full\nvolume segmentation this value defines a new benchmark for a new category of\npoint classification based segmentation methods.\n\n4\nDiscussion\n\nIt is possible to improve the proposed system in various ways. We list some of\nthem in this section.\n\nA connected component analysis could be further included to remove false\npositive errors in the segmentation masks before refinement. The biggest con-\nnected component could be selected to remove erroneous regions before further\nrefining the edges. This method is likely to improve both the speed and the\naccuracy of the system.\n\nThe independence of the classifier is a limitation in segmentation operation.\nIt is possible to create an additional filter on extracted class probabilities further\nto reduce the variance within local estimations. Another alternative is utilizing\nindependent classifier features as token embeddings for further transformer layers\ninstead of processing full 3D raw data. However, in this case, real-time response\nneeds to be sacrificed. The power of an independent classifier is that it works\non any resolution and any region of interest without the need for full-volume\nprocessing.\n\n5\nConclusion\n\nWe have demonstrated an efficient multi-organ classification algorithm that can\nproduce organ labels in real time. This algorithm could be utilized further to\ncreate segmentation masks for full 3D CT volumes within seconds without ad-\nditional hardware. Despite the loss in accuracy, the runtime advantage makes\n\nReal Time Multi Organ Classification on Computed Tomography Images\n9\n\nit amenable to many practical use cases. The proposed data selection strategy’s\nadvantages extend beyond enhancing segmentation efficiency; it holds the poten-\ntial to accelerate a variety of medical imaging tasks, including object detection,\nregistration, and landmarking. In the future, we are considering experimenting\nwith more organs and alternative deep learning architectures.\n\nBibliography\n\n[1] Reza Azad, Leon Niggemeier, Michael Hüttemann, Amirhossein Kazerouni,\n\nEhsan Khodapanah Aghdam, Yury Velichko, Ulas Bagci, and Dorit Mer-\nhof. Beyond self-attention: Deformable large kernel attention for medical\nimage segmentation. In Proceedings of the IEEE/CVF Winter Conference\non Applications of Computer Vision, pages 1287–1297, 2024.\n[2] Xiaoyu Bai and Yong Xia.\nSam++: Enhancing anatomic matching\nusing semantic information and structural inference.\narXiv preprint\narXiv:2306.13988, 2023.\n[3] Hu Cao, Yueyue Wang, Joy Chen, Dongsheng Jiang, Xiaopeng Zhang, Qi\n\nTian, and Manning Wang. Swin-unet: Unet-like pure transformer for medi-\ncal image segmentation. In European conference on computer vision, pages\n205–218. Springer, 2022.\n[4] Zekai Chen, Devansh Agarwal, Kshitij Aggarwal, Wiem Safta, Mariann Mic-\n\nsinai Balan, and Kevin Brown. Masked image modeling advances 3d medi-\ncal image analysis. In Proceedings of the IEEE/CVF Winter Conference on\nApplications of Computer Vision, pages 1970–1980, 2023.\n[5] Florin C Ghesu, Bogdan Georgescu, Sasa Grbic, Andreas K Maier, Joachim\n\nHornegger, and Dorin Comaniciu. Robust multi-scale anatomical landmark\ndetection in incomplete 3d-ct data. In International Conference on Medi-\ncal Image Computing and Computer-Assisted Intervention, pages 194–202.\nSpringer, 2017.\n[6] Eli Gibson, Francesco Giganti, Yipeng Hu, Ester Bonmati, Steve Bandula,\n\nKurinchi Gurusamy, Brian Davidson, Stephen P Pereira, Matthew J Clark-\nson, and Dean C Barratt. Automatic multi-organ segmentation on abdom-\ninal ct with dense v-networks. IEEE transactions on medical imaging, 37\n(8):1822–1834, 2018.\n[7] Mikhail Goncharov, Vera Soboleva, Anvar Kurmukov, Maxim Pisov, and\n\nMikhail Belyaev. vox2vec: A framework for self-supervised contrastive learn-\ning of voxel-level representations in medical images. In International Con-\nference on Medical Image Computing and Computer-Assisted Intervention,\npages 605–614. Springer, 2023.\n[8] Ali Hatamizadeh, Vishwesh Nath, Yucheng Tang, Dong Yang, Holger R\n\nRoth, and Daguang Xu. Swin unetr: Swin transformers for semantic seg-\nmentation of brain tumors in mri images. In International MICCAI Brain-\nlesion Workshop, pages 272–284. Springer, 2021.\n[9] Ali Hatamizadeh, Yucheng Tang, Vishwesh Nath, Dong Yang, Andriy My-\n\nronenko, Bennett Landman, Holger R Roth, and Daguang Xu.\nUnetr:\nTransformers for 3d medical image segmentation.\nIn Proceedings of the\nIEEE/CVF winter conference on applications of computer vision, pages\n574–584, 2022.\n\nReal Time Multi Organ Classification on Computed Tomography Images\n11\n\n[10] Andriy Myronenko, Dong Yang, Yufan He, and Daguang Xu. Automated\n\nsegmentation of organs and tumors from partially labeled 3d ct in miccai\nflare 2023 challenge. 2023.\n[11] Olaf Ronneberger, Philipp Fischer, and Thomas Brox. U-net: Convolutional\n\nnetworks for biomedical image segmentation. In Medical Image Comput-\ning and Computer-Assisted Intervention–MICCAI 2015: 18th International\nConference, Munich, Germany, October 5-9, 2015, Proceedings, Part III 18,\npages 234–241. Springer, 2015.\n[12] Abdelrahman Shaker, Muhammad Maaz, Hanoona Rasheed, Salman Khan,\n\nMing-Hsuan Yang, and Fahad Shahbaz Khan.\nUnetr++: delving into\nefficient and accurate 3d medical image segmentation.\narXiv preprint\narXiv:2212.04497, 2022.\n[13] Ryu Tadokoro, Ryosuke Yamada, and Hirokatsu Kataoka.\nPre-training\nauto-generated volumetric shapes for 3d medical image segmentation. In\nProceedings of the IEEE/CVF Conference on Computer Vision and Pattern\nRecognition, pages 4739–4744, 2023.\n[14] Jakob Wasserthal, Hanns-Christian Breit, Manfred T Meyer, Maurice\n\nPradella, Daniel Hinck, Alexander W Sauter, Tobias Heye, Daniel T Boll,\nJoshy Cyriac, Shan Yang, et al. Totalsegmentator: Robust segmentation of\n104 anatomic structures in ct images. Radiology: Artificial Intelligence, 5\n(5), 2023.\n[15] Xuanang Xu, Fugen Zhou, Bo Liu, Dongshan Fu, and Xiangzhi Bai. Efficient\n\nmultiple organ localization in ct image using 3d region proposal network.\nIEEE transactions on medical imaging, 38(8):1885–1898, 2019.\n[16] Ke Yan, Jinzheng Cai, Dakai Jin, Shun Miao, Dazhou Guo, Adam P Harri-\n\nson, Youbao Tang, Jing Xiao, Jingjing Lu, and Le Lu. Sam: Self-supervised\nlearning of pixel-wise anatomical embeddings in radiological images. IEEE\nTransactions on Medical Imaging, 41(10):2658–2669, 2022.\n[17] Jiancheng Yang, Rui Shi, Donglai Wei, Zequan Liu, Lin Zhao, Bilian Ke,\n\nHanspeter Pfister, and Bingbing Ni. Medmnist v2-a large-scale lightweight\nbenchmark for 2d and 3d biomedical image classification. Scientific Data,\n10(1):41, 2023.\n[18] Halid Ziya Yerebakan, Yoshihisa Shinagawa, Mahesh Ranganath, Simon\n\nAllen-Raffl, and Gerardo Hermosillo Valadez.\nA hierarchical descriptor\nframework for on-the-fly anatomical location matching between longitudinal\nstudies. CoRR, abs/2308.07337, 2023.\n[19] Zongwei Zhou, Md Mahfuzur Rahman Siddiquee, Nima Tajbakhsh, and\n\nJianming Liang.\nUnet++: A nested u-net architecture for medical im-\nage segmentation. In Deep Learning in Medical Image Analysis and Mul-\ntimodal Learning for Clinical Decision Support: 4th International Work-\nshop, DLMIA 2018, and 8th International Workshop, ML-CDS 2018, Held\nin Conjunction with MICCAI 2018, Granada, Spain, September 20, 2018,\nProceedings 4, pages 3–11. Springer, 2018.",
+  "chunks": [
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        166.4,
+        115.9,
+        449.0,
+        128.6
+      ],
+      "text": "Real Time Multi Organ Classification on"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        199.2,
+        133.8,
+        416.1,
+        146.5
+      ],
+      "text": "Computed Tomography Images"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        258.4,
+        169.9,
+        356.5,
+        180.4
+      ],
+      "text": "Halid Ziya Yerebakan1"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        257.2,
+        181.9,
+        357.6,
+        192.3
+      ],
+      "text": ", Yoshihisa Shinagawa1"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        231.6,
+        193.8,
+        383.3,
+        204.3
+      ],
+      "text": ", and Gerardo Hermosillo Valadez1"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        223.9,
+        217.0,
+        391.4,
+        224.9
+      ],
+      "text": "Siemens Medical Solutions Malvern, USA"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        213.6,
+        228.6,
+        401.8,
+        247.1
+      ],
+      "text": "http://siemens-healthineers.com\nhalid.yerebakan@siemens-healthineers.com"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        163.1,
+        277.2,
+        452.3,
+        405.7
+      ],
+      "text": "Abstract. Organ segmentation is a fundamental task in medical imag-\ning since it is useful for many clinical automation pipelines. However,\nsome tasks do not require full segmentation. Instead, a classifier can\nidentify the selected organ without segmenting the entire volume. In this\nstudy, we demonstrate a classifier based method to obtain organ labels in\nreal time by using a large context size with a sparse data sampling strat-\negy. Although our method operates as an independent classifier at query\nlocations, it can generate full segmentations by querying grid locations\nat any resolution, offering faster performance than segmentation algo-\nrithms. We compared our method with existing segmentation techniques,\ndemonstrating its superior runtime potential for practical applications in\nmedical imaging."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        428.4,
+        228.9,
+        439.0
+      ],
+      "text": "1\nIntroduction"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        451.7,
+        480.6,
+        557.3
+      ],
+      "text": "Medical image segmentation has been a long-standing research topic within the\nhealthcare and medical imaging communities, aimed at enhancing radiology\nworkflows through automation. Compared to landmarking and bounding box\ndetection methods, segmentation provides more granular information. This is\nbeneficial for storing the anatomical locations of findings in structured databases,\nquantifying abnormalities, radiotherapy planning, calculating doses, comparing\nlongitudinal studies, visualizing imaging data, or filtering the operating region\nfor CAD algorithms. Therefore, it is desirable to have fast and accurate segmen-\ntation algorithms in our medical vision pipelines."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        559.3,
+        480.6,
+        664.9
+      ],
+      "text": "The field of medical image segmentation has significantly evolved, transi-\ntioning from traditional methodologies to advanced deep learning algorithms\nand thereby achieving improvements in both the quality and speed of segmenta-\ntion processes. A notable development in this domain has been the introduction\nof U-net and its variants, which leverage feature pyramid structures to combine\nglobal and local information, enhancing robustness and achieving higher resolu-\ntion masks [11]. This approach has not only proved beneficial for medical image\nsegmentation but has also found applicability in a broad range of segmentation\ntasks across general computer vision."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 1,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        10.9,
+        219.5,
+        37.6,
+        555.0
+      ],
+      "text": "arXiv:2404.18731v3  [cs.CV]  9 Jan 2025"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        93.7,
+        233.1,
+        101.6
+      ],
+      "text": "2\nYerebakan et al."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        199.5
+      ],
+      "text": "Recent advancements have introduced transformer architectures to overcome\nthe limitations of convolutional networks’ receptive fields, thus enabling superior\nsegmentation outcomes in medical images[9, 8]. These methods harness token-to-\ntoken interactions across the entire field of view within small patches to capture\nlong-range information. However, the architecture change introduces quadratic\ncomplexity in relation to the field of view, posing challenges for computational\nefficiency."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        201.5,
+        480.6,
+        378.8
+      ],
+      "text": "Independent classifiers are not commonly used for medical image segmenta-\ntion due to the inefficiency of repetitive sliding window computations and the\nirregular masks they produce. However, they can quickly obtain organ labels\nwithout scanning the entire image. We demonstrate a method to reduce the\ncomputational burden of classifier-based segmentation using a data engineering\nstrategy that involves sparse sampling of intensities with a wide field of view\nin a hierarchical grid, similar to Yerebakan et al. [18]. This approach allows a\nclassifier to label query locations with less data while maintaining segmentation\nlevel accuracy. Applying the classifier to a regular grid at any resolution provides\nfull-volume segmentation, and a refinement operation improves mask granular-\nity at edges. This architecture avoids significant computation and storage costs,\nmaking practical applications like storing annotated findings with organ labels\nfeasible. Our experiments on the BTCV dataset show that classifying a single\npoint takes about 0.92 ms, and fine-level segmentation takes around 10 s without\nadditional GPU hardware."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        398.4,
+        230.7,
+        407.3
+      ],
+      "text": "1.1\nRelated Work"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        415.8,
+        480.6,
+        497.5
+      ],
+      "text": "Identifying organs in medical images can be approached through various meth-\nods. Landmarking techniques provide quick estimates but lack precision for spe-\ncific organ labeling at arbitrary positions [5]. Object detection methods define\nbounding boxes but struggle with precise boundaries. Atlas-based segmentation\nwill be robust thanks to registration but computationally demanding and im-\npractical for real-time applications. Even semantic feature matching strategies\nfail to achieve real-time processing under 100ms [18, 2, 16]."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        499.5,
+        480.6,
+        581.2
+      ],
+      "text": "U-Net, introduced by Ronneberger et al. [11, 6], has long been a baseline for\nsegmentation algorithms, utilizing multiple image resolutions to balance global\nand local details. Various studies have modified U-Net to enhance performance\n[19]. Our method employs a similar multi-resolution strategy but uses a sampler\nfunction to select raw data intensities. This sampling mechanism allows the\ncreation of independent descriptors at voxel locations, allowing rapid point-wise\nclassifications without resampling the image volume."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        583.2,
+        480.6,
+        641.0
+      ],
+      "text": "Recently, transformers have gained popularity in medical imaging. UnetTr\n[9] outperformed U-Net on the BTCV dataset, with further improvements in\nefficiency and accuracy seen in SwinUnetTR [3]. Despite these advancements,\ncomputational time remains a challenge for real-time applications, even with\nGPU hardware."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 2,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        643.0,
+        480.6,
+        664.9
+      ],
+      "text": "Foundational models, similar to Large Language Models in NLP, are gaining\ntraction in medical vision. Vox2Vec [7] offers unsupervised learning from image"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        153.2,
+        93.7,
+        480.6,
+        101.6
+      ],
+      "text": "Real Time Multi Organ Classification on Computed Tomography Images\n3"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        151.7
+      ],
+      "text": "data, while other studies focus on pretraining self-supervised models for better\nsegmentation accuracy [4]. These methods create voxel-level vectors for classifi-\ncation, but still require processing large subvolumes even for a single point."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        153.7,
+        480.6,
+        271.3
+      ],
+      "text": "The datasets and pretrained models for medical image segmentation are ex-\npanding. One notable dataset for classification is MedMNIST [17], which serves\nas an educational benchmark. However, its real-world application is limited due\nto the varying size of regions of interest. Another notable dataset, the Total\nSegmentator Dataset, includes 1,204 images of 117 organs [14], and the model\nis available in the Monai library. The algorithm runs in about 30 seconds on a\nGPU and several minutes on a CPU. Competitions like the Flare challenge aim\nfor fast segmentation, with top methods reported to achieve around 10 seconds\nruntime on a GPU [10]. This demonstrates the gap in utilizing segmentation\nmethods for user-interfacing medical imaging applications."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        293.0,
+        228.6,
+        303.6
+      ],
+      "text": "2\nOur Method"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        317.3,
+        480.6,
+        363.1
+      ],
+      "text": "Our method consists of two steps. First, we perform multi-resolution sparse\nsampling around the point of interest and then apply a deep neural network\nclassifier to the collected descriptor. This process assigns an organ label to the\nselected point in the volumetric image."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        384.2,
+        333.4,
+        393.0
+      ],
+      "text": "2.1\nSparse Sampling Image Intensities"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        140.4,
+        586.9,
+        480.6,
+        594.8
+      ],
+      "text": "(a) Sampling Offsets For Descriptor\n(b) Decoding Image From A Descriptor"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        215.4,
+        606.7,
+        400.0,
+        616.6
+      ],
+      "text": "Fig. 1: Descriptor Definition and Decoding"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 3,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        643.0,
+        480.6,
+        664.9
+      ],
+      "text": "The resampling step is very common in medical image segmentation pipelines.\nDespite being basic, it is still time-consuming for interactive use and requires"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        93.7,
+        233.1,
+        101.6
+      ],
+      "text": "4\nYerebakan et al."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        175.6
+      ],
+      "text": "extra memory. Instead of resampling the image, our method defines a sampler\nfunction with fixed millimeter offsets. Then, descriptors are simply the image\nintensities at those offset locations. This sampler works only on selected query\npoints, significantly reducing the required computation for any point of interest\nin the image."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        177.6,
+        480.6,
+        259.3
+      ],
+      "text": "The organ label at a point of interest depends on the intensity values near the\npoint itself. Additionally, context is crucial for disambiguating similar-looking\nsoft tissue types. Therefore, instead of sampling with a single resolution and a\nlimited subvolume, we use different regular grids at various resolutions to capture\na large area hierarchically. Thanks to the consistency of the human body, similar\nanatomical locations generate similar descriptors. The fixed offsets function like\ndistance sensors, encoding location."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        261.3,
+        480.6,
+        331.0
+      ],
+      "text": "The sampler offsets are in millimeters and are adjusted to voxel offsets once\nthe image is loaded, by dividing by voxel spacing and rounding. If the offset\nlocations are outside the image volume, they are assigned a value of 0 for the\ncorresponding dimension, ensuring all descriptors are in the same vector space.\nDuring runtime, descriptor computation involves only memory lookup opera-\ntions. Memory positions are determined by adding offsets to the current voxel."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        333.0,
+        480.6,
+        546.2
+      ],
+      "text": "In our experiments, we utilized 2D+3D grids for sampling. The 2D part\nconsists of 3 orthogonal planes defined at a 4mm resolution by a 27x27 grid.\nThe 3D part comprises six three-dimensional grids at resolutions of 2, 3, 5,\n12, 28, and 64 mm, respectively, with 9x9x9 grid sizes, considering some slice\nthicknesses in CT images. The spacing increases with non-integer multipliers to\navoid sampling the same locations in different resolution grids. The selection of a\nsize 9 grid allows both 2D and 3D to be present in the same picture, simplifying\ndebugging. We named this approach 3.5D sampling since it contains more than\n3D information.\nExemplary sampling grids in a single slice given a point are shown in Figure\n1a, where bright dots are the sampling locations. The hierarchical nature of the\nsampling allows for a very large field of view with granular detail in the center.\nThese descriptors can be decoded back into an 81x81 2D image as seen in Figure\n1b, by placing every 27x27 block in 9 different places. In this figure, the upper\nleft corner is reserved for the 2D portion of the descriptor with three orthogonal\nplanes, and the other parts are 3D slices at different resolutions with 9x9x9 grids.\nThe total dimension of the descriptor becomes 6561. As seen in the figure, the\nquery location belongs to the heart."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        548.2,
+        480.6,
+        582.1
+      ],
+      "text": "While other descriptor definitions are possible, for the sake of simple decoding\nfor visualization, we used this 9x9x9x9 descriptor definition described here. The\norgan label is defined as the segmentation label at the query point."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        601.7,
+        226.8,
+        610.5
+      ],
+      "text": "2.2\nClassification"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 4,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        619.1,
+        480.6,
+        664.9
+      ],
+      "text": "We have chosen a 1D residual feedforward network as the classifier in this work.\nThis approach is faster because there is only one forward pass per sampled\npoint, and it does not have translation invariance since translation will change\nthe organ labels in the center of sampling. The classifier outputs the organ label"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        153.2,
+        93.7,
+        480.6,
+        101.6
+      ],
+      "text": "Real Time Multi Organ Classification on Computed Tomography Images\n5"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        211.5
+      ],
+      "text": "probabilities given the sparsely sampled flat 1D descriptor at that point. Resid-\nual connections are implemented using two-layer linear blocks interleaved with\nnormalization. After the initial projection, we use the same number of hidden\ndimensions until the final classifier layer. Since the full descriptor is passed as a\n1D input, all resolutions are fused in the middle layers. The model architecture is\nvisualized in Figure 2. Swish activation functions are used after the linear layers.\nProjection is the most computational part of the classifier due to 6561×nhidden\nnumber of parameters where nhidden is smaller than the initial descriptor size."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        195.3,
+        422.1,
+        420.0,
+        432.1
+      ],
+      "text": "Fig. 2: 1D Residual Network on Sampled Intensities"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        482.3,
+        228.8,
+        491.1
+      ],
+      "text": "2.3\nSegmentation"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        499.5,
+        480.6,
+        557.3
+      ],
+      "text": "The classifier provides functionality to obtain the organ label for any query lo-\ncation. Thus, it is possible to compute a segmentation mask by independently\nquerying all voxels. However, querying every location in the image is computa-\ntionally expensive. Instead, we can use a hierarchical grid with multiple resolu-\ntions to obtain faster results."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 5,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        559.3,
+        480.6,
+        664.9
+      ],
+      "text": "We used a high-level 8mm sparse grid to create a coarse segmentation mask\nby filling the 8mm subvolumes with predicted labels as shown in an example in\nFigure 3a where each intensity represents a different organ label. However, masks\nare not accurate near edges due to low resolution. Since errors are happening\non the edges, we could further refine the resolution in those regions hierarchi-\ncally. To achieve this, we have checked all points in the segmentation mask with\nhigher resolution grid and added points into the task queue to query if the neigh-\nbors have different labels, as shown in Figure 3b. For each level, we have some\nsmoothing on the edges by thresholding a majority of 20 within 27 neighbors to"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        93.7,
+        233.1,
+        101.6
+      ],
+      "text": "6\nYerebakan et al."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        140.3,
+        234.3,
+        456.9,
+        242.2
+      ],
+      "text": "(a) Coarse Segmentation\n(b) Edge Refinement\n(c) Fine Details"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        254.1,
+        480.5,
+        276.0
+      ],
+      "text": "Fig. 3: Classifier based segmentation enables segmentation in any resolution thus\nallowing multiple steps of refinement for fine segmentation"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        302.6,
+        480.6,
+        360.6
+      ],
+      "text": "prevent excessive computation. Thus, the cost of classification in high resolution\nat nearly homogeneous points would be eliminated. We reduced the spacing to\n2mm with this approach.\nAn example generated mask is shown in Figure 3c. Thanks to points being\ncompletely independent of each other, there is a massive parallelization potential."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        383.1,
+        229.0,
+        393.6
+      ],
+      "text": "3\nExperiments"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        408.1,
+        480.6,
+        453.9
+      ],
+      "text": "We have experimented with our method on the public BTCV dataset, which\ncontains a total of 30 images with 13 abdominal organ labels. We trained with\n24 cases and used 6 cases for validation, following the official split for evaluation,\nsimilar to other studies. The data is accessible online 1."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        456.1,
+        480.6,
+        525.8
+      ],
+      "text": "For the training dataset generation, we have sampled random locations glob-\nally and random locations from each class. The latter provides some balancing to\nlabels, which could be adjusted. In our experiments, we have used 100k examples\nper training image, of which 10% belong to the balanced set. The corresponding\nclassifier label is obtained from the center voxel of the mask image. The image\ndescriptors are divided by 128 and clipped between -4 and 4."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        528.0,
+        480.6,
+        621.6
+      ],
+      "text": "We have used 8 layers of neural network with 128 dimensions mostly consid-\nering performance constraints. Our initial learning rate is 3e-4, with cosine decay\nreducing the learning rate down to 1e-6. L1-L2 regularization is used with 1e-5\ncoefficient in addition to 0.25 drop out ratio. The model is trained for 100 epochs\non standard cross-entropy loss. We did not add any data augmentation. In fact,\nrandom flips are against the positional priors of the human body if images are\nloaded correctly, especially in the abdomen region, but small random rotations\ncould be helpful."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        623.8,
+        480.6,
+        645.7
+      ],
+      "text": "Once the model is trained, it is converted to C++ counterpart to reduce\nlatency. We have used OpenMP parallelization for different query points for"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 6,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        137.5,
+        652.9,
+        395.6,
+        664.7
+      ],
+      "text": "1 https://www.synapse.org/#!Synapse:syn3193805/wiki/217789"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        153.2,
+        93.7,
+        480.6,
+        101.6
+      ],
+      "text": "Real Time Multi Organ Classification on Computed Tomography Images\n7"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        173.6,
+        261.6,
+        460.0,
+        269.6
+      ],
+      "text": "(a) Image Slice\n(b) Ground Truth Mask"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        154.4,
+        446.2,
+        440.3,
+        454.2
+      ],
+      "text": "(c) Coarse Segmentation\n(d) Fine Mask"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        210.4,
+        466.1,
+        405.0,
+        476.0
+      ],
+      "text": "Fig. 4: Qualitative Results on BTCV dataset"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        506.9,
+        480.6,
+        528.8
+      ],
+      "text": "segmentation part of the experiment. Time has measured on 6 core - 12 thread\nXeon CPU."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        533.1,
+        480.6,
+        614.8
+      ],
+      "text": "In the classification part, we had 1000 calls to validation set in random loca-\ntions and compared against ground truth. Total time is measured for each case,\nand average time is calculated. The average time per query is 0.92±0.01 mil-\nliseconds. With this speed, we are able to obtain 97.4% accuracy with a macro\naverage 86.76% F1 score, including background class in the classification task.\nThe classifier speed is similar across different volumes since volume size does not\nhave a direct impact on descriptor size."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 7,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        619.1,
+        480.6,
+        664.9
+      ],
+      "text": "In the segmentation part, we first obtained coarse segmentation for full vol-\nume. An example 2D slice is shown in Figure 4b. The average coarse segmen-\ntation speed is 5.24±0.9s per volume. Segmentation is also refined in the edges\nusing the same classifier. The speed, in this case, is an average of 9.51±2.72s"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        93.7,
+        233.1,
+        101.6
+      ],
+      "text": "8\nYerebakan et al."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        163.7
+      ],
+      "text": "on the CPU. We measured dice scores and compared them against recently\npublished studies on BTCV dataset. In terms of runtime speed, Shaker et. al.\n[12] reports GPU time of 62.4 seconds while being the most efficient algorithm\ntherein. The results are shown in Table 1."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        195.1,
+        480.6,
+        205.1
+      ],
+      "text": "Table 1: Dice Score Averages on Multi Organ Segmentation on BTCV validation"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        135.8,
+        208.1,
+        477.3,
+        271.4
+      ],
+      "text": "Methods\nSpleen RKid\nLKid\nGall\nEso\nLiv\nSto\nAor\nIVC\nVeins\nPan\nRAG\nLAG\nAVG\nFrom Scratch\nViT3D-B [4]\n0.8902 0.8926 0.8769 0.4763 0.4891 0.9447 0.7475 0.8207 0.773 0.6175 0.6442 0.5663 0.4699 0.7084\nnnFormer [12]\n0.9458 0.8862 0.9368 0.6529 0.7622 0.9617 0.8359 0.8909 0.8080 0.7597 0.7787 0.7020 0.6605 0.8162\nUnetTR++ [12] 0.9494 0.9190 0.9362 0.7075 0.7718 0.9595 0.8515 0.8928 0.8314 0.7691 0.7742 0.7256 0.6817 0.8328\nPretrained\nViT3D-L[4]\n0.9556 0.9582 0.9414 0.5206 0.5352 0.9898 0.8025 0.8811 0.8298 0.6649 0.6916 0.6088 0.5045 0.7603\nOurs\n0.8398 0.8364 0.7990 0.4780 0.6489 0.9264 0.6860 0.7770 0.7106 0.5007 0.5583 0.4054 0.4089 0.6596"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        299.9,
+        480.6,
+        345.7
+      ],
+      "text": "Our algorithm, on average, reaches a dice score of 65.96 without any aug-\nmentation or additional training data. Despite being lower as compared to full\nvolume segmentation this value defines a new benchmark for a new category of\npoint classification based segmentation methods."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        368.4,
+        216.3,
+        378.9
+      ],
+      "text": "4\nDiscussion"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        393.5,
+        480.6,
+        415.5
+      ],
+      "text": "It is possible to improve the proposed system in various ways. We list some of\nthem in this section."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        417.6,
+        480.5,
+        475.4
+      ],
+      "text": "A connected component analysis could be further included to remove false\npositive errors in the segmentation masks before refinement. The biggest con-\nnected component could be selected to remove erroneous regions before further\nrefining the edges. This method is likely to improve both the speed and the\naccuracy of the system."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        477.6,
+        480.6,
+        571.3
+      ],
+      "text": "The independence of the classifier is a limitation in segmentation operation.\nIt is possible to create an additional filter on extracted class probabilities further\nto reduce the variance within local estimations. Another alternative is utilizing\nindependent classifier features as token embeddings for further transformer layers\ninstead of processing full 3D raw data. However, in this case, real-time response\nneeds to be sacrificed. The power of an independent classifier is that it works\non any resolution and any region of interest without the need for full-volume\nprocessing."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        593.9,
+        219.2,
+        604.5
+      ],
+      "text": "5\nConclusion"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 8,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        619.1,
+        480.6,
+        664.9
+      ],
+      "text": "We have demonstrated an efficient multi-organ classification algorithm that can\nproduce organ labels in real time. This algorithm could be utilized further to\ncreate segmentation masks for full 3D CT volumes within seconds without ad-\nditional hardware. Despite the loss in accuracy, the runtime advantage makes"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 9,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        153.2,
+        93.7,
+        480.6,
+        101.6
+      ],
+      "text": "Real Time Multi Organ Classification on Computed Tomography Images\n9"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 9,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        175.6
+      ],
+      "text": "it amenable to many practical use cases. The proposed data selection strategy’s\nadvantages extend beyond enhancing segmentation efficiency; it holds the poten-\ntial to accelerate a variety of medical imaging tasks, including object detection,\nregistration, and landmarking. In the future, we are considering experimenting\nwith more organs and alternative deep learning architectures."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        263.4,
+        115.9,
+        352.0,
+        128.6
+      ],
+      "text": "Bibliography"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        169.6,
+        480.6,
+        179.6
+      ],
+      "text": "[1] Reza Azad, Leon Niggemeier, Michael Hüttemann, Amirhossein Kazerouni,"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        181.6,
+        480.6,
+        280.0
+      ],
+      "text": "Ehsan Khodapanah Aghdam, Yury Velichko, Ulas Bagci, and Dorit Mer-\nhof. Beyond self-attention: Deformable large kernel attention for medical\nimage segmentation. In Proceedings of the IEEE/CVF Winter Conference\non Applications of Computer Vision, pages 1287–1297, 2024.\n[2] Xiaoyu Bai and Yong Xia.\nSam++: Enhancing anatomic matching\nusing semantic information and structural inference.\narXiv preprint\narXiv:2306.13988, 2023.\n[3] Hu Cao, Yueyue Wang, Joy Chen, Dongsheng Jiang, Xiaopeng Zhang, Qi"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        282.0,
+        480.6,
+        330.2
+      ],
+      "text": "Tian, and Manning Wang. Swin-unet: Unet-like pure transformer for medi-\ncal image segmentation. In European conference on computer vision, pages\n205–218. Springer, 2022.\n[4] Zekai Chen, Devansh Agarwal, Kshitij Aggarwal, Wiem Safta, Mariann Mic-"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        332.2,
+        480.6,
+        380.4
+      ],
+      "text": "sinai Balan, and Kevin Brown. Masked image modeling advances 3d medi-\ncal image analysis. In Proceedings of the IEEE/CVF Winter Conference on\nApplications of Computer Vision, pages 1970–1980, 2023.\n[5] Florin C Ghesu, Bogdan Georgescu, Sasa Grbic, Andreas K Maier, Joachim"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        382.4,
+        480.6,
+        442.6
+      ],
+      "text": "Hornegger, and Dorin Comaniciu. Robust multi-scale anatomical landmark\ndetection in incomplete 3d-ct data. In International Conference on Medi-\ncal Image Computing and Computer-Assisted Intervention, pages 194–202.\nSpringer, 2017.\n[6] Eli Gibson, Francesco Giganti, Yipeng Hu, Ester Bonmati, Steve Bandula,"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        444.6,
+        480.6,
+        504.7
+      ],
+      "text": "Kurinchi Gurusamy, Brian Davidson, Stephen P Pereira, Matthew J Clark-\nson, and Dean C Barratt. Automatic multi-organ segmentation on abdom-\ninal ct with dense v-networks. IEEE transactions on medical imaging, 37\n(8):1822–1834, 2018.\n[7] Mikhail Goncharov, Vera Soboleva, Anvar Kurmukov, Maxim Pisov, and"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        506.7,
+        480.6,
+        566.9
+      ],
+      "text": "Mikhail Belyaev. vox2vec: A framework for self-supervised contrastive learn-\ning of voxel-level representations in medical images. In International Con-\nference on Medical Image Computing and Computer-Assisted Intervention,\npages 605–614. Springer, 2023.\n[8] Ali Hatamizadeh, Vishwesh Nath, Yucheng Tang, Dong Yang, Holger R"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        139.7,
+        568.9,
+        480.6,
+        617.1
+      ],
+      "text": "Roth, and Daguang Xu. Swin unetr: Swin transformers for semantic seg-\nmentation of brain tumors in mri images. In International MICCAI Brain-\nlesion Workshop, pages 272–284. Springer, 2021.\n[9] Ali Hatamizadeh, Yucheng Tang, Vishwesh Nath, Dong Yang, Andriy My-"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 10,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        155.2,
+        619.1,
+        480.6,
+        664.9
+      ],
+      "text": "ronenko, Bennett Landman, Holger R Roth, and Daguang Xu.\nUnetr:\nTransformers for 3d medical image segmentation.\nIn Proceedings of the\nIEEE/CVF winter conference on applications of computer vision, pages\n574–584, 2022."
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        153.2,
+        93.7,
+        480.6,
+        101.6
+      ],
+      "text": "Real Time Multi Organ Classification on Computed Tomography Images\n11"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        117.8,
+        480.6,
+        127.8
+      ],
+      "text": "[10] Andriy Myronenko, Dong Yang, Yufan He, and Daguang Xu. Automated"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        129.8,
+        480.6,
+        163.7
+      ],
+      "text": "segmentation of organs and tumors from partially labeled 3d ct in miccai\nflare 2023 challenge. 2023.\n[11] Olaf Ronneberger, Philipp Fischer, and Thomas Brox. U-net: Convolutional"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        165.6,
+        480.6,
+        223.4
+      ],
+      "text": "networks for biomedical image segmentation. In Medical Image Comput-\ning and Computer-Assisted Intervention–MICCAI 2015: 18th International\nConference, Munich, Germany, October 5-9, 2015, Proceedings, Part III 18,\npages 234–241. Springer, 2015.\n[12] Abdelrahman Shaker, Muhammad Maaz, Hanoona Rasheed, Salman Khan,"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        225.4,
+        480.6,
+        319.1
+      ],
+      "text": "Ming-Hsuan Yang, and Fahad Shahbaz Khan.\nUnetr++: delving into\nefficient and accurate 3d medical image segmentation.\narXiv preprint\narXiv:2212.04497, 2022.\n[13] Ryu Tadokoro, Ryosuke Yamada, and Hirokatsu Kataoka.\nPre-training\nauto-generated volumetric shapes for 3d medical image segmentation. In\nProceedings of the IEEE/CVF Conference on Computer Vision and Pattern\nRecognition, pages 4739–4744, 2023.\n[14] Jakob Wasserthal, Hanns-Christian Breit, Manfred T Meyer, Maurice"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        321.1,
+        480.6,
+        378.8
+      ],
+      "text": "Pradella, Daniel Hinck, Alexander W Sauter, Tobias Heye, Daniel T Boll,\nJoshy Cyriac, Shan Yang, et al. Totalsegmentator: Robust segmentation of\n104 anatomic structures in ct images. Radiology: Artificial Intelligence, 5\n(5), 2023.\n[15] Xuanang Xu, Fugen Zhou, Bo Liu, Dongshan Fu, and Xiangzhi Bai. Efficient"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        380.8,
+        480.6,
+        414.7
+      ],
+      "text": "multiple organ localization in ct image using 3d region proposal network.\nIEEE transactions on medical imaging, 38(8):1885–1898, 2019.\n[16] Ke Yan, Jinzheng Cai, Dakai Jin, Shun Miao, Dazhou Guo, Adam P Harri-"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        416.7,
+        480.6,
+        462.5
+      ],
+      "text": "son, Youbao Tang, Jing Xiao, Jingjing Lu, and Le Lu. Sam: Self-supervised\nlearning of pixel-wise anatomical embeddings in radiological images. IEEE\nTransactions on Medical Imaging, 41(10):2658–2669, 2022.\n[17] Jiancheng Yang, Rui Shi, Donglai Wei, Zequan Liu, Lin Zhao, Bilian Ke,"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        464.5,
+        480.6,
+        510.4
+      ],
+      "text": "Hanspeter Pfister, and Bingbing Ni. Medmnist v2-a large-scale lightweight\nbenchmark for 2d and 3d biomedical image classification. Scientific Data,\n10(1):41, 2023.\n[18] Halid Ziya Yerebakan, Yoshihisa Shinagawa, Mahesh Ranganath, Simon"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        134.8,
+        512.3,
+        480.6,
+        558.2
+      ],
+      "text": "Allen-Raffl, and Gerardo Hermosillo Valadez.\nA hierarchical descriptor\nframework for on-the-fly anatomical location matching between longitudinal\nstudies. CoRR, abs/2308.07337, 2023.\n[19] Zongwei Zhou, Md Mahfuzur Rahman Siddiquee, Nima Tajbakhsh, and"
+    },
+    {
+      "paper_id": "2404.18731",
+      "file_name": "2404.18731_Real_Time_Multi_Organ_Classification_on_.pdf",
+      "page_number": 11,
+      "section": "Abstract. Organ segmentation is a fundamental task in medical imag-",
+      "bbox": [
+        155.2,
+        560.2,
+        480.7,
+        629.9
+      ],
+      "text": "Jianming Liang.\nUnet++: A nested u-net architecture for medical im-\nage segmentation. In Deep Learning in Medical Image Analysis and Mul-\ntimodal Learning for Clinical Decision Support: 4th International Work-\nshop, DLMIA 2018, and 8th International Workshop, ML-CDS 2018, Held\nin Conjunction with MICCAI 2018, Granada, Spain, September 20, 2018,\nProceedings 4, pages 3–11. Springer, 2018."
+    }
+  ]
+}

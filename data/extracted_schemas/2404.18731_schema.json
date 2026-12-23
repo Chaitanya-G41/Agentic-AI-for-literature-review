@@ -1,0 +1,24 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "Real Time Multi Organ Classification on",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "The need for fast and accurate organ segmentation in medical imaging, especially when full segmentation is not required, making real-time classification desirable.",
+  "methodology_summary": "A classifier-based method utilizing a large context size and a sparse data sampling strategy on a hierarchical grid to obtain organ labels in real time, which can generate full segmentations by querying grid locations at any resolution.",
+  "datasets_eval": [
+    "N/A"
+  ],
+  "empirical_results": "Demonstrated superior runtime potential compared to existing segmentation techniques.",
+  "explicit_limitations": "The architecture change introduces quadratic complexity in relation to the field of view, posing challenges for computational efficiency.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

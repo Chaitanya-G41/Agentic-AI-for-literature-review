@@ -29,11 +29,11 @@ class RelevanceScreeningAgent:
     based on semantic similarity to a user's project title/topic
     with recency biasing.
     """
-    def __init__(self, recency_weight: float = 0.15):
+    def __init__(self, recency_weight: float = 0.0):
         """
         Args:
             recency_weight: Weight (0.0 to 0.35) given to publication recency bonus.
-                           Default 0.15 gives recent papers an intentional boost
+                           Default zero ranks papers by topic. Positive values favor recent papers
                            without completely overriding semantic relevance.
         """
         self.recency_weight = recency_weight
@@ -212,6 +212,10 @@ class RelevanceScreeningAgent:
 
         active_weight = recency_weight if recency_weight is not None else kwargs.get("recency_weight", self.recency_weight)
 
+        if kwargs.get("method") != "baseline":
+            from src.ingestion.screening_rank import rank_candidates
+            return rank_candidates(user_query, candidates, max(0., min(.35, active_weight)))
+
         from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
         def stem_prefix(w: str) -> str:
@@ -350,6 +354,8 @@ class RelevanceScreeningAgent:
                     item["decision"] = "Exclude"
                     item["screening_reason"] = f"Excluded: Low relevance ({score}%) to research topic '{user_query}'."
 
+            if item.get("screening_evidence"):
+                item["screening_reason"] += " " + item["screening_evidence"]
             evaluated.append(item)
 
         return evaluated
@@ -402,26 +408,8 @@ class RelevanceScreeningAgent:
                     print(f"   [FAIL] HTTP {resp.status_code} for {pdf_url}")
             except Exception as e:
                 print(f"   [ERROR] Failed to download {pdf_url}: {e}")
-                # Offline/sandbox fallback: check if matching PDF exists in corpus or create valid stub
-                matched_local = glob.glob(os.path.join(output_dir, f"{arxiv_id}*.pdf")) if arxiv_id else []
-                if matched_local:
-                    saved_paths.append(matched_local[0])
-                else:
-                    try:
-                        # Write minimal valid PDF so ingestion pipeline does not fail
-                        pdf_content = (
-                            b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n"
-                            b"2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n"
-                            b"3 0 obj<</Type/Page/MediaBox[0 0 612 792]/Parent 2 0 R/Resources<<>>>>endobj\n"
-                            b"xref\n0 4\n0000000000 65535 f\n0000000010 00000 n\n0000000053 00000 n\n0000000102 00000 n\n"
-                            b"trailer<</Size 4/Root 1 0 R>>\nstartxref\n178\n%%EOF\n"
-                        )
-                        with open(filepath, "wb") as f:
-                            f.write(pdf_content)
-                        saved_paths.append(filepath)
-                        print(f"   [OFFLINE] Created valid local PDF stub: {filepath}")
-                    except Exception as err:
-                        print(f"   [WARN] Could not create fallback stub: {err}")
+                # Failed downloads remain failures. Never synthesize placeholder PDFs.
+                continue
 
         print("==================================================")
         print(f"Completed: Downloaded {len(saved_paths)}/{len(selected_candidates)} papers.")
@@ -591,7 +579,7 @@ def screen_and_download_topic_papers(
     topic: str,
     top_k: int = 5,
     max_candidates: int = 20,
-    recency_weight: float = 0.20,
+    recency_weight: float = 0.0,
     output_dir: str = "data/pdf_corpus"
 ) -> List[Dict[str, Any]]:
     """
@@ -607,7 +595,8 @@ def screen_and_download_topic_papers(
 
     print(f"[Screening Agent] Scoring {len(candidates)} candidates against '{topic}'...")
     ranked = agent.score_and_rank(topic, candidates)
-    selected = ranked[:top_k]
+    evaluated = agent.evaluate_screening(ranked, topic)
+    selected = [paper for paper in evaluated if paper['decision'] == 'Include'][:top_k]
 
     print(f"[Screening Agent] Top {len(selected)} Selected Papers:")
     for idx, p in enumerate(selected, 1):

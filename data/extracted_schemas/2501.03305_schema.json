@@ -1,0 +1,23 @@
+{
+  "paper_id": "2501.03305",
+  "paper_title": "Plant Leaf Disease Detection and Classification",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Plant diseases are a serious stumbling block in agricultural production in Bangladesh, and human detection from infected leaves is often impossible.",
+  "methodology_summary": "A better Convolutional Neural Network (CNN) model was proposed for the detection and classification of leaf diseases using deep-learning techniques.",
+  "datasets_eval": [
+    "Plant leaf disease dataset from Kaggle, containing 17430 images, covering three crops: bell peppers, tomatoes, and potatoes, with 14 separate classes of damage."
+  ],
+  "empirical_results": "The developed CNN model performs efficiently and successfully detects and classifies the tested diseases, showing great potency in crop disease management.",
+  "explicit_limitations": "The work was conducted using online datasets.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "In \nthis paper, we’ve mainly proposed a better model for the detection of leaf \ndiseases.",
+    "For training \nand testing the proposed CNN model, the plant leaf disease dataset coll"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

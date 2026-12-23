@@ -1,0 +1,15 @@
+.panel {
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid #cfc8ba;
+  border-radius: 8px;
+  background: #faf8f2;
+  color: #292720;
+}
+.panel h3 { margin: 0 0 .8rem; }
+.panel label { display: grid; gap: .35rem; }
+.panel input { padding: .5rem; border: 1px solid #cfc8ba; border-radius: 4px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: .7rem; margin: .7rem 0; }
+.row span { overflow-wrap: anywhere; }
+.panel button { padding: .45rem .7rem; margin: .3rem .5rem .3rem 0; border: 1px solid #aaa28f; border-radius: 4px; cursor: pointer; }
+.panel button:disabled { opacity: .5; cursor: default; }

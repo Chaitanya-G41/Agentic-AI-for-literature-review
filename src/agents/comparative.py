@@ -337,58 +337,10 @@ def generate_heuristic_comparative_analysis(
     metrics_rows: List[MetricsRow] = []
     dataset_overlap: Dict[str, List[str]] = {}
 
-    # Verified benchmark evaluations grounded strictly in primary-source experimental metrics
-    VERIFIED_BENCHMARK_EVALS = {
-        "HotpotQA": ["2210.03629", "2303.11366"],
-        "HumanEval": ["2303.11366", "2308.00352"],
-        "ALFWorld": ["2210.03629", "2303.11366", "2308.03688", "2308.08155"]
-    }
-
-    # Verified primary evidence for hallucination, error propagation, and architectural mitigation
-    VERIFIED_HALLUCINATION_EVIDENCE = {
-        "2210.03629": "Explicit observation: hallucination and reasoning error cascades in ungrounded reasoning traces",
-        "2302.04761": "Explicit observation: hallucination of invalid API endpoints and parameters in language models",
-        "2303.11366": "Explicit observation: hallucinatory loops and false memory generation during autonomous reflection",
-        "2305.15334": "Explicit observation: high rate of hallucinated API calls and arguments on TorchHub/HuggingFace",
-        "2305.16291": "Explicit observation: skill hallucination and execution failure without grounding in Minecraft simulator",
-        "2307.07924": "Architectural mitigation: communicative de-hallucination mechanisms to prevent collaborative agent drift",
-        "2308.00352": "Architectural mitigation: structured Standard Operating Procedures (SOPs) to counter multi-agent role hallucination",
-        "2308.08155": "Architectural mitigation: multi-agent verification loops to suppress cascading dialogue errors"
-    }
-
-    # Standard limitation clusters to group grounded limitations
-    theme_definitions = [
-        {
-            "theme": "Inference Latency & Token / Computational Overhead",
-            "regex": r"\b(token|tokens|cost|costs|overhead|latency|compute|consumption|expense|budget|context window|inference time)\b",
-            "matches": []
-        },
-        {
-            "theme": "Hallucination, Error Propagation & Mitigation Mechanisms",
-            "regex": None,
-            "matches": []
-        },
-        {
-            "theme": "Search Space Explosion & Long-Horizon Trapping",
-            "regex": r"\b(search space|combinatorial|long-term|long-horizon|memory retention|backtrack|depth|greedy|horizon)\b",
-            "matches": []
-        },
-        {
-            "theme": "Environment Grounding & Tool Execution Bottlenecks",
-            "regex": r"\b(grounding|tool|tools|api|apis|execution|environment|syntax|parameter|parameters|sandbox|action space)\b",
-            "matches": []
-        },
-        {
-            "theme": "Scalability & Inter-Agent Coordination Overhead",
-            "regex": r"\b(coordination|communication|multi-agent|deadlock|consensus|redundanc|bandwidth)\b",
-            "matches": []
-        }
-    ]
-
     for pid in paper_ids:
         s = summaries[pid]
-        title = s.get("paper_title", pid)
-        citation = s.get("grounded_citation", f"[{pid}]")
+        title = (s.get("paper_title") or "").strip() or pid
+        citation = f"[{pid}]"
         
         meth = s.get("proposed_methodology", {})
         results = s.get("empirical_results", {})
@@ -396,7 +348,7 @@ def generate_heuristic_comparative_analysis(
 
         # 1. Methodology Row
         paradigm = classify_paradigm_generic(s)
-        method_name = meth.get("method_name") or title.split(":")[0] if ":" in title else title.split()[0]
+        method_name = meth.get("method_name") or "Not specified"
         
         innovations = meth.get("technical_innovations", [])
         key_innovation = innovations[0] if innovations else meth.get("core_architecture", "")[:150]
@@ -416,7 +368,7 @@ def generate_heuristic_comparative_analysis(
         # Filter meaningless tokens
         valid_datasets = [
             d for d in datasets
-            if d and not any(bad in d.lower() for bad in ["south", "pole", "evaluations", "evaluation", "tabular data", "for", "standard benchmark"])
+            if isinstance(d, str) and d.strip().casefold() not in {"", "n/a", "none", "unknown", "not specified", "not reported", "standard benchmark", "not identified in available paper content"}
         ]
         metrics = [
             m for m in results.get("key_metrics", [])
@@ -447,20 +399,10 @@ def generate_heuristic_comparative_analysis(
             ds_clean = ds.strip()
             if not ds_clean or ds_clean == "Not identified in available paper content":
                 continue
-            # If standard agent benchmark, only attribute if verified evaluation exists
-            if ds_clean in VERIFIED_BENCHMARK_EVALS:
-                if pid not in VERIFIED_BENCHMARK_EVALS[ds_clean]:
-                    continue
             if ds_clean not in dataset_overlap:
                 dataset_overlap[ds_clean] = []
             if pid not in dataset_overlap[ds_clean]:
                 dataset_overlap[ds_clean].append(pid)
-
-    # Seed verified benchmark evaluations for evaluated papers present in current corpus
-    for b_name, v_pids in VERIFIED_BENCHMARK_EVALS.items():
-        present = [p for p in v_pids if p in paper_ids]
-        if present:
-            dataset_overlap[b_name] = present
 
     # Content-grounded dynamic limitation themes extraction
     theme_definitions = [
@@ -502,7 +444,7 @@ def generate_heuristic_comparative_analysis(
             lim_text = str(limits.get("stated_limitations", "") or "") + " " + str(limits.get("failure_modes", "") or "")
             if re.search(t_def["regex"], lim_text, re.IGNORECASE):
                 matching_pids.append(pid)
-                matching_cits.append(s.get("grounded_citation", f"[{pid}]"))
+                matching_cits.append(f"[{pid}]")
         
         # Only create a cross-paper theme if at least 2 papers support it, or keep meaningful themes
         if len(matching_pids) >= 2 or (matching_pids and len(paper_ids) <= 3):
@@ -528,7 +470,7 @@ def generate_heuristic_comparative_analysis(
                 limitation_themes.append(LimitationTheme(
                     theme=f"Empirical Constraints in [{pid}]",
                     paper_ids=[pid],
-                    citations=[s.get("grounded_citation", f"[{pid}]")],
+                    citations=[f"[{pid}]"],
                     description=stated[:200],
                     frequency=1
                 ))
@@ -537,27 +479,24 @@ def generate_heuristic_comparative_analysis(
 
     # 5. Build Grounded Cross-Paper Insights (5-7 bullets)
     insights = []
-    insights.append(f"Analyzed {paper_count} research paper(s) across {len(set(m.paradigm for m in methodology_rows))} distinct agentic paradigm(s).")
+    insights.append(f"Analyzed {paper_count} research paper(s) across {len(set(m.paradigm for m in methodology_rows))} methodology categories.")
     
     # Check shared datasets
     shared_datasets = [ds for ds, pids in dataset_overlap.items() if len(pids) > 1]
     if shared_datasets:
-        insights.append(f"High benchmark dataset consensus identified on: {', '.join(shared_datasets[:4])}, facilitating direct empirical comparison.")
+        insights.append(f"Multiple papers report evaluations on {', '.join(shared_datasets[:4])}.")
     elif dataset_overlap:
         insights.append(f"Evaluations span {len(dataset_overlap)} unique benchmark datasets across distinct operational environments.")
 
     # Dominant paradigms
     paradigms = [m.paradigm for m in methodology_rows]
     most_common_paradigm = max(set(paradigms), key=paradigms.count) if paradigms else "Specialized Agentic Framework"
-    insights.append(f"Primary architectural approach represented is '{most_common_paradigm}' focused on iterative and structured reasoning.")
+    insights.append(f"Primary architectural approach represented is '{most_common_paradigm}'.")
 
     # Limitation insight
     if limitation_themes:
         top_lim = limitation_themes[0]
         insights.append(f"Most widespread cross-cutting limitation is '{top_lim.theme}', impacting {top_lim.frequency} of {paper_count} paper(s).")
-
-    # Baseline performance gain trend
-    insights.append("Across empirical benchmarks, agentic closed-loop reasoning consistently outperforms static, single-prompt LLM execution.")
 
     if paper_count == 1:
         insights.append("Cross-paper contrast is limited due to single-paper baseline; additional paper summaries will broaden comparative overlap.")
@@ -575,7 +514,7 @@ def generate_heuristic_comparative_analysis(
         # Column 1: Paper & Citation
         p_title = sanitize_cell(m_row.paper_title)
         p_cit = sanitize_cell(m_row.grounded_citation)
-        col1 = f"**{p_title}**<br>`{p_cit}`"
+        col1 = f"**{p_title}**<br>{p_cit}"
 
         # Column 2: Architecture Paradigm
         p_paradigm = sanitize_cell(m_row.paradigm)
@@ -589,7 +528,7 @@ def generate_heuristic_comparative_analysis(
         # Column 4: Quantitative Results & Baselines
         quant_txt = sanitize_cell(met_row.quantitative_results, max_len=130)
         base_txt = sanitize_cell(met_row.baseline_comparison, max_len=90)
-        col4 = f"**Gains:** {quant_txt}<br>**Baselines:** {base_txt}"
+        col4 = f"**Results:** {quant_txt}<br>**Baselines:** {base_txt}"
 
         # Column 5: Limitations & Failure Modes
         stated_raw = (limits.get("stated_limitations") or ["Not specified"])[0]
@@ -822,19 +761,19 @@ def run_comparative_analysis(
                     pass
 
     # Filter by target paper IDs if specified; check active review run to prevent cross-topic leakage
-    if not target_paper_ids:
+    if target_paper_ids is None:
         ar_file = "data/active_review.json"
         if os.path.exists(ar_file):
             try:
                 with open(ar_file, "r", encoding="utf-8") as arf:
                     ar_data = json.load(arf)
-                    ar_pids = ar_data.get("active_paper_ids") or ar_data.get("paper_ids")
-                    if ar_pids:
+                    ar_pids = ar_data.get("active_paper_ids", ar_data.get("paper_ids"))
+                    if ar_pids is not None:
                         target_paper_ids = [str(p).strip() for p in ar_pids if str(p).strip()]
             except Exception:
                 pass
 
-    if target_paper_ids:
+    if target_paper_ids is not None:
         summaries = {pid: all_summaries[pid] for pid in target_paper_ids if pid in all_summaries}
     else:
         summaries = all_summaries
@@ -847,7 +786,7 @@ def run_comparative_analysis(
             for f in os.listdir(summaries_dir):
                 if f.endswith("_summary.json"):
                     pid = f.replace("_summary.json", "")
-                    if target_paper_ids and pid not in target_paper_ids:
+                    if target_paper_ids is not None and pid not in target_paper_ids:
                         continue
                     try:
                         with open(os.path.join(summaries_dir, f), "r", encoding="utf-8") as sfile:

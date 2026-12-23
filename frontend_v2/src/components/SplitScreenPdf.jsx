@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { X, ExternalLink, FileText, CheckCircle2, ChevronDown, ChevronUp } from 'lucide-react'
+import { arxivId, paperLabel } from './reviewStats'
 import styles from './SplitScreenPdf.module.css'
 
 export default function SplitScreenPdf({ paper, quote, loc, similarity, onClose }) {
@@ -10,7 +11,7 @@ export default function SplitScreenPdf({ paper, quote, loc, similarity, onClose 
   const id = paper.paper_id || paper.arxiv_id || ''
   const filename = paper.filename || id
   const pdfUrl = `/api/pdf/${encodeURIComponent(filename)}`
-  const externalArxivUrl = id.includes('.') ? `https://arxiv.org/abs/${id}` : null
+  const externalArxivUrl = arxivId(id) ? `https://arxiv.org/abs/${id}` : null
   const title = paper.title?.replace(/^\d+\.\d+\s+/, '').replace(/_/g, ' ') || id
 
   return (
@@ -21,7 +22,7 @@ export default function SplitScreenPdf({ paper, quote, loc, similarity, onClose 
           <span className={styles.badge}>
             <FileText size={11} /> PDF GROUNDING
           </span>
-          <span className={styles.paperId}>arXiv:{id}</span>
+          <span className={styles.paperId}>{paperLabel(id)}</span>
           <span className={styles.paperTitle} title={title}>
             {title}
           </span>

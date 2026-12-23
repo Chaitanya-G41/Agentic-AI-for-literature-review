@@ -1,13 +1,85 @@
 {
   "active_paper_ids": [
-    "2401.05768",
-    "2610.20544",
-    "2609.25650",
-    "2506.00662",
-    "2402.12205",
-    "2412.00160"
+    "1508.03894",
+    "2403.15857",
+    "2612.22166",
+    "1711.02000",
+    "2510.23389",
+    "2311.04344",
+    "local-0ca83cb1144e8d4929fcfd87"
   ],
-  "query": "Leaf disease classification",
-  "count": 6,
-  "timestamp": "2026-11-27T17:28:23.651848+00:00"
+  "papers": {
+    "1508.03894": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "1508.03894"
+        }
+      ],
+      "filename": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "title": "An experimental Study using ACSL and Frama-C to formulate and verify Low-Level Requirements from a DO-178C compliant Avionics Project"
+    },
+    "2403.15857": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "2403.15857"
+        }
+      ],
+      "filename": "2403.15857_Automated_System-level_Testing_of_Unmann.pdf",
+      "title": "Automated System-level Testing of Unmanned Aerial Systems"
+    },
+    "2612.22166": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "2612.22166"
+        }
+      ],
+      "filename": "2612.22166_A_Specification-Driven_Framework_for_AI-.pdf",
+      "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate"
+    },
+    "1711.02000": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "1711.02000"
+        }
+      ],
+      "filename": "1711.02000_Reducing_Certification_Granularity_to_In.pdf",
+      "title": "Reducing Certification Granularity to Increase Adaptability of Avionics Software"
+    },
+    "2510.23389": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "2510.23389"
+        }
+      ],
+      "filename": "2510.23389_Floating-Point_Neural_Network_Verificati.pdf",
+      "title": "Floating-Point Neural Network Verification at the Software Level"
+    },
+    "2311.04344": {
+      "sources": [
+        {
+          "type": "arxiv",
+          "id": "2311.04344"
+        }
+      ],
+      "filename": "2311.04344_Beyond_Tradition_Evaluating_Agile_feasib.pdf",
+      "title": "Beyond Tradition: Evaluating Agile feasibility in DO-178C for Aerospace Software Development"
+    },
+    "local-0ca83cb1144e8d4929fcfd87": {
+      "sources": [
+        {
+          "type": "upload",
+          "filename": "Automated_Extraction_and_Cross-Document_Analysis_of_Aerospace_Project_Requirements_Using_LLMs_copyright.pdf"
+        }
+      ],
+      "filename": "local-0ca83cb1144e8d4929fcfd87_Automated_Extraction_and_Cross-Document_Analysis_of_Aerospace_Project_Requiremen.pdf"
+    }
+  },
+  "query": "AI-Assisted Verification and Automated Test Evidence Generation for Safety-Critical Avionics Software under DO-178C",
+  "count": 7,
+  "timestamp": "2026-12-19T19:57:14.084074+00:00"
 }

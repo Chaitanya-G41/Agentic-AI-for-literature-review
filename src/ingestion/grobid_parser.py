@@ -32,7 +32,8 @@ def parse_pdf_with_grobid(filepath: str, server_url: str = GROBID_DEFAULT_URL, t
 
     url = f"{server_url.rstrip('/')}/api/processFulltextDocument"
     filename = os.path.basename(filepath)
-    paper_id = filename.split("_")[0]
+    from src.paper_identity import pdf_id
+    paper_id = pdf_id(filename)
 
     try:
         with open(filepath, "rb") as pdf_file:
@@ -97,7 +98,17 @@ def parse_pdf_with_grobid(filepath: str, server_url: str = GROBID_DEFAULT_URL, t
                     extracted_chunks.append(chunk_item)
                     full_text_list.append(f"[{section_title}] {p_text}")
 
+        header = xml_root.find(".//tei:teiHeader", TEI_NS)
+        doi = header.findtext(".//tei:idno[@type='DOI']", namespaces=TEI_NS) if header is not None else None
+        date = xml_root.find(".//tei:publicationStmt/tei:date", TEI_NS)
+        authors = [
+            " ".join(part.strip() for part in name.itertext() if part.strip())
+            for name in xml_root.findall(".//tei:teiHeader//tei:analytic/tei:author/tei:persName", TEI_NS)
+        ]
         parsed_doc = {
+            "authors": authors,
+            "doi": doi,
+            "year": date.get("when", "")[:4] if date is not None else None,
             "paper_id": paper_id,
             "file_name": filename,
             "title": paper_title,

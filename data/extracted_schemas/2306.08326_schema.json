@@ -1,0 +1,24 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "RESPONSES TO REVIEWERS’ 1 COMMENTS",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Early detection of late blight disease in tomato plants to support sustainable agriculture and food security.",
+  "methodology_summary": "A hybrid algorithm combining Support Vector Machine (SVM) and Histogram Oriented Gradient (HOG) for pathogen detection. The model was compared against decision tree and KNN algorithms.",
+  "datasets_eval": [
+    "Both online available datasets and collected/improved images from the field were used. Identification was aided by relevant plant pathologists."
+  ],
+  "empirical_results": "The proposed hybrid algorithm (SVM and HOG) shows significant potential for early detection. Results assist in selecting the best algorithm for future applications.",
+  "explicit_limitations": "The manuscript does not mention limitations.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

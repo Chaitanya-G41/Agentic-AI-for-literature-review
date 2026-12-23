@@ -1,0 +1,2067 @@
+{
+  "paper_id": "2501.03305",
+  "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 12,
+  "figures_count": 10,
+  "figures": [
+    {
+      "figure_id": "FIG-2501.03305-P1-1",
+      "page_number": 1,
+      "file_path": "data/figures\\2501.03305\\fig_p1_1.png",
+      "dimensions": "298x298",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P1-2",
+      "page_number": 1,
+      "file_path": "data/figures\\2501.03305\\fig_p1_2.png",
+      "dimensions": "322x109",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P1-3",
+      "page_number": 1,
+      "file_path": "data/figures\\2501.03305\\fig_p1_3.jpeg",
+      "dimensions": "247x215",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P1-4",
+      "page_number": 1,
+      "file_path": "data/figures\\2501.03305\\fig_p1_4.png",
+      "dimensions": "1394x311",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P7-1",
+      "page_number": 7,
+      "file_path": "data/figures\\2501.03305\\fig_p7_1.jpeg",
+      "dimensions": "581x287",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P9-1",
+      "page_number": 9,
+      "file_path": "data/figures\\2501.03305\\fig_p9_1.png",
+      "dimensions": "508x508",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P9-2",
+      "page_number": 9,
+      "file_path": "data/figures\\2501.03305\\fig_p9_2.png",
+      "dimensions": "516x528",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P9-3",
+      "page_number": 9,
+      "file_path": "data/figures\\2501.03305\\fig_p9_3.png",
+      "dimensions": "454x567",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P12-1",
+      "page_number": 12,
+      "file_path": "data/figures\\2501.03305\\fig_p12_1.jpeg",
+      "dimensions": "423x220",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2501.03305-P12-2",
+      "page_number": 12,
+      "file_path": "data/figures\\2501.03305\\fig_p12_2.png",
+      "dimensions": "200x200",
+      "format": "png",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 2,
+  "vector_graphs": [
+    {
+      "page_number": 6,
+      "drawing_path_count": 288,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        595.3200073242188,
+        841.9199829101562
+      ]
+    },
+    {
+      "page_number": 9,
+      "drawing_path_count": 69,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        595.3200073242188,
+        841.9199829101562
+      ]
+    }
+  ],
+  "tables_count": 2,
+  "tables": [
+    {
+      "table_id": "TAB-2501.03305-P6-1",
+      "page_number": 6,
+      "rows_count": 16,
+      "cols_count": 5,
+      "data": [
+        [
+          "Author",
+          "Year",
+          "Techniques\n(Algorithm)",
+          "Detected\nPlants",
+          "Outcome"
+        ],
+        [
+          "FenuandMalloci\n(2019)",
+          "2019",
+          "ANN SVM\n,",
+          "Potato",
+          "The prediction accuracy for ANN was 96% and\nforSVMClassificationwas98%"
+        ],
+        [
+          "Ahmad et al\n.\n(2023)",
+          "2022",
+          "Deeplearning",
+          "Multiple\ncrops",
+          "An autonomous end -to-end plant disease control\nsystemmaybenefitfromthissophisticatedplant\ndisease assessment by better detectingcrops\n,\nandidentifyingtheirparticulardiseasesearlyin\nthe growing season and precisely evaluating\n,\ndiseaselevels\n."
+        ],
+        [
+          "Ramesh et al\n.\n(2018)",
+          "2018",
+          "Logistic\nRegression\n,\nRandom Forest\n,\nKNN\n,\nSVM CART\n, ,\nNaiveBayes",
+          "Multiple\ncrops",
+          "TheRandomforestClassificationachievedthe\nhighestperformancewithanaccuracyof70%\n."
+        ],
+        [
+          "D Al Bashish et\n.\nal (2010)\n.",
+          "2010",
+          "Convolutional\nNeuralNetwork\n(CNN)",
+          "Multiple\ncrops",
+          "The constructed statistical classification-based\nNeural Network classifier has high accuracy\n,\ndetectingandclassifyingthesediseasesthatwere\nput to test in order with an accuracy rate of\naround93%"
+        ],
+        [
+          "Manimegalaiand\nSivakamasundari\n(2017)",
+          "2017",
+          "SVM",
+          "Multiple\ncrops",
+          "Accuracy depending upon the features (texture\n,\ncolor texture andcolor)wereaccordingly9722\n, , . ,\n9632 9846\n. , ."
+        ],
+        [
+          "Siburian et al\n.\n(2019)",
+          "2019",
+          "DBSCAN NN\n,\ncomputations",
+          "Greenhouse\ncrops",
+          "The average precision of early pest detection is\n96%"
+        ],
+        [
+          "Sivakamasundari\nand\nSeenivasagam\n(2018)",
+          "2019",
+          "SVM",
+          "Apple\nleaves",
+          "Theclassificationaccuracybasedontexturewas\n9222% and it was 9267% based on color and\n. .\nbothtexture&color"
+        ],
+        [
+          "Pavithra(2015)",
+          "2015",
+          "SIFT SVM\n,",
+          "Riceleaves",
+          "The overall accuracy of the system should\nimproveby9500percent\n. ."
+        ],
+        [
+          "A Akhtar et al\n. .\n(2013)",
+          "2013",
+          "KNN Naïve\n,\nBayes SVM\n, ,\nDecision Tree\n,\nRecurrent\nNeural\nNetworks",
+          "Roseleaves",
+          "ThecombinedapproachofDCT DWT andthe\n, ,\nSVM classifier yields the highest accuracy\n(9445%) However when it comes to feature\n. . ,\nisolation Decision Tree emerges as the most\n,\naccurateclassifier withanaccuracyof9195on\n, .\ntheDCTfeature\n."
+        ],
+        [
+          "Shrestha et al\n.\n(2020)",
+          "2019",
+          "Convolutional\nNeural\nNetwork\n(CNN)",
+          "Multiple\ncrops",
+          "The suggested system has been developed in\nPythonandachievesanaccuracyof78%"
+        ],
+        [
+          "PrajwalGowdaet\nal (2017)\n.",
+          "2020",
+          "Convolutional\nNeuralNetwork\n(CNN)",
+          "Riceleaves",
+          "Specifically the technique relies on two steps:\n,\ntrainingthemodelandrecognizingthesupplied\nimage inordertodetecttheblastofriceandthe\n,\nbacterialblightoftheleavesofpaddy\n."
+        ],
+        [
+          "TulshanandRaul\n(2019)",
+          "2019",
+          "KNN Linear\n,\nSVM",
+          "Different\nplantleaves",
+          "The proposed algorithm(KNN) accuracy is\n9856%whileexistingsystem(LinearSVM) has\n.\n976%ofaccuracy\n. ."
+        ],
+        [
+          "Geetharamani\nand Pandian\n(2019)",
+          "2019",
+          "Logistic\nRegression\n,\nKNN SVM CNN\n, , .",
+          "14Different\nplants",
+          "TheDeepCNNmodel'saccuracyis9646%\n."
+        ],
+        [
+          "Harini and\nSavitha(2019)",
+          "2021",
+          "Convolutional\nNeuralNetwork\n(CNN)",
+          "Potato\n,\nRice bell\n,\npepper",
+          "In this context a graphical user interface (also\n,\nknownasaGUI)referstoakindofuserinterface\nthatenablesuserstointeractwithtechnological\ndevices by means of graphical icons and\ncomponents\n."
+        ],
+        [
+          "L Ahmed et al\n.\n(2019)",
+          "2019",
+          "KNN Decision\n,\ntree Logistic\n,\nregression\n,\nNaiveBayes",
+          "Riceleaves",
+          "DecisionTreeperformedthebestonthetestset\nwithanaccuracyof979167%\n. ."
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2501.03305-P9-1",
+      "page_number": 9,
+      "rows_count": 5,
+      "cols_count": 3,
+      "data": [
+        [
+          "Algorithms",
+          "AccuracyontheTrainingset",
+          "AccuracyontheTestingset"
+        ],
+        [
+          "SVM",
+          "8293%\n.",
+          "6615%\n."
+        ],
+        [
+          "LogisticRegression",
+          "4901%\n.",
+          "4243%\n."
+        ],
+        [
+          "KNN",
+          "5182%\n.",
+          "4125%\n."
+        ],
+        [
+          "CNN",
+          "99%",
+          "8531%\n."
+        ]
+      ]
+    }
+  ],
+  "full_text": "193\n\nPlant Leaf Disease Detection and \nClassification Using Deep Learning: A\n\nReview and A Proposed System on\n\nBangladesh’s Perspective\n\nMd. Jalal Uddin Chowdhury, Zumana Islam Mou, Rezwana Afrin & Shafkat Kibria\n\nAbstract \nA very crucial part of Bangladeshi people’s employment, GDP contribution, \nand mainly livelihood is agriculture. It plays a vital role in decreasing poverty \nand ensuring food security. Plant diseases are a serious stumbling block in \nagricultural production in Bangladesh. At times, humans can’t detect the \ndisease from an infected leaf with the naked eye. Using inorganic chemicals \nor pesticides in plants when it’s too late leads in vain most of the time, \ndeposing all the previous labor. The deep-learning technique of leaf-based \nimage classification, which has shown impressive results, can make the work \nof recognizing and classifying all diseases trouble-less and more precise. In \nthis paper, we’ve mainly proposed a better model for the detection of leaf \ndiseases. Our proposed paper includes the collection of data on three \ndifferent kinds of crops: bell peppers, tomatoes, and potatoes. For training \nand testing the proposed CNN model, the plant leaf disease dataset collected \nfrom Kaggle, is used which has 17430 images. The images are labeled with 14 \nseparate classes of damage. The developed CNN model performs efficiently \nand could successfully detect and classify the tested diseases. The proposed \nCNN model may have great potency in crop disease management.\n\nIJSB \nAccepted 17 October 2023 \nPublished 21 October 2023\n\nDOI: 10.58970/IJSB.2214\n\nISSN: 2520-4750 (Online) 2521-3040 (Print)\n\nPapers published by IJSAB International are \nlicensed under a Creative Commons Attribution-\nNonCommercial 4.0 International License. \n \nKeywords:  Disease Detection, Agriculture of Bangladesh, Classification, Proposed System, Convolutional \nNeural Network.\n\nVolume: 28, Issue: 1\n\nPage:  193-204\n\n2023\n\nInternational Journal of Science and Business\n\nJournal homepage: ijsab.com/ijsb\n\nMd. Jalal Uddin Chowdhury (corresponding author), Department of CSE, Leading University,\n\nSylhet, Bangladesh.  \nZumana Islam Mou, Department of CSE, Leading University, Sylhet, Bangladesh.  \nRezwana Afrin, Department of CSE, Leading University, Sylhet. Bangladesh.  \nShafkat Kibria, Department of CSE, Leading University, Sylhet, Bangladesh.\n\nAbout Author (s)\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n194\n\nIntroduction \nBangladesh is a country which is known for its abundant fertile plain land. As a result of that \nthe sustenance of its population and the growth of its economy heavily relies on agriculture. \nAgriculture plays a pivotal role in employing a significant portion of this country’s population. \nTaking into consideration its fertile lands, diverse climatic conditions, and abundant water \nresources, Bangladesh possesses remarkable agricultural potential. Agriculture serves as the \nbackbone of Bangladesh’s economy as it contributes to its GDP to a great extent (Rahman, \n2017). The food security and overall development of this nation go hand in hand with the \ndevelopment of this sector. Farmers worldwide have always been significantly and notably \nconcerned regarding plant diseases and Bangladesh is no exception. The impact of plant \ndiseases can play a crucial role in the degradation of a country’s economy, especially in a \ncountry whose economy prominently depends on agriculture. The consequences of plant \ndiseases are severe and their impact is particularly pronounced in staple crops like rice, potato, \ntomato, pepper, fruits, etc (Akhter et al., 2019). which form the core of the nation's food \nsecurity? The country's farmers strive to meet the growing demands for food, feed, fiber, and \nbioenergy, all while dealing with numerous factors that exacerbate the vulnerability of crops \nto diseases. When crops succumb to diseases, the income of farmers gets reduced but at the \nsame time, the production costs elevate due to excessive pesticide use and diminished access \nto markets due to the deterioration of produce quality (Rahman, 2017). Hence it is imperative \nto detect crop diseases at their early stage. Nonetheless, the farmers of Bangladesh are not \nequipped with remarkably advanced agricultural technologies that can detect the disease if the \nimages are provided. They mostly try to detect the diseases manually with their naked eyes \nwhich a lot of time cannot identify accurately and is also very time consuming. So, for the early \ndetection of affected plants, Bangladesh should adapt to modern technological systems rather \nthan manual detection. Bangladesh is a South Asian riverine country. Its geographical location \nallows it to have fertile lands where numerous crops can be produced. Among these abundant \ncrops rice, potato, tomato, and pepper can be considered as vital crops owing to the fact that \nthese play an indispensable role in the growth of our country’s entire economy, food security, \nand environmental sustainability (Islam et al., 2019). Yet these crops are vulnerable to various \ndiseases which pose a great threat to agricultural productivity and the livelihood of farmers. In \nBangladesh, rice production provides for half of the GDP that comes from the agricultural \nsector. Rice plays a pivotal role as it acts as the main food for the mass population of this \ncountry as well as dominating its economy (Ahmed , 2004). Being the staple food of Bangladesh, \nrice is prone to various diseases such as brown spot, bacterial blight, stem rot, rice blast, etc. \nBack then rice brown and blast spot were regarded as the most eminent disease but now brown \nspot and bacterial blight are considered as the most significant and menacing rice diseases (Al-\nAmin et al., 2019). Tomato holds immense significance due to its nutritional value and wide use \nin the culinary of Bangladesh (Samshunnahar et al. ,2016). Despite having plenty of virtues, it \nalso could not escape from the wrath of various diseases. It includes leaf mold, TYLCV, late \nblight, Septoria leaf spot, early blight, etc  (Tipu et al. ,2021). These occur due to the attack of \nbacteria or fungi. Potato is considered one of the most versatile plants since it can be consumed \nin multiple ways. It is a reliable source of carbohydrates, minerals, and vitamins. But because \nof some diseases such as early blight, late blight, etc. The production of potato gets hampered \nsignificantly. Pepper plays an important role in the growth of the agricultural sector of \nBangladesh as it is a key ingredient in local dishes. In addition, pepper has potential health \nbenefits as it is rich in antioxidants, vitamins, and capsaicin (Islam et al. ,2017). However, the \ncultivation of pepper is no exception as it is also prone to some diseases such as bacterial spot,\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n195\n\nphytophthora blight, etc. These diseases can impact the production and quality of the plants \nnegatively. In this paper, we tried to shed light on a potential pathway for plant disease \ndetection. A CNN model was proposed so that the diseases of three crops: bell pepper, tomato, \nand potato can be detected with the help of the images of the affected crops. The dataset of the \ncrops’ images was obtained from Kaggle (Plant Village., 2020). This dataset consists of a total of \n17,430 images which were further divided into training and testing datasets. Further, this \nmodel was compared to other algorithms of machine learning such as KNN, logistic regression, \nSVM, and decision tree. However, our proposed model performed the best in correctly \nclassifying and identifying the diseases and gave the most accuracy. \n \nThe purpose of this paper is to review different kinds of plant leaf detection systems using \ndifferent types of machine learning algorithms which will facilitate the early detection of \ndiseases in plants. As a result of that the farmers can be benefited immensely since early \ndetection of plant leaves diseases will help to control the damage in a more effective manner \nand it will definitely give a boost to the production of crops. Besides, people who are interested \nin this field and are new to this research field would also be profited by this paper because by \nreviewing plenty of papers we tried to summarize all these and tried to find out the most \nefficient machine learning algorithms. According to the findings from the papers that were \nreviewed a CNN model was proposed for plant disease detection. A dataset of a total of 17,430 \nimages was collected from Kaggle (Tipu et al., 2021). Further, the images were processed and \ndivided into training and testing datasets. We compared our proposed CNN model to other \nmachine learning algorithms and discovered that our model performs the best with the most \naccuracy.\n\nLiterature Review \nA great deal of thought has been accorded to the problem of how to track and detect the spread \nof diseases that have a significant effect on plant leaves among the research community. Fenu \nand Malloci (2019) have investigated whether weather data from regional meteorological \nstations could be used to predict a risk index for potato late blight which was focused on the \ndevelopment of a feed-forward neural network and a support vector machine classification. \nThe historical weather data was provided by ARPAS Agency from the Cagliari location and \nbased on these data, a new dataset was built using the mathematical model SimCast. The SVM \nclassification model performed better than the ANN model where the prediction accuracy for \nANN was 96% and for SVM Classification was 98%. Ahmad et al. (2023) analyzed almost \nseventy studies on deep learning applications for plant disease classification and management \nin agriculture. The review focused on key research questions related to deep learning \ntechniques, dataset requirements, imaging sensors, disease severity estimation, generalization \nof models, comparison with human accuracy, and open research topics. The studies covered \nvarious aspects of plant disease diagnosis, including machine learning, image processing, and \ndeep learning. The review also went through the performance of deep learning models and \ntheir potential to perform better than humans. The findings can contribute to an automated \nplant disease management system by enabling early identification and accurate severity \nestimation. Ramesh et al. (2018) conducted plant disease detection using the machine learning \nalgorithm. They trained Six models using their own dataset for improved detection. These \nalgorithms include Logistic Regression, Random Forest Classification, K-Nearest Neighbors, \nSupport vector machine, CART, and Naive Bayes Classification. The Random forest\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n196\n\nClassification achieved the best results, with an accuracy rate of 70%. Nevertheless, this \ninvestigation was restricted to a small number of datasets, specifically 160 datasets for training \nand testing. So its findings should be interpreted with caution.\n\nBashish et al. (2010) proposed a framework that is an image-processing-based approach used \nfor leaf and stem disease detection. The proposed framework relies on the following stages of \nimage processing. K-means is used to first separate out certain regions within an image, and \nthen the resulting segments are sent into a neural network that has already been trained. The \nconstructed statistical classification-based Neural Network classifier has high accuracy, \ndetecting and classifying these diseases that were put to the test in order with an accuracy rate \nof around 93%. This model has to be trained using a deep learning model, such as a \nconvolutional neural network so that it can achieve higher levels of accuracy. Manimegalai and \nSivakamasundari (2017) developed a system for automatic plant disease classification and \nidentification using leaf image processing techniques. The model specifically focused on \nclassifying apple leaves based on color and texture features, utilizing an SVM classifier. Color \nfeatures were drawn out from color moments, and texture features were drawn out from the \nGLCM. Performance analysis revealed the accuracy of the model for texture, color, and \ncombined features. The implementation of this technology can benefit farmers by improving \nselective application and productivity. However, the accuracy of detection can be improved by \nincorporating more features into the SVM classifier. Depending on the feature texture, Color, \nTexture, and color the accuracy was accordingly 97.22%, 96.32%, and 98.46%. Siburian et al. \n(2019) focused their attention on the interpretation of images for early-stage pest \nidentification to protect the crop from being adversely affected. The cultivation of plants in \ngreenhouses is the primary topic of investigation in this study. DBSCAN and NN computations \nare the techniques that are used here. According to the comprehensive dataset including pest \ninformation used in the study, the average precision of early pest detection is 96%. This \nproposed model gives the best result for only greenhouse crops which need more datasets for \nall environments.\n\nSivakamasundari and Seenivasagam (2018) proposed an algorithm based on SVM to test on \napple leaves for detecting and identifying some particular diseases (Alternaria, Apple scab, and \nCedar Rust) based on color feature and texture features. The classification accuracy based on \ntexture was 92.22% and it was 92.67% based on color and both texture & color. In the future, \nthe author wants to make their proposed system available for all kind of plant leaves and also \ndisplay the name of the disease. Pavithra (2015) proposed an automated system for rice leaf \ndisease detection using image processing techniques. The system employed feature extraction \nand image segmentation using SIFT, and an SVM classifier. The study primarily focused on \nPaddy Blast and brown spot diseases. The system aimed to improve the overall accuracy by \n95.00%. The proposed system can facilitate plant leaf disease diagnosis without the need for \nexpertise, assisting farmers in assessing their crops accurately. Early disease detection enables \ntimely pest control techniques, minimizing risks to humans and the environment. The classifier \nSVM has an accuracy of 95.5% in the case of Blast 30 and Brow Spot 30. And the classifier KNN \nhas an accuracy of 92.2% in the case of Blast 30 and Brow Spot 30. Akhtar et al. (2013) made a \ncomparison among five different machine learning techniques: KNN, Naïve Bayes Classifier, \nSVM, Decision Tree, and Recurrent Neural Networks for the recognition and classification of \ncrop diseases. Rose leaf samples were used as datasets which were acquired from a Tea \nResearch Institute, which is located in Mansehra, and were separated into normal and diseased \nsubsets. The subset which was labeled as diseased contains samples of Anthracnose and Black\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n197\n\nSpots diseases. An incorporation of features DWT, DCT, and classifier SVM displayed the most \naccuracy in the result which is 94.45%. However, Decision Tree performed as the best classifier \nwith an accuracy of 91.95% on the feature DCT when an individual feature was taken into \nconsideration. Shrestha et al. (2020) have presented a technique that helps in determining the \ncause of plant diseases and provides remedies that may be used as a means of disease \nprevention. The different parts of the Internet-accessible database are set up correctly, and the \ndifferent databases are kept separate. To make a good database, plant species are found and \ngiven new names. Then, a test database of different plant diseases is made to make sure the \nproject is accurate and reliable. Plant disease can be found by looking at where it is on the \nleaves of a sick plant. The method used to find plant diseases is picture processing with \nConvolutional Neural Network (CNN). The suggested system has been developed in Python and \nachieves an accuracy of 78%. The processing speed and precision may be enhanced by using \nGoogle's GPU. PrajwalGowda et al. (2017) created a Machine Learning model adopting the \nConvolutional Neural Network (CNN) method in order to identify diseases in rice crops from \nimages of their leaves. The researchers created a dataset of paddy leaves from both infected \nand uninfected rice plants. The CNN algorithm's model-training and disease-detection stages \nrelied on this dataset for training. The proposed system offers a robust and cost-efficient \nsolution, outperforming existing methods. Future work can involve training the system for \nother paddy crop diseases and developing user-friendly mobile applications.\n\nTulshan and Raul (2019) proposed KNN classifier which was compared against Linear SVM \nclassifier for the analysis of various techniques for plant leaf disease detection utilizing the \ntechnique of image processing as well as to improve the current system. As a result, KNN \nperforms more accurately and efficiently than SVM because Linear SVM can only categorize the \ndata into two classes since it is a multi-class classification. So as a consequence, when the \nnumber of diseases is more than two, it displays inaccuracy. But on the contrary, the KNN \nclassifier not only can determine the number of diseases but also conveys the area of a leaf (a \nleaf can be affected by multiple diseases at a time) that is defective by a particular disease. The \naccuracy of the suggested algorithm’s (KNN) is 98.56% whereas the current system (Linear \nSVM) has an accuracy of 97.6%. Diseases that are addressed in this paper are White Fly, Leaf \nMiner, Mosaic Virus, Early Blight, and Down Mildew. The dataset consisted of 75 images. \nGeetharamani and Pandian (2019)  have proposed a method for the identification of plant leaf \ndiseases and offer solutions that can be used as a disease protection mechanism. They trained \nseveral models using their plant village dataset for identifying disease. These algorithms \ninclude Logistic Regression, K-Nearest Neighbors, Support vector machine, and Convolutional \nneural network. The suggested Deep CNN model accurately distinguishes between 38 types of \nhealthy and ill plants based on photographs of their leaves. The Deep CNN model that was \nsuggested produces superior prediction accuracy than other models, which vary from 50% to \n87% of the time. The Deep CNN model's accuracy is 96.46%. With some fine-tuning methods, \nthe improved information will make the model work better and be more accurate.  Harini and \nSavitha (2019) focused on potato, rice, and bell pepper crops, analyzing various diseases for \neach. A Graphical User Interface (GUI) was developed for easy user interaction. The GUI allows \nusers to browse files, upload images, view results, and exit. The project has the potential for \nfurther expansion, providing suggestions and remedies for diseases detected, and supporting \nfarmers in disease management.\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n198\n\nTable 1. Comparative Study of Disease Detection in various plant leaves \nAuthor  \nYear \nTechniques \n(Algorithm)\n\nDetected \nPlants\n\nOutcome\n\nFenu and Malloci \n(2019)\n\n2019 \nANN, SVM \nPotato \nThe prediction accuracy for ANN was 96% and \nfor SVM Classification was 98% \nAhmad \net \nal. \n(2023)\n\n2022 \nDeep learning \n \nMultiple \ncrops\n\nAn autonomous end-to-end plant disease control \nsystem may benefit from this sophisticated plant \ndisease assessment by better detecting crops, \nand identifying their particular diseases early in \nthe growing season, and precisely evaluating \ndisease levels.  \nRamesh \net \nal. \n(2018)\n\n2018 \nLogistic \nRegression, \nRandom Forest, \nKNN, \nSVM,  \nCART, \nNaive Bayes\n\nMultiple \ncrops\n\nThe Random forest Classification achieved the \nhighest performance with an accuracy of 70%.\n\nD. Al Bashish et \nal. (2010)\n\n2010 \nConvolutional \nNeural Network \n(CNN)\n\nMultiple \ncrops\n\nThe constructed statistical classification-based \nNeural Network classifier has high accuracy, \ndetecting and classifying these diseases that were \nput to test in order with an accuracy rate of \naround 93% \nManimegalai and \nSivakamasundari \n(2017)\n\n2017 \nSVM \nMultiple \ncrops\n\nAccuracy depending upon the features (texture, \ncolor, texture, and color) were accordingly 97.22, \n96.32, 98.46 \nSiburian et al. \n(2019)\n\n2019 \nDBSCAN, \nNN \ncomputations\n\nGreenhouse \ncrops\n\nThe average precision of early pest detection is \n96% \nSivakamasundari \nand \nSeenivasagam \n(2018)\n\n2019 \nSVM \nApple \nleaves\n\nThe classification accuracy based on texture was \n92.22% and it was 92.67% based on color and \nboth texture & color\n\nPavithra (2015) \n2015 \nSIFT, SVM \n Rice leaves \nThe overall accuracy of the system should \nimprove by 95.00 percent.\n\nA. Akhtar et al. \n(2013)\n\n2013 \nKNN,  \nNaïve \nBayes, \nSVM, \nDecision Tree, \nRecurrent \nNeural \nNetworks\n\nRose leaves \nThe combined approach of DCT, DWT, and the \nSVM classifier yields the highest accuracy \n(94.45%). However, when it comes to feature \nisolation, Decision Tree emerges as the most \naccurate classifier, with an accuracy of 91.95 on \nthe DCT feature. \n  \nShrestha et al. \n(2020)\n\n2019 \nConvolutional \nNeural \nNetwork \n(CNN)\n\nMultiple \ncrops\n\nThe suggested system has been developed in \nPython and achieves an accuracy of 78%\n\nPrajwalGowda et \nal. (2017)\n\n2020 \nConvolutional \nNeural Network \n(CNN)\n\nRice leaves \nSpecifically, the technique relies on two steps: \ntraining the model and recognizing the supplied \nimage, in order to detect the blast of rice and the \nbacterial blight of the leaves of paddy. \nTulshan and Raul \n(2019)\n\n2019 \nKNN, \nLinear \nSVM\n\nDifferent \nplant leaves\n\nThe proposed algorithm(KNN) accuracy is \n98.56% while existing system(Linear SVM)  has \n97.6% of accuracy. \nGeetharamani \nand \nPandian \n(2019)\n\n2019 \nLogistic \nRegression, \nKNN, SVM, CNN.\n\n14 Different \nplants\n\nThe Deep CNN model's accuracy is 96.46%\n\nHarini \nand \nSavitha (2019)\n\n2021 \nConvolutional \nNeural Network \n(CNN)\n\nPotato, \nRice, \nbell \npepper\n\nIn this context, a graphical user interface (also \nknown as a GUI) refers to a kind of user interface \nthat enables users to interact with technological \ndevices by means of graphical icons and \ncomponents. \nL  Ahmed et al. \n(2019)\n\n2019 \nKNN, Decision \ntree, \nLogistic \nregression, \nNaive Bayes\n\nRice leaves \nDecision Tree performed the best on the test set \nwith an accuracy of 97.9167%.\n\nSource: Existing Research papers\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n199\n\nIn (Ahmed et al. ,2019) four classification techniques were enforced to identify the diseases in \nrice leaves. The four algorithms that were compared were Naive Bayes, Logistic regression, \nDecision tree, and KNN. Among them, the Decision tree showed the best result on the test set \nwith an accuracy of 97.9167%. In addition to accuracy, there were other measurements of \nperformance which include AUC, recall value (Sensitivity), FPR, F-Measure, Precision value, \nand TPR which were also assessed to draw a comparison among the four algorithms and it was \ncrystal clear that decision tree algorithm surpasses all other algorithms in every instance of \ndisease classification and detection. \n \nProposed Methodology \nThe method that we used to conduct this research is quantitative. The following are the \nprocedures we have used while carrying out the proposed model: \n1. Dataset Collection \nThe plant images that we need to fulfill our requirements for different disease classes and \nhealthy leaf images have been found in the plant village dataset in Kaggle (Plant Village., 2020), \nwhich is an online repository. These plant images had gathered with regard to bell pepper, \ntomato, and potato crops. \n2. Data Preprocessing \nThe gathered images must be processed, cleaned, and transformed into a format that is simple \nto use. The diseases of crops are infected with are then properly labeled and marked on them \n(Chowdhury et al., 2023). We completed prior to fitting the raw data into the model, pre-\nprocessing was first accomplished. We used image pre-processing methods will help improve \ncertain image features. To make the training robust, images are normalized and different \naugmentations are used. \n3. Feature Extraction \nBefore training, the majority of traditional machine learning algorithms begin by manually \nextracting characteristics from the data being used. On the other end of the spectrum, \ncontemporary techniques of deep learning may be taught on image data in a simple way. During \ntraining, the deep neural network is provided with the ability to automatically learn how to \nextract helpful discriminative characteristics and does so on an as-needed basis. \n4. Model Training \nIn this work, we used the CNN network for training in plant disease detection for efficient and \nbetter performance. We see that the previous work above gets better performance for some \nalgorithms, and there is one of the convolutional neural networks. An input layer, many hidden \nlayers, and an output layer make up a convolutional neural network. There are four distinct \ntypes of layers in the hidden layer: the Convolution layer, the refined Linear Unit, the pooling \nlayer, and the fully connected layer. The proposed model's CNN structure is presented in Figure \n1. The remaining levels are explained in further detail below:\n\nFigure 1: Convolutional Neural Network Architecture (Rhee ,2018)\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n200\n\n4.1) Convolutional Layer: The convolutional layers transform a wide range of low-level data \ninto higher-level characteristics that may be used for classification. Convolutional layers are \nalso crucial to the operation of a Deep CNN. Initially, the Convolutional layers collect features \nfrom the training data, and the pooling layers decrease the dimensionality of the data (Uchida \net al. ,Uchida).  \n4.2) Rectified Linear Unit (ReLu): As one of many activation functions used in what is often \nreferred to as an \"activation function layer,\" ReLu is often mentioned. The ReLu activation \nfunction is employed in the hidden layers of our model. It is the triggering function that is used \nthe most. In the ReLu layer, pixels with negative values are replaced with pixel values of 0, and \nthe rest of the pixels stay the same (Wang et al. ,2020).  \n4.3) Pooling Layer: The process of downsizing in the spatial dimension is performed via the \npooling layer. It allows for fewer parameters to be used. The Pooling layer shrinks the \nconvolutional Feature in space, much like the Convolutional layer. Dimensionality reduction \nhelps regulate overfitting and the amount of computing power needed to handle the data. This \nprocess uses a window to scan an image and then compresses the features used to extract the \nimage. The most prevalent pooling layer approaches are average pooling and max pooling. \nMaximum pooling takes the greatest pixel value inside the image's chosen window, whereas \naverage pooling takes an average of all pixel values (Gholamalinezhad and Khosravi ,2020). In \nOur model, we used 2*2 max pooling for training and get better precision for this pooling. \n4.4) Fully Connected Layer: In order to convert an image into a vector, we stack convolution, \nRELU, and pooling layers multiple times after the first convolution. Classification work actual \nwill be carried out in this layer. All of the neurons in this layer are linked to one another, and \ntogether they generate an N-dimensional vector containing the characteristics derived from \nthe image. The last few layers of the network are composed of fully connected layers. The last \nlayer in the process of predicting the class of an image is referred to as the dense layer or the \nfully connected layer (Basha et al. ,2020). The model is trained using the training dataset, and \nthen the results are assessed using the test dataset and compared to the target value. \n5. Classification and Recognition: \nThe image of leaves from a plant is taken as input by the model, and it is then analyzed for use \nin subsequent classification tasks. The trained CNN model is intended to be able to distinguish \nhealthy and unhealthy leaves, as well as recognize diseases associated with the unhealthy input \nimage when validation data is used during the testing phase. The CNN model is able to classify \nand identify both the disease that has affected the plant as well as the plant's name. \n \nResult and Discussion \nIn agriculture, the growth of crops with diseases will reduce the quality and productivity of the \nharvest, which will have a negative impact on the crop's financial value; thus, the right deep \nlearning techniques may be employed to recognize and classify all of the diseases impacted. We \nhave collected data on three different kinds of crops: bell peppers, tomatoes, and potatoes. In \nthe case of bell peppers, both bacterial spots and health are present. There are three types of \npotatoes: early blight, late blight, and healthy. Diseases that may affect tomatoes include early \nblight, late blight, bacterial spot, leaf mold, septoria leaf spot, spider mites two-spotted, target \nspot, mosaic virus, and healthy. The plant leaf disease dataset was used for both the training \nand the testing of the proposed CNN model. The dataset had been separated into training and \ntesting sets, which had 17430 images. These images were labeled with 14 separate classes of \ndamaged and healthy plant leaves, as well as background images. A comparison was made \nbetween the suggested model and the SVM, logistic regression, decision tree, and K-NN models. \nIn addition, the following testing processes are evaluated and compared with regard to the\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n201\n\nresults produced by the models. In the final analysis, the findings demonstrate that the \nproposed model outperforms the aforementioned alternatives. The proportion of right \npredictions that a model generates in comparison to the whole amount of predictions that are \ngenerated is referred to as its accuracy. The prediction success rate for the proposed Deep CNN \nmodel is 85.31%, which is higher than the 41%-67% achieved by alternative approaches.\n\nTable 2. Accuracy on Training and Test Dataset\n\nAlgorithms \nAccuracy on the Training set \nAccuracy on the Testing set\n\nSVM \n82.93% \n66.15%\n\nLogistic Regression \n49.01% \n42.43%\n\nKNN \n51.82% \n41.25%\n\nCNN \n99% \n85.31%\n\nSource: Coding part using dataset \n \nAccording to the proposed CNN Method, When training a deep learning model, an epoch is a \nhyperparameter that specifies one whole iteration through the training data. As shown in Fig. \n2(b), the suggested CNN model with 150 epochs employing the enhanced dataset attained an \naccuracy for validation of 85.31%. Another hyperparameter is a batch size in which accuracy \nwas increased with different batch size values, shown in Fig. 2(c).\n\n(a)                                                                        (b) \n                                                                (c) \nFigure 2: (a) Testing Accuracy of the different Models, (b) Testing Accuracy of the different\n\nEpochs, (c) Testing Accuracy of the different Batch Sizes \n \nConclusion \nIt’s apparent that CNN has efficiently improvised profoundly in detecting plant diseases. It’s \nbeen proven profitable for farmers abroad. Hence, we proposed a better CNN model for \ndetecting the diseases of plants that are mostly produced in Bangladesh. A comparison has \nbeen made between different machine learning algorithms and among them, the best outcome \nwas derived from CNN. Consequently, we proposed a more excelling CNN model which has \ngiven an accuracy of 85.31%. Our model has been trained with the online data sets which are \nmostly collected from other countries. The majority of the research used plants from other \ncountries. This has fewer advantages for farmers in Bangladesh. Therefore, our primary goal \nwas to provide a result that would help Bangladeshi farmers. Consequently, we worked with \nplants that are mostly grown in Bangladesh. Also later on, we’ll use pre-trained transfer \nlearning model for more accurate performance instead of machine learning.\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n202\n\nLimitations and Future Research \nWe’ve worked on online data sets. The lack of availability has prevented us from working with \nany Bangladeshi data sets. Therefore, we want to gather our own data from Bangladeshi fields \nin the future so that we may train our model from scratch. We used a regular CPU to work with. \nWe plan to use highly configured GPUs in the future, which should further improve overall \naccuracy. We worked with online datasets of plants, the majority of which are grown in \nBangladesh. So far, we’ve worked with only three types of plants- bell pepper, tomato, and \npotato. As rice is our staple food so the data on rice plants will also be included for the \nidentification of rice leaf diseases. In addition to this, we would use a highly configured GPU \nwhich will expectantly increase the overall accuracy even more. Furthermore, we’ll develop a \nmobile application based on our model which will also be accessible offline. Since the internet \nis not that prevalent in rural areas of Bangladesh, this application will mostly be beneficial to \nthe farmers. \n \nFunding \nAuthors did not receive any funding or grants for this project. \n \nConflict of interest \nThe authors claim that there were no competing interests in this work. All of the authors of this \narticle have given their consent for it to be published. \n \nReferences \nRahman, M. T. (2017). Role of agriculture in Bangladesh economy: uncovering the problems\n\nand challenges. International Journal of Business and Management Invention, 6(7). \nAkhter, M. S., Akanda, A. M., Kobayashi, K., Jain, R. K., & Mandal, B. (2019). Plant virus diseases\n\nand their management in Bangladesh. Crop Protection, 118, 57-65. \nRahman, M. T. (2017). Role of agriculture in Bangladesh economy: uncovering the problems\n\nand challenges. International Journal of Business and Management Invention, 6(7). \nIslam, M. T., Kim, K. H., & Choi, J. (2019). Wheat blast in Bangladesh: the current situation and\n\nfuture impacts. The plant pathology journal, 35(1), 1. \nAhmed, R. (2004). Rice economy of Bangladesh: progress and prospects. Economic and Political\n\nWeekly, 4043-4052.  \nAl-Amin, M., Karim, D. Z., & Bushra, T. A. (2019, December). Prediction of rice disease from\n\nleaves using deep convolution neural network towards a digital agricultural system. In \n2019 22nd International Conference on Computer and Information Technology (ICCIT) \n(pp. 1-5). IEEE. \nSamshunnahar, M., Khanum, R., & Islam, M. S. (2016). Profitability of small-scale tomato\n\n(Lycopersicon esculentum) production in some selected areas in Bangladesh. The \nAgriculturists, 14(1), 73-82. \nTipu, M. M. H., Jahan, R., Rahman, J., Riad, M. I., Rahman, M. M., & Nabi, K. E. (2021). Status of\n\nmajor diseases of brinjal and tomato in charland of Jamalpur and Sherpur districts of \nBangladesh. Plant Science Today, 8(1), 161-165. \nIslam, M. M., Islam, M. K., Proshad, R., Islam, M. S., Islam, M. S., Kormoker, T., & Billah, K. M. M.\n\nM. (2017). Effect of inorganic and organic fertilizers on soil properties with vegetative \ngrowth and yield quality of sweet pepper (Capsicum annuum L.) in Bangladesh. Int. J. \nAgron. Agric. Res.(IJAAR), 11(5), 37-46. \nPlant \nVillage. \n(2020). \nPlant \nVillage \nDataset. \nAvailable \nonline: \nhttps://www.kaggle.com/emmarex/plantdisease (accessed on 14 July 2023). \nChowdhury, M. J. U., Hussan, A., Hridoy, D. A. I., & Sikder, A. S. (2023, March). Incorporating an\n\nIntegrated Software System for Stroke Prediction using Machine Learning Algorithms\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n203\n\nand Artificial Neural Network. In 2023 IEEE 13th Annual Computing and Communication \nWorkshop and Conference (CCWC) (pp. 0222-0228). IEEE. \nFenu, G., & Malloci, F. M. (2019, November). An application of machine learning technique in\n\nforecasting crop disease. In Proceedings of the 3rd International Conference on Big Data \nResearch (pp. 76-82). \nAhmad, A., Saraswat, D., & El Gamal, A. (2023). A survey on using deep learning techniques for\n\nplant disease diagnosis and recommendations for development of appropriate tools. \nSmart Agricultural Technology, 3, 100083. \nRamesh, S., Hebbar, R., Niveditha, M., Pooja, R., Shashank, N., & Vinod, P. V. (2018, April). Plant\n\ndisease detection using machine learning. In 2018 International conference on design \ninnovations for 3Cs compute communicate control (ICDI3C) (pp. 41-45). IEEE. \nD. Al Bashish, M. Braik and S. Bani-Ahmad, \"A framework for detection and classification of\n\nplant leaf and stem diseases,\" 2010 International Conference on Signal and Image \nProcessing, Chennai, India, 2010, pp. 113-118, doi: 10.1109/ICSIP.2010.5697452. \n Manimegalai, S., & Sivakamasundari, G. (2017). Apple leaf disease identification using support\n\nvector machine. In Proceedings of the international conference on emerging trends in \napplications of computing (ICETAC) (pp. 1-4). \nSiburian, R., Karolina, R., Nguyen, P., & Lydia, L. (2019). Leaf disease classification using\n\nadvanced SVM algorithm. \nSivakamasundari, G., & Seenivasagam, V. (2018). Classification of leaf diseases in apple using\n\nsupport vector machine. International Journal of Advanced Research in Computer Science, \n9(1), 261-265. \nPavithra, S., Priyadharshini, A., Praveena, V., & Monika, T. (2015). Paddy leaf disease detection\n\nusing SVM classifier. International Journal of communication and computer Technologies, \n3(1), 16-20. \nA. Akhtar, A. Khanum, S. A. Khan and A. Shaukat, \"Automated Plant Disease Analysis (APDA):\n\nPerformance Comparison of Machine Learning Techniques,\" 2013 11th International \nConference on Frontiers of Information Technology, Islamabad, Pakistan, 2013, pp. 60-65, \ndoi: 10.1109/FIT.2013.19. \nG. Shrestha, Deepsikha, M. Das and N. Dey, \"Plant Disease Detection Using CNN,\" 2020 IEEE\n\nApplied Signal Processing Conference (ASPCON), Kolkata, India, 2020, pp. 109-113, doi: \n10.1109/ASPCON49795.2020.9276722. \nPrajwalGowda, B. S., Nisarga, M. A., Rachana, M., Shashank, S., & Raj, B. S. (2020). Paddy crop\n\ndisease detection using machine learning. International Journal of Engineering Research \n& Technology, 8(13). \nTulshan, A. S., & Raul, N. (2019, July). Plant leaf disease detection using machine learning. In\n\n2019 10th International Conference on Computing, Communication and Networking \nTechnologies (ICCCNT) (pp. 1-6). IEEE. \nGeetharamani, G., & Pandian, A. (2019). Identification of plant leaf diseases using a nine-layer\n\ndeep convolutional neural network. Computers & Electrical Engineering, 76, 323-338. \nHarini S., & Savitha S.K. (2019). Detection and Classification of plant Diseases using Deep\n\nLearning Techniques. Mukt Shabd Journal, vol. 10, pp. 35-41, Jul 2021. \nL  Ahmed, K., Shahidi, T. R., Alam, S. M. I., & Momen, S. (2019, December). Rice leaf disease\n\ndetection using machine learning techniques. In 2019 International Conference on \nSustainable Technologies for Industry 4.0 (STI) (pp. 1-5). IEEE. \nRhee, E. J. (2018). A deep learning approach for classification of cloud image patches on small\n\ndatasets. Journal of information and communication convergence engineering, 16(3), 173-\n178. \nUchida, K., Tanaka, M., & Okutomi, M. (2018). Coupled convolution layer for convolutional\n\nneural network. Neural Networks, 105, 197-205.\n\nIJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204\n\n204\n\nWang, S. H., Muhammad, K., Hong, J., Sangaiah, A. K., & Zhang, Y. D. (2020). Alcoholism\n\nidentification via convolutional neural network based on parametric ReLU, dropout, and \nbatch normalization. Neural Computing and Applications, 32, 665-680. \nGholamalinezhad, H., & Khosravi, H. (2020). Pooling methods in deep neural networks, a\n\nreview. arXiv preprint arXiv:2009.07485. \nBasha, S. S., Dubey, S. R., Pulabaigari, V., & Mukherjee, S. (2020). Impact of fully connected layers\n\non performance of convolutional neural networks for image classification. \nNeurocomputing, 378, 112-119. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nCite this article: \n \nChowdhury, M. J. U., Mou, Z.I., Afrin, R. & Kibria, S. (2023). Plant Leaf Disease Detection and \nClassification Using Deep Learning: A Review and A Proposed System on Bangladesh’s \nPerspective. International Journal of Science and Business, 28(1), 193-204.  \nDOI: https://doi.org/10.58970/IJSB.2214 \n \nRetrieved from http://ijsab.com/wp-content/uploads/2214.pdf \n \n \n \nPublished by",
+  "chunks": [
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        57.6,
+        772.1,
+        310.3,
+        813.2
+      ],
+      "text": "193"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        93.5,
+        102.0,
+        507.1,
+        158.2
+      ],
+      "text": "Plant Leaf Disease Detection and \nClassification Using Deep Learning: A"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        109.0,
+        158.3,
+        491.4,
+        186.4
+      ],
+      "text": "Review and A Proposed System on"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        157.8,
+        186.4,
+        448.2,
+        214.5
+      ],
+      "text": "Bangladesh’s Perspective"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        59.8,
+        214.6,
+        538.4,
+        245.1
+      ],
+      "text": "Md. Jalal Uddin Chowdhury, Zumana Islam Mou, Rezwana Afrin & Shafkat Kibria"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        63.0,
+        260.3,
+        456.1,
+        515.9
+      ],
+      "text": "Abstract \nA very crucial part of Bangladeshi people’s employment, GDP contribution, \nand mainly livelihood is agriculture. It plays a vital role in decreasing poverty \nand ensuring food security. Plant diseases are a serious stumbling block in \nagricultural production in Bangladesh. At times, humans can’t detect the \ndisease from an infected leaf with the naked eye. Using inorganic chemicals \nor pesticides in plants when it’s too late leads in vain most of the time, \ndeposing all the previous labor. The deep-learning technique of leaf-based \nimage classification, which has shown impressive results, can make the work \nof recognizing and classifying all diseases trouble-less and more precise. In \nthis paper, we’ve mainly proposed a better model for the detection of leaf \ndiseases. Our proposed paper includes the collection of data on three \ndifferent kinds of crops: bell peppers, tomatoes, and potatoes. For training \nand testing the proposed CNN model, the plant leaf disease dataset collected \nfrom Kaggle, is used which has 17430 images. The images are labeled with 14 \nseparate classes of damage. The developed CNN model performs efficiently \nand could successfully detect and classify the tested diseases. The proposed \nCNN model may have great potency in crop disease management."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        473.0,
+        369.4,
+        568.6,
+        401.1
+      ],
+      "text": "IJSB \nAccepted 17 October 2023 \nPublished 21 October 2023"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        464.3,
+        401.1,
+        567.7,
+        486.7
+      ],
+      "text": "DOI: 10.58970/IJSB.2214"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        467.3,
+        509.0,
+        564.1,
+        520.8
+      ],
+      "text": "ISSN: 2520-4750 (Online) 2521-3040 (Print)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        57.6,
+        546.1,
+        572.3,
+        740.5
+      ],
+      "text": "Papers published by IJSAB International are \nlicensed under a Creative Commons Attribution-\nNonCommercial 4.0 International License. \n \nKeywords:  Disease Detection, Agriculture of Bangladesh, Classification, Proposed System, Convolutional \nNeural Network."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        49.1,
+        25.6,
+        142.9,
+        51.2
+      ],
+      "text": "Volume: 28, Issue: 1"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        58.6,
+        51.3,
+        128.9,
+        62.9
+      ],
+      "text": "Page:  193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        83.1,
+        61.8,
+        109.7,
+        75.1
+      ],
+      "text": "2023"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        168.0,
+        25.4,
+        462.3,
+        58.3
+      ],
+      "text": "International Journal of Science and Business"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        152.1,
+        58.3,
+        571.8,
+        98.6
+      ],
+      "text": "Journal homepage: ijsab.com/ijsb"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        67.1,
+        693.5,
+        557.3,
+        707.5
+      ],
+      "text": "Md. Jalal Uddin Chowdhury (corresponding author), Department of CSE, Leading University,"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        67.1,
+        707.5,
+        484.9,
+        763.7
+      ],
+      "text": "Sylhet, Bangladesh.  \nZumana Islam Mou, Department of CSE, Leading University, Sylhet, Bangladesh.  \nRezwana Afrin, Department of CSE, Leading University, Sylhet. Bangladesh.  \nShafkat Kibria, Department of CSE, Leading University, Sylhet, Bangladesh."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 1,
+      "section": "Abstract",
+      "bbox": [
+        281.6,
+        669.4,
+        356.1,
+        681.0
+      ],
+      "text": "About Author (s)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 2,
+      "section": "Abstract",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "194"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 2,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.6,
+        540.5,
+        769.2
+      ],
+      "text": "Introduction \nBangladesh is a country which is known for its abundant fertile plain land. As a result of that \nthe sustenance of its population and the growth of its economy heavily relies on agriculture. \nAgriculture plays a pivotal role in employing a significant portion of this country’s population. \nTaking into consideration its fertile lands, diverse climatic conditions, and abundant water \nresources, Bangladesh possesses remarkable agricultural potential. Agriculture serves as the \nbackbone of Bangladesh’s economy as it contributes to its GDP to a great extent (Rahman, \n2017). The food security and overall development of this nation go hand in hand with the \ndevelopment of this sector. Farmers worldwide have always been significantly and notably \nconcerned regarding plant diseases and Bangladesh is no exception. The impact of plant \ndiseases can play a crucial role in the degradation of a country’s economy, especially in a \ncountry whose economy prominently depends on agriculture. The consequences of plant \ndiseases are severe and their impact is particularly pronounced in staple crops like rice, potato, \ntomato, pepper, fruits, etc (Akhter et al., 2019). which form the core of the nation's food \nsecurity? The country's farmers strive to meet the growing demands for food, feed, fiber, and \nbioenergy, all while dealing with numerous factors that exacerbate the vulnerability of crops \nto diseases. When crops succumb to diseases, the income of farmers gets reduced but at the \nsame time, the production costs elevate due to excessive pesticide use and diminished access \nto markets due to the deterioration of produce quality (Rahman, 2017). Hence it is imperative \nto detect crop diseases at their early stage. Nonetheless, the farmers of Bangladesh are not \nequipped with remarkably advanced agricultural technologies that can detect the disease if the \nimages are provided. They mostly try to detect the diseases manually with their naked eyes \nwhich a lot of time cannot identify accurately and is also very time consuming. So, for the early \ndetection of affected plants, Bangladesh should adapt to modern technological systems rather \nthan manual detection. Bangladesh is a South Asian riverine country. Its geographical location \nallows it to have fertile lands where numerous crops can be produced. Among these abundant \ncrops rice, potato, tomato, and pepper can be considered as vital crops owing to the fact that \nthese play an indispensable role in the growth of our country’s entire economy, food security, \nand environmental sustainability (Islam et al., 2019). Yet these crops are vulnerable to various \ndiseases which pose a great threat to agricultural productivity and the livelihood of farmers. In \nBangladesh, rice production provides for half of the GDP that comes from the agricultural \nsector. Rice plays a pivotal role as it acts as the main food for the mass population of this \ncountry as well as dominating its economy (Ahmed , 2004). Being the staple food of Bangladesh, \nrice is prone to various diseases such as brown spot, bacterial blight, stem rot, rice blast, etc. \nBack then rice brown and blast spot were regarded as the most eminent disease but now brown \nspot and bacterial blight are considered as the most significant and menacing rice diseases (Al-\nAmin et al., 2019). Tomato holds immense significance due to its nutritional value and wide use \nin the culinary of Bangladesh (Samshunnahar et al. ,2016). Despite having plenty of virtues, it \nalso could not escape from the wrath of various diseases. It includes leaf mold, TYLCV, late \nblight, Septoria leaf spot, early blight, etc  (Tipu et al. ,2021). These occur due to the attack of \nbacteria or fungi. Potato is considered one of the most versatile plants since it can be consumed \nin multiple ways. It is a reliable source of carbohydrates, minerals, and vitamins. But because \nof some diseases such as early blight, late blight, etc. The production of potato gets hampered \nsignificantly. Pepper plays an important role in the growth of the agricultural sector of \nBangladesh as it is a key ingredient in local dishes. In addition, pepper has potential health \nbenefits as it is rich in antioxidants, vitamins, and capsaicin (Islam et al. ,2017). However, the \ncultivation of pepper is no exception as it is also prone to some diseases such as bacterial spot,"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 3,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 3,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "195"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 3,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.7,
+        540.5,
+        406.7
+      ],
+      "text": "phytophthora blight, etc. These diseases can impact the production and quality of the plants \nnegatively. In this paper, we tried to shed light on a potential pathway for plant disease \ndetection. A CNN model was proposed so that the diseases of three crops: bell pepper, tomato, \nand potato can be detected with the help of the images of the affected crops. The dataset of the \ncrops’ images was obtained from Kaggle (Plant Village., 2020). This dataset consists of a total of \n17,430 images which were further divided into training and testing datasets. Further, this \nmodel was compared to other algorithms of machine learning such as KNN, logistic regression, \nSVM, and decision tree. However, our proposed model performed the best in correctly \nclassifying and identifying the diseases and gave the most accuracy. \n \nThe purpose of this paper is to review different kinds of plant leaf detection systems using \ndifferent types of machine learning algorithms which will facilitate the early detection of \ndiseases in plants. As a result of that the farmers can be benefited immensely since early \ndetection of plant leaves diseases will help to control the damage in a more effective manner \nand it will definitely give a boost to the production of crops. Besides, people who are interested \nin this field and are new to this research field would also be profited by this paper because by \nreviewing plenty of papers we tried to summarize all these and tried to find out the most \nefficient machine learning algorithms. According to the findings from the papers that were \nreviewed a CNN model was proposed for plant disease detection. A dataset of a total of 17,430 \nimages was collected from Kaggle (Tipu et al., 2021). Further, the images were processed and \ndivided into training and testing datasets. We compared our proposed CNN model to other \nmachine learning algorithms and discovered that our model performs the best with the most \naccuracy."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 3,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        415.5,
+        540.4,
+        761.5
+      ],
+      "text": "Literature Review \nA great deal of thought has been accorded to the problem of how to track and detect the spread \nof diseases that have a significant effect on plant leaves among the research community. Fenu \nand Malloci (2019) have investigated whether weather data from regional meteorological \nstations could be used to predict a risk index for potato late blight which was focused on the \ndevelopment of a feed-forward neural network and a support vector machine classification. \nThe historical weather data was provided by ARPAS Agency from the Cagliari location and \nbased on these data, a new dataset was built using the mathematical model SimCast. The SVM \nclassification model performed better than the ANN model where the prediction accuracy for \nANN was 96% and for SVM Classification was 98%. Ahmad et al. (2023) analyzed almost \nseventy studies on deep learning applications for plant disease classification and management \nin agriculture. The review focused on key research questions related to deep learning \ntechniques, dataset requirements, imaging sensors, disease severity estimation, generalization \nof models, comparison with human accuracy, and open research topics. The studies covered \nvarious aspects of plant disease diagnosis, including machine learning, image processing, and \ndeep learning. The review also went through the performance of deep learning models and \ntheir potential to perform better than humans. The findings can contribute to an automated \nplant disease management system by enabling early identification and accurate severity \nestimation. Ramesh et al. (2018) conducted plant disease detection using the machine learning \nalgorithm. They trained Six models using their own dataset for improved detection. These \nalgorithms include Logistic Regression, Random Forest Classification, K-Nearest Neighbors, \nSupport vector machine, CART, and Naive Bayes Classification. The Random forest"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 4,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 4,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "196"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 4,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.7,
+        540.4,
+        102.0
+      ],
+      "text": "Classification achieved the best results, with an accuracy rate of 70%. Nevertheless, this \ninvestigation was restricted to a small number of datasets, specifically 160 datasets for training \nand testing. So its findings should be interpreted with caution."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 4,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        111.3,
+        540.5,
+        474.5
+      ],
+      "text": "Bashish et al. (2010) proposed a framework that is an image-processing-based approach used \nfor leaf and stem disease detection. The proposed framework relies on the following stages of \nimage processing. K-means is used to first separate out certain regions within an image, and \nthen the resulting segments are sent into a neural network that has already been trained. The \nconstructed statistical classification-based Neural Network classifier has high accuracy, \ndetecting and classifying these diseases that were put to the test in order with an accuracy rate \nof around 93%. This model has to be trained using a deep learning model, such as a \nconvolutional neural network so that it can achieve higher levels of accuracy. Manimegalai and \nSivakamasundari (2017) developed a system for automatic plant disease classification and \nidentification using leaf image processing techniques. The model specifically focused on \nclassifying apple leaves based on color and texture features, utilizing an SVM classifier. Color \nfeatures were drawn out from color moments, and texture features were drawn out from the \nGLCM. Performance analysis revealed the accuracy of the model for texture, color, and \ncombined features. The implementation of this technology can benefit farmers by improving \nselective application and productivity. However, the accuracy of detection can be improved by \nincorporating more features into the SVM classifier. Depending on the feature texture, Color, \nTexture, and color the accuracy was accordingly 97.22%, 96.32%, and 98.46%. Siburian et al. \n(2019) focused their attention on the interpretation of images for early-stage pest \nidentification to protect the crop from being adversely affected. The cultivation of plants in \ngreenhouses is the primary topic of investigation in this study. DBSCAN and NN computations \nare the techniques that are used here. According to the comprehensive dataset including pest \ninformation used in the study, the average precision of early pest detection is 96%. This \nproposed model gives the best result for only greenhouse crops which need more datasets for \nall environments."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 4,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        483.7,
+        540.5,
+        771.1
+      ],
+      "text": "Sivakamasundari and Seenivasagam (2018) proposed an algorithm based on SVM to test on \napple leaves for detecting and identifying some particular diseases (Alternaria, Apple scab, and \nCedar Rust) based on color feature and texture features. The classification accuracy based on \ntexture was 92.22% and it was 92.67% based on color and both texture & color. In the future, \nthe author wants to make their proposed system available for all kind of plant leaves and also \ndisplay the name of the disease. Pavithra (2015) proposed an automated system for rice leaf \ndisease detection using image processing techniques. The system employed feature extraction \nand image segmentation using SIFT, and an SVM classifier. The study primarily focused on \nPaddy Blast and brown spot diseases. The system aimed to improve the overall accuracy by \n95.00%. The proposed system can facilitate plant leaf disease diagnosis without the need for \nexpertise, assisting farmers in assessing their crops accurately. Early disease detection enables \ntimely pest control techniques, minimizing risks to humans and the environment. The classifier \nSVM has an accuracy of 95.5% in the case of Blast 30 and Brow Spot 30. And the classifier KNN \nhas an accuracy of 92.2% in the case of Blast 30 and Brow Spot 30. Akhtar et al. (2013) made a \ncomparison among five different machine learning techniques: KNN, Naïve Bayes Classifier, \nSVM, Decision Tree, and Recurrent Neural Networks for the recognition and classification of \ncrop diseases. Rose leaf samples were used as datasets which were acquired from a Tea \nResearch Institute, which is located in Mansehra, and were separated into normal and diseased \nsubsets. The subset which was labeled as diseased contains samples of Anthracnose and Black"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 5,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 5,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "197"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 5,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.7,
+        540.4,
+        345.0
+      ],
+      "text": "Spots diseases. An incorporation of features DWT, DCT, and classifier SVM displayed the most \naccuracy in the result which is 94.45%. However, Decision Tree performed as the best classifier \nwith an accuracy of 91.95% on the feature DCT when an individual feature was taken into \nconsideration. Shrestha et al. (2020) have presented a technique that helps in determining the \ncause of plant diseases and provides remedies that may be used as a means of disease \nprevention. The different parts of the Internet-accessible database are set up correctly, and the \ndifferent databases are kept separate. To make a good database, plant species are found and \ngiven new names. Then, a test database of different plant diseases is made to make sure the \nproject is accurate and reliable. Plant disease can be found by looking at where it is on the \nleaves of a sick plant. The method used to find plant diseases is picture processing with \nConvolutional Neural Network (CNN). The suggested system has been developed in Python and \nachieves an accuracy of 78%. The processing speed and precision may be enhanced by using \nGoogle's GPU. PrajwalGowda et al. (2017) created a Machine Learning model adopting the \nConvolutional Neural Network (CNN) method in order to identify diseases in rice crops from \nimages of their leaves. The researchers created a dataset of paddy leaves from both infected \nand uninfected rice plants. The CNN algorithm's model-training and disease-detection stages \nrelied on this dataset for training. The proposed system offers a robust and cost-efficient \nsolution, outperforming existing methods. Future work can involve training the system for \nother paddy crop diseases and developing user-friendly mobile applications."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 5,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        354.3,
+        540.5,
+        732.6
+      ],
+      "text": "Tulshan and Raul (2019) proposed KNN classifier which was compared against Linear SVM \nclassifier for the analysis of various techniques for plant leaf disease detection utilizing the \ntechnique of image processing as well as to improve the current system. As a result, KNN \nperforms more accurately and efficiently than SVM because Linear SVM can only categorize the \ndata into two classes since it is a multi-class classification. So as a consequence, when the \nnumber of diseases is more than two, it displays inaccuracy. But on the contrary, the KNN \nclassifier not only can determine the number of diseases but also conveys the area of a leaf (a \nleaf can be affected by multiple diseases at a time) that is defective by a particular disease. The \naccuracy of the suggested algorithm’s (KNN) is 98.56% whereas the current system (Linear \nSVM) has an accuracy of 97.6%. Diseases that are addressed in this paper are White Fly, Leaf \nMiner, Mosaic Virus, Early Blight, and Down Mildew. The dataset consisted of 75 images. \nGeetharamani and Pandian (2019)  have proposed a method for the identification of plant leaf \ndiseases and offer solutions that can be used as a disease protection mechanism. They trained \nseveral models using their plant village dataset for identifying disease. These algorithms \ninclude Logistic Regression, K-Nearest Neighbors, Support vector machine, and Convolutional \nneural network. The suggested Deep CNN model accurately distinguishes between 38 types of \nhealthy and ill plants based on photographs of their leaves. The Deep CNN model that was \nsuggested produces superior prediction accuracy than other models, which vary from 50% to \n87% of the time. The Deep CNN model's accuracy is 96.46%. With some fine-tuning methods, \nthe improved information will make the model work better and be more accurate.  Harini and \nSavitha (2019) focused on potato, rice, and bell pepper crops, analyzing various diseases for \neach. A Graphical User Interface (GUI) was developed for easy user interaction. The GUI allows \nusers to browse files, upload images, view results, and exit. The project has the potential for \nfurther expansion, providing suggestions and remedies for diseases detected, and supporting \nfarmers in disease management."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "198"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        57.6,
+        496.7,
+        93.5
+      ],
+      "text": "Table 1. Comparative Study of Disease Detection in various plant leaves \nAuthor  \nYear \nTechniques \n(Algorithm)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        281.1,
+        72.3,
+        319.9,
+        93.5
+      ],
+      "text": "Detected \nPlants"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        344.1,
+        72.3,
+        383.2,
+        82.9
+      ],
+      "text": "Outcome"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        94.3,
+        136.4,
+        115.3
+      ],
+      "text": "Fenu and Malloci \n(2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        94.3,
+        527.2,
+        137.3
+      ],
+      "text": "2019 \nANN, SVM \nPotato \nThe prediction accuracy for ANN was 96% and \nfor SVM Classification was 98% \nAhmad \net \nal. \n(2023)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        116.2,
+        308.1,
+        137.3
+      ],
+      "text": "2022 \nDeep learning \n \nMultiple \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        116.2,
+        527.4,
+        201.2
+      ],
+      "text": "An autonomous end-to-end plant disease control \nsystem may benefit from this sophisticated plant \ndisease assessment by better detecting crops, \nand identifying their particular diseases early in \nthe growing season, and precisely evaluating \ndisease levels.  \nRamesh \net \nal. \n(2018)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        180.1,
+        259.2,
+        243.5
+      ],
+      "text": "2018 \nLogistic \nRegression, \nRandom Forest, \nKNN, \nSVM,  \nCART, \nNaive Bayes"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        180.1,
+        308.1,
+        201.2
+      ],
+      "text": "Multiple \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        344.1,
+        180.1,
+        527.3,
+        201.2
+      ],
+      "text": "The Random forest Classification achieved the \nhighest performance with an accuracy of 70%."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        244.2,
+        136.3,
+        265.3
+      ],
+      "text": "D. Al Bashish et \nal. (2010)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        244.2,
+        259.2,
+        275.9
+      ],
+      "text": "2010 \nConvolutional \nNeural Network \n(CNN)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        244.2,
+        308.1,
+        265.3
+      ],
+      "text": "Multiple \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        244.2,
+        527.4,
+        329.4
+      ],
+      "text": "The constructed statistical classification-based \nNeural Network classifier has high accuracy, \ndetecting and classifying these diseases that were \nput to test in order with an accuracy rate of \naround 93% \nManimegalai and \nSivakamasundari \n(2017)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        297.7,
+        308.1,
+        318.8
+      ],
+      "text": "2017 \nSVM \nMultiple \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        297.7,
+        527.4,
+        351.2
+      ],
+      "text": "Accuracy depending upon the features (texture, \ncolor, texture, and color) were accordingly 97.22, \n96.32, 98.46 \nSiburian et al. \n(2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        330.1,
+        259.2,
+        351.2
+      ],
+      "text": "2019 \nDBSCAN, \nNN \ncomputations"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        330.1,
+        322.1,
+        351.2
+      ],
+      "text": "Greenhouse \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        330.1,
+        527.2,
+        394.2
+      ],
+      "text": "The average precision of early pest detection is \n96% \nSivakamasundari \nand \nSeenivasagam \n(2018)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        352.0,
+        300.1,
+        373.1
+      ],
+      "text": "2019 \nSVM \nApple \nleaves"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        337.1,
+        352.0,
+        527.3,
+        383.6
+      ],
+      "text": "The classification accuracy based on texture was \n92.22% and it was 92.67% based on color and \nboth texture & color"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        394.9,
+        527.3,
+        416.1
+      ],
+      "text": "Pavithra (2015) \n2015 \nSIFT, SVM \n Rice leaves \nThe overall accuracy of the system should \nimprove by 95.00 percent."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        416.1,
+        348.1,
+        448.5
+      ],
+      "text": "A. Akhtar et al. \n(2013)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        427.4,
+        259.2,
+        490.7
+      ],
+      "text": "2013 \nKNN,  \nNaïve \nBayes, \nSVM, \nDecision Tree, \nRecurrent \nNeural \nNetworks"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        427.4,
+        527.4,
+        523.1
+      ],
+      "text": "Rose leaves \nThe combined approach of DCT, DWT, and the \nSVM classifier yields the highest accuracy \n(94.45%). However, when it comes to feature \nisolation, Decision Tree emerges as the most \naccurate classifier, with an accuracy of 91.95 on \nthe DCT feature. \n  \nShrestha et al. \n(2020)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        502.0,
+        258.1,
+        544.2
+      ],
+      "text": "2019 \nConvolutional \nNeural \nNetwork \n(CNN)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        502.0,
+        308.1,
+        523.1
+      ],
+      "text": "Multiple \ncrops"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        344.1,
+        502.0,
+        527.2,
+        523.1
+      ],
+      "text": "The suggested system has been developed in \nPython and achieves an accuracy of 78%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        545.0,
+        136.3,
+        566.1
+      ],
+      "text": "PrajwalGowda et \nal. (2017)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        545.0,
+        259.2,
+        576.6
+      ],
+      "text": "2020 \nConvolutional \nNeural Network \n(CNN)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        545.0,
+        527.3,
+        609.1
+      ],
+      "text": "Rice leaves \nSpecifically, the technique relies on two steps: \ntraining the model and recognizing the supplied \nimage, in order to detect the blast of rice and the \nbacterial blight of the leaves of paddy. \nTulshan and Raul \n(2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        588.0,
+        259.2,
+        609.1
+      ],
+      "text": "2019 \nKNN, \nLinear \nSVM"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        588.0,
+        322.1,
+        609.1
+      ],
+      "text": "Different \nplant leaves"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        588.0,
+        527.4,
+        652.0
+      ],
+      "text": "The proposed algorithm(KNN) accuracy is \n98.56% while existing system(Linear SVM)  has \n97.6% of accuracy. \nGeetharamani \nand \nPandian \n(2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        620.3,
+        259.2,
+        652.0
+      ],
+      "text": "2019 \nLogistic \nRegression, \nKNN, SVM, CNN."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        620.3,
+        322.0,
+        641.5
+      ],
+      "text": "14 Different \nplants"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        337.1,
+        620.3,
+        503.0,
+        630.9
+      ],
+      "text": "The Deep CNN model's accuracy is 96.46%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        652.8,
+        136.4,
+        673.9
+      ],
+      "text": "Harini \nand \nSavitha (2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        652.8,
+        259.2,
+        684.4
+      ],
+      "text": "2021 \nConvolutional \nNeural Network \n(CNN)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        652.8,
+        322.0,
+        684.4
+      ],
+      "text": "Potato, \nRice, \nbell \npepper"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        68.1,
+        652.8,
+        527.4,
+        727.4
+      ],
+      "text": "In this context, a graphical user interface (also \nknown as a GUI) refers to a kind of user interface \nthat enables users to interact with technological \ndevices by means of graphical icons and \ncomponents. \nL  Ahmed et al. \n(2019)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        158.4,
+        706.3,
+        259.2,
+        748.5
+      ],
+      "text": "2019 \nKNN, Decision \ntree, \nLogistic \nregression, \nNaive Bayes"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        274.1,
+        706.3,
+        527.2,
+        727.4
+      ],
+      "text": "Rice leaves \nDecision Tree performed the best on the test set \nwith an accuracy of 97.9167%."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 6,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        749.2,
+        188.8,
+        759.8
+      ],
+      "text": "Source: Existing Research papers"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 7,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 7,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "199"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 7,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.7,
+        540.5,
+        601.2
+      ],
+      "text": "In (Ahmed et al. ,2019) four classification techniques were enforced to identify the diseases in \nrice leaves. The four algorithms that were compared were Naive Bayes, Logistic regression, \nDecision tree, and KNN. Among them, the Decision tree showed the best result on the test set \nwith an accuracy of 97.9167%. In addition to accuracy, there were other measurements of \nperformance which include AUC, recall value (Sensitivity), FPR, F-Measure, Precision value, \nand TPR which were also assessed to draw a comparison among the four algorithms and it was \ncrystal clear that decision tree algorithm surpasses all other algorithms in every instance of \ndisease classification and detection. \n \nProposed Methodology \nThe method that we used to conduct this research is quantitative. The following are the \nprocedures we have used while carrying out the proposed model: \n1. Dataset Collection \nThe plant images that we need to fulfill our requirements for different disease classes and \nhealthy leaf images have been found in the plant village dataset in Kaggle (Plant Village., 2020), \nwhich is an online repository. These plant images had gathered with regard to bell pepper, \ntomato, and potato crops. \n2. Data Preprocessing \nThe gathered images must be processed, cleaned, and transformed into a format that is simple \nto use. The diseases of crops are infected with are then properly labeled and marked on them \n(Chowdhury et al., 2023). We completed prior to fitting the raw data into the model, pre-\nprocessing was first accomplished. We used image pre-processing methods will help improve \ncertain image features. To make the training robust, images are normalized and different \naugmentations are used. \n3. Feature Extraction \nBefore training, the majority of traditional machine learning algorithms begin by manually \nextracting characteristics from the data being used. On the other end of the spectrum, \ncontemporary techniques of deep learning may be taught on image data in a simple way. During \ntraining, the deep neural network is provided with the ability to automatically learn how to \nextract helpful discriminative characteristics and does so on an as-needed basis. \n4. Model Training \nIn this work, we used the CNN network for training in plant disease detection for efficient and \nbetter performance. We see that the previous work above gets better performance for some \nalgorithms, and there is one of the convolutional neural networks. An input layer, many hidden \nlayers, and an output layer make up a convolutional neural network. There are four distinct \ntypes of layers in the hidden layer: the Convolution layer, the refined Linear Unit, the pooling \nlayer, and the fully connected layer. The proposed model's CNN structure is presented in Figure \n1. The remaining levels are explained in further detail below:"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 7,
+      "section": "Introduction",
+      "bbox": [
+        129.6,
+        723.3,
+        493.7,
+        749.2
+      ],
+      "text": "Figure 1: Convolutional Neural Network Architecture (Rhee ,2018)"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 8,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 8,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "200"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 8,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        57.7,
+        540.5,
+        763.1
+      ],
+      "text": "4.1) Convolutional Layer: The convolutional layers transform a wide range of low-level data \ninto higher-level characteristics that may be used for classification. Convolutional layers are \nalso crucial to the operation of a Deep CNN. Initially, the Convolutional layers collect features \nfrom the training data, and the pooling layers decrease the dimensionality of the data (Uchida \net al. ,Uchida).  \n4.2) Rectified Linear Unit (ReLu): As one of many activation functions used in what is often \nreferred to as an \"activation function layer,\" ReLu is often mentioned. The ReLu activation \nfunction is employed in the hidden layers of our model. It is the triggering function that is used \nthe most. In the ReLu layer, pixels with negative values are replaced with pixel values of 0, and \nthe rest of the pixels stay the same (Wang et al. ,2020).  \n4.3) Pooling Layer: The process of downsizing in the spatial dimension is performed via the \npooling layer. It allows for fewer parameters to be used. The Pooling layer shrinks the \nconvolutional Feature in space, much like the Convolutional layer. Dimensionality reduction \nhelps regulate overfitting and the amount of computing power needed to handle the data. This \nprocess uses a window to scan an image and then compresses the features used to extract the \nimage. The most prevalent pooling layer approaches are average pooling and max pooling. \nMaximum pooling takes the greatest pixel value inside the image's chosen window, whereas \naverage pooling takes an average of all pixel values (Gholamalinezhad and Khosravi ,2020). In \nOur model, we used 2*2 max pooling for training and get better precision for this pooling. \n4.4) Fully Connected Layer: In order to convert an image into a vector, we stack convolution, \nRELU, and pooling layers multiple times after the first convolution. Classification work actual \nwill be carried out in this layer. All of the neurons in this layer are linked to one another, and \ntogether they generate an N-dimensional vector containing the characteristics derived from \nthe image. The last few layers of the network are composed of fully connected layers. The last \nlayer in the process of predicting the class of an image is referred to as the dense layer or the \nfully connected layer (Basha et al. ,2020). The model is trained using the training dataset, and \nthen the results are assessed using the test dataset and compared to the target value. \n5. Classification and Recognition: \nThe image of leaves from a plant is taken as input by the model, and it is then analyzed for use \nin subsequent classification tasks. The trained CNN model is intended to be able to distinguish \nhealthy and unhealthy leaves, as well as recognize diseases associated with the unhealthy input \nimage when validation data is used during the testing phase. The CNN model is able to classify \nand identify both the disease that has affected the plant as well as the plant's name. \n \nResult and Discussion \nIn agriculture, the growth of crops with diseases will reduce the quality and productivity of the \nharvest, which will have a negative impact on the crop's financial value; thus, the right deep \nlearning techniques may be employed to recognize and classify all of the diseases impacted. We \nhave collected data on three different kinds of crops: bell peppers, tomatoes, and potatoes. In \nthe case of bell peppers, both bacterial spots and health are present. There are three types of \npotatoes: early blight, late blight, and healthy. Diseases that may affect tomatoes include early \nblight, late blight, bacterial spot, leaf mold, septoria leaf spot, spider mites two-spotted, target \nspot, mosaic virus, and healthy. The plant leaf disease dataset was used for both the training \nand the testing of the proposed CNN model. The dataset had been separated into training and \ntesting sets, which had 17430 images. These images were labeled with 14 separate classes of \ndamaged and healthy plant leaves, as well as background images. A comparison was made \nbetween the suggested model and the SVM, logistic regression, decision tree, and K-NN models. \nIn addition, the following testing processes are evaluated and compared with regard to the"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "Introduction",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "201"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        57.6,
+        57.6,
+        540.5,
+        142.0
+      ],
+      "text": "results produced by the models. In the final analysis, the findings demonstrate that the \nproposed model outperforms the aforementioned alternatives. The proportion of right \npredictions that a model generates in comparison to the whole amount of predictions that are \ngenerated is referred to as its accuracy. The prediction success rate for the proposed Deep CNN \nmodel is 85.31%, which is higher than the 41%-67% achieved by alternative approaches."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        168.4,
+        142.0,
+        429.7,
+        156.0
+      ],
+      "text": "Table 2. Accuracy on Training and Test Dataset"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        68.2,
+        162.1,
+        475.6,
+        172.7
+      ],
+      "text": "Algorithms \nAccuracy on the Training set \nAccuracy on the Testing set"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        68.2,
+        183.6,
+        392.7,
+        194.1
+      ],
+      "text": "SVM \n82.93% \n66.15%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        68.2,
+        205.2,
+        392.7,
+        215.7
+      ],
+      "text": "Logistic Regression \n49.01% \n42.43%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        68.2,
+        226.7,
+        392.7,
+        237.2
+      ],
+      "text": "KNN \n51.82% \n41.25%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        68.2,
+        248.3,
+        392.7,
+        258.8
+      ],
+      "text": "CNN \n99% \n85.31%"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        57.6,
+        264.9,
+        540.4,
+        359.8
+      ],
+      "text": "Source: Coding part using dataset \n \nAccording to the proposed CNN Method, When training a deep learning model, an epoch is a \nhyperparameter that specifies one whole iteration through the training data. As shown in Fig. \n2(b), the suggested CNN model with 150 epochs employing the enhanced dataset attained an \naccuracy for validation of 85.31%. Another hyperparameter is a batch size in which accuracy \nwas increased with different batch size values, shown in Fig. 2(c)."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        64.7,
+        528.4,
+        540.2,
+        568.1
+      ],
+      "text": "(a)                                                                        (b) \n                                                                (c) \nFigure 2: (a) Testing Accuracy of the different Models, (b) Testing Accuracy of the different"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 9,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        57.6,
+        568.1,
+        540.4,
+        765.0
+      ],
+      "text": "Epochs, (c) Testing Accuracy of the different Batch Sizes \n \nConclusion \nIt’s apparent that CNN has efficiently improvised profoundly in detecting plant diseases. It’s \nbeen proven profitable for farmers abroad. Hence, we proposed a better CNN model for \ndetecting the diseases of plants that are mostly produced in Bangladesh. A comparison has \nbeen made between different machine learning algorithms and among them, the best outcome \nwas derived from CNN. Consequently, we proposed a more excelling CNN model which has \ngiven an accuracy of 85.31%. Our model has been trained with the online data sets which are \nmostly collected from other countries. The majority of the research used plants from other \ncountries. This has fewer advantages for farmers in Bangladesh. Therefore, our primary goal \nwas to provide a result that would help Bangladeshi farmers. Consequently, we worked with \nplants that are mostly grown in Bangladesh. Also later on, we’ll use pre-trained transfer \nlearning model for more accurate performance instead of machine learning."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "results produced by the models. In the final analysis, the findings demonstrate that the",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "202"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        57.6,
+        540.4,
+        381.2
+      ],
+      "text": "Limitations and Future Research \nWe’ve worked on online data sets. The lack of availability has prevented us from working with \nany Bangladeshi data sets. Therefore, we want to gather our own data from Bangladeshi fields \nin the future so that we may train our model from scratch. We used a regular CPU to work with. \nWe plan to use highly configured GPUs in the future, which should further improve overall \naccuracy. We worked with online datasets of plants, the majority of which are grown in \nBangladesh. So far, we’ve worked with only three types of plants- bell pepper, tomato, and \npotato. As rice is our staple food so the data on rice plants will also be included for the \nidentification of rice leaf diseases. In addition to this, we would use a highly configured GPU \nwhich will expectantly increase the overall accuracy even more. Furthermore, we’ll develop a \nmobile application based on our model which will also be accessible offline. Since the internet \nis not that prevalent in rural areas of Bangladesh, this application will mostly be beneficial to \nthe farmers. \n \nFunding \nAuthors did not receive any funding or grants for this project. \n \nConflict of interest \nThe authors claim that there were no competing interests in this work. All of the authors of this \narticle have given their consent for it to be published. \n \nReferences \nRahman, M. T. (2017). Role of agriculture in Bangladesh economy: uncovering the problems"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        381.2,
+        539.8,
+        409.4
+      ],
+      "text": "and challenges. International Journal of Business and Management Invention, 6(7). \nAkhter, M. S., Akanda, A. M., Kobayashi, K., Jain, R. K., & Mandal, B. (2019). Plant virus diseases"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        409.4,
+        540.4,
+        437.5
+      ],
+      "text": "and their management in Bangladesh. Crop Protection, 118, 57-65. \nRahman, M. T. (2017). Role of agriculture in Bangladesh economy: uncovering the problems"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        437.5,
+        540.0,
+        465.7
+      ],
+      "text": "and challenges. International Journal of Business and Management Invention, 6(7). \nIslam, M. T., Kim, K. H., & Choi, J. (2019). Wheat blast in Bangladesh: the current situation and"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        465.7,
+        540.4,
+        493.8
+      ],
+      "text": "future impacts. The plant pathology journal, 35(1), 1. \nAhmed, R. (2004). Rice economy of Bangladesh: progress and prospects. Economic and Political"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        493.8,
+        540.0,
+        522.0
+      ],
+      "text": "Weekly, 4043-4052.  \nAl-Amin, M., Karim, D. Z., & Bushra, T. A. (2019, December). Prediction of rice disease from"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        521.9,
+        540.5,
+        578.3
+      ],
+      "text": "leaves using deep convolution neural network towards a digital agricultural system. In \n2019 22nd International Conference on Computer and Information Technology (ICCIT) \n(pp. 1-5). IEEE. \nSamshunnahar, M., Khanum, R., & Islam, M. S. (2016). Profitability of small-scale tomato"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        578.3,
+        540.5,
+        620.4
+      ],
+      "text": "(Lycopersicon esculentum) production in some selected areas in Bangladesh. The \nAgriculturists, 14(1), 73-82. \nTipu, M. M. H., Jahan, R., Rahman, J., Riad, M. I., Rahman, M. M., & Nabi, K. E. (2021). Status of"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        620.4,
+        540.2,
+        662.6
+      ],
+      "text": "major diseases of brinjal and tomato in charland of Jamalpur and Sherpur districts of \nBangladesh. Plant Science Today, 8(1), 161-165. \nIslam, M. M., Islam, M. K., Proshad, R., Islam, M. S., Islam, M. S., Kormoker, T., & Billah, K. M. M."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        662.6,
+        540.4,
+        747.0
+      ],
+      "text": "M. (2017). Effect of inorganic and organic fertilizers on soil properties with vegetative \ngrowth and yield quality of sweet pepper (Capsicum annuum L.) in Bangladesh. Int. J. \nAgron. Agric. Res.(IJAAR), 11(5), 37-46. \nPlant \nVillage. \n(2020). \nPlant \nVillage \nDataset. \nAvailable \nonline: \nhttps://www.kaggle.com/emmarex/plantdisease (accessed on 14 July 2023). \nChowdhury, M. J. U., Hussan, A., Hridoy, D. A. I., & Sikder, A. S. (2023, March). Incorporating an"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 10,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        89.2,
+        747.1,
+        540.1,
+        761.2
+      ],
+      "text": "Integrated Software System for Stroke Prediction using Machine Learning Algorithms"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "203"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        57.6,
+        540.2,
+        99.8
+      ],
+      "text": "and Artificial Neural Network. In 2023 IEEE 13th Annual Computing and Communication \nWorkshop and Conference (CCWC) (pp. 0222-0228). IEEE. \nFenu, G., & Malloci, F. M. (2019, November). An application of machine learning technique in"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        99.9,
+        540.5,
+        142.0
+      ],
+      "text": "forecasting crop disease. In Proceedings of the 3rd International Conference on Big Data \nResearch (pp. 76-82). \nAhmad, A., Saraswat, D., & El Gamal, A. (2023). A survey on using deep learning techniques for"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        142.0,
+        540.1,
+        184.2
+      ],
+      "text": "plant disease diagnosis and recommendations for development of appropriate tools. \nSmart Agricultural Technology, 3, 100083. \nRamesh, S., Hebbar, R., Niveditha, M., Pooja, R., Shashank, N., & Vinod, P. V. (2018, April). Plant"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        184.2,
+        540.2,
+        226.5
+      ],
+      "text": "disease detection using machine learning. In 2018 International conference on design \ninnovations for 3Cs compute communicate control (ICDI3C) (pp. 41-45). IEEE. \nD. Al Bashish, M. Braik and S. Bani-Ahmad, \"A framework for detection and classification of"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        226.5,
+        540.1,
+        268.6
+      ],
+      "text": "plant leaf and stem diseases,\" 2010 International Conference on Signal and Image \nProcessing, Chennai, India, 2010, pp. 113-118, doi: 10.1109/ICSIP.2010.5697452. \n Manimegalai, S., & Sivakamasundari, G. (2017). Apple leaf disease identification using support"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        268.7,
+        540.1,
+        310.9
+      ],
+      "text": "vector machine. In Proceedings of the international conference on emerging trends in \napplications of computing (ICETAC) (pp. 1-4). \nSiburian, R., Karolina, R., Nguyen, P., & Lydia, L. (2019). Leaf disease classification using"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        310.9,
+        540.2,
+        339.0
+      ],
+      "text": "advanced SVM algorithm. \nSivakamasundari, G., & Seenivasagam, V. (2018). Classification of leaf diseases in apple using"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        339.0,
+        540.5,
+        381.2
+      ],
+      "text": "support vector machine. International Journal of Advanced Research in Computer Science, \n9(1), 261-265. \nPavithra, S., Priyadharshini, A., Praveena, V., & Monika, T. (2015). Paddy leaf disease detection"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        381.2,
+        540.5,
+        423.5
+      ],
+      "text": "using SVM classifier. International Journal of communication and computer Technologies, \n3(1), 16-20. \nA. Akhtar, A. Khanum, S. A. Khan and A. Shaukat, \"Automated Plant Disease Analysis (APDA):"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        423.4,
+        540.5,
+        479.7
+      ],
+      "text": "Performance Comparison of Machine Learning Techniques,\" 2013 11th International \nConference on Frontiers of Information Technology, Islamabad, Pakistan, 2013, pp. 60-65, \ndoi: 10.1109/FIT.2013.19. \nG. Shrestha, Deepsikha, M. Das and N. Dey, \"Plant Disease Detection Using CNN,\" 2020 IEEE"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        479.7,
+        540.4,
+        522.0
+      ],
+      "text": "Applied Signal Processing Conference (ASPCON), Kolkata, India, 2020, pp. 109-113, doi: \n10.1109/ASPCON49795.2020.9276722. \nPrajwalGowda, B. S., Nisarga, M. A., Rachana, M., Shashank, S., & Raj, B. S. (2020). Paddy crop"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        521.9,
+        540.4,
+        564.1
+      ],
+      "text": "disease detection using machine learning. International Journal of Engineering Research \n& Technology, 8(13). \nTulshan, A. S., & Raul, N. (2019, July). Plant leaf disease detection using machine learning. In"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        564.2,
+        540.5,
+        606.4
+      ],
+      "text": "2019 10th International Conference on Computing, Communication and Networking \nTechnologies (ICCCNT) (pp. 1-6). IEEE. \nGeetharamani, G., & Pandian, A. (2019). Identification of plant leaf diseases using a nine-layer"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        606.3,
+        540.4,
+        634.4
+      ],
+      "text": "deep convolutional neural network. Computers & Electrical Engineering, 76, 323-338. \nHarini S., & Savitha S.K. (2019). Detection and Classification of plant Diseases using Deep"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        634.5,
+        539.8,
+        662.6
+      ],
+      "text": "Learning Techniques. Mukt Shabd Journal, vol. 10, pp. 35-41, Jul 2021. \nL  Ahmed, K., Shahidi, T. R., Alam, S. M. I., & Momen, S. (2019, December). Rice leaf disease"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        662.6,
+        540.3,
+        704.9
+      ],
+      "text": "detection using machine learning techniques. In 2019 International Conference on \nSustainable Technologies for Industry 4.0 (STI) (pp. 1-5). IEEE. \nRhee, E. J. (2018). A deep learning approach for classification of cloud image patches on small"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        704.9,
+        540.4,
+        747.0
+      ],
+      "text": "datasets. Journal of information and communication convergence engineering, 16(3), 173-\n178. \nUchida, K., Tanaka, M., & Okutomi, M. (2018). Coupled convolution layer for convolutional"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 11,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        89.2,
+        747.1,
+        337.9,
+        761.2
+      ],
+      "text": "neural network. Neural Networks, 105, 197-205."
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        29.1,
+        539.4,
+        39.1
+      ],
+      "text": "IJSB                                                                                                            Volume: 28, Issue: 1 Year: 2023 Page: 193-204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        772.3,
+        309.7,
+        813.2
+      ],
+      "text": "204"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        57.6,
+        539.9,
+        71.7
+      ],
+      "text": "Wang, S. H., Muhammad, K., Hong, J., Sangaiah, A. K., & Zhang, Y. D. (2020). Alcoholism"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        71.7,
+        540.2,
+        113.9
+      ],
+      "text": "identification via convolutional neural network based on parametric ReLU, dropout, and \nbatch normalization. Neural Computing and Applications, 32, 665-680. \nGholamalinezhad, H., & Khosravi, H. (2020). Pooling methods in deep neural networks, a"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        113.9,
+        540.1,
+        142.0
+      ],
+      "text": "review. arXiv preprint arXiv:2009.07485. \nBasha, S. S., Dubey, S. R., Pulabaigari, V., & Mukherjee, S. (2020). Impact of fully connected layers"
+    },
+    {
+      "paper_id": "2501.03305",
+      "file_name": "2501.03305_Plant_Leaf_Disease_Detection_and_Classif.pdf",
+      "page_number": 12,
+      "section": "Limitations and Future Research",
+      "bbox": [
+        57.6,
+        142.0,
+        540.4,
+        621.6
+      ],
+      "text": "on performance of convolutional neural networks for image classification. \nNeurocomputing, 378, 112-119. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nCite this article: \n \nChowdhury, M. J. U., Mou, Z.I., Afrin, R. & Kibria, S. (2023). Plant Leaf Disease Detection and \nClassification Using Deep Learning: A Review and A Proposed System on Bangladesh’s \nPerspective. International Journal of Science and Business, 28(1), 193-204.  \nDOI: https://doi.org/10.58970/IJSB.2214 \n \nRetrieved from http://ijsab.com/wp-content/uploads/2214.pdf \n \n \n \nPublished by"
+    }
+  ]
+}

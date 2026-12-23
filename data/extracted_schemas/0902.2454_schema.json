@@ -1,0 +1,23 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "Physical Properties of Biological Membranes",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Understanding the physical properties of biological membranes, particularly in relation to biological functions like action potentials, and addressing limitations of purely electrical models (e.g., Hodgkin-Huxley) regarding heat dissipation.",
+  "methodology_summary": "Investigation of model membranes and monolayers made of synthetic lipids, studying lipid distribution changes (phases/domains/rafts), melting transitions, and the influence of lipid composition on thermodynamic parameters.",
+  "datasets_eval": [
+    "N/A"
+  ],
+  "empirical_results": "Observation of regions of different lipid composition (phases/domains); membranes become very soft and permeable near melting temperatures; lipid monolayers possess a strong dipole potential (up to 500 mV).",
+  "explicit_limitations": "The Hodgkin-Huxley model is purely electrical and does not describe changes in heat, volume, thickness, or area; experimental findings show heat liberation followed by reabsorption during nerve pulses, contradicting the purely electrical model.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Most of the above has been investigated in model mem-\nbranes or monolayers made of synthetic lipids.",
+    "Since it is a purely electrical\nmodel it does not contain and describe any changes in\nother variables, e.g."
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

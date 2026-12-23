@@ -1,0 +1,2677 @@
+{
+  "paper_id": "1007.4471",
+  "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 6,
+  "figures_count": 0,
+  "figures": [],
+  "vector_graphs_count": 2,
+  "vector_graphs": [
+    {
+      "page_number": 2,
+      "drawing_path_count": 20,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page_number": 4,
+      "drawing_path_count": 123,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "tables_count": 0,
+  "tables": [],
+  "full_text": "arXiv:1007.4471v1  [q-bio.BM]  26 Jul 2010\n\nThe physical language of molecular codes:\nA rate-distortion approach to the evolution and\n\nemergence of biological codes\n\n(Invited Paper)\n\nTsvi Tlusty\nDepartment of Physics of Complex Systems\n\nWeizmann Institute of Science\n\nRehovot, Israel 76100\nEmail: tsvi.tlusty@weizmann.ac.il\n\nSubmitted to the Workshop on Biological and Bio-Inspired Information Theory,\n43rd Annual Conference on Information Sciences and Systems, March 18-20, 2009\n\nAbstract—The function of the organism hinges on the per-\nformance of its information-processing networks, which convey\ninformation via molecular recognition. Many paths within these\nnetworks utilize molecular codebooks, such as the genetic code,\nto translate information written in one class of molecules into\nanother molecular “language” . The present paper examines the\nemergence and evolution of molecular codes in terms of rate-\ndistortion theory and reviews recent results of this approach.\n\nWe discuss how the biological problem of maximizing the\nﬁtness of an organism by optimizing its molecular coding ma-\nchinery is equivalent to the communication engineering problem\nof designing an optimal information channel. The ﬁtness of a\nmolecular code takes into account the interplay between the\nquality of the channel and the cost of resources which the\norganism needs to invest in its construction and maintenance. We\nanalyze the dynamics of a population of organisms that compete\naccording to the ﬁtness of their codes. The model suggests a\ngeneric mechanism for the emergence of molecular codes as a\nphase transition in an information channel. This mechanism is\nput into biological context and demonstrated in a simple example.\n\nIndex Terms—Molecular codes, rate-distortion theory, biolog-\nical information networks, molecular recognition.\n\nI. INTRODUCTION\n\nMolecules are the carriers of information in the living cell.\nMyriad ﬂuxes of molecular information are produced by the\ncell’s biochemical networks. Other information ﬂuxes enter\nthe cell from the outside environment. All this information\nis read, integrated and further processed by the circuitry of\nthe cell, which computes the cell’s response to this input.\nThis computation often includes the translation of molecular\ninformation written in one class of molecules into another\nclass of molecules. For example, genes written in the language\nof DNA are translated into the language of amino-acids.\nThe translation requires a molecular code, in this example,\nthe genetic code [1]. This paper presents and reviews an\ninformation-theoretic approach [2]–[6] (or equivalently, a sta-\n\ntistical mechanics approach) to the biological question: How\ndo molecular codes emerge and evolve?\n\nConstructing reliable coding machinery is a challenge to\nthe organism, since this machinery must rely on molecular\nrecognition interactions which take place in the noisy, crowded\nmilieu of the cell. The typical binding energies are not much\nlarger than the energy scale of thermal ﬂuctuations, kBT ,\nrendering molecular recognition inherently prone to noise.\nMoreover, each molecular recognizer needs to locate its correct\ntarget within many lookalikes, which further complicates the\ntask of recognition. On top of that, the construction of a code\ncosts the organism time and resources and the organism has\nto maneuver between the conﬂicting needs for low cost and\nhigh reliability.\n\nTo discuss how the interplay between quality and cost\ndetermines the ﬁtness of a molecular code, we describe the\ncode in terms of an information channel or a mapping, which\nrelates two sets of molecules via recognition interactions.\nOne may think of these two sets as molecular “symbols”\nand their possible “meanings”. Optimizing molecular codes\nis a multi-scale task: On the small scale, the accuracy of\neach recognition event must be maximized (for further details\nsee the conference paper by Y. Savir and [7]–[9]). On the\nlarge scale – which is in the focus of the present paper – a\nﬁtter molecular code should assign meanings to symbols in\na manner that reduces the impact of recognition errors, as\nmeasured by the distortion function.\n\nThe need to improve its error-resilience drives the coding\nmachinery to maximal accuracy. However, accurate recogni-\ntion also requires highly speciﬁc binding. We show that the\ncost of this chemical speciﬁcity is equivalent to the rate of\nthe molecular information channel, i.e. the mutual information\nbetween the symbols and their meanings. The overall ﬁtness\nof the code is a combination of the rate and the distortion.\n\nAs evolution varies the control parameter that measures the\nrelative signiﬁcance of the rate and the distortion components\nof the ﬁtness, the organism may reach a point where it becomes\nbeneﬁcial to invest resources in speciﬁcity in order to convey\ninformation through the channel. At this point – which is\nequivalent to a supercritical phase transition in a statistical\nmechanics system – a molecular code emerges.\n\nThe rest of this paper is organized as follows. In Section II,\nwe deﬁne the molecular information channel and the related\ncost, quality and ﬁtness functions are deﬁned in Section III.\nIn Section IV, we derive the critical point, which describes\nthe emergence of the molecular code. We examine a simple\nexample for this generic scenario and discuss it in several\nregimes of population dynamics. In Section V, we conclude\nby discussing the effect of topology of the symbol space on\nthe emergence of the code.\n\nII. MOLECULAR CODES AS INFORMATION CHANNELS\n\nLet us consider a molecular code as a mapping between two\nabstract chemical spaces that contain the two sets of molecules\nto be related by the code. One may refer to these sets as\nmolecular symbols and their respective meanings. Perhaps the\nbest known example is the genetic code [1], [2], in which\nthe symbols are the 64 codons and the meanings are the 20\namino-acids and the “stop” signal . A much larger molecular\ncoding system, with thousands of symbols and meanings, is\nthe transcription regulatory network. In this case, the DNA\nbinding sites are the symbols and their potential meanings are\nthe transcription factors that bind the sites [10], [11].\n\nIt is evident from the terminology of symbols and meanings\nthat the problem of optimizing the quality and cost of a\nmolecular code is actually a semantic problem: One has\nto assign meanings to symbols in an optimal manner that\nmaximizes quality while minimizing the cost. To discuss this\nsemantic problem, we consider a two-way information channel\nthat relates the symbols space S with its ns symbols, i, j, k...\nand the meanings space M with its nm meanings, α, β, γ...\n(Fig. 1). The channel is ‘two-way’ since it describes how\nmeanings are encoded and stored in memory as molecular\nsymbols (the M →S direction), and how the symbols are\nread and then decoded to reconstruct the meaning (the S →M\ndirection). For a simpliﬁed ‘one-way’ formulation see [5].\n\nThe information channel relies on error-prone molecular\nrecognition and is therefore modeled as a three-stage Markov\nchain of stochastic processes [12]–[16]: (i) The representation\nof meanings as symbols is described by the stochastic encoder\nmatrix e : M →S. The matrix element eαi is the probability\nthat a meaning α is encoded by a symbol i (each row obeys\nprobability conservation P\n\ni eαi = 1). (ii) Next, the symbol is\nread. This process is described by the reader matrix r : S →S.\nThe matrix element rij is the probability to read the symbol\ni as j, which accounts for possible misreading errors. The\ndiagonal elements are the probabilities to correctly read the\nsymbols (P\n\ni rij = 1). (iii) Finally, the read symbol is decoded\naccording to the decoder matrix d : S →M. The matrix\nelement djω is the probability that the symbol j is interpreted\n\nencoder e i\n\ndistortion\n\nc !\n\nj\n\nM\nS\n\ndecoder dj!\n\nreader rij\n\ni\n\n!\n\nFig. 1.\nMolecular codes as noisy information channels. A molecular code\nis a mapping that relates the space M of molecular “meanings”, α, β...ω\n(left), with the space S of molecular “symbols”, i, j, k... (right). The noisy\ncommunication channel is a three-stage Markov process (solid arrows), where\neach stage is described its own stochastic matrix (see text): (i) A meaning,\nsay α, is encoded as a symbol i by the encoder matrix eαi. (ii) The symbol\ni is read as j by the reader matrix rij. (iii) The symbol j is decoded as ω\nby the decoder matrix djω. The “distance” between the original meaning α\nand the reconstructed meaning ω is given by the matrix element cαω (dashed\narrow). The distortion D (1) is the average distance ⟨cαω⟩along all possible\npaths α →i →j →ω. The cost I (2) is the mutual information between\nM and S. The linear combination of D and I is the ﬁtness H (4).\n\nas carrying a meaning ω (P\n\nω djω = 1). The original meaning\nα passes the three stages of the channel and returns as a\nreconstructed meaning ω. The effect of errors in the channel\nis measured by the distance caω. Returning to the example of\nthe genetic code, the channel encodes amino-acids as DNA\ncodons. These codons are in turn read by the anti-codons of\nthe tRNA. At its other side, the tRNA is charged with an\namino-acid which is the decoded meaning at the output of\nthe channel. This decoded amino-acid is ligated to the protein\nwhich is being synthesized by the ribosome [1], [2].\n\nThe channel is deﬁned by the pair of stochastic maps, e\nand d. When the cost of constructing a coding machinery is\ntoo high, the relation between symbols and meanings is non-\nspeciﬁc. At this non-coding state, any molecular meaning is\nequally likely to be encoded by any of the available symbols\nand the encoder matrix therefore does not depend on the\nmeaning, eαi = ui. Similarly, the decoder matrix at the non-\ncoding state does not depend on the symbol djω = fω, where\nfω is the demand for the meaning ω, which accounts for the\npossibility that certain meanings are used more frequently than\nothers. As will be discussed below, a code emerges when the\nmatrices e and d become non-uniform. The non-uniformity\nsigniﬁes preference for binding between certain molecular\nsymbols and meanings.\n\nIII. THE FITNESS OF MOLECULAR CODES\n\nAfter we deﬁned molecular codes in terms of noisy informa-\ntion channels, we derive the quality and cost of these channels\nand use them to construct the ﬁtness of the code.\n\nA. The distortion measures the quality of the code\n\nA natural way to estimate the quality of a molecular code\nis by examining how well the meaning that is reconstructed\nat its output preserves the original meanings at the input of\nthe channel. This is measured by the distortion function D\n\n[12], [17], [18], which is the average distance ⟨cαω⟩along all\npossible paths between original and reconstructed meanings\n( [2], [4] and references therein). Each of the possible paths\nα →i →j →ω is weighted by its probability, Pαijω, which\nis the product of the relevant entries in the encoder, reader and\ndecoder matrices and the demand fα for the original meaning,\nPαijω = fαeαirijdjωcαω. The resulting distortion function is\nthe trace,\n\nD = ⟨cαω⟩=\n\nX\n\nα,i,j,ω\n\nPαijωcαω =\n\nX\n\nα,i,j,ω\n\nfαeαirijdjωcαω .\n\n(1)\nThe reader matrix r determines the topology of the symbols\nspace S. It implies some notion of proximity which may be\nrepresented as a graph G(r, S) whose nodes are the symbols\nand edges connect symbols that are likely to be confused, i.e.,\nhave a signiﬁcant rij value [2], [3]. Similarly, the distance\nmatrix cαω represents the topology of the meaning space M.\nIn the case of the genetic code, for example, the reader tends\nto confuse similar codons that differ by one base only. In\nthe meanings space, close-by amino-acids are those that have\nsimilar chemical characteristics, such as polarity or size. Both\ntopologies affect the distortion function (1).\n\nAn “ideal” perfect reader, rij = δij, would enable the\n“organism” to decode as many meanings as there are available\nsymbols, since there is no chance to confuse between symbols.\nHowever, for a realistic reader, which is imperfect due to the\ninherent recognition noise, it is preferable to decode fewer\nmeanings and thereby minimize the effect of misreading.\nMoreover, the distortion function drives the preferable codes\nto be smooth, in the sense that symbols that are likely to\nbe confused encode similar meanings. In other words, the\nmappings e : M →S and d : S →M tend to be continuous\n[2]–[6], [10], [11].\n\nB. The rate measures the cost of the code\n\nMolecular codes utilize physicochemical binding interac-\ntions to relate symbols and meanings. The encoder and de-\ncoder matrices are, in fact, the binding probabilities between\nmolecules from M and S. A coding system with high binding\nspeciﬁcity can accurately read symbols and thereby reduce\nthe chance of assigning the wrong meaning due to misreading\nerrors. It is evident, however, that highly speciﬁc binding also\ncosts higher binding energy, which in general necessitates\nlarger binding-sites. The cost of replicating, transcribing and\ntranslating the gene segment that encodes the binding site and\nthe cost of keeping this segment free of mutations, are all\nexpected to be roughly proportional to the binding site size.\nA reasonable estimate for the cost of the code is therefore the\naverage size of the binding sites, which is roughly proportional\nto the average binding energy.\n\nTo estimate the cost, we extract the average binding energy\nfrom the encoder matrix e. The matrix element eαi is the\nprobability that the molecule carrying the meaning α binds\nthe molecular symbol i. For example, in the transcription\nregulatory network, α may be one of the transcription factors\nand i is a prospective DNA binding site where α may bind.\n\nIf the binding and unbinding events are fast, they obey the\nBoltzmann equilibrium distribution, eαi ∼exp εαi, where the\nbinding energy εαi is measured in kBT units. It follows that\nthe binding energy εαi scales like the logarithm of the binding\nprobability, εαi ∼ln eαi. As a result, the average size of the\nbinding site, and therefore the cost I of the molecular code, are\nproportional to the average logarithm of the encoder matrix,\n\nI\n=\n\nX\n\nα,i\n\nfαeαi ln eαi\n\nui\n\n=\n\nX\n\nα,i\n\nfαeαi(εαi −¯εi) = ⟨εαi −¯εi⟩.\n(2)\n\nThe reference energies, ¯εi = ln P\n\nβ fβ exp εβi, and the nor-\nmalization of eαi by ui ensure that the cost vanishes when the\nbinding is non-speciﬁc at the non-coding state, eαi = ui.\n\nThe cost (2) is nothing else than the mutual information\nbetween the symbols and the meanings, which is the entropy\nreduction due to the symbol-meaning correlation in the en-\ncoder. This is a common measure for the cost of a coding\nsystem, which measures the average number of bits required\nto encode one meaning, i.e., the rate of information passing\nthrough the channel. In principle, one would need to consider\nalso the bit rate of the decoder, d. However, the optimal\nencoder and decoder are related through the Bayes’ theorem\n(see [4] and references therein),\n\ndjω\n\nX\n\nβ,i\n\nfβeβirij = fω\n\nX\n\ni\n\neωirij .\n(3)\n\nRelation (3) expresses the intuitive notion that if the encoded\nmeaning ω is likely to be read as the symbol j then the symbol\nj tends to be decoded as ω. It also implies that, in practice,\nit is enough to specify only one of the encoder and decoder\nmatrices in order to characterize the coding machinery of an\norganism.\n\nC. The ﬁtness is a rate-distortion functional\n\nTo optimize the molecular coding apparatus, its two de-\nterminants, the cost I and distortion D must be balanced.\nFor the sake of simplicity, we express this interplay as the\nmaximization of an overall code ﬁtness, which is their linear\ncombination\n\nH = −D −κ−1I .\n(4)\n\nThe minus signs reﬂect the fact that while I and D need to be\nminimized, the overall ﬁtness H is driven by evolution towards\nmaxima. The coefﬁcient κ = −∂I/∂D is the gain, which\nmeasures the bits of information required to decrease the\ndistortion. The gain κ is expected to increase with the richness\nof the environment and the complexity the organism: A more\ncomplicated environment transmits more signals which require\nheavier computation of the cell’s response to these signals.\nSimilarly, the circuitry of a complex organism requires higher\nﬂuxes of information transfer. It is therefore beneﬁcial for this\norganism to pay a larger cost to improve the quality of its code\nand thereby reduce the distortion D, since it gains more from\nsuch an improvement.\n\n10\n0\n10\n1\n0\n\n0.2\n\n0.4\n\n0.6\n\n0.8\n\n1\n\n/ c\n\nH\n\n|!|\n\nI\n\nD\n\nFig. 2.\nA simple 2x2 molecular code.\nThe code maps two meanings,\nM = {α, ω}, to two symbols, S = {i, j}. The demand for the two meanings\nis symmetric fα = fω = 1\n\n2. By probability conservation and symmetry, the\nencoder has only one degree of freedom and the order parameter ψ is one-\ndimensional (6). The distance is speciﬁed by the parameter c0, the penalty\nfor confusing meanings, whereas the reading matrix r is speciﬁed by ǫ/2, the\naverage misreading probability. The evolution of the 2-by-2 code is graphed\nas a function of the normalized gain κ/κc: Plotted are the cost I (blue),\nthe distortion D (green), given by (7). Also plotted are the ﬁtness H =\n−D −κ−1I (red), which is shifted by c0/2, and the order-parameter ψ\n(black). At low gain (left) the system is in the non-coding state of uncorrelated\nsymbols and meanings (ψ = 0). When κ increases above a critical value\nκc = [c0(1−ǫ)2]−1, the system undergoes a second-order coding transition.\nFollowing the coding transition the cost I increases, but this is compensated\nby the decreasing distortion D, and thus the overall ﬁtness H increases. The\nparameters are ǫ = 1/5, c0 = 1, which yield κc = 25/16 (9).\n\nSince the cost or the rate is (up to a factor) the entropy loss\ndue to coding, the conjugate parameter κ−1 is equivalent to a\ntemperature. The distortion D is equivalent to an interaction\nenergy. The combination of rate and distortion is the ﬁtness\nfunction H, a “free energy” which the organism tries to\nmaximize by optimizing the channel parameters [2]–[6], [12],\n[17]. High “temperatures” or small gains indicate a rising cost\nof binding sites, which drives the encoder and the decoder\nto homogeneity by reducing the speciﬁcity of the underlying\nbinding interactions. At the other extreme, high gains or low\n“temperatures” drive the coding matrices to a non-random\ninhomogeneous state. The optimal code e∗(and d∗), the\none which maximizes the ﬁtness H, is a function of three\ndeterminants: the reading matrix r, the distance c, and the\ngain κ. Below we discuss how a molecular code evolves as\nthese determinants are varied. In particular, we show that a\nmolecular code emerges at a critical transition in the noisy\ninformation channel.\n\nIV. POPULATION DYNAMICS IN THE CODE SPACE AND THE\n\nEMERGENCE OF MOLECULAR CODES\n\nA. The code space\n\nTo examine the response of a coding system to changes\nin the control parameters, r, c and κ, let us consider a\n\npopulation of “organisms”, i.e., self-replicating information\nprocessors that utilize coding systems. The organisms live in\nan environment where they compete according to the ﬁtness\nof their codes. The code of each organism is speciﬁed by\nits encoder e and decoder d matrices. However, as discussed\nabove, due to Bayes’ theorem it sufﬁces to specify only one of\nthe matrices, say e. One may therefore describe the evolution\nof this population as the motion of points in a code space\nwhich is spanned by all possible encoders, 0 ≤eαi ≤1.\nThis space is an nm × ns-dimensional unit hypercube. Each\naxis of the cube corresponds to one entry of the encoder\neαi. In fact, since the every row α of the encoder satisﬁes\nprobability conservation, P\n\ni eαi = 1, the effective dimension\nis reduced to nm × (ns −1). Each organism is represented by\na point in the cube at a location that corresponds to its code.\nThe population is represented by the probability density (or\nthe number density) Ψ(eαi), which is the probability that a\nrandomly picked organism has a given code.\n\nB. The optimal code\n\nFor the sake of simplicity, we ﬁrst examine large populations\nwith negligible mutation rate. Such populations peak very\nsharply around an optimal code e∗and can therefore be\napproximated by a delta distribution Ψ ∼δ(e −e∗). The\ndynamics in this regime may be described by the motion of the\noptimum e∗in response to changes in the system parameters,\nr, c and κ.\n\nThe optimal code maximizes the overall ﬁtness H (4). To\ncalculate the corresponding encoder e∗, one augments H with\nLagrange multipliers to ensure that the nm probability conser-\nvation relations are satisﬁed, HT = H + P\n\nα µα\n\nP\n\ni eαi. The\noptimal encoder code-matrix e∗is located at the extremum,\n∂HT /∂eαi = 0 , which leads to [4]\n\ne∗\n\nαi =\nui exp (−κΩαi)\nP\n\nj\n\nuj exp (−κΩαj) .\n(5)\n\nThis is a Boltzmann partition with effective “energies” Ωαi =\nP\n\nj,ω rijdjω(2cαω −P\n\nγ djγcγω) and a “temperature” κ−1.\nOrganisms with lower κ are “hotter” and their codes are\nnoisier.\n\nSince both sides of (5) depend on the code matrix e∗,\nthrough (3) and the deﬁnition of the Ω-s, it deﬁnes a self-\nconsistency relation for e∗, which in general requires an\niterative numerical solution [4], [6], [18]. At low gains, when\nit is essential for the organism to minimize the cost I, the\noptimal code given by the solution of (5) is completely non-\nspeciﬁc, e∗\n\nαi = ui. At this non-coding state I vanishes (2)\nsince the encoder conveys no information about the meanings\n(it is α-independent). As we show below, when the gain κ\nincreases, the code may remain non-speciﬁc for some range\nof κ. Then, when it surpasses a certain critical value, κc, the\ncode undergoes a “coding transition” when it becomes speciﬁc.\n\nC. A simple 2x2 code\n\nTo demonstrate the coding transition, we examine the sim-\nplest non-trivial example of a coding system that maps two\n\nmeanings, M = {α, ω}, to two symbols, S = {i, j} (Fig.\n2). We assume that the demands for α and ω are equal\nfα = fω =\n1\n2, from which it follows that the usage of\nsymbols is also symmetric, ui = uj =\n1\n2. The encoder e\nhas four entries and is constrained to a 2D unit square by the\ntwo conservation relations, eαi + eαj = eωi + eωj = 1. The\nsymmetry of the setting implies that the distance c, the reading\nr, and the encoder e, are all 2-by-2 matrices determined by a\nsingle degree of freedom,\n\nr =\n\n\u00121 −1\n\n2ǫ\n1\n2ǫ\n1\n2ǫ\n1 −1\n2ǫ\n\n\u0013\n\n,\nc = c0\n\n\u00120\n1\n1\n0\n\n\u0013\n\n,\n\nand\ne = 1\n\n2\n\n\u00121 + ψ\n1 −ψ\n1 −ψ\n1 + ψ\n\n\u0013\n\n,\n(6)\n\nThe parameter c0 measures the average penalty of replacing α\nby ω or ω by α and ǫ/2 is the average misreading probability.\nThe deviation of the encoder from the uniform non-coding\nstate eαi = 1\n\n2 is measured by the order parameter, −1 ≤ψ ≤\n1. From (3) we ﬁnd the decoder d and substitution in (1-2)\nyields the distortion and the cost,\n\nD\n=\n1\n2c0\n\u0002\n\n1 −(1 −ǫ)2ψ2\u0003\nand\nI\n=\n1\n2 [(1 + ψ) ln(1 + ψ) + (1 −ψ) ln(1 −ψ)] . (7)\n\nInterestingly, the resulting ﬁtness H = −D −κ−1I is\ncompletely analogous, up to a minus sign, to the free energy of\na mean-ﬁeld Ising magnet. The distortion D corresponds to the\nspin-spin interaction energy, whereas the cost I corresponds\nto the entropy of the magnet. Within this analogy, the gain\nκ is the inverse temperature and the magnetic interaction\nstrength J is J = c0(1 −ǫ)2. Just like in the magnet, one can\nincrease the order and the correlation in the coding system\nby raising the interaction strength J – via increasing c0, or by\ndecreasing the error probability ǫ. Given the coding system\nparameters, c0, ǫ, and κ, one may locate the order-parameter\nψ∗which maximizes H and determines the optimal code e∗.\nThe optimum may be found by calculating the extremum,\n∂H/∂ψ = 0, or directly from (5), which yield the familiar\nself-consistency equation of the Ising magnet\n\nψ∗= tanh\n\n\u0002\n\nκc0(1 −ǫ)2ψ∗\u0003\n\n.\n(8)\n\nAs in the Ising model, it follows from the solution of (8)\nthat the code remains in the random non-coding state, ψ∗= 0,\nas long as the gain κ is below a critical value κc, which is\nequal to the inverse interaction strength,\n\nκc = J−1 = [c0(1 −ǫ)2]−1 .\n(9)\n\nAt κc, a coding state, ψ∗̸ = 0, emerges at a continuous,\nsecond-order coding transition. Relation (9) indicates three\npossible pathways to approach the coding transition: (i) im-\nproving the reading accuracy (smaller ǫ), for example by\nincreasing the size of the speciﬁc binding sites (ii) increasing\nthe penalty c0 of encoding a wrong meaning, and (iii) lowering\nthe importance of cost, by increasing the gain κ. The ﬁrst\ntwo pathways are equivalent to strengthening the magnetic\ninteraction while the third one is analogous to lowering the\n\n“temperature”, κ−1. A biological example for a possible 2-\nby-2 molecular code is discussed in [5].\n\nD. The critical coding transition\n\nThe notion of a coding transition, demonstrated above in\nthe simple 2-by-2 code, can be generalized to larger coding\nsystems. To locate the coding transition, one examines the\nstability of the non-coding state, eαi = ui, with respect to\nsmall variations of the encoder δeαi = eαi −ui. The order\nparameter δeαi reﬂects the preference of the symbol i to\nencode the meaning α relative to the average usage ui. This\nis equivalent to expanding the two-state Ising magnet into an\nns-state Potts model. A coding state emerges exactly at the\npoint when the order-parameter becomes non-zero, δeαi̸ = 0,\nwhen meanings and symbols become correlated. The coding/\nnon-coding transition takes place when the ﬁtness maximum at\nthe non-coding, symmetric state becomes unstable. By analysis\nof the curvature of the ﬁtness landscape H(e) [4], we ﬁnd that\nthe critical gain is\n\nκc =\n1\n2λ∗\nRλ∗\n\nC\n\n,\n(10)\n\nwhere λ∗\n\nC is the maximal eigenvalue of the normalized\ndistance, Cαω\n=\n(fαfω)1/2(P\n\nβ fβcβω + P\n\nγ fγcαγ −\nP\n\nβγ fβfγcβγ −cαω), and λ∗\n\nR is the second-largest eigen-\nvalue\nof\nthe\nweighted\nsquare\nof\nthe\nreader\nRij\n=\n(uiuj)1/2 P\n\nk(rikrkj/ P\n\nt utrtk).\nIn the case of 2-by-2 code (7), λ∗\n\nR = (1 −ǫ)2 and λ∗\n\nC =\nc0/2, which by substitution in (10) yield the critical value (9).\nIt is interesting to note that the eigenvalue λ∗\n\nR corresponds\nto the smoothest non-uniform eigenvector δe∗\n\nαi̸ = 0, which\nrepresents a coding state. This coding eigenvector is the ﬁrst-\nexcited state of the system, which measures the preference of\nmeanings to be encoded by speciﬁc symbols (see [2]–[6] and\nreferences therein).\n\nOur discussion so far assumed that the evolution of the code\nmore or less follows the track of the optimal code, e∗. How-\never, the coding system may get stuck at a metastable, sub-\noptimal state due to the ruggedness of the ﬁtness landscape.\nThere may exist, somewhere in the code ﬁtness landscape, a\nsuperior, global optimum. Nevertheless, reaching this optimum\nis vary hard and requires crossing deep ‘valleys’ or following\nvery intricate pathways. This system may exhibit slow, ‘glassy’\ndynamics. In this kind of almost frozen dynamics [19], the\nlocal landscape is much more important than the location of\nthe global optimum. In addition, other effects of population\ndynamics, such as mutations and genetic drift, may drive the\ncoding system towards suboptimal states. Mutations broaden\nthe population, creating a “quasi-species” with a reduced\neffective ﬁtness. Genetic drift delays the coding transition to\nhigher gains (for further details see [4]–[6]).\n\nV. THE TOPOLOGY OF THE SYMBOL SPACE AND THE\n\nCOLORING PROBLEM\n\nAs mentioned above, the reader r may be depicted in terms\nof a graph G(r, S), which represents the topology of the\nsymbol space S by drawing an edge between every pair of\n\nsymbols that are likely to be confused. The second-largest\neigenvalue of the reader squared, λ∗\n\nR, which corresponds to\nthe coding state, bears a special signiﬁcance: The reader\nr is related to the Laplacian of the symbol space ∆S via\n∆S = I −r, where I is the identity matrix [2]–[4]. Therefore,\nλ∗\n\nR corresponds to the second-smallest eigenvalue λ∗\n\n∆of the\nLaplacian, λ∗\n\nR = (1 −λ∗\n\n∆)2 (in the degenerate 2-by-2 code,\nthe second-smallest eigenvalue, λ∗\n\n∆= ǫ, is its only available\nexcited-state). The Laplacian operator appears naturally in the\ncoding problem since it is the operator that describes random\nwalk on the symbol graph G(r, S) via misreading events that\nmove the molecular reader along edges connecting confused\nsymbols. In fact, the eigenvalue λ∗\n\n∆is the slowest relaxation\ntime-scale of the system. The corresponding eigenvector δe∗\n\nαi\nis known to be the smoothest of all excited modes of the graph,\nin accord with the intuitive physical notion that the modes with\nthe lowest “energy” eigenvalues and frequencies are those of\nthe largest wave-lengths.\n\nIt follows from Courant’s theorem that the smooth, ﬁrst ex-\ncited mode δe∗\n\nαi divides the graph into two contiguous positive\nand negative regions [2], [3]. In the positive region, δe∗\n\nαi ≥0,\nthe symbols will tend to encode certain meanings, whereas in\nthe other region the chance to encode these meanings will be\nlower than the average, δe∗\n\nαi ≤0. Thus, δe∗\n\nαi partitions the\ngraph with minimal boundaries between regions of opposite\ntendency to encode certain meanings and the emergent code\nis smooth, in the sense that adjacent symbols tend to encode\nsimilar meanings. This arrangement minimizes the distortion\nD by decreasing the average distance c between meanings\nencoded by adjacent symbols. For example, if a coding system\nhas two possible meanings, say ‘sea’ and ‘land’, then it is\nclear that the distortion of an arrangement according to the\nlowest-excited mode, where there is one continent and one\nocean, is much smaller than the distortion of an intricate\narrangement with many islands, seas, peninsulas and bays.\nIndeed, in the case of the genetic code, all amino acids\nare encoded by synonymous codons arranged in contiguous\ndomains except serine that splits into two domains [1], [2]. Our\nmodel concludes that the genetic code is smooth because the\nlowest-excited modes at the transition are the smoothest non-\nuniform modes. Similar continuity is found in the transcription\nregulation network [10], [11].\n\nThe low modes partition the symbol graph G(r, S) into\ndomains, which may be likened to drawing borders between\ncountries on a map. We have found that the problem of\nmaximizing the ﬁtness of the code by optimizing this partition\nis related to another classical partition problem, the coloring\nproblem [2], [3], [6]. In the coloring problem, the goal is\nto calculate the minimal number of colors required to color\nan arbitrary map on a surface such that no two bordering\ncountries have the same color. This minimal number is termed\nthe “coloring number” of the surface and is determined by the\nsurface topology. It follows from our model that the topology\nof the code sets the coloring number as an upper limit to\nthe number of ﬁrst excited modes, and thus to the number of\nencoded meanings. The relation of the coloring problem to\n\nthe maximal number of ﬁrst excited modes has a geometrical\norigin which is discussed in detail in [2], [3]. For the genetic\ncode, the coloring number estimate is in range of 20 −25,\nin the neighborhood of the naturally occurring number. In the\ntranscription regulation network [11], the coloring number sets\nbounds that are close to the size of certain transcription factor\nfamilies.\n\nACKNOWLEDGMENT\n\nThe work was partially supported by the Minerva founda-\ntion, the Israel Science Foundation and the Clore Center.\n\nREFERENCES\n\n[1] F. Crick, “The origin of the genetic code.” J. Mol. Biol., vol. 38, no. 3,\n\npp. 367–79, 1968.\n[2] T. Tlusty, “A model for the emergence of the genetic code as a transition\n\nin a noisy information channel,” J. Theor. Biol., vol. 249, no. 2, pp. 331–\n342., 2007.\n[3] ——, “A relation between the multiplicity of the second eigenvalue of\n\na graph Laplacian, Courant’s nodal line theorem and the substantial\ndimension of tight polyhedral surfaces.” Elec J Linear Algebra, vol. 16,\npp. 315–324, 2007.\n[4] ——, “Rate-distortion scenario for the emergence and evolution of noisy\n\nmolecular codes,” Phys. Rev. Lett., vol. 100, no. 4, pp. 048 101–4, 2008.\n[5] ——, “A simple model for the evolution of molecular codes driven by\n\nthe interplay of accuracy, diversity and cost,” Physical Biology, vol. 5,\nno. 1, p. 016001, 2008.\n[6] ——, “Casting polymer nets to optimize noisy molecular codes,” Proc.\n\nNatl. Acad. Sci. U. S. A., vol. 105, no. 24, pp. 8238–8243, 2008.\n[7] Y. Savir and T. Tlusty, “Conformational proofreading: the impact of\n\nconformational changes on the speciﬁcity of molecular recognition,”\nPLoS ONE, vol. 2, p. e468, 2007.\n[8] ——, “Optimal design of a molecular recognizer: Molecular recognition\n\nas a Bayesian signal detection problem,” IEEE Journal of Selected Topics\nin Signal Processing, vol. 2, no. 3, pp. 390–399, 2008.\n[9] ——, “DNA extension induced by RecA during homologous recombina-\n\ntion as a possible conformational proofreading mechanism,” submitted.\n[10] G. Shinar, E. Dekel, T. Tlusty, and U. Alon, “Rules for biological\n\nregulation based on error minimization,” Proc. Natl. Acad. Sci. U. S.\nA., vol. 103, no. 11, pp. 3999–4004, 2006.\n[11] S. Itzkovitz, T. Tlusty, and U. Alon, “Coding limits on the number of\n\ntranscription factors,” BMC Genomics, vol. 7, no. 1, p. 239, 2006.\n[12] T. Berger, Rate distortion theory.\nNJ: Prentice-Hall, 1971.\n[13] S. P. Luttrell, “A Bayesian-analysis of self-organizing maps,” Neural\n\nComput., vol. 6, no. 5, pp. 767–794, 1994.\n[14] T. Graepel, M. Burger, and K. Obermayer, “Phase transitions in stochas-\n\ntic self-organizing maps,” Phys. Rev. E., vol. 56, no. 4, pp. 3876–3890,\n1997.\n[15] K. Rose, “Deterministic annealing for clustering, compression, clas-\n\nsiﬁcation, regression, and related optimization problems,” Proc IEEE,\nvol. 86, no. 11, pp. 2210–2239, 1998.\n[16] N. Tishby, F. Pereira, and W. Bialek, “The information bottleneck\n\nmethod,” in The 37-th Allerton Conf. on Communication, Control and\nComputing, 1999, pp. 368–377.\n[17] C. E. Shannon, “Coding theorems for a discrete source with a ﬁdelity\n\ncriterion,” in National Convention Record, vol. 7 (part 4), 1959, pp.\n142–163.\n[18] T. M. Cover and J. A. Thomas, Elements of information theory, 2nd ed.\n\nHoboken, NJ: Wiley-Interscience, 2006.\n[19] G. Sella and D. Ardell, “The coevolution of genes and genetic codes:\n\nCricks frozen accident revisited,” J. Mol. Evol., vol. 63, no. 3, pp. 297–\n313, 2006.",
+  "chunks": [
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        10.9,
+        187.9,
+        37.6,
+        549.0
+      ],
+      "text": "arXiv:1007.4471v1  [q-bio.BM]  26 Jul 2010"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        74.9,
+        53.1,
+        537.1,
+        112.9
+      ],
+      "text": "The physical language of molecular codes:\nA rate-distortion approach to the evolution and"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        156.8,
+        108.9,
+        455.1,
+        140.8
+      ],
+      "text": "emergence of biological codes"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        272.5,
+        158.3,
+        339.8,
+        171.7
+      ],
+      "text": "(Invited Paper)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        213.7,
+        189.5,
+        394.8,
+        216.3
+      ],
+      "text": "Tsvi Tlusty\nDepartment of Physics of Complex Systems"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        241.9,
+        215.3,
+        366.7,
+        228.6
+      ],
+      "text": "Weizmann Institute of Science"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        236.8,
+        227.7,
+        375.6,
+        253.4
+      ],
+      "text": "Rehovot, Israel 76100\nEmail: tsvi.tlusty@weizmann.ac.il"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        133.9,
+        271.5,
+        474.7,
+        296.7
+      ],
+      "text": "Submitted to the Workshop on Biological and Bio-Inspired Information Theory,\n43rd Annual Conference on Information Sciences and Systems, March 18-20, 2009"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract—The function of the organism hinges on the per-",
+      "bbox": [
+        49.0,
+        310.7,
+        300.2,
+        392.8
+      ],
+      "text": "Abstract—The function of the organism hinges on the per-\nformance of its information-processing networks, which convey\ninformation via molecular recognition. Many paths within these\nnetworks utilize molecular codebooks, such as the genetic code,\nto translate information written in one class of molecules into\nanother molecular “language” . The present paper examines the\nemergence and evolution of molecular codes in terms of rate-\ndistortion theory and reviews recent results of this approach."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract—The function of the organism hinges on the per-",
+      "bbox": [
+        49.0,
+        390.5,
+        300.1,
+        512.6
+      ],
+      "text": "We discuss how the biological problem of maximizing the\nﬁtness of an organism by optimizing its molecular coding ma-\nchinery is equivalent to the communication engineering problem\nof designing an optimal information channel. The ﬁtness of a\nmolecular code takes into account the interplay between the\nquality of the channel and the cost of resources which the\norganism needs to invest in its construction and maintenance. We\nanalyze the dynamics of a population of organisms that compete\naccording to the ﬁtness of their codes. The model suggests a\ngeneric mechanism for the emergence of molecular codes as a\nphase transition in an information channel. This mechanism is\nput into biological context and demonstrated in a simple example."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "Abstract—The function of the organism hinges on the per-",
+      "bbox": [
+        49.0,
+        522.2,
+        300.0,
+        546.5
+      ],
+      "text": "Index Terms—Molecular codes, rate-distortion theory, biolog-\nical information networks, molecular recognition."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        135.6,
+        553.3,
+        213.2,
+        566.6
+      ],
+      "text": "I. INTRODUCTION"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        569.6,
+        300.3,
+        726.3
+      ],
+      "text": "Molecules are the carriers of information in the living cell.\nMyriad ﬂuxes of molecular information are produced by the\ncell’s biochemical networks. Other information ﬂuxes enter\nthe cell from the outside environment. All this information\nis read, integrated and further processed by the circuitry of\nthe cell, which computes the cell’s response to this input.\nThis computation often includes the translation of molecular\ninformation written in one class of molecules into another\nclass of molecules. For example, genes written in the language\nof DNA are translated into the language of amino-acids.\nThe translation requires a molecular code, in this example,\nthe genetic code [1]. This paper presents and reviews an\ninformation-theoretic approach [2]–[6] (or equivalently, a sta-"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        309.6,
+        563.2,
+        334.7
+      ],
+      "text": "tistical mechanics approach) to the biological question: How\ndo molecular codes emerge and evolve?"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        336.4,
+        563.2,
+        481.2
+      ],
+      "text": "Constructing reliable coding machinery is a challenge to\nthe organism, since this machinery must rely on molecular\nrecognition interactions which take place in the noisy, crowded\nmilieu of the cell. The typical binding energies are not much\nlarger than the energy scale of thermal ﬂuctuations, kBT ,\nrendering molecular recognition inherently prone to noise.\nMoreover, each molecular recognizer needs to locate its correct\ntarget within many lookalikes, which further complicates the\ntask of recognition. On top of that, the construction of a code\ncosts the organism time and resources and the organism has\nto maneuver between the conﬂicting needs for low cost and\nhigh reliability."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        482.8,
+        563.3,
+        639.6
+      ],
+      "text": "To discuss how the interplay between quality and cost\ndetermines the ﬁtness of a molecular code, we describe the\ncode in terms of an information channel or a mapping, which\nrelates two sets of molecules via recognition interactions.\nOne may think of these two sets as molecular “symbols”\nand their possible “meanings”. Optimizing molecular codes\nis a multi-scale task: On the small scale, the accuracy of\neach recognition event must be maximized (for further details\nsee the conference paper by Y. Savir and [7]–[9]). On the\nlarge scale – which is in the focus of the present paper – a\nﬁtter molecular code should assign meanings to symbols in\na manner that reduces the impact of recognition errors, as\nmeasured by the distortion function."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        641.2,
+        563.3,
+        726.3
+      ],
+      "text": "The need to improve its error-resilience drives the coding\nmachinery to maximal accuracy. However, accurate recogni-\ntion also requires highly speciﬁc binding. We show that the\ncost of this chemical speciﬁcity is equivalent to the rate of\nthe molecular information channel, i.e. the mutual information\nbetween the symbols and their meanings. The overall ﬁtness\nof the code is a combination of the rate and the distortion."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        55.5,
+        300.4,
+        140.4
+      ],
+      "text": "As evolution varies the control parameter that measures the\nrelative signiﬁcance of the rate and the distortion components\nof the ﬁtness, the organism may reach a point where it becomes\nbeneﬁcial to invest resources in speciﬁcity in order to convey\ninformation through the channel. At this point – which is\nequivalent to a supercritical phase transition in a statistical\nmechanics system – a molecular code emerges."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        139.3,
+        300.2,
+        248.2
+      ],
+      "text": "The rest of this paper is organized as follows. In Section II,\nwe deﬁne the molecular information channel and the related\ncost, quality and ﬁtness functions are deﬁned in Section III.\nIn Section IV, we derive the critical point, which describes\nthe emergence of the molecular code. We examine a simple\nexample for this generic scenario and discuss it in several\nregimes of population dynamics. In Section V, we conclude\nby discussing the effect of topology of the symbol space on\nthe emergence of the code."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        60.8,
+        254.6,
+        288.1,
+        267.9
+      ],
+      "text": "II. MOLECULAR CODES AS INFORMATION CHANNELS"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        270.4,
+        300.3,
+        403.2
+      ],
+      "text": "Let us consider a molecular code as a mapping between two\nabstract chemical spaces that contain the two sets of molecules\nto be related by the code. One may refer to these sets as\nmolecular symbols and their respective meanings. Perhaps the\nbest known example is the genetic code [1], [2], in which\nthe symbols are the 64 codons and the meanings are the 20\namino-acids and the “stop” signal . A much larger molecular\ncoding system, with thousands of symbols and meanings, is\nthe transcription regulatory network. In this case, the DNA\nbinding sites are the symbols and their potential meanings are\nthe transcription factors that bind the sites [10], [11]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        402.1,
+        300.3,
+        558.8
+      ],
+      "text": "It is evident from the terminology of symbols and meanings\nthat the problem of optimizing the quality and cost of a\nmolecular code is actually a semantic problem: One has\nto assign meanings to symbols in an optimal manner that\nmaximizes quality while minimizing the cost. To discuss this\nsemantic problem, we consider a two-way information channel\nthat relates the symbols space S with its ns symbols, i, j, k...\nand the meanings space M with its nm meanings, α, β, γ...\n(Fig. 1). The channel is ‘two-way’ since it describes how\nmeanings are encoded and stored in memory as molecular\nsymbols (the M →S direction), and how the symbols are\nread and then decoded to reconstruct the meaning (the S →M\ndirection). For a simpliﬁed ‘one-way’ formulation see [5]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        557.6,
+        300.3,
+        663.3
+      ],
+      "text": "The information channel relies on error-prone molecular\nrecognition and is therefore modeled as a three-stage Markov\nchain of stochastic processes [12]–[16]: (i) The representation\nof meanings as symbols is described by the stochastic encoder\nmatrix e : M →S. The matrix element eαi is the probability\nthat a meaning α is encoded by a symbol i (each row obeys\nprobability conservation P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        629.3,
+        300.3,
+        715.7
+      ],
+      "text": "i eαi = 1). (ii) Next, the symbol is\nread. This process is described by the reader matrix r : S →S.\nThe matrix element rij is the probability to read the symbol\ni as j, which accounts for possible misreading errors. The\ndiagonal elements are the probabilities to correctly read the\nsymbols (P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        689.1,
+        300.3,
+        727.7
+      ],
+      "text": "i rij = 1). (iii) Finally, the read symbol is decoded\naccording to the decoder matrix d : S →M. The matrix\nelement djω is the probability that the symbol j is interpreted"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        423.8,
+        79.1,
+        473.0,
+        91.9
+      ],
+      "text": "encoder e i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        364.5,
+        104.0,
+        402.8,
+        113.9
+      ],
+      "text": "distortion"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        372.8,
+        113.0,
+        386.9,
+        123.7
+      ],
+      "text": "c !"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        513.6,
+        136.1,
+        516.3,
+        145.2
+      ],
+      "text": "j"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        351.0,
+        62.5,
+        546.4,
+        74.0
+      ],
+      "text": "M\nS"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        422.2,
+        135.4,
+        473.5,
+        148.1
+      ],
+      "text": "decoder dj!"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        495.1,
+        105.3,
+        534.4,
+        118.1
+      ],
+      "text": "reader rij"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        380.6,
+        78.5,
+        515.7,
+        87.6
+      ],
+      "text": "i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        378.4,
+        136.2,
+        385.5,
+        142.6
+      ],
+      "text": "!"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        176.5,
+        563.1,
+        285.8
+      ],
+      "text": "Fig. 1.\nMolecular codes as noisy information channels. A molecular code\nis a mapping that relates the space M of molecular “meanings”, α, β...ω\n(left), with the space S of molecular “symbols”, i, j, k... (right). The noisy\ncommunication channel is a three-stage Markov process (solid arrows), where\neach stage is described its own stochastic matrix (see text): (i) A meaning,\nsay α, is encoded as a symbol i by the encoder matrix eαi. (ii) The symbol\ni is read as j by the reader matrix rij. (iii) The symbol j is decoded as ω\nby the decoder matrix djω. The “distance” between the original meaning α\nand the reconstructed meaning ω is given by the matrix element cαω (dashed\narrow). The distortion D (1) is the average distance ⟨cαω⟩along all possible\npaths α →i →j →ω. The cost I (2) is the mutual information between\nM and S. The linear combination of D and I is the ﬁtness H (4)."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        311.9,
+        427.3,
+        338.4
+      ],
+      "text": "as carrying a meaning ω (P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        311.9,
+        563.3,
+        432.8
+      ],
+      "text": "ω djω = 1). The original meaning\nα passes the three stages of the channel and returns as a\nreconstructed meaning ω. The effect of errors in the channel\nis measured by the distance caω. Returning to the example of\nthe genetic code, the channel encodes amino-acids as DNA\ncodons. These codons are in turn read by the anti-codons of\nthe tRNA. At its other side, the tRNA is charged with an\namino-acid which is the decoded meaning at the output of\nthe channel. This decoded amino-acid is ligated to the protein\nwhich is being synthesized by the ribosome [1], [2]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        431.3,
+        563.6,
+        600.0
+      ],
+      "text": "The channel is deﬁned by the pair of stochastic maps, e\nand d. When the cost of constructing a coding machinery is\ntoo high, the relation between symbols and meanings is non-\nspeciﬁc. At this non-coding state, any molecular meaning is\nequally likely to be encoded by any of the available symbols\nand the encoder matrix therefore does not depend on the\nmeaning, eαi = ui. Similarly, the decoder matrix at the non-\ncoding state does not depend on the symbol djω = fω, where\nfω is the demand for the meaning ω, which accounts for the\npossibility that certain meanings are used more frequently than\nothers. As will be discussed below, a code emerges when the\nmatrices e and d become non-uniform. The non-uniformity\nsigniﬁes preference for binding between certain molecular\nsymbols and meanings."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        349.9,
+        605.0,
+        525.1,
+        618.3
+      ],
+      "text": "III. THE FITNESS OF MOLECULAR CODES"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        620.0,
+        563.2,
+        657.2
+      ],
+      "text": "After we deﬁned molecular codes in terms of noisy informa-\ntion channels, we derive the quality and cost of these channels\nand use them to construct the ﬁtness of the code."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        663.1,
+        519.6,
+        675.3
+      ],
+      "text": "A. The distortion measures the quality of the code"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        677.1,
+        563.3,
+        726.3
+      ],
+      "text": "A natural way to estimate the quality of a molecular code\nis by examining how well the meaning that is reconstructed\nat its output preserves the original meanings at the input of\nthe channel. This is measured by the distortion function D"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        55.5,
+        300.3,
+        152.4
+      ],
+      "text": "[12], [17], [18], which is the average distance ⟨cαω⟩along all\npossible paths between original and reconstructed meanings\n( [2], [4] and references therein). Each of the possible paths\nα →i →j →ω is weighted by its probability, Pαijω, which\nis the product of the relevant entries in the encoder, reader and\ndecoder matrices and the demand fα for the original meaning,\nPαijω = fαeαirijdjωcαω. The resulting distortion function is\nthe trace,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.2,
+        160.4,
+        113.6,
+        171.1
+      ],
+      "text": "D = ⟨cαω⟩="
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        121.0,
+        158.0,
+        135.3,
+        181.9
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        116.4,
+        174.3,
+        139.8,
+        181.3
+      ],
+      "text": "α,i,j,ω"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        141.6,
+        160.4,
+        191.3,
+        171.8
+      ],
+      "text": "Pαijωcαω ="
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        198.7,
+        158.0,
+        213.1,
+        181.9
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        194.0,
+        174.3,
+        217.4,
+        181.3
+      ],
+      "text": "α,i,j,ω"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        219.4,
+        160.4,
+        290.8,
+        171.8
+      ],
+      "text": "fαeαirijdjωcαω ."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        178.3,
+        300.2,
+        323.0
+      ],
+      "text": "(1)\nThe reader matrix r determines the topology of the symbols\nspace S. It implies some notion of proximity which may be\nrepresented as a graph G(r, S) whose nodes are the symbols\nand edges connect symbols that are likely to be confused, i.e.,\nhave a signiﬁcant rij value [2], [3]. Similarly, the distance\nmatrix cαω represents the topology of the meaning space M.\nIn the case of the genetic code, for example, the reader tends\nto confuse similar codons that differ by one base only. In\nthe meanings space, close-by amino-acids are those that have\nsimilar chemical characteristics, such as polarity or size. Both\ntopologies affect the distortion function (1)."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        321.4,
+        300.4,
+        454.4
+      ],
+      "text": "An “ideal” perfect reader, rij = δij, would enable the\n“organism” to decode as many meanings as there are available\nsymbols, since there is no chance to confuse between symbols.\nHowever, for a realistic reader, which is imperfect due to the\ninherent recognition noise, it is preferable to decode fewer\nmeanings and thereby minimize the effect of misreading.\nMoreover, the distortion function drives the preferable codes\nto be smooth, in the sense that symbols that are likely to\nbe confused encode similar meanings. In other words, the\nmappings e : M →S and d : S →M tend to be continuous\n[2]–[6], [10], [11]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        460.1,
+        222.1,
+        472.3
+      ],
+      "text": "B. The rate measures the cost of the code"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        473.9,
+        300.5,
+        654.6
+      ],
+      "text": "Molecular codes utilize physicochemical binding interac-\ntions to relate symbols and meanings. The encoder and de-\ncoder matrices are, in fact, the binding probabilities between\nmolecules from M and S. A coding system with high binding\nspeciﬁcity can accurately read symbols and thereby reduce\nthe chance of assigning the wrong meaning due to misreading\nerrors. It is evident, however, that highly speciﬁc binding also\ncosts higher binding energy, which in general necessitates\nlarger binding-sites. The cost of replicating, transcribing and\ntranslating the gene segment that encodes the binding site and\nthe cost of keeping this segment free of mutations, are all\nexpected to be roughly proportional to the binding site size.\nA reasonable estimate for the cost of the code is therefore the\naverage size of the binding sites, which is roughly proportional\nto the average binding energy."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        653.2,
+        300.3,
+        726.3
+      ],
+      "text": "To estimate the cost, we extract the average binding energy\nfrom the encoder matrix e. The matrix element eαi is the\nprobability that the molecule carrying the meaning α binds\nthe molecular symbol i. For example, in the transcription\nregulatory network, α may be one of the transcription factors\nand i is a prospective DNA binding site where α may bind."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        55.5,
+        563.2,
+        140.4
+      ],
+      "text": "If the binding and unbinding events are fast, they obey the\nBoltzmann equilibrium distribution, eαi ∼exp εαi, where the\nbinding energy εαi is measured in kBT units. It follows that\nthe binding energy εαi scales like the logarithm of the binding\nprobability, εαi ∼ln eαi. As a result, the average size of the\nbinding site, and therefore the cost I of the molecular code, are\nproportional to the average logarithm of the encoder matrix,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        350.4,
+        150.6,
+        373.3,
+        160.5
+      ],
+      "text": "I\n="
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        383.3,
+        148.2,
+        397.7,
+        172.1
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        385.3,
+        164.6,
+        395.7,
+        171.5
+      ],
+      "text": "α,i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        399.4,
+        143.8,
+        448.5,
+        162.0
+      ],
+      "text": "fαeαi ln eαi"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        437.9,
+        157.4,
+        446.5,
+        168.1
+      ],
+      "text": "ui"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        365.5,
+        178.2,
+        373.3,
+        188.1
+      ],
+      "text": "="
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        383.3,
+        175.8,
+        397.7,
+        199.7
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        385.3,
+        192.2,
+        395.7,
+        199.1
+      ],
+      "text": "α,i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        399.4,
+        175.1,
+        563.1,
+        189.6
+      ],
+      "text": "fαeαi(εαi −¯εi) = ⟨εαi −¯εi⟩.\n(2)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        203.9,
+        456.6,
+        237.9
+      ],
+      "text": "The reference energies, ¯εi = ln P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        203.9,
+        563.1,
+        242.3
+      ],
+      "text": "β fβ exp εβi, and the nor-\nmalization of eαi by ui ensure that the cost vanishes when the\nbinding is non-speciﬁc at the non-coding state, eαi = ui."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        239.9,
+        563.2,
+        360.8
+      ],
+      "text": "The cost (2) is nothing else than the mutual information\nbetween the symbols and the meanings, which is the entropy\nreduction due to the symbol-meaning correlation in the en-\ncoder. This is a common measure for the cost of a coding\nsystem, which measures the average number of bits required\nto encode one meaning, i.e., the rate of information passing\nthrough the channel. In principle, one would need to consider\nalso the bit rate of the decoder, d. However, the optimal\nencoder and decoder are related through the Bayes’ theorem\n(see [4] and references therein),"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        367.7,
+        369.9,
+        381.5,
+        380.6
+      ],
+      "text": "djω"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        384.0,
+        367.5,
+        398.4,
+        391.4
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        386.2,
+        384.2,
+        396.3,
+        391.1
+      ],
+      "text": "β,i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        400.1,
+        369.9,
+        457.9,
+        381.3
+      ],
+      "text": "fβeβirij = fω"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        460.2,
+        367.5,
+        474.6,
+        391.4
+      ],
+      "text": "X"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        466.1,
+        383.9,
+        468.9,
+        390.9
+      ],
+      "text": "i"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        476.3,
+        366.9,
+        563.1,
+        381.3
+      ],
+      "text": "eωirij .\n(3)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        395.2,
+        563.2,
+        468.3
+      ],
+      "text": "Relation (3) expresses the intuitive notion that if the encoded\nmeaning ω is likely to be read as the symbol j then the symbol\nj tends to be decoded as ω. It also implies that, in practice,\nit is enough to specify only one of the encoder and decoder\nmatrices in order to characterize the coding machinery of an\norganism."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        475.7,
+        493.7,
+        487.9
+      ],
+      "text": "C. The ﬁtness is a rate-distortion functional"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        490.1,
+        563.2,
+        551.2
+      ],
+      "text": "To optimize the molecular coding apparatus, its two de-\nterminants, the cost I and distortion D must be balanced.\nFor the sake of simplicity, we express this interplay as the\nmaximization of an overall code ﬁtness, which is their linear\ncombination"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        398.2,
+        550.4,
+        563.1,
+        563.7
+      ],
+      "text": "H = −D −κ−1I .\n(4)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        569.6,
+        563.3,
+        726.3
+      ],
+      "text": "The minus signs reﬂect the fact that while I and D need to be\nminimized, the overall ﬁtness H is driven by evolution towards\nmaxima. The coefﬁcient κ = −∂I/∂D is the gain, which\nmeasures the bits of information required to decrease the\ndistortion. The gain κ is expected to increase with the richness\nof the environment and the complexity the organism: A more\ncomplicated environment transmits more signals which require\nheavier computation of the cell’s response to these signals.\nSimilarly, the circuitry of a complex organism requires higher\nﬂuxes of information transfer. It is therefore beneﬁcial for this\norganism to pay a larger cost to improve the quality of its code\nand thereby reduce the distortion D, since it gains more from\nsuch an improvement."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        111.5,
+        210.2,
+        279.5,
+        227.4
+      ],
+      "text": "10\n0\n10\n1\n0"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        103.8,
+        180.2,
+        116.7,
+        187.1
+      ],
+      "text": "0.2"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        103.8,
+        150.2,
+        116.7,
+        157.0
+      ],
+      "text": "0.4"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        103.8,
+        120.2,
+        116.7,
+        127.0
+      ],
+      "text": "0.6"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        103.8,
+        90.1,
+        116.7,
+        97.0
+      ],
+      "text": "0.8"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        111.5,
+        60.1,
+        116.7,
+        67.0
+      ],
+      "text": "1"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        185.5,
+        230.0,
+        205.2,
+        243.8
+      ],
+      "text": "/ c"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        225.5,
+        166.2,
+        233.6,
+        173.5
+      ],
+      "text": "H"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        225.1,
+        67.8,
+        237.2,
+        78.9
+      ],
+      "text": "|!|"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        226.5,
+        114.9,
+        230.2,
+        122.3
+      ],
+      "text": "I"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        225.1,
+        197.9,
+        233.1,
+        205.3
+      ],
+      "text": "D"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        259.7,
+        299.9,
+        289.2
+      ],
+      "text": "Fig. 2.\nA simple 2x2 molecular code.\nThe code maps two meanings,\nM = {α, ω}, to two symbols, S = {i, j}. The demand for the two meanings\nis symmetric fα = fω = 1"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        277.8,
+        300.1,
+        405.8
+      ],
+      "text": "2. By probability conservation and symmetry, the\nencoder has only one degree of freedom and the order parameter ψ is one-\ndimensional (6). The distance is speciﬁed by the parameter c0, the penalty\nfor confusing meanings, whereas the reading matrix r is speciﬁed by ǫ/2, the\naverage misreading probability. The evolution of the 2-by-2 code is graphed\nas a function of the normalized gain κ/κc: Plotted are the cost I (blue),\nthe distortion D (green), given by (7). Also plotted are the ﬁtness H =\n−D −κ−1I (red), which is shifted by c0/2, and the order-parameter ψ\n(black). At low gain (left) the system is in the non-coding state of uncorrelated\nsymbols and meanings (ψ = 0). When κ increases above a critical value\nκc = [c0(1−ǫ)2]−1, the system undergoes a second-order coding transition.\nFollowing the coding transition the cost I increases, but this is compensated\nby the decreasing distortion D, and thus the overall ﬁtness H increases. The\nparameters are ǫ = 1/5, c0 = 1, which yield κc = 25/16 (9)."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        433.0,
+        300.4,
+        649.6
+      ],
+      "text": "Since the cost or the rate is (up to a factor) the entropy loss\ndue to coding, the conjugate parameter κ−1 is equivalent to a\ntemperature. The distortion D is equivalent to an interaction\nenergy. The combination of rate and distortion is the ﬁtness\nfunction H, a “free energy” which the organism tries to\nmaximize by optimizing the channel parameters [2]–[6], [12],\n[17]. High “temperatures” or small gains indicate a rising cost\nof binding sites, which drives the encoder and the decoder\nto homogeneity by reducing the speciﬁcity of the underlying\nbinding interactions. At the other extreme, high gains or low\n“temperatures” drive the coding matrices to a non-random\ninhomogeneous state. The optimal code e∗(and d∗), the\none which maximizes the ﬁtness H, is a function of three\ndeterminants: the reading matrix r, the distance c, and the\ngain κ. Below we discuss how a molecular code evolves as\nthese determinants are varied. In particular, we show that a\nmolecular code emerges at a critical transition in the noisy\ninformation channel."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        50.5,
+        656.8,
+        298.5,
+        670.1
+      ],
+      "text": "IV. POPULATION DYNAMICS IN THE CODE SPACE AND THE"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        97.6,
+        670.9,
+        251.4,
+        681.6
+      ],
+      "text": "EMERGENCE OF MOLECULAR CODES"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        686.2,
+        126.0,
+        698.3
+      ],
+      "text": "A. The code space"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        701.0,
+        300.3,
+        726.3
+      ],
+      "text": "To examine the response of a coding system to changes\nin the control parameters, r, c and κ, let us consider a"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        55.5,
+        563.3,
+        232.9
+      ],
+      "text": "population of “organisms”, i.e., self-replicating information\nprocessors that utilize coding systems. The organisms live in\nan environment where they compete according to the ﬁtness\nof their codes. The code of each organism is speciﬁed by\nits encoder e and decoder d matrices. However, as discussed\nabove, due to Bayes’ theorem it sufﬁces to specify only one of\nthe matrices, say e. One may therefore describe the evolution\nof this population as the motion of points in a code space\nwhich is spanned by all possible encoders, 0 ≤eαi ≤1.\nThis space is an nm × ns-dimensional unit hypercube. Each\naxis of the cube corresponds to one entry of the encoder\neαi. In fact, since the every row α of the encoder satisﬁes\nprobability conservation, P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        198.9,
+        563.2,
+        272.0
+      ],
+      "text": "i eαi = 1, the effective dimension\nis reduced to nm × (ns −1). Each organism is represented by\na point in the cube at a location that corresponds to its code.\nThe population is represented by the probability density (or\nthe number density) Ψ(eαi), which is the probability that a\nrandomly picked organism has a given code."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        277.7,
+        396.8,
+        289.9
+      ],
+      "text": "B. The optimal code"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        291.7,
+        563.3,
+        376.7
+      ],
+      "text": "For the sake of simplicity, we ﬁrst examine large populations\nwith negligible mutation rate. Such populations peak very\nsharply around an optimal code e∗and can therefore be\napproximated by a delta distribution Ψ ∼δ(e −e∗). The\ndynamics in this regime may be described by the motion of the\noptimum e∗in response to changes in the system parameters,\nr, c and κ."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        375.2,
+        563.1,
+        445.1
+      ],
+      "text": "The optimal code maximizes the overall ﬁtness H (4). To\ncalculate the corresponding encoder e∗, one augments H with\nLagrange multipliers to ensure that the nm probability conser-\nvation relations are satisﬁed, HT = H + P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        492.2,
+        414.1,
+        510.7,
+        427.1
+      ],
+      "text": "α µα"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        512.9,
+        413.7,
+        523.4,
+        437.6
+      ],
+      "text": "P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        411.1,
+        563.4,
+        449.4
+      ],
+      "text": "i eαi. The\noptimal encoder code-matrix e∗is located at the extremum,\n∂HT /∂eαi = 0 , which leads to [4]"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        380.8,
+        459.4,
+        389.5,
+        470.9
+      ],
+      "text": "e∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        385.4,
+        454.2,
+        479.8,
+        491.3
+      ],
+      "text": "αi =\nui exp (−κΩαi)\nP"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        411.7,
+        478.7,
+        415.0,
+        485.7
+      ],
+      "text": "j"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        420.6,
+        457.9,
+        563.1,
+        479.1
+      ],
+      "text": "uj exp (−κΩαj) .\n(5)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        488.8,
+        563.0,
+        527.4
+      ],
+      "text": "This is a Boltzmann partition with effective “energies” Ωαi =\nP"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        322.4,
+        503.5,
+        410.5,
+        527.4
+      ],
+      "text": "j,ω rijdjω(2cαω −P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        500.8,
+        563.1,
+        538.0
+      ],
+      "text": "γ djγcγω) and a “temperature” κ−1.\nOrganisms with lower κ are “hotter” and their codes are\nnoisier."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        536.6,
+        563.2,
+        621.6
+      ],
+      "text": "Since both sides of (5) depend on the code matrix e∗,\nthrough (3) and the deﬁnition of the Ω-s, it deﬁnes a self-\nconsistency relation for e∗, which in general requires an\niterative numerical solution [4], [6], [18]. At low gains, when\nit is essential for the organism to minimize the cost I, the\noptimal code given by the solution of (5) is completely non-\nspeciﬁc, e∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        608.3,
+        563.3,
+        681.4
+      ],
+      "text": "αi = ui. At this non-coding state I vanishes (2)\nsince the encoder conveys no information about the meanings\n(it is α-independent). As we show below, when the gain κ\nincreases, the code may remain non-speciﬁc for some range\nof κ. Then, when it surpasses a certain critical value, κc, the\ncode undergoes a “coding transition” when it becomes speciﬁc."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        687.1,
+        402.0,
+        699.3
+      ],
+      "text": "C. A simple 2x2 code"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        701.0,
+        563.0,
+        726.3
+      ],
+      "text": "To demonstrate the coding transition, we examine the sim-\nplest non-trivial example of a coding system that maps two"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        55.5,
+        300.2,
+        164.4
+      ],
+      "text": "meanings, M = {α, ω}, to two symbols, S = {i, j} (Fig.\n2). We assume that the demands for α and ω are equal\nfα = fω =\n1\n2, from which it follows that the usage of\nsymbols is also symmetric, ui = uj =\n1\n2. The encoder e\nhas four entries and is constrained to a 2D unit square by the\ntwo conservation relations, eαi + eαj = eωi + eωj = 1. The\nsymmetry of the setting implies that the distance c, the reading\nr, and the encoder e, are all 2-by-2 matrices determined by a\nsingle degree of freedom,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        84.0,
+        177.4,
+        99.3,
+        187.4
+      ],
+      "text": "r ="
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        102.1,
+        169.9,
+        131.8,
+        194.4
+      ],
+      "text": "\u00121 −1"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        119.2,
+        169.9,
+        174.6,
+        194.4
+      ],
+      "text": "2ǫ\n1\n2ǫ\n1\n2ǫ\n1 −1\n2ǫ"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        174.5,
+        170.5,
+        181.8,
+        194.4
+      ],
+      "text": "\u0013"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        183.5,
+        177.4,
+        223.8,
+        187.4
+      ],
+      "text": ",\nc = c0"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        226.0,
+        170.5,
+        253.1,
+        194.4
+      ],
+      "text": "\u00120\n1\n1\n0"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        253.2,
+        170.5,
+        260.5,
+        194.4
+      ],
+      "text": "\u0013"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        262.2,
+        177.4,
+        265.0,
+        187.4
+      ],
+      "text": ","
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        110.8,
+        205.0,
+        158.3,
+        218.3
+      ],
+      "text": "and\ne = 1"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        154.3,
+        213.9,
+        158.3,
+        219.0
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        161.2,
+        201.1,
+        226.1,
+        225.0
+      ],
+      "text": "\u00121 + ψ\n1 −ψ\n1 −ψ\n1 + ψ"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        226.4,
+        201.1,
+        233.8,
+        225.0
+      ],
+      "text": "\u0013"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        235.4,
+        205.0,
+        300.1,
+        218.3
+      ],
+      "text": ",\n(6)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        227.8,
+        300.4,
+        278.1
+      ],
+      "text": "The parameter c0 measures the average penalty of replacing α\nby ω or ω by α and ǫ/2 is the average misreading probability.\nThe deviation of the encoder from the uniform non-coding\nstate eαi = 1"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        263.7,
+        300.1,
+        301.0
+      ],
+      "text": "2 is measured by the order parameter, −1 ≤ψ ≤\n1. From (3) we ﬁnd the decoder d and substitution in (1-2)\nyields the distortion and the cost,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        66.1,
+        307.9,
+        123.2,
+        332.1
+      ],
+      "text": "D\n=\n1\n2c0\n\u0002"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        69.5,
+        306.3,
+        300.1,
+        337.7
+      ],
+      "text": "1 −(1 −ǫ)2ψ2\u0003\nand\nI\n=\n1\n2 [(1 + ψ) ln(1 + ψ) + (1 −ψ) ln(1 −ψ)] . (7)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        339.8,
+        300.4,
+        520.5
+      ],
+      "text": "Interestingly, the resulting ﬁtness H = −D −κ−1I is\ncompletely analogous, up to a minus sign, to the free energy of\na mean-ﬁeld Ising magnet. The distortion D corresponds to the\nspin-spin interaction energy, whereas the cost I corresponds\nto the entropy of the magnet. Within this analogy, the gain\nκ is the inverse temperature and the magnetic interaction\nstrength J is J = c0(1 −ǫ)2. Just like in the magnet, one can\nincrease the order and the correlation in the coding system\nby raising the interaction strength J – via increasing c0, or by\ndecreasing the error probability ǫ. Given the coding system\nparameters, c0, ǫ, and κ, one may locate the order-parameter\nψ∗which maximizes H and determines the optimal code e∗.\nThe optimum may be found by calculating the extremum,\n∂H/∂ψ = 0, or directly from (5), which yield the familiar\nself-consistency equation of the Ising magnet"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        113.5,
+        527.2,
+        158.2,
+        538.8
+      ],
+      "text": "ψ∗= tanh"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        159.8,
+        527.7,
+        164.0,
+        551.6
+      ],
+      "text": "\u0002"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        164.0,
+        527.1,
+        227.5,
+        551.6
+      ],
+      "text": "κc0(1 −ǫ)2ψ∗\u0003"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        232.7,
+        525.8,
+        300.1,
+        539.1
+      ],
+      "text": ".\n(8)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        544.3,
+        300.1,
+        593.4
+      ],
+      "text": "As in the Ising model, it follows from the solution of (8)\nthat the code remains in the random non-coding state, ψ∗= 0,\nas long as the gain κ is below a critical value κc, which is\nequal to the inverse interaction strength,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        115.3,
+        597.7,
+        300.1,
+        613.2
+      ],
+      "text": "κc = J−1 = [c0(1 −ǫ)2]−1 .\n(9)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        616.8,
+        300.3,
+        726.3
+      ],
+      "text": "At κc, a coding state, ψ∗̸ = 0, emerges at a continuous,\nsecond-order coding transition. Relation (9) indicates three\npossible pathways to approach the coding transition: (i) im-\nproving the reading accuracy (smaller ǫ), for example by\nincreasing the size of the speciﬁc binding sites (ii) increasing\nthe penalty c0 of encoding a wrong meaning, and (iii) lowering\nthe importance of cost, by increasing the gain κ. The ﬁrst\ntwo pathways are equivalent to strengthening the magnetic\ninteraction while the third one is analogous to lowering the"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        55.5,
+        563.1,
+        80.7
+      ],
+      "text": "“temperature”, κ−1. A biological example for a possible 2-\nby-2 molecular code is discussed in [5]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        87.4,
+        446.7,
+        99.5
+      ],
+      "text": "D. The critical coding transition"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        101.6,
+        563.3,
+        282.3
+      ],
+      "text": "The notion of a coding transition, demonstrated above in\nthe simple 2-by-2 code, can be generalized to larger coding\nsystems. To locate the coding transition, one examines the\nstability of the non-coding state, eαi = ui, with respect to\nsmall variations of the encoder δeαi = eαi −ui. The order\nparameter δeαi reﬂects the preference of the symbol i to\nencode the meaning α relative to the average usage ui. This\nis equivalent to expanding the two-state Ising magnet into an\nns-state Potts model. A coding state emerges exactly at the\npoint when the order-parameter becomes non-zero, δeαi̸ = 0,\nwhen meanings and symbols become correlated. The coding/\nnon-coding transition takes place when the ﬁtness maximum at\nthe non-coding, symmetric state becomes unstable. By analysis\nof the curvature of the ﬁtness landscape H(e) [4], we ﬁnd that\nthe critical gain is"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        406.7,
+        280.8,
+        458.2,
+        306.4
+      ],
+      "text": "κc =\n1\n2λ∗\nRλ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        454.1,
+        299.4,
+        459.8,
+        306.4
+      ],
+      "text": "C"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        465.5,
+        284.5,
+        563.2,
+        297.8
+      ],
+      "text": ",\n(10)"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        308.0,
+        352.8,
+        321.3
+      ],
+      "text": "where λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        308.0,
+        563.2,
+        346.5
+      ],
+      "text": "C is the maximal eigenvalue of the normalized\ndistance, Cαω\n=\n(fαfω)1/2(P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        457.4,
+        322.6,
+        518.6,
+        354.0
+      ],
+      "text": "β fβcβω + P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        323.0,
+        563.0,
+        358.4
+      ],
+      "text": "γ fγcαγ −\nP"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        322.4,
+        332.0,
+        439.2,
+        347.9
+      ],
+      "text": "βγ fβfγcβγ −cαω), and λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        332.0,
+        563.1,
+        386.3
+      ],
+      "text": "R is the second-largest eigen-\nvalue\nof\nthe\nweighted\nsquare\nof\nthe\nreader\nRij\n=\n(uiuj)1/2 P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        363.4,
+        358.5,
+        414.7,
+        389.9
+      ],
+      "text": "k(rikrkj/ P"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        322.0,
+        355.9,
+        465.0,
+        381.2
+      ],
+      "text": "t utrtk).\nIn the case of 2-by-2 code (7), λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        460.9,
+        364.3,
+        548.9,
+        383.6
+      ],
+      "text": "R = (1 −ǫ)2 and λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        370.9,
+        563.1,
+        405.0
+      ],
+      "text": "C =\nc0/2, which by substitution in (10) yield the critical value (9).\nIt is interesting to note that the eigenvalue λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        391.7,
+        563.4,
+        417.6
+      ],
+      "text": "R corresponds\nto the smoothest non-uniform eigenvector δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        403.7,
+        563.1,
+        464.8
+      ],
+      "text": "αi̸ = 0, which\nrepresents a coding state. This coding eigenvector is the ﬁrst-\nexcited state of the system, which measures the preference of\nmeanings to be encoded by speciﬁc symbols (see [2]–[6] and\nreferences therein)."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        463.5,
+        563.3,
+        656.1
+      ],
+      "text": "Our discussion so far assumed that the evolution of the code\nmore or less follows the track of the optimal code, e∗. How-\never, the coding system may get stuck at a metastable, sub-\noptimal state due to the ruggedness of the ﬁtness landscape.\nThere may exist, somewhere in the code ﬁtness landscape, a\nsuperior, global optimum. Nevertheless, reaching this optimum\nis vary hard and requires crossing deep ‘valleys’ or following\nvery intricate pathways. This system may exhibit slow, ‘glassy’\ndynamics. In this kind of almost frozen dynamics [19], the\nlocal landscape is much more important than the location of\nthe global optimum. In addition, other effects of population\ndynamics, such as mutations and genetic drift, may drive the\ncoding system towards suboptimal states. Mutations broaden\nthe population, creating a “quasi-species” with a reduced\neffective ﬁtness. Genetic drift delays the coding transition to\nhigher gains (for further details see [4]–[6])."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        326.3,
+        661.9,
+        548.7,
+        675.2
+      ],
+      "text": "V. THE TOPOLOGY OF THE SYMBOL SPACE AND THE"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        393.6,
+        675.8,
+        481.3,
+        686.5
+      ],
+      "text": "COLORING PROBLEM"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        689.1,
+        563.1,
+        726.3
+      ],
+      "text": "As mentioned above, the reader r may be depicted in terms\nof a graph G(r, S), which represents the topology of the\nsymbol space S by drawing an edge between every pair of"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        55.5,
+        300.4,
+        80.7
+      ],
+      "text": "symbols that are likely to be confused. The second-largest\neigenvalue of the reader squared, λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        67.4,
+        300.3,
+        128.3
+      ],
+      "text": "R, which corresponds to\nthe coding state, bears a special signiﬁcance: The reader\nr is related to the Laplacian of the symbol space ∆S via\n∆S = I −r, where I is the identity matrix [2]–[4]. Therefore,\nλ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        54.7,
+        115.3,
+        268.7,
+        131.3
+      ],
+      "text": "R corresponds to the second-smallest eigenvalue λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        115.3,
+        300.1,
+        140.4
+      ],
+      "text": "∆of the\nLaplacian, λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        100.6,
+        129.1,
+        154.3,
+        142.9
+      ],
+      "text": "R = (1 −λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        123.5,
+        300.2,
+        152.4
+      ],
+      "text": "∆)2 (in the degenerate 2-by-2 code,\nthe second-smallest eigenvalue, λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        139.1,
+        300.3,
+        212.2
+      ],
+      "text": "∆= ǫ, is its only available\nexcited-state). The Laplacian operator appears naturally in the\ncoding problem since it is the operator that describes random\nwalk on the symbol graph G(r, S) via misreading events that\nmove the molecular reader along edges connecting confused\nsymbols. In fact, the eigenvalue λ∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        198.9,
+        300.2,
+        224.2
+      ],
+      "text": "∆is the slowest relaxation\ntime-scale of the system. The corresponding eigenvector δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        218.7,
+        300.2,
+        272.0
+      ],
+      "text": "αi\nis known to be the smoothest of all excited modes of the graph,\nin accord with the intuitive physical notion that the modes with\nthe lowest “energy” eigenvalues and frequencies are those of\nthe largest wave-lengths."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        270.7,
+        300.1,
+        296.0
+      ],
+      "text": "It follows from Courant’s theorem that the smooth, ﬁrst ex-\ncited mode δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        282.7,
+        300.2,
+        307.8
+      ],
+      "text": "αi divides the graph into two contiguous positive\nand negative regions [2], [3]. In the positive region, δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        294.5,
+        300.1,
+        343.7
+      ],
+      "text": "αi ≥0,\nthe symbols will tend to encode certain meanings, whereas in\nthe other region the chance to encode these meanings will be\nlower than the average, δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        160.4,
+        330.4,
+        237.2,
+        346.0
+      ],
+      "text": "αi ≤0. Thus, δe∗"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        330.4,
+        300.4,
+        558.9
+      ],
+      "text": "αi partitions the\ngraph with minimal boundaries between regions of opposite\ntendency to encode certain meanings and the emergent code\nis smooth, in the sense that adjacent symbols tend to encode\nsimilar meanings. This arrangement minimizes the distortion\nD by decreasing the average distance c between meanings\nencoded by adjacent symbols. For example, if a coding system\nhas two possible meanings, say ‘sea’ and ‘land’, then it is\nclear that the distortion of an arrangement according to the\nlowest-excited mode, where there is one continent and one\nocean, is much smaller than the distortion of an intricate\narrangement with many islands, seas, peninsulas and bays.\nIndeed, in the case of the genetic code, all amino acids\nare encoded by synonymous codons arranged in contiguous\ndomains except serine that splits into two domains [1], [2]. Our\nmodel concludes that the genetic code is smooth because the\nlowest-excited modes at the transition are the smoothest non-\nuniform modes. Similar continuity is found in the transcription\nregulation network [10], [11]."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        557.6,
+        300.3,
+        726.3
+      ],
+      "text": "The low modes partition the symbol graph G(r, S) into\ndomains, which may be likened to drawing borders between\ncountries on a map. We have found that the problem of\nmaximizing the ﬁtness of the code by optimizing this partition\nis related to another classical partition problem, the coloring\nproblem [2], [3], [6]. In the coloring problem, the goal is\nto calculate the minimal number of colors required to color\nan arbitrary map on a surface such that no two bordering\ncountries have the same color. This minimal number is termed\nthe “coloring number” of the surface and is determined by the\nsurface topology. It follows from our model that the topology\nof the code sets the coloring number as an upper limit to\nthe number of ﬁrst excited modes, and thus to the number of\nencoded meanings. The relation of the coloring problem to"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        55.5,
+        563.3,
+        140.4
+      ],
+      "text": "the maximal number of ﬁrst excited modes has a geometrical\norigin which is discussed in detail in [2], [3]. For the genetic\ncode, the coloring number estimate is in range of 20 −25,\nin the neighborhood of the naturally occurring number. In the\ntranscription regulation network [11], the coloring number sets\nbounds that are close to the size of certain transcription factor\nfamilies."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        394.1,
+        145.9,
+        481.0,
+        159.2
+      ],
+      "text": "ACKNOWLEDGMENT"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        161.0,
+        563.4,
+        186.2
+      ],
+      "text": "The work was partially supported by the Minerva founda-\ntion, the Israel Science Foundation and the Clore Center."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        409.6,
+        191.6,
+        465.4,
+        204.9
+      ],
+      "text": "REFERENCES"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        208.4,
+        563.0,
+        219.1
+      ],
+      "text": "[1] F. Crick, “The origin of the genetic code.” J. Mol. Biol., vol. 38, no. 3,"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        217.4,
+        562.7,
+        237.1
+      ],
+      "text": "pp. 367–79, 1968.\n[2] T. Tlusty, “A model for the emergence of the genetic code as a transition"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        235.4,
+        563.1,
+        264.0
+      ],
+      "text": "in a noisy information channel,” J. Theor. Biol., vol. 249, no. 2, pp. 331–\n342., 2007.\n[3] ——, “A relation between the multiplicity of the second eigenvalue of"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        262.3,
+        563.0,
+        299.8
+      ],
+      "text": "a graph Laplacian, Courant’s nodal line theorem and the substantial\ndimension of tight polyhedral surfaces.” Elec J Linear Algebra, vol. 16,\npp. 315–324, 2007.\n[4] ——, “Rate-distortion scenario for the emergence and evolution of noisy"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        298.2,
+        563.1,
+        317.7
+      ],
+      "text": "molecular codes,” Phys. Rev. Lett., vol. 100, no. 4, pp. 048 101–4, 2008.\n[5] ——, “A simple model for the evolution of molecular codes driven by"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        316.1,
+        563.0,
+        344.6
+      ],
+      "text": "the interplay of accuracy, diversity and cost,” Physical Biology, vol. 5,\nno. 1, p. 016001, 2008.\n[6] ——, “Casting polymer nets to optimize noisy molecular codes,” Proc."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        343.0,
+        563.1,
+        362.6
+      ],
+      "text": "Natl. Acad. Sci. U. S. A., vol. 105, no. 24, pp. 8238–8243, 2008.\n[7] Y. Savir and T. Tlusty, “Conformational proofreading: the impact of"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        361.0,
+        562.6,
+        389.5
+      ],
+      "text": "conformational changes on the speciﬁcity of molecular recognition,”\nPLoS ONE, vol. 2, p. e468, 2007.\n[8] ——, “Optimal design of a molecular recognizer: Molecular recognition"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        316.0,
+        387.8,
+        562.9,
+        416.4
+      ],
+      "text": "as a Bayesian signal detection problem,” IEEE Journal of Selected Topics\nin Signal Processing, vol. 2, no. 3, pp. 390–399, 2008.\n[9] ——, “DNA extension induced by RecA during homologous recombina-"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        414.7,
+        562.6,
+        434.4
+      ],
+      "text": "tion as a possible conformational proofreading mechanism,” submitted.\n[10] G. Shinar, E. Dekel, T. Tlusty, and U. Alon, “Rules for biological"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        432.6,
+        563.1,
+        461.2
+      ],
+      "text": "regulation based on error minimization,” Proc. Natl. Acad. Sci. U. S.\nA., vol. 103, no. 11, pp. 3999–4004, 2006.\n[11] S. Itzkovitz, T. Tlusty, and U. Alon, “Coding limits on the number of"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        459.6,
+        562.9,
+        488.1
+      ],
+      "text": "transcription factors,” BMC Genomics, vol. 7, no. 1, p. 239, 2006.\n[12] T. Berger, Rate distortion theory.\nNJ: Prentice-Hall, 1971.\n[13] S. P. Luttrell, “A Bayesian-analysis of self-organizing maps,” Neural"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        486.5,
+        562.8,
+        506.0
+      ],
+      "text": "Comput., vol. 6, no. 5, pp. 767–794, 1994.\n[14] T. Graepel, M. Burger, and K. Obermayer, “Phase transitions in stochas-"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        504.4,
+        562.9,
+        533.0
+      ],
+      "text": "tic self-organizing maps,” Phys. Rev. E., vol. 56, no. 4, pp. 3876–3890,\n1997.\n[15] K. Rose, “Deterministic annealing for clustering, compression, clas-"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        531.2,
+        563.1,
+        559.9
+      ],
+      "text": "siﬁcation, regression, and related optimization problems,” Proc IEEE,\nvol. 86, no. 11, pp. 2210–2239, 1998.\n[16] N. Tishby, F. Pereira, and W. Bialek, “The information bottleneck"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        558.1,
+        562.9,
+        586.8
+      ],
+      "text": "method,” in The 37-th Allerton Conf. on Communication, Control and\nComputing, 1999, pp. 368–377.\n[17] C. E. Shannon, “Coding theorems for a discrete source with a ﬁdelity"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        585.1,
+        563.0,
+        613.6
+      ],
+      "text": "criterion,” in National Convention Record, vol. 7 (part 4), 1959, pp.\n142–163.\n[18] T. M. Cover and J. A. Thomas, Elements of information theory, 2nd ed."
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        612.0,
+        562.9,
+        631.6
+      ],
+      "text": "Hoboken, NJ: Wiley-Interscience, 2006.\n[19] G. Sella and D. Ardell, “The coevolution of genes and genetic codes:"
+    },
+    {
+      "paper_id": "1007.4471",
+      "file_name": "1007.4471_The_physical_language_of_molecular_codes.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        330.2,
+        629.9,
+        562.9,
+        649.5
+      ],
+      "text": "Cricks frozen accident revisited,” J. Mol. Evol., vol. 63, no. 3, pp. 297–\n313, 2006."
+    }
+  ]
+}

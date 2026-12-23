@@ -1,3 +1,11 @@
+export function arxivId(id) {
+  return /^\d{4}\.\d{4,5}(?:v\d+)?$/.test(id) ? id : null
+}
+
+export function paperLabel(id) {
+  return arxivId(id) ? `arXiv:${id}` : id
+}
+
 export function extractionStats(corpus = []) {
   const active = corpus.filter(p => p.active !== false)
   const llm = active.filter(p => (p.generation_mode || p.schema?.generation_mode) === 'GENUINE_LLM').length

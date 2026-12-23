@@ -1,0 +1,2187 @@
+{
+  "paper_id": "2404.16833",
+  "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 14,
+  "figures_count": 13,
+  "figures": [
+    {
+      "figure_id": "FIG-2404.16833-P2-1",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_1.jpeg",
+      "dimensions": "960x1057",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-2",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_2.jpeg",
+      "dimensions": "1084x1232",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-3",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_3.jpeg",
+      "dimensions": "1040x1106",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-4",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_4.jpeg",
+      "dimensions": "997x1041",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-5",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_5.jpeg",
+      "dimensions": "1075x1129",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-6",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_6.jpeg",
+      "dimensions": "1014x1038",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-7",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_7.jpeg",
+      "dimensions": "1140x1281",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P2-8",
+      "page_number": 2,
+      "file_path": "data/figures\\2404.16833\\fig_p2_8.jpeg",
+      "dimensions": "1152x1321",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P8-1",
+      "page_number": 8,
+      "file_path": "data/figures\\2404.16833\\fig_p8_1.jpeg",
+      "dimensions": "2189x548",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P9-1",
+      "page_number": 9,
+      "file_path": "data/figures\\2404.16833\\fig_p9_1.jpeg",
+      "dimensions": "1483x649",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P9-2",
+      "page_number": 9,
+      "file_path": "data/figures\\2404.16833\\fig_p9_2.jpeg",
+      "dimensions": "2343x1237",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P10-1",
+      "page_number": 10,
+      "file_path": "data/figures\\2404.16833\\fig_p10_1.jpeg",
+      "dimensions": "1117x735",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    },
+    {
+      "figure_id": "FIG-2404.16833-P12-1",
+      "page_number": 12,
+      "file_path": "data/figures\\2404.16833\\fig_p12_1.jpeg",
+      "dimensions": "3371x1694",
+      "format": "jpeg",
+      "type": "raster_figure_or_diagram"
+    }
+  ],
+  "vector_graphs_count": 0,
+  "vector_graphs": [],
+  "tables_count": 4,
+  "tables": [
+    {
+      "table_id": "TAB-2404.16833-P3-1",
+      "page_number": 3,
+      "rows_count": 7,
+      "cols_count": 4,
+      "data": [
+        [
+          "Dataset Name",
+          "Plant Type",
+          "#Images",
+          "Leaf Diseases"
+        ],
+        [
+          "Cassava Leaf Disease [7]",
+          "Casava",
+          "21400\n,",
+          "Bacterial Blight\nBrown Streak\nGreen Mottle\nMosaic"
+        ],
+        [
+          "Tomato Leaf Disease [29]",
+          "Tomato",
+          "11000\n,",
+          "Bacterial Spot\nEarly Blight\nLate Blight\nLeaf Mold\nSeptoria Leaf Spot\nSpider Mites\nTarget Spot\nYellow Leaf Curl Virus\nMosaic Virus"
+        ],
+        [
+          "Corn and Maize Leaf Disease [8]",
+          "Corn\nMaize",
+          "4100\n,",
+          "Common Rust\nGray Leaf Spot\nBlight"
+        ],
+        [
+          "Plant Village [19]",
+          "Apple\nBlueberry\nCherry\nCorn\nGrape\nOrange\nPeach\nBell Pepper\nPotato\nRaspberry\nSoybean\nSquash\nTomato\nStrawberry",
+          "54303\n,",
+          "Powdery Mildew\nScab\nBlack Rust\nGray Leaf Spot\nCommon Rust\nBlack Measles\nHuanglongbing\nNorthern Leaf Blight\nBacterial Spot\nEarly Blight\nLate Blight"
+        ],
+        [
+          "Plant Pathology 2020 [17]",
+          "Apple",
+          "3650\n,",
+          "Rust\nMultiple Diseases\nScab"
+        ],
+        [
+          "Plant Pathology 2021 [18]",
+          "Apple",
+          "23000\n,",
+          "Complex\nFrog-Eye Leaf Spot\nPowdery Mildew\nRust\nRust Complex\nScab\nRust-Frog-Eye Leaf Spot\nPowdery Mildew Complex\nFrog-Eye Leaf Spot Complex\nScab -Frog-Eye Leaf Spot\nScab -Frog-Eye Leaf Spot Complex"
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2404.16833-P5-1",
+      "page_number": 5,
+      "rows_count": 2,
+      "cols_count": 5,
+      "data": [
+        [
+          "Paper",
+          "Year",
+          "Dataset",
+          "Technique",
+          "Accuracy"
+        ],
+        [
+          "Gavhale et al [10]\n.\nRothe et al [21]\n.\nJoshi et al [12]\n.\nZhang et al [33]\n.\nRamesh et al [20]\n.",
+          "2014\n2015\n2016\n2017\n2018",
+          "Self -acquired Citrus Leaf Dataset\nSelf -acquired Cotton Leaf Dataset\nSelf -acquired Rice Leaf Dataset\nCucumberLeafDataset\nSelf -acquired Papaya Leaf Dataset",
+          "SVM -RBF and SVM -POLY\nKNN K -Means, and Texture based Classifier\n,\nKNNandMinimumDistanceClassifier\nBackPropagationbasedClassifier\nImageProcessingandSVM",
+          "95%and96%\n80%\n88 57 702 %% and 89 .23%\n.\n70%."
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2404.16833-P6-1",
+      "page_number": 6,
+      "rows_count": 2,
+      "cols_count": 5,
+      "data": [
+        [
+          "Paper",
+          "Year",
+          "Dataset",
+          "Technique",
+          "Accuracy"
+        ],
+        [
+          "Mohanty et al [16]\n.\nDe Luna et al [14]\n.\nSingh et al [23]\n.\nBaranwal et al [5]\n.\nTiwari et al [28]\n.\nSrinidhi et al [24]\n.\nSujatha et al [25]\n. .\nSingh et al [22]\n.",
+          "2016\n2018\n2019\n2019\n2020\n2021\n2021\n2022",
+          "PlantVillageDataset\nSelf -acquired Tomato Leaf Dataset\nMangoLeafandPlantVillageDataset\nPlantVillageDataset\nPlantVillageDataset\nAppleLeafDatasetfromCIDA\nSelf -acquired Citrus Leaf Dataset\nPlantVillageDataset",
+          "AlexNetandGoogLeNet\nFaster R -CNN\nMultilayerConvolutionalNeuralNetwork(MCNN)\nCNN\nLogisticRegressionClassifier\nEfficientNetandDenseNet\nVariousMLandDL(VGG16)\nBayesian Optimized SVM and Random Forest\n,",
+          "8 95 1.5 63 7% and 99 .34%\n%\n97.\n13%\n.\n9842%\n.\n978%\n9..\n9 89 8 5% and 99 .75%\n%\n.\n961%\n."
+        ]
+      ]
+    },
+    {
+      "table_id": "TAB-2404.16833-P7-1",
+      "page_number": 7,
+      "rows_count": 2,
+      "cols_count": 5,
+      "data": [
+        [
+          "Paper",
+          "Year",
+          "Dataset",
+          "Technique",
+          "Accuracy"
+        ],
+        [
+          "Zhenghua Zhang et al [34]\n.\nFengyi Wang et al [30]\n.\nHamoud Alshammari et al [3]\n.\nAmer Tabbakh et al [26]\n.\nHuy-Tan Thai et al [27]\n.\nBin Yang et al [31]\n.\nSheng Yu et al [32]\n.\nLi Ma et al [15]\n.",
+          "2021\n2022\n2022\n2023\n2023\n2023\n2023\n2023",
+          "CustomDataset\nSelf -acquired Cucumber Leaf Dataset\nSelf -Acquired Olive Leaves Dataset\nPlantVillageandWheatDataset\nCassavaLeafDiseaseDataset\nAIChallenger2018Dataset\nPlant-Village, Ibean, AI2018 and PlantDoc Dataset\n,\nPlant-Village Dataset",
+          "SwinTransformer\nImprovedSwinTransformer\nCNN+VisionTransformer\nVisionTransformer\nFormerLeafwithLeIAPandSPMM\nTriple-Swin Transformer\nInception+VisionTransformer\nYOLOv5+SwinTransformer",
+          "952%\n.\n9897%\n97.\n0%\n.\n9986%\n.\n968%\n.\n990%\n.\n9994%\n.\n952%\n."
+        ]
+      ]
+    }
+  ],
+  "full_text": "Leaf-Based Plant Disease Detection and\n\nExplainable AI\n\nSaurav Sagar1, Mohammed Javed∗1, David S Doermann2\n\n1Computer Vision and Biometrics Lab, Department of IT, Indian Institute of Information Technology, Allahabad, India\n2Department of CSE, University at Buffalo, Buffalo, NY, USA\nmit2021079@iiita.ac.in, javed@iiita.ac.in (*Corresponding author), doermann@buffalo.edu\n\nAbstract—The agricultural sector plays an essential role in\nthe economic growth of a country. Specifically, in an Indian\ncontext, it is the critical source of livelihood for millions of\npeople living in rural areas. Plant Disease is one of the significant\nfactors affecting the agricultural sector. Plants get infected\nwith diseases for various reasons, including synthetic fertilizers,\narchaic practices, environmental conditions, etc., which impact\nthe farm yield and subsequently hinder the economy. To address\nthis issue, researchers have explored many applications based on\nAI and Machine Learning techniques to detect plant diseases.\nThis research survey provides a comprehensive understanding\nof common plant leaf diseases, evaluates traditional and deep\nlearning techniques for disease detection, and summarizes avail-\nable datasets. It also explores Explainable AI (XAI) to enhance\nthe interpretability of deep learning models’ decisions for end-\nusers. By consolidating this knowledge, the survey offers valuable\ninsights to researchers, practitioners, and stakeholders in the\nagricultural sector, fostering the development of efficient and\ntransparent solutions for combating plant diseases and promoting\nsustainable agricultural practices.\n\nI. INTRODUCTION\n\nThe agriculture sector is a vital component of the economies\nof both developed and developing nations. In India, agriculture\noccupies a significant portion of the country’s geographical\narea, as reported by the Department of Agriculture Farmers\nWelfare (2022-2023) in their annual report. With India’s\nabundant arable land and favorable agro-climatic zones, the\nagricultural industry plays a pivotal role in sustaining the\nlivelihoods of a large rural population. However, the ever-\nincreasing population poses a formidable challenge to the\nsector, as it necessitates a substantial increase in food produc-\ntion to meet the growing demand. India, the most populous\ncountry in the world with a population of approximately\n1,380.04 million, is particularly affected by this challenge.\nAccording to the report, the demand for food grains in India\nis projected to rise by 53 million tonnes by 2030. Enhancing\nthe productivity of the agricultural sector becomes imperative\nto address this demand. However, several factors, including\nsoil and topography, climate change, and improper use of\nfertilizers, can adversely affect crop productivity. Among these\nfactors, disease attacks on plants emerge as a critical concern.\n\nDisease attacks on plants can potentially cause severe dam-\nage, leading to abnormal functioning and reduced productivity.\nLeaves, the primary site of environmental interaction, are\nparticularly susceptible to various diseases. Timely detection\n\nand accurate classification of leaf diseases are crucial for\neffective disease management, as they enable targeted inter-\nventions and timely treatment measures. Traditionally, disease\ndetection relied on expert manual analysis, which is time-\nconsuming and labor-intensive. Alternatively, chemical-based\npesticides have been widely used but can harm plant quality\nand beneficial soil microorganisms. Recent advancements in\ncomputer vision and AI techniques offer promising solutions\nfor automating the detection and classification of leaf diseases.\nThese approaches leverage deep learning models, particularly\nConvolutional Neural Networks (CNNs) and Transformer-\nbased architectures, to analyze leaf images and accurately\nidentify disease patterns. These deep-learning methods have\ndemonstrated impressive performance in numerous crops, in-\ncluding apples, tomatoes, corn, and grapes. However, these\nmodels often lack interpretability despite their effectiveness,\nmaking understanding the reasoning behind their decisions\nchallenging.\n\nIn this survey paper, we plan to summarize the various\ncommonly occurring leaf diseases that infect plants and the\navailable datasets and state-of-the-art techniques for detecting\ninfected leaf diseases. Furthermore, we intend to introduce\nExplainable AI (XAI) in plant leaf-based disease detection\nand classification. The goal is to enhance the transparency and\ninterpretability of deep learning models by generating XAI-\nbased solutions tailored explicitly for CNN and Transformer\nmodels. The study also underscores the motivation for using\nXAI in plant leaf disease detection and highlights possible\nfuture research directions.\n\nThe entire paper is organized into six sections. Section II\nprovides a brief overview of different plant leaf diseases and\nthe detection techniques utilizing recent technology. Sections\nIII and IV discuss the fundamental principles of XAI in the\ncontext of leaf disease detection. Section V offers insights\nand pointers for future plant leaf disease detection research.\nFinally, Section VI concludes this survey.\n\nII. OVERVIEW ON LEAF BASED PLANT DISEASE\n\nDETECTION\n\nAll living creatures, like plants, animals, and humans,\nare disease-prone. People worldwide working in the field of\nagricultural science and management are looking for a new\nadvanced solution to tackle plant disease attacks, which are\ncapable of causing lethal damage to agricultural productivity.\n\narXiv:2404.16833v1  [cs.CV]  17 Dec 2023\n\nThus, several branches of science work together to control\nthe spread of plant leaf disease attacks to ensure a sufficient\nfood supply for the world’s growing population. Plant disease\ncan cause various symptoms that impair a plant’s structure\n(like leaf, stem, root, etc.) and ability to yield, reproduce or\ngrow normally. There are a variety of plant diseases whose\noccurrence varies from season to season according to the\nchange in weather conditions in the presence of a specific\ntype of pathogens.\n\nThis section is divided into three parts to discuss the\ncommon leaf diseases and available datasets and highlight\ncritical research contributions in leaf-based plant disease\ndetection.\n\nA. Common Plant Leaf Diseases\n\nPlant diseases primarily affect leaves and roots, stems, and\nfruits. Leaf diseases are the most common type of plant\ndisease. Fungicides, bactericides, and resistant varieties are\ntypically used to control them. Some of the most common\nleaf diseases are mentioned below.\n\n• Scab: It is a fungal disease with several host-specific\ncharacteristics capable of infecting a single plant. It is\na common disease found in apple trees. Leaves infected\nwith scabs are initially olive green in color (Fig. 1.a),\nwhich turns yellowish before they fall.\n\n• Black Spot: Black Spot is another disease that falls\ninto the category of fungal infection, which causes round\nblack spots on the upper side of the leaves (Fig. 1.b). It\noccurs due to a long period of wet weather or when the\nplant leaves are kept moist for more than 6 hours.\n\n• Powdery Mildew: This fungal disease generally occurs\nin those plants, usually in shaded areas. It is one of the\nmost easily identifiable diseases, as the infected leaves\nwill have a white powdery substance on the upper surface\n(Fig. 1.c). This disease generally spreads during humid\nand low soil moisture conditions.\n\n• Blight: Blight is one of the most lethal plant diseases\n(Fig. 1.d). In the 1840s potato famine, around one million\npeople died due to the blight that infected potato crops\nacross Europe. This disease can only spread in warm and\nhumid conditions. It falls in the category of fungal disease\nthat spreads through wind-borne spores.\n\n• Mosaic: The mosaic virus destroys the plant at its molec-\nular level. It is commonly found in tomatoes, tobacco,\nand other horticultural plants. Leaves infected with the\nmosaic virus will have stripes (Fig. 1.e) of a yellowish\nand whitish color.\n\n• Marssonina Blotch: It is a type of fungal disease caused\nby Marsonina Caronaria. This disease generally occurs in\nregions that have high rainfall. Infected leaves will have\ncircular dark green patches on the upper surface (Fig.\n1.f), which turn to dark brown in the worst scenario.\n\n• Frogeye Spot: It also fell in the category of fungal\ndisease caused by Cercospora Sojina. In early spring,\npurple spots on the upper surface of the leaves are a sign\n\na. Apple Scab\nb. Rose Black Spot\n\nc. Squash Powdery Mildew\nd. Potato Blight\n\ne. Cucumber Mosaic\nf. Apple Marssonina Blotch\n\ng. Soybean Frogeye Spot\nh. Coffee Rust\n\nFig. 1: Diseases in various plant leaves.\n\nof infection. These lesions then grow in a circular ring\nthat remains purple, but the area under the circular ring\nturns brownish (Fig. 1.g), resembling a frog eye.\n\n• Rust: Rust is another easily identifiable fungal disease.\nAs the name suggests, it has brownish rusty spots all\nover the leaves (Fig. 1.h). This disease generally spreads\nduring wet weather in early spring. Mostly found on\napples, roses, tomatoes, etc.\n\nB. Available Datasets\n\n1) Cassava Leaf Disease Dataset: Cassava is a woody\nshrub that is native to South America. This dataset [7] contains\n21,400 images of Cassava plant leaves infected with four\ndifferent diseases, as mentioned in Table I.\n\n2) Tomato Leaf Disease Dataset: This dataset [29] con-\ntains images of diseased tomato plant leaves. The dataset is\ndivided into two sets, the first containing 10,000 images of\ntomato leaves for training and the second containing 1000\nimages for testing. As mentioned in Table I, these tomato plant\n\nTABLE I: Avilable datasets and their respective leaf diseases\n\nDataset Name\nPlant Type\n#Images\nLeaf Diseases\n\nBacterial Blight\nCassava Leaf Disease [7]\nCasava\n21,400\nBrown Streak\nGreen Mottle\nMosaic\n\nBacterial Spot\nEarly Blight\nLate Blight\nLeaf Mold\nTomato Leaf Disease [29]\nTomato\n11,000\nSeptoria Leaf Spot\nSpider Mites\nTarget Spot\nYellow Leaf Curl Virus\nMosaic Virus\n\nCommon Rust\nCorn and Maize Leaf Disease [8]\nCorn\n4,100\nGray Leaf Spot\nMaize\nBlight\n\nApple\nBlueberry\nPowdery Mildew\nCherry\nScab\nCorn\nBlack Rust\nGrape\nGray Leaf Spot\nOrange\nCommon Rust\nPlant Village [19]\nPeach\n54,303\nBlack Measles\nBell Pepper\nHuanglongbing\nPotato\nNorthern Leaf Blight\nRaspberry\nBacterial Spot\nSoybean\nEarly Blight\nSquash\nLate Blight\nTomato\nStrawberry\n\nRust\nPlant Pathology 2020 [17]\nApple\n3,650\nMultiple Diseases\nScab\n\nComplex\nFrog-Eye Leaf Spot\nPowdery Mildew\nRust\nRust Complex\nPlant Pathology 2021 [18]\nApple\n23,000\nScab\nRust-Frog-Eye Leaf Spot\nPowdery Mildew Complex\nFrog-Eye Leaf Spot Complex\nScab-Frog-Eye Leaf Spot\nScab-Frog-Eye Leaf Spot Complex\n\nleaves are infected with nine diseases.\n\n3) Corn and Maize Leaf Disease Dataset: This dataset [8]\nincludes 4100 images of diseased Corn and Maize plant leaves\ninfected with three different diseases, as mentioned in Table\nI.\n\n4) Plant Village Dataset: The Plant Village Dataset [19]\nconsists of 54,303 images of healthy and unhealthy leaves\ndivided into 38 categories by species and disease. The dataset\ncontains leaves of 14 different plant species with 11 diseases,\nas mentioned in Table I.\n\n5) Plant Pathology 2020 Dataset: The Plant Pathology\n2020 Dataset [17] contains 3,650 RGB images of 3 different\ntypes of apple leaf diseases, as mentioned in Table I.\n\n6) Plant Pathology 2021 Dataset: The Plant Pathology\n2021 dataset [18] contains over 23,000 high-quality RGB\nimages of apple leaves infected with 11 different expert-\nannotated diseases, as mentioned in Table I.\n\nAll\nthe\nabove-surveyed\ndatasets\nare\nwell\nlabeled\nand\navailable on ’Kaggle’ in an organized manner.\n\nC. LITERATURE REVIEW\n\nIn this section, we embark on a holistic exploration of\ndiverse techniques employed for the classification of multi-\nclass leaf diseases, placing particular emphasis on conventional\napproaches, deep learning-based methods, and the advance-\nments in computer vision transformers.\n\n1) Conventional methods: Conventional methods for agri-\ncultural leaf disease classification typically involve feature ex-\ntraction and traditional classification algorithms like decision\ntrees, support vector machines (SVM), k-nearest neighbors\n(KNN), random forests, and naive Bayes classifiers. These\nalgorithms leverage the extracted features to learn patterns\nand classify the leaf images into different disease categories.\nGavhale et al. [10] 2014 proposed a solution that used the\nconventional Image processing approach to detect unhealthy\nregions of Citrus leaf that includes five steps - preprocessing,\nenhancing leaf image, segmentation, feature extraction, and\ndisease classification. The dataset was created by manually\ncollecting leaf images of grapefruit, lemons, limes, and or-\nanges infected with diseases such as citrus canker and an-\nthracnose. A total of 200 images were used for training and\n50 images for final testing. Feature vectors were extracted and\nfed to two versions of the Support Vector Machine, SVM-\nRBF, and SVM-POLY, to classify leaf diseases. Following\nthe conventional approach, Rothe et al. [21] devised a Cotton\nLeaf Disease Identification and Classification solution using a\npattern recognition system. They manually collected cotton\nleaf images from the Central Institute of Cotton Research\nfields. The leaf images were infected with three diseases: Bac-\nterial Blight, Myrothecium, and Alternaria. The researchers\nused an active contour model to segment leaf images, and\nthen image features were extracted to train the neuro-fuzzy\ninference model. Extracted features are then fed into the Back-\nPropagative neural network for disease classification.\n\nJoshi et al. [12] proposed a solution for rice disease control\nand classification with the help of image processing and\nmachine learning-based classifiers. The researchers used self-\nacquired rice leaf images of four rice diseases: bacterial-blight,\nblast, brown-spot, and sheath-rot. Different features like the\nshape and the color of the infected region of the leaf were\nextracted and fed into the two different classifiers: Minimum\nDistance Classifier (MDC) and K-Nearest Neighbor classifier\n(KNN) for the disease classification.\n\nZhang et al. [33] proposed a novel solution for cucumber\ndisease recognition and classification using sparse representa-\ntion. The researchers proposed a simple three-stage procedure:\nsegmenting diseased leaf images (using K-means clustering),\nextracting features from lesion information (shape and color),\nand disease classification. In addition, practical experiments\nwere conducted and compared for performance analysis us-\ning four different feature extraction-based plant leaf disease\nrecognition methods. The cucumber leaf images dataset was\nmanually collected from Northwest A&F University, which\nconsisted of seven different types of leaf diseases: corynespora\ncassiicola, bacterial angular, gray mold, scab, downy mildew,\nanthracnose, and powdery mildew. Finally, the extracted fea-\ntures dictionary was created from diseased leaf images, which\nthe sparse model solver then processed to obtain classification\nresults.\n\nRamesh et al. [20] proposed another technique using\nmachine-learning-based classifiers for Papaya leaf disease de-\ntection and classification. The proposed solution includes the\nfollowing steps: dataset creation, feature extraction, classifier\ntraining, and disease classification. The dataset is created using\nmanually collected papaya leaf images from the local farms,\nto which a feature extracting technique called Histogram\nof an Oriented Gradient (HOG) was applied. The extracted\nfeatures are then fed into various classifiers such as Logistic\nRegression, SVM, KNN, CART, Random Forests, and Naive\nBayes. Based on performance evaluation, the researchers con-\ncluded that the Random Forest classifier outperformed others\nin accuracy.\n\n2) Deep Learning methods: Based on the above study,\nwe can note that conventional methods for leaf disease clas-\nsification heavily rely on manual feature engineering, which\nrequires domain expertise and may limit their ability to capture\ncomplex patterns and variations in the data. However, with\nthe advancements in deep learning, more modern approaches\nbased on deep neural networks have gained popularity due to\ntheir ability to automatically learn hierarchical representations\nfrom raw data, potentially improving classification accuracy\nin leaf disease detection tasks. In 2016, Mohanty et al.\n[16] proposed a solution that uses deep convolutional neural\nnetworks to detect disease in plant leaves by focusing on\ntwo popular architectures, AlexNet and GoogLeNet. They\nused the Plant Village Dataset consisting of 26 different leaf\ndiseases, as shown in Table I. Before feeding the dataset to\nthe black-box model, the images were first downscaled to 256\n× 256 pixels. Also, the Plant Village dataset was divided into\nthree different types. The first type was trained with RGB-\n\nTABLE II: Conventional plant leaf disease detection and classification techniques.\n\nPaper\nYear\nDataset\nTechnique\nAccuracy\n\nGavhale et al. [10]\n2014\nSelf-acquired Citrus Leaf Dataset\nSVM-RBF and SVM-POLY\n95% and 96%\nRothe et al. [21]\n2015\nSelf-acquired Cotton Leaf Dataset\nKNN, K-Means, and Texture based Classifier\n80%\nJoshi et al. [12]\n2016\nSelf-acquired Rice Leaf Dataset\nKNN and Minimum Distance Classifier\n87.02% and 89.23%\nZhang et al. [33]\n2017\nCucumber Leaf Dataset\nBack Propagation based Classifier\n85.7 %\nRamesh et al. [20]\n2018\nSelf-acquired Papaya Leaf Dataset\nImage Processing and SVM\n70%\n\ncolored images, followed by grayscaled and segmented image\ndatasets, where all the unimportant background information\nwas masked, which may introduce some bias in the dataset\ndue to the data collection process. Baranwal et al. [5] On the\nother hand, we proposed a deep-learning-based approach for\ndetecting apple leaf disease using the GoogLeNet architecture.\nFor better and more accurate detection of the infected region\nin the leaf, the method also employed image augmentation\nand transformation techniques such as downsizing the image\nsize to 60 × 60 pixels, rotation, width shifts, height shifts,\nand horizontal and vertical flips. Singh et al. [23] used\na Multilayer-Convolutional Neural Network (MCNN) model\nthat uses AlexNet architecture for the disease classification of\nthe Mango leaves infected with Anthracnose fungal disease.\nThey used two different datasets. The first is the self-acquired\nMango leaves dataset, and the other is the Plant Village dataset\nmentioned in Table I.\n\nWith the availability of better deep-learning classifiers mod-\nels, De Luna et al. [14] used a Faster-Region-based CNN\nto identify tomato leaf diseases. A motor-controlled image-\ncapturing robot was made to capture images from four dif-\nferent angles of the tomato plant to detect and recognize\nleaf diseases. The study focused on AlexNet architectures and\ndisease recognition networks. Similarly, Srinidhi et al. [24]\nused two more efficient and advanced Deep-CNN models,\nEfficientNet and DenseNet, to detect the infected leaves and\naccurately classify them into various diseases mentioned in\nTable I. Also, the authors have compared these models with\nother CNN models, like AlexNet, VGG, and GooLeNet, per-\nform low compared to the proposed models due to information\nloss (spatial and rotational). They used Apple Leaf Dataset\nfrom Cornell Initiative for Digital Agriculture (CIDA). The\nauthors improved the dataset by employing data augmentation\nand image annotation techniques such as Flipping, Blurring,\nand Canny Edge Detection. On the other hand, Sujatha et\nal. [25] took a different approach, combining both Machine\nLearning and Deep Learning to solve the Citrus plant leaf\ndisease detection problem. The dataset was collected manually\nunder the guidance of experts and Citrus Research Centre,\nGovernment of Punjab. In addition, machine learning and deep\nlearning approaches were compared (Models used: SVM, Ran-\ndom Forest, Stochastic Gradient Descent, Inception-v3, VGG-\n16, and VGG-19). They found that deep learning methods\noutperformed machine learning approaches by a wide edge.\n\nTiwari et al. [28] proposed a comparison-based disease\ndiagnosis and classification solution using transfer learning.\nPlant Village Dataset extracts relevant features from the potato\n\nleaf dataset, which is then fed into a pre-trained VGG19 model\nfor fine-tuning. The authors then used multiple classifiers\nto obtain the two most optimal results. Singh et al. [22]\nmethodologies and compared the simulated results for perfor-\nmance evaluation. The first method used data augmentation\ntechniques on the leaf image dataset to extract deep features\nusing CNN. The extracted features were then classified into\ndisease classes using a Bayesian optimized support vector\nmachine classifier. Data preprocessing techniques were first\napplied to the image dataset in the second method. Texture and\ncolor features were extracted using the histogram of oriented\ngradient (HoG) and color moments. These extracted features\nwere then grouped to form hybrid features, which were then\nselected using swarm optimization before classification with\na random forest classifier to obtain simulation results. The\nresearchers have also explored the idea of detecting plant leaf\ndiseases in the compressed domain using deep learning models\n[1][2].\n\n3) Vision Transformer methods: Transformers, a specific\nclass of deep learning architecture, have garnered substantial\nrecognition, particularly in natural language processing (NLP)\nand computer vision. Vaswani et al. introduced transformers in\n2017 as an alternative to recurrent neural networks (RNNs) for\nsequence modeling tasks, showcasing their exceptional ability\nto capture long-range dependencies. Their effectiveness has\nbeen widely demonstrated in machine translation, language\ngeneration, and text classification tasks. A distinguishing fea-\nture of transformers is their utilization of a self-attention\nmechanism, enabling the model to weigh the significance\nof individual elements within a sequence during processing.\nThis attention mechanism facilitates efficient modeling of re-\nlationships and dependencies among the elements. Comprising\nencoder and decoder components that can be stacked, the\ntransformer architecture allows for the creation of deeper\nmodels with enhanced representational capacity.\n\nAlthough initially popularized in NLP, transformers have\nsucceeded remarkably in diverse fields, including computer\nvision. Vision transformers (ViTs) adapt the transformer archi-\ntecture for image recognition tasks. Similar to text-based trans-\nformers, ViTs leverage self-attention mechanisms to model\nrelationships between different patches within an image. By\ndividing an image into smaller patches and treating them\nas input tokens, ViTs process visual data in a sequential\nmanner, akin to sequences of text. A significant breakthrough\nin vision transformers occurred in 2020 with the introduction\nof the ”Vision Transformer” model by Dosovitskiy et al.\n[9], showcasing its competitive performance in image clas-\n\nTABLE III: Deep learning-based plant leaf disease detection and classification.\n\nPaper\nYear\nDataset\nTechnique\nAccuracy\n\nMohanty et al. [16]\n2016\nPlant Village Dataset\nAlexNet and GoogLeNet\n85.53% and 99.34%\nDe Luna et al. [14]\n2018\nSelf-acquired Tomato Leaf Dataset\nFaster R-CNN\n91.67 %\nSingh et al. [23]\n2019\nMango Leaf and Plant Village Dataset\nMultilayer Convolutional Neural Network (MCNN)\n97.13%\nBaranwal et al. [5]\n2019\nPlant Village Dataset\nCNN\n98.42%\nTiwari et al. [28]\n2020\nPlant Village Dataset\nLogistic Regression Classifier\n97.8 %\nSrinidhi et al. [24]\n2021\nApple Leaf Dataset from CIDA\nEfficientNet and DenseNet\n99.8% and 99.75%\nSujatha et. al. [25]\n2021\nSelf-acquired Citrus Leaf Dataset\nVarious ML and DL (VGG16)\n89.5%\nSingh et al. [22]\n2022\nPlant Village Dataset\nBayesian Optimized SVM, and Random Forest\n96.1%\n\nsification tasks and affirming the transformers’ capacity to\nhandle visual data effectively. Hence, we present the study\nshowcasing remarkable advancements made by transformers\nin addressing the complex challenge of multi-class plant leaf\ndisease classification.\n\nZhenghua Zhang et al. [34] proposed a rice disease identi-\nfication method based on the Swin Transformer, incorporating\nsliding window operation and a hierarchical design. The model\narchitecture shares similarities with CNN, featuring stages\nand repeating units within each stage. The paper addresses\nthe challenge of significant visual entity variations and the\npotential limitations of visual transformers in diverse scenes.\nTo develop their approach, the authors gathered a dataset\ncomprising 6298 images of infected rice leaves from various\nsources, including Google, Baidu, and Kaggle. The dataset\nconsists of five classes: rice stripe (1026 images), rice blast\n(1097 images), rice false smut (1770 images), brown spot\n(1525 images), and sheath blight (880 images). The authors\nassert that their model outperforms traditional machine learn-\ning models by 4.1%, indicating its efficacy in enhancing rice\nleaf disease recognition compared to conventional approaches.\n\nFengyi Wang et al. [30] proposed an innovative approach\nfor identifying cucumber leaf diseases using an improved\nvariant of the Swin Transformer (SwinT). They addressed the\nchallenge of information loss among patches generated by the\npatch partition layer in the original SwinT by introducing step-\nwise small patch embeddings. This modification enhanced the\nfeature extraction capability without increasing the model’s\nparameters. The authors developed a leaf extraction module\nby integrating the improved SwinT and Grad-CAM into a\nGeneration Adversarial Network (GAN) to augment the dis-\nease dataset and focus on the leaf region of images with\ncomplex backgrounds. This integration led to the creation of\nSTA-GAN (SwinT-based and Attention-guided GAN), which\nselectively generated disease spots only within the leaf region.\nThe dataset used in their study comprised 4740 cucumber leaf\nimages captured by the authors under natural light conditions\nfrom farms in Dawei Town, Hefei City, Anhui Province,\nChina. It included 1800 healthy and 2940 diseased leaf images\nrepresenting Anthrax, Downy mildew, Powdery mildew, and\nTarget spot diseases. The generated dataset was employed\nalong with transfer learning using the proposed network to\ntrain the recognition model for cucumber leaf diseases. The\nauthors also compared their findings with LeafGAN [6], an\nimage-to-image translation system utilizing a custom attention\n\nmechanism. LeafGAN performed transformations on healthy\nleaf images to generate a diverse range of diseased images,\nwhich were used as an augmentation technique to enhance\nplant disease diagnosis performance. According to the testing\nresults, STA-GAN produced higher-quality images than Leaf-\nGAN, demonstrating a superior performance improvement of\n2.17%.\nA hybrid deep learning model for olive leaf disease classifi-\ncation was proposed by Hamoud Alshammari et al. [3]. Their\nmodel combines the convolutional neural network (CNN) and\nvision transformer architectures to leverage their respective\nstrengths. The entire architecture can be divided into three\nsteps. Firstly, a preprocessing step is applied to the dataset,\nutilizing a noise filter algorithm to remove noise and enhance\nimage quality. A data enhancement procedure is conducted to\naugment the dataset further. The preprocessed dataset is then\nfed into the hybrid model to extract essential features from the\ninfected regions of the leaf images. The third and final step\ninvolves image classification, incorporating a pooling layer and\ndropout mechanism to address the issue of overfitting. Before\nthe final stage, a SoftMax layer is applied for classification.\nThe authors employed a dataset of 3400 self-acquired olive\nleaf images for their research. This dataset was categorized\ninto three distinct classes: healthy leaves, leaves infected with\noculus olearius, and leaves infected with olive peacock spot.\nTo evaluate the performance of their hybrid model, the authors\ncompared it with other deep learning models, namely VGG16,\nVGG19, and ViT. The results demonstrated that the hybrid\nlearning model achieved significantly higher accuracy rates\ncompared to the other models.\n\nAmer Tabbakh et al. [26] introduced a novel hybrid model,\nTLMViT, for plant disease classification. TLMViT combines\nTransfer Learning with a Vision Transformer approach, uti-\nlizing a four-stage architecture. The model includes data\nacquisition, image augmentation, and leaf feature extraction\nthrough two consecutive phases: Initial features were extracted\nusing a pre-trained model, and in-depth features were extracted\nusing Visual Transformer. In the final stage, an MLP classifier\nis employed for the classification task. The authors conducted\nexperiments using five pre-trained-based models followed by\nViT individually, comparing them with TLMViT. The results\nrevealed improved performance with the transfer learning-\nbased TLMViT model compared to the pre-trained-based\narchitectures. The Plant-Village dataset was analyzed, and\nTLMViT exhibited exceptional performance for classifying\n\nTABLE IV: Vision Transformer based plant leaf disease detection and classification.\n\nPaper\nYear\nDataset\nTechnique\nAccuracy\n\nZhenghua Zhang et al. [34]\n2021\nCustom Dataset\nSwin Transformer\n95.2%\nFengyi Wang et al. [30]\n2022\nSelf-acquired Cucumber Leaf Dataset\nImproved Swin Transformer\n98.97 %\nHamoud Alshammari et al. [3]\n2022\nSelf-Acquired Olive Leaves Dataset\nCNN + Vision Transformer\n97.0%\nAmer Tabbakh et al. [26]\n2023\nPlantVillage and Wheat Dataset\nVision Transformer\n99.86%\nHuy-Tan Thai et al. [27]\n2023\nCassava Leaf Disease Dataset\nFormerLeaf with LeIAP and SPMM\n96.8%\nBin Yang et al. [31]\n2023\nAI Challenger 2018 Dataset\nTriple-Swin Transformer\n99.0%\nSheng Yu et al. [32]\n2023\nPlant-Village, Ibean, AI2018, and PlantDoc Dataset\nInception + Vision Transformer\n99.94%\nLi Ma et al. [15]\n2023\nPlant-Village Dataset\nYOLOv5 + Swin Transformer\n95.2%\n\nplant leaf disease.\n\nHuy-Tan Thai et al. [27] introduced a novel leaf disease\ndetection model called FormerLeaf, based on the transformer\narchitecture. Additionally, the authors proposed two perfor-\nmance optimization techniques, namely LeIAP (Least Impor-\ntant Attention Pruning) and SPMM (Sparse Matrix-Matrix\nMultiplication) algorithms, to improve the model’s efficiency.\nThe LeIAP algorithm selectively prunes unimportant attention\nheads in each layer. In contrast, the SPMM algorithm uti-\nlizes sparse matrix-matrix multiplication to calculate matrix\ncorrelation, effectively reducing the model’s complexity and\ntraining time by 10% without compromising performance\nquality. The authors evaluated their model using the Cassava\nLeaf Disease Dataset, which comprises 21,367 labeled images.\nThe results indicate that their model achieves a remarkable\nreduction in model size, shrinking it to only 28%. Moreover,\nit significantly improves training and inference speed, with a\n10% and 15% increase, respectively. These findings highlight\nthe effectiveness of FormerLeaf in efficiently detecting leaf\ndiseases, making it a promising solution in the field.\n\nIn a quest for advanced disease classification and severity\ndetection, Bin Yang et al. [31] introduced a Triple-Swin\nTransformer Classification (TSTC) model. This transformative\napproach leverages the power of swin transformers, pushing\nthe boundaries of disease analysis. The TSTC architecture\ncomprises three remarkable modules, each serving a specific\npurpose. The multitasking feature extraction module harnesses\nthe strength of a triple-branch network to extract preliminary\nfeatures dedicated to disease and severity classification. These\npreliminary features are then seamlessly combined through\nthe feature fusion module, utilizing the cutting-edge CBP\ntechnique to enhance their quality. To extract even more\ndiscriminative features, the deep supervision module supports\nthe hidden layers of the TSTC network. To test their model’s\nprowess, the authors turned to the AI Challenger 2018 dataset,\na vast collection of 31,718 leaf disease images. Their TSTC\nmodel boasts an overall accuracy of 99.0% for disease clas-\nsification, ensuring accurate identification, and an impressive\n88.73% for severity classification, enabling precise assessment\nof the disease’s impact.\n\nIn their research, Sheng Yu et al. [32] propose a ground-\nbreaking end-to-end deep learning model called Inception\nConvolutional Vision Transformer (ICVT). This novel model\ncombines the effectiveness and efficiency of the inception\nconvolution framework with the Transformer architecture. It\n\nexcels in terms of both network parameters and classification\naccuracy. The ICVT model not only captures local spatial fea-\ntures of surrounding tokens but also emphasizes the learning of\nhigh-level information crucial for plant disease identification.\nIncorporating the inception architecture and cross-channel\nfeature learning further enhances the richness of information,\nparticularly benefiting fine-grained feature learning within the\nmodel. The authors evaluate the ICVT model using four\ndistinct datasets: Plant-Village, Ibean, AI2018, and PlantDoc.\nThrough their analysis, the proposed model surpasses previous\nconvolutional and vision transformer-based models, achieving\nunprecedented accuracy rates. Specifically, it achieves an ac-\ncuracy of 99.94% on the Plant-Village dataset, 99.22% on\nIbean, 86.89% on AI2018, and 77.54% on PlantDoc. The\nexperimental results demonstrate the superiority of the ICVT\nmodel over existing approaches, solidifying its preponderance\nin plant disease identification.\n\nLi Ma et al. [15] have presented an innovative model known\nas CTR-YOLOv5n for maize leaf disease recognition. This\nmodel seamlessly integrates the robust YOLOv5n backbone\nwith two key components, namely the Coordinate Attention\n(CA) mechanism and the Swin Transformer (STR). By incor-\nporating the CA mechanism into the backbone network, the\nmodel’s proficiency in identifying maize leaf spots is signifi-\ncantly enhanced, as it allocates greater importance to the spot-\nrelated features, thus enabling the effective classification of\nsmall leaf spots. In parallel, integrating the Swin Transformer\ninto the larger leaf spot detection head amplifies the model’s\nfeature-capturing capabilities. This facilitates the accurate de-\ntection of more prominent leaf spots within the image. The\nanalysis was conducted using 4353 maize leaf images from the\nPlant-Village dataset, consisting of four classes: 1162 healthy\nleaf images, 1000 maize-blotch diseased leaf images, 1191\nmaize-rust diseased leaf images, and 1000 maize-gray spot\ndiseased leaf images. The experimental results demonstrate\nsignificant enhancements, with the proposed model achieving\nan average recognition accuracy of 95.2%. Notably, compared\nto the memory size of YOLOv5l, the proposed model achieves\na remarkable 94.5% reduction in memory requirements, result-\ning in a more efficient and compact model.\n\nAfter conducting an extensive literature review, we found\nhow vision-based transformer models offer advantages over\nconventional and CNN-based deep learning models in the\ncontext of multi-class leaf disease classification.\n\nIII. OVERVIEW OF EXPLAINABLE AI (XAI)\n\nNowadays, artificial intelligence is receiving a lot of atten-\ntion. Almost every research field plans to use AI or converts\noutdated rule-based technologies to AI-enabled ones. Many of\ntoday’s rule-based systems, which incorporate deep learning\nand machine learning technologies, cannot explain how the\nsystem operates to its users and the variables involved in\ncrucial decision-making. This gap causes users to lose trust\nin the technology, eventually stopping them from using the\nfinal product application. Furthermore, some AI researchers\ncontend that emphasizing explanations is sometimes unneces-\nsary for AI-based research and is too difficult to accomplish\n[11] . Others contend that explanations should accompany\nthe data provided by AI-based systems to improve human\nintelligence. Completing this gap may help the industry trust\nAI systems and open new opportunities for AI-based products\nand services.\n\nOn the other hand, users need explanations to understand,\ntrustfully, and effectively manage these new artificially intel-\nligent partners, such as law, medicine, agriculture, finance,\nand defense applications. Providing explanations should be\nconsidered an additional layer of human-computer interaction\nthat helps humans to get more value from the services provided\nby AI-based systems. Recently developed machine-learning\ntechniques that build models from their internal representations\nare primarily responsible for the field of AI’s advancement.\nSome examples are SVMs, Random Forests (RF), Probabilistic\nmodels, and Deep Learning Neural Networks (Black-Box\nmodels). These techniques are designed to work without\nhuman intervention and can be utilized in multiple situations\nwithout customization. An inherent conflict between machine\nlearning-based model performance (e.g., predictive accuracy)\nand explainability may exist. It is observed that the most\naccurate methods (e.g., Deep Learning) are often the least\nexplainable, and the least accurate methods (e.g., Decision\nTrees) are also the most explainable. Fig. 2 provides an exam-\nple of a hypothetical graph representing some ML technique’s\nperformance-explainability trade-off. It can be seen that the\nhigher the accuracy of a method, the lower its explainability.\nSo, to make AI solutions transparent and trustworthy so that\n\nthey can be presented to users more understandably, a research\ndomain called Explainable Artificial Intelligence (XAI) was\nintroduced.\n\nA. What is XAI?\n\nArtificial intelligence is used in various fields, from au-\ntonomous vehicles to medical diagnosis (AI). Users without\ntechnical backgrounds seek ways to comprehend the systems\nthey employ so they can have faith in the system’s decisions.\nLooking more closely, critical industries like defense, health-\ncare, and safety rely heavily on AI talent. We must therefore\nconsider the likelihood that AI may eventually replace human\nsupervisors in these industries. Demonstrating how the AI\nsuccessfully reached a particular result or solution is essential.\nAlso, it should explain how the AI works and give users the\nmeans to verify that it does what it claims to do. Explainable\nArtificial Intelligence (XAI), a branch of Machine Learning,\nwas developed to address this issue. Its goal is to make AI sys-\ntems transparent and trustworthy so users can trust them. XAI\nemploys ethics in AI to reveal the system’s inner workings.\nThis increases trust in the model’s judgments by decreasing\nunconscious biases. The primary goal of an Explainable AI\nsystem is to make its actions more understandable to humans\nby providing valid explanations, which can be accomplished\nby applying some general principles to create more efficient\nand humane AI systems. Fig. 3 illustrates the current workflow\nof the Black-Box-based learning approach.\n\nNow let us understand the above workflow from a hypo-\nthetical example. Assume a severe medical condition where a\npatient has breathing-related issues, and the doctor puts him on\na ventilator. Now the doctor is monitoring the patient’s heart\nrate on the AI-incorporated system, which shows a fall and\nrise in the heart rate on the monitor screen. The algorithm of\nthat AI-incorporated system (highly accurate) is designed in\nsuch a way that for the ith instant of time, it will show the\npredicted heart rate of the patient for the next 15 sec based on\nprevious and current heart rate. Again, look at Fig. 3 and relate\nthis problem to the given workflow. In this case, the doctor\nis the existing user relying on the AI-incorporated system’s\noutput. Don’t you think this workflow is too risky, as the\ndoctor is depending on the Black-Box AI system, which only\n\nFig. 2: Learning Performance vs. Explainability\n\nFig. 3: Black-Box incorporated into the workflow.\n\nshows us the predicted heart rate without giving us the proper\nexplanation of what the internal factors are that are causing\nthe expected heart rate variations?\n\nSo what we have observed from the above example is that\neven the results of a highly accurate black-box model are\nneither trustworthy nor understandable to the user to make\nconclusive decisions. This puts industries relying on Artificial\nIntelligence at significant risk. As a result, proper explanations\nare required for these AI-based predictions, which can be\nfully trusted, and the users can rely on them. Thus, more and\nmore explainable AI systems need to be incorporated, which\nshould be able to explain their understandings like, ”What has\nit done?”, ”What is it currently doing?” and ”What will it\n\ndo next?” reveal the salient information responsible for the\npredicted outcome. The workflow for this Explainable AI-\nbased approach is illustrated in Fig. 4.\n\nB. Definition and Taxonomy of XAI\n\nResearchers use the terms explainability and interpretability\nto explain the concept of Explainable AI. Explainability is\nan active property of a model that refers to the measures\ntaken by a model to explain the internal functioning of the\nAI system in a human-understandable form. At the same\ntime, Interpretability (also expressed as transparency) is the\npassive property of a model that enables one to comprehend\nhow a model arrives at a predicted decision in human terms.\n\nFig. 4: Explainable AI incorporated into the workflow.\n\nInterpretability can be further classified into ”Intrinsic” and\n”Post-hoc” interpretability, as shown in Fig. 5.\n\nFig. 5: Taxonomy of Interpretability.\n\n• Intrinsic Interpretability: Machine learning models\nwith intrinsic interpretability, such as short decision trees\nand sparse linear models, are considered interpretable due\nto their simple and less complex structure. In general,\nwe can achieve intrinsic interpretability by limiting the\ncomplexity of the machine learning model.\n\n• Post-hoc Interpretability: Models like neural networks\nand gradient boosting are not self-interpretable due to\ntheir complex structure. As a result, an external method\nor technique must be used to explain the facts and feature\nrelationships that drive the model’s decision. ”Post-hoc\ninterpretability” refers to human-comprehensible expla-\nnations obtained after a model’s decision-making by an\nexternal method. In general, methods that analyze the\nmodel after training and decision-making can be used to\nachieve post-hoc interpretability.\nPost-hoc interpretability is further classified as ”model-\nspecific” or ”model-agnostic.” Model-specific interpreta-\ntion refers to methods for generating post-hoc interpreta-\ntion limited to specific model classes. On the other hand,\nmethods that can be used on any machine learning model\nfor acquiring post-hoc interpretations are termed ”model-\nagnostic” interpretations.\n1) Scope\nof\nInterpretability:\nAnother\nmethod\nfor\ncomparing model interpretability is to consider the scope.\nWe can determine whether a model is globally or locally\ninterpretable.\n\n• Global Interpretability: A model is globally interpretable\nif we can fully comprehend its interpretation simultane-\nously.\n\n• Local Interpretability: A model is locally interpretable if\nwe can understand how a specific decision was reached\nfor the given inputs.\n2) White Box and Black Box Models: AI models can be\neither white-box or black-box.\n\n• White-Box Models: White-box models are the more\nstraightforward and least complex models, like linear\n\nregression and decision trees, which offer comparably low\nprediction accuracy compared to black-box models. They\nare self-explanatory and hence do not necessitate the use\nof additional capabilities to be explainable.\n\n• Black-Box Models: Black-box models, on the other hand,\nare more complex and very hard to understand. They\nare not self-explanatory. Therefore, we must employ\nvarious strategies to extract explanations from the model’s\nunderlying logic or outputs to make them explainable.\nModels like neural networks and gradient boosting are\nexamples of Black-box models that provide higher pre-\ndiction accuracy than White-box models.\n\nC. Methods of XAI\n\nWe’ve seen how explainable AI can build trust between\nAI technology and users by offering human-understandable\nexplanations. So let’s discuss a few of these XAI approaches.\n\n1) Explainable AI with SHAP: To provide model trans-\nparency, Lundberg and Lee devised an explainer SHAP\n(Shapley Additive Explanations), which uses a game theory-\nbased model agnostic methodology to explain any model.\nThe SHAP delivers three noteworthy features. The first is\nglobal interpretability, followed by local interpretability, and\nfinally by SHAP values. SHAP uses game theory’s classical\nShapley values to connect optimal credit allocation with local\nexplanations.\n\n2) Explainable AI with LIME: To make AI understand-\nable, two sorts of confidence are required: confidence in our\nmodel and our forecast. LIME, an explainer, was introduced\nto earn such trust. It was the first technique to create interest\nin the explainability domain. LIME is an acronym for ”Local\nInterpretable Model Agnostic Explanations.” It is an algorithm\ncapable of faithfully explaining the predictions of any classifier\nor regression model by approximating them locally using an\ninterpretable model. It alters a single data sample by changing\nthe feature values and then observes the resultant effect on the\noutput. LIME produces a unique set of explanations describing\neach characteristic’s contribution to a prediction for a single\nsample, which refers to local interpretability.\n\n3) Explainable AI with Grad-CAM: A Microsoft Inc. team\ndeveloped the InterpretML module, which combines prediction\naccuracy with model interpretability via an integrated API.\nIf you use scikit-learn as your primary modeling tool, the\nInterpretML API provides a unified framework API similar\nto scikit-learn. It extensively uses libraries like Plotly, LIME,\nSHAP, and SALib and is thus already compatible with other\nmodules. Its Explainable Boosting Machine (EBM) is a simple\nmethod based on Generalized Additive Models (GAMs). A\nGAM’s terms are additive, just like those in a linear model,\nbut they do not have to be necessarily linear with the target\nvariable.\n\n4) Explainable AI with Microsoft’s InterpretML: The In-\nterpretML module, created by a Microsoft Inc. team, provides\nprediction accuracy and model interpretability through an in-\ntegrated API. If you use scikit-learn as your primary modeling\ntool, the InterpretML API provides a unified framework API\n\nsimilar to scikit-learn. It uses many libraries, including Plotly,\nLIME, SHAP, and SALib, and is thus already compatible with\nother modules. Its Explainable Boosting Machine (EBM) is an\neasy-to-understand algorithm based on Generalized Additive\nModels (GAMs). A GAM’s terms are additive, just like those\nin a linear model, but they do not have to be linear with the\ntarget variable.\n\nIV. XAI IN THE CONTEXT OF PLANT LEAF\n\nDISEASE DETECTION\n\nThis study showed that deep learning and computer vision\nwere essential in plant disease identification and classifica-\ntion. From old traditional methods to machine-learning-based\nconventional methods and then from conventional methods\nto deep-learning-based advanced methods, we have upgraded\nboth the methods and approaches at each stage of solving\nthis problem. At present, we can say that deep-learning-\nbased advanced methods are the most efficient way to detect\ndisease in plants. But, we also can’t deny that with better\nperformance of deep-learning-based methods, understanding\nthe process behind the solution becomes more difficult. If\nwe compare machine-learning-based conventional methods to\ndeep-learning-based advanced methods, we will find that tra-\nditional methods are easier to understand than deep-learning-\nbased methods. Modern methods are more complex due to\nseveral layers of nested structures, which makes them very\ndifficult to understand. This is the prime reason that deep-\nlearning models are still considered black-box models. Thus,\nthe decision-making of deep-learning-based methods requires\na proper explanation so that, in a real-life scenario, the user\n(agricultural practitioner) can easily understand the process\nand the factors behind the classification results and generate\ntrust in the technology. So, in this section, we will examine\nhow researchers have used Explainable AI techniques to\naddress this problem.\n\nTo guarantee trust in the system’s judgment, Arvind et al. [4]\ndeveloped a Computer-Aided-Diagnostic System (CADS) with\nan Explainable AI pipeline in 2021. The learning was divided\ninto two parts by the authors. In the first part, deep neural\nnetwork models are trained with the Transfer learning tech-\nnique using the Plant Village dataset’s original and enhanced\ndata, with 16,684 and 53,476 tomato leaf images, respectively.\nAmong the models used for transfer learning, EffecientNet\nB5 outperformed VGG16, VGG19, ResNet, Inception v3,\nMobileNet, and EfficientNet. In the second part, explainable\nAI methods (LIME and Grad-CAM) were used to interpret\nthe EffecientNet B5 predicted output, and YOLOv4 was used\nto validate the interpretation. Another Explainable AI-based\napproach for deep-learning-based disease detection was put\nforth by Kinger et al. [13] in the same year. They located the\ndisease and highlighted the critical leaf regions for classifying\nit using the GradCAM++ (Gradient-weighted Class Activation\nMapping++) explainer model. They began by utilizing the\nPlant Village Dataset, which contains images of healthy and\ninfected plant leaves. Before being used for model training\nand predictions, the images in the dataset were downscaled\n\nto 256x256 pixels. The authors used a pre-trained ImageNet\nmodel with a VGG16 deep-learning architecture.\n\nFurthermore, the model’s final layers were trained again on\nthe used dataset to improve training accuracy. The authors\nthen employed the visualization method of Grad-CAM++ for\nmodel interpretation, which successfully extracted the infected\nregions and precisely highlighted them with heatmap overlays.\nSpotty and flaky infected areas on the leaf have been used to\nvalidate the results for multiple features of varying sizes in\nthe same image.\n\nThe most well-known explainer models, including SHAP,\nLIME, Grad-CAM, and others, are used to create a visual\nrepresentation in Fig. 6 that demonstrates how the model\nwill function with the idea of Explainable AI. This proposed\ngeneric model will incorporate various explainer techniques to\nrecognize salient areas of the leaf image (infected region) and\nprovide appropriate explanations based on features extracted\nfrom the image and predictions made by the black-box model.\nTo provide adequate explanations, various techniques employ\nvarious features. For example, LIME acts as an ”explainer”\nto explain ”the prediction for a single data sample by altering\nthe feature values and observing the impacted output, which\ntakes the form of local interpretability.” Grad-cam is a post-\nhoc attention method ”that creates heatmaps on trained neural-\nnetwork models and generates maps highlighting regions of\ninterest to support prediction by using feature selection.”\n\nV. FUTURE DIRECTIONS\n\nWe have mentioned some points below that may assist in\nimproving and enhancing the existing state-of-the-art and give\nsome fresh ideas to future scholars.\n\n1) Disease Stage Identification: Each infected plant leaf\nprogresses through four stages, from healthy to diseased\n(Healthy, Initial, Middle, and Late). Most researchers are only\ninterested in the type of leaf disease, but none have ever\nfocused on the stage of the disease. Diagnosis of infected\nleaves in the early stages (initial and middle) can assist\nagricultural practitioners in preventing disease spread. Thus, a\nsystem that can recommend specific measures based on disease\nstages must be developed.\n\n2) Multiple Disease Infection:\nMost of the time, re-\nsearchers concentrate on finding just one kind of disease in\na plant. On the other hand, a plant can get simultaneously\ninfected by several diseases at once. As a result, a solution\nto this problem must be discovered so that each disease\ncan be precisely detected and preventive measures can be\nimplemented with caution.\n\n3) Quantification of a Disease: Only a few scientists can\ndetermine the level of disease damage on a plant leaf. The\nproportion of a leaf infected with a given disease will be\ndetermined using quantitative methods. This information can\nbe beneficial since remedial steps can be implemented to help\nwith pesticide control. Usually, farmers treat diseases with\npesticides without any diagnosis or quantification. As a result,\nit is necessary to discover a method that will help determine\nwhether a particular pesticide is required.\n\nFig. 6: Depicting XAI solution for leaf-based plant disease detection.\n\nVI. CONCLUSION\n\nThis paper surveys diverse plant leaf diseases and discusses\ndifferent leaf disease detection methods and various datasets\nfor plant leaf disease detection. We have also discussed how\nMachine-Learning and Deep-Learning based (Black-Box) so-\nlutions have aided in disease detection in plant leaves. We\nknow that if these diseases are not detected correctly and\non time, they can reduce crop yield, eventually leading to\nlong-term issues such as famine. Based on our review of the\nproposed solutions, we can conclude that there are numerous\nmethods for detecting plant leaf diseases, each with advantages\nand disadvantages. According to the results of this survey,\ndeep-learning-based solutions such as EffecientNet, DenseNet,\nand GoogleNet outperform the other proposed solutions. But,\nas we all know, even these best-performing solutions are the\nmost difficult ones to explain, eventually making the model’s\npredictions untrustworthy. Black-box models are inappropriate\nfor specific applications, such as in the medical domain, where\nincorrect system decisions can be highly harmful, similar to\nour problem. Therefore, explainability was presented as a re-\nquirement for resolving legal issues due to the increased use of\nAI systems. To address this problem, we propose Explainable\nAI (XAI), which focuses on making AI solutions transparent\nto be trusted and presented to users more understandably.\n\nWe seek to integrate deep-learning-based approaches with\nthe visual-explainable techniques offered by XAI in this latest\ndevelopment in leaf disease detection to find a suitable expla-\nnation for the judgments made by the black-box model. Based\non the disease detected by the black-box model, visually ex-\nplainable approaches like LIME, GradCAM, and GradCAM++\nhave performed remarkably well in accurately localizing the\ninfected regions of the leaf image and highlighting them with\n\nheatmap overlays. Although the findings of the XAI method\nused to detect plant diseases are encouraging, we know the\nfield of XAI is still developing, and the explanation maps are\nnot enough to support decision-making.\n\nFurthermore, future studies will concentrate on making such\ninterpretations logically correct and verbose because visual\ninterpretations, in particular, are inherently biased by humans.\n\nVII. COMPETING INTERESTS\n\nAuthors declare no conflict of interest.\n\nVIII. FUNDING INFORMATION\n\nSaurav Sagar recieved partial support from Ministry of\nEducation (GATE Fellowship), Govt. of India.\n\nIX. AUTHOR CONTRIBUTION\n\nAll authors whose names appear on the submission\n\n• made substantial contributions to the conception or design\nof the work; or the acquisition, analysis, or interpretation\nof data; or the creation of new software used in the work;\n\n• drafted the work or revised it critically for important\nintellectual content;\n\n• approved the version to be published; and\n\n• agree to be accountable for all aspects of the work in\nensuring that questions related to the accuracy or integrity\nof any part of the work are appropriately investigated and\nresolved.\n\nX. DATA AVAILABILITY STATEMENT\n\nData sharing not applicable to this article as no datasets\nwere generated or analysed during the current study.\n\nREFERENCES\n\n[1]\nMohammed Javed A Sharma Bulla Rajesh. “Detection\nof Plant Leaf Disease Directly in the JPEG Compressed\nDomain Using Transfer Learning Technique”. In: In\nAdvanced Machine Intelligence and Signal Process-\ning. Lecture Notes in Electrical Engineering, vol 858.\nSpringer, Singapore. Dec. 2022, pp. 407–418. DOI: 10.\n1109/SSCI50451.2021.9659869.\n[2]\nBulla Rajesh et al. “T2CI-GAN Text to Compressed Im-\nage generation using Generative Adversarial Network”.\nIn: In the Computer Vision and Image Processing CVIP\n2022 CCIS vol 1777 Springer. 2022, pp. 292–307.\n[3]\nHamoud Alshammari et al. “Olive Disease Classifica-\ntion Based on Vision Transformer and CNN Models”.\nen. In: Computational Intelligence and Neuroscience\n2022 (July 2022). Ed. by Abdul Rehman Javed, pp. 1–\n10. ISSN: 1687-5273, 1687-5265. DOI: 10.1155/2022/\n3998193. URL: https://www.hindawi.com/journals/cin/\n2022/3998193/ (visited on 06/11/2023).\n[4]\nCS Arvind et al. “Deep Learning Based Plant Disease\nClassification With Explainable AI and Mitigation Rec-\nommendation”. In: 2021 IEEE Symposium Series on\nComputational Intelligence (SSCI). Dec. 2021, pp. 01–\n08. DOI: 10.1109/SSCI50451.2021.9659869.\n[5]\nSaraansh Baranwal, Siddhant Khandelwal, and Anuja\nArora. “Deep Learning Convolutional Neural Network\nfor Apple Leaves Disease Detection”. en. In: SSRN\nElectronic Journal (2019). ISSN: 1556-5068. DOI: 10.\n2139 / ssrn . 3351641. URL: https : / / www. ssrn . com /\nabstract=3351641 (visited on 07/28/2022).\n[6]\nQuan Huu Cap et al. “LeafGAN: An Effective Data\nAugmentation Method for Practical Plant Disease Di-\nagnosis”. In: IEEE Transactions on Automation Science\nand Engineering 19.2 (Apr. 2022). Conference Name:\nIEEE Transactions on Automation Science and Engi-\nneering, pp. 1258–1267. ISSN: 1558-3783. DOI: 10 .\n1109/TASE.2020.3041499.\n[7]\nCassava Leaf Disease Classification. URL: https : / /\nkaggle . com / competitions / cassava - leaf - disease -\nclassification.\n[8]\nCorn or Maize Leaf Disease Dataset. URL: https://www.\nkaggle.com/datasets/smaranjitghose/corn- or- maize-\nleaf-disease-dataset.\n[9]\nAlexey Dosovitskiy et al. An Image is Worth 16x16\nWords: Transformers for Image Recognition at Scale.\narXiv:2010.11929 [cs]. June 2021. URL: http://arxiv.\norg/abs/2010.11929 (visited on 06/11/2023).\n[10]\nKiran R. Gavhale, Ujwalla Gawande, and Kamal O.\nHajari. “Unhealthy region of citrus leaf detection using\nimage processing techniques”. In: International Confer-\nence for Convergence for Technology-2014. Apr. 2014,\npp. 1–6. DOI: 10.1109/I2CT.2014.7092035.\n[11]\nDavid Gunning et al. “XAI—Explainable artificial intel-\nligence”. In: Science Robotics 4.37 (Dec. 2019). Pub-\nlisher: American Association for the Advancement of\n\nScience, eaay7120. DOI: 10.1126/scirobotics.aay7120.\nURL: https://www.science.org/doi/10.1126/scirobotics.\naay7120 (visited on 07/28/2022).\n[12]\nAmrita A. Joshi and B.D. Jadhav. “Monitoring and\ncontrolling rice diseases using Image processing tech-\nniques”. In: 2016 International Conference on Comput-\ning, Analytics and Security Trends (CAST). Dec. 2016,\npp. 471–476. DOI: 10.1109/CAST.2016.7915015.\n[13]\nShakti Kinger and Vrushali Kulkarni. “Explainable AI\nfor Deep Learning Based Disease Detection”. en. In:\n2021 Thirteenth International Conference on Contem-\nporary Computing (IC3-2021). Noida India: ACM, Aug.\n2021, pp. 209–216. ISBN: 978-1-4503-8920-4. DOI: 10.\n1145/3474124.3474154. URL: https://dl.acm.org/doi/10.\n1145/3474124.3474154 (visited on 07/28/2022).\n[14]\nRobert G. de Luna, Elmer P. Dadios, and Argel A.\nBandala. “Automated Image Capturing System for Deep\nLearning-based Tomato Plant Leaf Disease Detection\nand Recognition”. In: TENCON 2018 - 2018 IEEE\nRegion 10 Conference. ISSN: 2159-3450. Oct. 2018,\npp. 1414–1419. DOI: 10.1109/TENCON.2018.8650088.\n[15]\nLi Ma et al. “Maize Leaf Disease Identification Based\non YOLOv5n Algorithm Incorporating Attention Mech-\nanism”. In: Agronomy 13 (Feb. 2023), p. 521. DOI: 10.\n3390/agronomy13020521.\n[16]\nSharada P. Mohanty, David P. Hughes, and Marcel\nSalath´e. “Using Deep Learning for Image-Based Plant\nDisease Detection”. In: Frontiers in Plant Science 7\n(2016). ISSN: 1664-462X. URL: https://www.frontiersin.\norg / articles / 10 . 3389 / fpls . 2016 . 01419 (visited on\n07/28/2022).\n[17]\nPlant Pathology 2020 - FGVC7. URL: https://kaggle.\ncom/competitions/plant-pathology-2020-fgvc7.\n[18]\nPlant Pathology 2021 - FGVC8. URL: https://kaggle.\ncom/competitions/plant-pathology-2021-fgvc8.\n[19]\nPlantVillage Dataset. URL: https://www.kaggle.com/\ndatasets/abdallahalidev/plantvillage-dataset.\n[20]\nShima Ramesh et al. “Plant Disease Detection Using\nMachine Learning”. In: 2018 International Conference\non Design Innovations for 3Cs Compute Communicate\nControl (ICDI3C). Apr. 2018, pp. 41–45. DOI: 10.1109/\nICDI3C.2018.00017.\n[21]\nP. R. Rothe and R. V. Kshirsagar. “Cotton leaf disease\nidentification using pattern recognition techniques”. In:\n2015 International Conference on Pervasive Computing\n(ICPC). Jan. 2015, pp. 1–6. DOI: 10.1109/PERVASIVE.\n2015.7086983.\n[22]\nAshutosh Kumar Singh et al. “Hybrid Feature-Based\nDisease Detection in Plant Leaf Using Convolutional\nNeural Network, Bayesian Optimized SVM, and Ran-\ndom Forest Classifier”. en. In: Journal of Food Quality\n2022 (Feb. 2022). Ed. by Rijwan Khan, pp. 1–16. ISSN:\n1745-4557, 0146-9428. DOI: 10.1155/2022/2845320.\nURL: https : / / www. hindawi . com / journals / jfq / 2022 /\n2845320/ (visited on 07/28/2022).\n\n[23]\nUday Pratap Singh et al. “Multilayer Convolution Neu-\nral Network for the Classification of Mango Leaves\nInfected by Anthracnose Disease”. In: IEEE Access 7\n(2019). Conference Name: IEEE Access, pp. 43721–\n43729. ISSN: 2169-3536. DOI: 10.1109/ACCESS.2019.\n2907383.\n[24]\nV V Srinidhi, Apoorva Sahay, and K. Deeba. “Plant\nPathology Disease Detection in Apple Leaves Using\nDeep Convolutional Neural Networks : Apple Leaves\nDisease Detection using EfficientNet and DenseNet”.\nIn: 2021 5th International Conference on Comput-\ning Methodologies and Communication (ICCMC). Apr.\n2021, pp. 1119–1127. DOI: 10 . 1109 / ICCMC51019 .\n2021.9418268.\n[25]\nR. Sujatha et al. “Performance of deep learning vs\nmachine learning in plant leaf disease detection”. en.\nIn: Microprocessors and Microsystems 80 (Feb. 2021),\np. 103615. ISSN: 0141-9331. DOI: 10.1016/j.micpro.\n2020.103615. URL: https://www.sciencedirect.com/\nscience / article / pii / S0141933120307626 (visited on\n06/11/2023).\n[26]\nAmer Tabbakh and Soubhagya Sankar Barpanda. “A\nDeep Features Extraction Model Based on the Transfer\nLearning Model and Vision Transformer “TLMViT”\nfor Plant Disease Classification”. In: IEEE Access 11\n(2023). Conference Name: IEEE Access, pp. 45377–\n45392. ISSN: 2169-3536. DOI: 10.1109/ACCESS.2023.\n3273317.\n[27]\nHuy-Tan Thai, Kim-Hung Le, and Ngan Luu-Thuy\nNguyen. “FormerLeaf: An efficient vision transformer\nfor Cassava Leaf Disease detection”. en. In: Comput-\ners and Electronics in Agriculture 204 (Jan. 2023),\np. 107518. ISSN: 0168-1699. DOI: 10.1016/j.compag.\n2022.107518. URL: https://www.sciencedirect.com/\nscience / article / pii / S0168169922008262 (visited on\n06/11/2023).\n[28]\nDivyansh Tiwari et al. “Potato Leaf Diseases Detection\nUsing Deep Learning”. In: 2020 4th International Con-\nference on Intelligent Computing and Control Systems\n(ICICCS). May 2020, pp. 461–466. DOI: 10 . 1109 /\nICICCS48265.2020.9121067.\n[29]\nTomato leaf disease detection. URL: https : / / www .\nkaggle.com/datasets/kaustubhb999/tomatoleaf.\n[30]\nFengyi Wang et al. “Practical cucumber leaf disease\nrecognition using improved Swin Transformer and\nsmall sample size”. en. In: Computers and Electron-\nics in Agriculture 199 (Aug. 2022), p. 107163. ISSN:\n01681699. DOI: 10 . 1016 / j . compag . 2022 . 107163.\nURL: https : / / linkinghub . elsevier . com / retrieve / pii /\nS016816992200480X (visited on 06/11/2023).\n[31]\nBin Yang et al. “Identifying plant disease and severity\nfrom leaves: A deep multitask learning framework using\ntriple-branch Swin Transformer and deep supervision”.\nen. In: Computers and Electronics in Agriculture 209\n(June 2023), p. 107809. ISSN: 0168-1699. DOI: 10.1016/\nj.compag.2023.107809. URL: https://www.sciencedirect.\n\ncom/science/article/pii/S0168169923001977 (visited on\n06/11/2023).\n[32]\nSheng Yu, Li Xie, and Qilei Huang. “Inception con-\nvolutional vision transformers for plant disease iden-\ntification”. en. In: Internet of Things 21 (Apr. 2023),\np. 100650. ISSN: 2542-6605. DOI: 10.1016/j.iot.2022.\n100650. URL: https://www.sciencedirect.com/science/\narticle/pii/S2542660522001317 (visited on 06/11/2023).\n[33]\nShanwen Zhang et al. “Leaf image based cucumber\ndisease recognition using sparse representation classi-\nfication”. en. In: Computers and Electronics in Agri-\nculture 134 (Mar. 2017), pp. 135–141. ISSN: 0168-\n1699. DOI: 10 . 1016 / j . compag . 2017 . 01 . 014. URL:\nhttps : / / www. sciencedirect . com / science / article / pii /\nS0168169917300820 (visited on 07/28/2022).\n[34]\nZhenghua Zhang et al. “Swin-Transformer Based Clas-\nsification for Rice Diseases Recognition”. In: 2021\nInternational Conference on Computer Information Sci-\nence and Artificial Intelligence (CISAI). Sept. 2021,\npp. 153–156. DOI: 10.1109/CISAI54367.2021.00036.",
+  "chunks": [
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        108.7,
+        55.0,
+        503.3,
+        76.4
+      ],
+      "text": "Leaf-Based Plant Disease Detection and"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        232.1,
+        82.9,
+        379.9,
+        104.3
+      ],
+      "text": "Explainable AI"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        176.8,
+        120.6,
+        434.7,
+        132.9
+      ],
+      "text": "Saurav Sagar1, Mohammed Javed∗1, David S Doermann2"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        62.1,
+        134.6,
+        549.9,
+        169.8
+      ],
+      "text": "1Computer Vision and Biometrics Lab, Department of IT, Indian Institute of Information Technology, Allahabad, India\n2Department of CSE, University at Buffalo, Buffalo, NY, USA\nmit2021079@iiita.ac.in, javed@iiita.ac.in (*Corresponding author), doermann@buffalo.edu"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "Abstract—The agricultural sector plays an essential role in",
+      "bbox": [
+        49.0,
+        196.2,
+        300.0,
+        393.5
+      ],
+      "text": "Abstract—The agricultural sector plays an essential role in\nthe economic growth of a country. Specifically, in an Indian\ncontext, it is the critical source of livelihood for millions of\npeople living in rural areas. Plant Disease is one of the significant\nfactors affecting the agricultural sector. Plants get infected\nwith diseases for various reasons, including synthetic fertilizers,\narchaic practices, environmental conditions, etc., which impact\nthe farm yield and subsequently hinder the economy. To address\nthis issue, researchers have explored many applications based on\nAI and Machine Learning techniques to detect plant diseases.\nThis research survey provides a comprehensive understanding\nof common plant leaf diseases, evaluates traditional and deep\nlearning techniques for disease detection, and summarizes avail-\nable datasets. It also explores Explainable AI (XAI) to enhance\nthe interpretability of deep learning models’ decisions for end-\nusers. By consolidating this knowledge, the survey offers valuable\ninsights to researchers, practitioners, and stakeholders in the\nagricultural sector, fostering the development of efficient and\ntransparent solutions for combating plant diseases and promoting\nsustainable agricultural practices."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        126.2,
+        416.8,
+        222.8,
+        425.8
+      ],
+      "text": "I. INTRODUCTION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        434.3,
+        300.0,
+        670.4
+      ],
+      "text": "The agriculture sector is a vital component of the economies\nof both developed and developing nations. In India, agriculture\noccupies a significant portion of the country’s geographical\narea, as reported by the Department of Agriculture Farmers\nWelfare (2022-2023) in their annual report. With India’s\nabundant arable land and favorable agro-climatic zones, the\nagricultural industry plays a pivotal role in sustaining the\nlivelihoods of a large rural population. However, the ever-\nincreasing population poses a formidable challenge to the\nsector, as it necessitates a substantial increase in food produc-\ntion to meet the growing demand. India, the most populous\ncountry in the world with a population of approximately\n1,380.04 million, is particularly affected by this challenge.\nAccording to the report, the demand for food grains in India\nis projected to rise by 53 million tonnes by 2030. Enhancing\nthe productivity of the agricultural sector becomes imperative\nto address this demand. However, several factors, including\nsoil and topography, climate change, and improper use of\nfertilizers, can adversely affect crop productivity. Among these\nfactors, disease attacks on plants emerge as a critical concern."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        673.8,
+        300.0,
+        718.6
+      ],
+      "text": "Disease attacks on plants can potentially cause severe dam-\nage, leading to abnormal functioning and reduced productivity.\nLeaves, the primary site of environmental interaction, are\nparticularly susceptible to various diseases. Timely detection"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        195.6,
+        563.0,
+        407.8
+      ],
+      "text": "and accurate classification of leaf diseases are crucial for\neffective disease management, as they enable targeted inter-\nventions and timely treatment measures. Traditionally, disease\ndetection relied on expert manual analysis, which is time-\nconsuming and labor-intensive. Alternatively, chemical-based\npesticides have been widely used but can harm plant quality\nand beneficial soil microorganisms. Recent advancements in\ncomputer vision and AI techniques offer promising solutions\nfor automating the detection and classification of leaf diseases.\nThese approaches leverage deep learning models, particularly\nConvolutional Neural Networks (CNNs) and Transformer-\nbased architectures, to analyze leaf images and accurately\nidentify disease patterns. These deep-learning methods have\ndemonstrated impressive performance in numerous crops, in-\ncluding apples, tomatoes, corn, and grapes. However, these\nmodels often lack interpretability despite their effectiveness,\nmaking understanding the reasoning behind their decisions\nchallenging."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        410.9,
+        563.0,
+        539.4
+      ],
+      "text": "In this survey paper, we plan to summarize the various\ncommonly occurring leaf diseases that infect plants and the\navailable datasets and state-of-the-art techniques for detecting\ninfected leaf diseases. Furthermore, we intend to introduce\nExplainable AI (XAI) in plant leaf-based disease detection\nand classification. The goal is to enhance the transparency and\ninterpretability of deep learning models by generating XAI-\nbased solutions tailored explicitly for CNN and Transformer\nmodels. The study also underscores the motivation for using\nXAI in plant leaf disease detection and highlights possible\nfuture research directions."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        542.6,
+        563.0,
+        623.2
+      ],
+      "text": "The entire paper is organized into six sections. Section II\nprovides a brief overview of different plant leaf diseases and\nthe detection techniques utilizing recent technology. Sections\nIII and IV discuss the fundamental principles of XAI in the\ncontext of leaf disease detection. Section V offers insights\nand pointers for future plant leaf disease detection research.\nFinally, Section VI concludes this survey."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.9,
+        633.9,
+        562.1,
+        643.0
+      ],
+      "text": "II. OVERVIEW ON LEAF BASED PLANT DISEASE"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        405.6,
+        645.9,
+        469.4,
+        654.9
+      ],
+      "text": "DETECTION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        661.9,
+        563.0,
+        718.6
+      ],
+      "text": "All living creatures, like plants, animals, and humans,\nare disease-prone. People worldwide working in the field of\nagricultural science and management are looking for a new\nadvanced solution to tackle plant disease attacks, which are\ncapable of causing lethal damage to agricultural productivity."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 1,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        10.9,
+        208.9,
+        37.6,
+        560.0
+      ],
+      "text": "arXiv:2404.16833v1  [cs.CV]  17 Dec 2023"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        52.2,
+        300.0,
+        156.7
+      ],
+      "text": "Thus, several branches of science work together to control\nthe spread of plant leaf disease attacks to ensure a sufficient\nfood supply for the world’s growing population. Plant disease\ncan cause various symptoms that impair a plant’s structure\n(like leaf, stem, root, etc.) and ability to yield, reproduce or\ngrow normally. There are a variety of plant diseases whose\noccurrence varies from season to season according to the\nchange in weather conditions in the presence of a specific\ntype of pathogens."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        171.7,
+        300.0,
+        216.5
+      ],
+      "text": "This section is divided into three parts to discuss the\ncommon leaf diseases and available datasets and highlight\ncritical research contributions in leaf-based plant disease\ndetection."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        103.7,
+        226.2,
+        245.3,
+        235.2
+      ],
+      "text": "A. Common Plant Leaf Diseases"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        241.4,
+        300.0,
+        298.2
+      ],
+      "text": "Plant diseases primarily affect leaves and roots, stems, and\nfruits. Leaf diseases are the most common type of plant\ndisease. Fungicides, bactericides, and resistant varieties are\ntypically used to control them. Some of the most common\nleaf diseases are mentioned below."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        303.1,
+        300.0,
+        359.9
+      ],
+      "text": "• Scab: It is a fungal disease with several host-specific\ncharacteristics capable of infecting a single plant. It is\na common disease found in apple trees. Leaves infected\nwith scabs are initially olive green in color (Fig. 1.a),\nwhich turns yellowish before they fall."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        362.9,
+        300.0,
+        419.7
+      ],
+      "text": "• Black Spot: Black Spot is another disease that falls\ninto the category of fungal infection, which causes round\nblack spots on the upper side of the leaves (Fig. 1.b). It\noccurs due to a long period of wet weather or when the\nplant leaves are kept moist for more than 6 hours."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        422.6,
+        300.0,
+        491.4
+      ],
+      "text": "• Powdery Mildew: This fungal disease generally occurs\nin those plants, usually in shaded areas. It is one of the\nmost easily identifiable diseases, as the infected leaves\nwill have a white powdery substance on the upper surface\n(Fig. 1.c). This disease generally spreads during humid\nand low soil moisture conditions."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        494.4,
+        300.0,
+        563.2
+      ],
+      "text": "• Blight: Blight is one of the most lethal plant diseases\n(Fig. 1.d). In the 1840s potato famine, around one million\npeople died due to the blight that infected potato crops\nacross Europe. This disease can only spread in warm and\nhumid conditions. It falls in the category of fungal disease\nthat spreads through wind-borne spores."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        566.1,
+        300.0,
+        623.0
+      ],
+      "text": "• Mosaic: The mosaic virus destroys the plant at its molec-\nular level. It is commonly found in tomatoes, tobacco,\nand other horticultural plants. Leaves infected with the\nmosaic virus will have stripes (Fig. 1.e) of a yellowish\nand whitish color."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        625.9,
+        300.0,
+        682.7
+      ],
+      "text": "• Marssonina Blotch: It is a type of fungal disease caused\nby Marsonina Caronaria. This disease generally occurs in\nregions that have high rainfall. Infected leaves will have\ncircular dark green patches on the upper surface (Fig.\n1.f), which turn to dark brown in the worst scenario."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        685.7,
+        300.0,
+        718.6
+      ],
+      "text": "• Frogeye Spot: It also fell in the category of fungal\ndisease caused by Cercospora Sojina. In early spring,\npurple spots on the upper surface of the leaves are a sign"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        354.5,
+        225.2,
+        529.5,
+        233.2
+      ],
+      "text": "a. Apple Scab\nb. Rose Black Spot"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        329.9,
+        361.5,
+        523.1,
+        369.5
+      ],
+      "text": "c. Squash Powdery Mildew\nd. Potato Blight"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        342.3,
+        497.8,
+        545.1,
+        505.8
+      ],
+      "text": "e. Cucumber Mosaic\nf. Apple Marssonina Blotch"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        334.1,
+        634.1,
+        520.7,
+        642.1
+      ],
+      "text": "g. Soybean Frogeye Spot\nh. Coffee Rust"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 2,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        363.5,
+        649.9,
+        511.6,
+        658.0
+      ],
+      "text": "Fig. 1: Diseases in various plant leaves."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        69.0,
+        52.2,
+        300.0,
+        85.0
+      ],
+      "text": "of infection. These lesions then grow in a circular ring\nthat remains purple, but the area under the circular ring\nturns brownish (Fig. 1.g), resembling a frog eye."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        87.9,
+        300.0,
+        144.7
+      ],
+      "text": "• Rust: Rust is another easily identifiable fungal disease.\nAs the name suggests, it has brownish rusty spots all\nover the leaves (Fig. 1.h). This disease generally spreads\nduring wet weather in early spring. Mostly found on\napples, roses, tomatoes, etc."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        391.2,
+        52.0,
+        483.8,
+        61.0
+      ],
+      "text": "B. Available Datasets"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        72.2,
+        563.0,
+        117.1
+      ],
+      "text": "1) Cassava Leaf Disease Dataset: Cassava is a woody\nshrub that is native to South America. This dataset [7] contains\n21,400 images of Cassava plant leaves infected with four\ndifferent diseases, as mentioned in Table I."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        122.2,
+        563.0,
+        179.0
+      ],
+      "text": "2) Tomato Leaf Disease Dataset: This dataset [29] con-\ntains images of diseased tomato plant leaves. The dataset is\ndivided into two sets, the first containing 10,000 images of\ntomato leaves for training and the second containing 1000\nimages for testing. As mentioned in Table I, these tomato plant"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        191.8,
+        196.2,
+        420.2,
+        204.3
+      ],
+      "text": "TABLE I: Avilable datasets and their respective leaf diseases"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        222.5,
+        459.2,
+        230.6
+      ],
+      "text": "Dataset Name\nPlant Type\n#Images\nLeaf Diseases"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        247.8,
+        464.5,
+        285.7
+      ],
+      "text": "Bacterial Blight\nCassava Leaf Disease [7]\nCasava\n21,400\nBrown Streak\nGreen Mottle\nMosaic"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        292.8,
+        493.0,
+        380.5
+      ],
+      "text": "Bacterial Spot\nEarly Blight\nLate Blight\nLeaf Mold\nTomato Leaf Disease [29]\nTomato\n11,000\nSeptoria Leaf Spot\nSpider Mites\nTarget Spot\nYellow Leaf Curl Virus\nMosaic Virus"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        387.7,
+        463.6,
+        415.6
+      ],
+      "text": "Common Rust\nCorn and Maize Leaf Disease [8]\nCorn\n4,100\nGray Leaf Spot\nMaize\nBlight"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        422.8,
+        484.0,
+        560.3
+      ],
+      "text": "Apple\nBlueberry\nPowdery Mildew\nCherry\nScab\nCorn\nBlack Rust\nGrape\nGray Leaf Spot\nOrange\nCommon Rust\nPlant Village [19]\nPeach\n54,303\nBlack Measles\nBell Pepper\nHuanglongbing\nPotato\nNorthern Leaf Blight\nRaspberry\nBacterial Spot\nSoybean\nEarly Blight\nSquash\nLate Blight\nTomato\nStrawberry"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        567.5,
+        471.9,
+        595.4
+      ],
+      "text": "Rust\nPlant Pathology 2020 [17]\nApple\n3,650\nMultiple Diseases\nScab"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 3,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        73.0,
+        602.5,
+        535.8,
+        710.2
+      ],
+      "text": "Complex\nFrog-Eye Leaf Spot\nPowdery Mildew\nRust\nRust Complex\nPlant Pathology 2021 [18]\nApple\n23,000\nScab\nRust-Frog-Eye Leaf Spot\nPowdery Mildew Complex\nFrog-Eye Leaf Spot Complex\nScab-Frog-Eye Leaf Spot\nScab-Frog-Eye Leaf Spot Complex"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        52.2,
+        205.2,
+        61.1
+      ],
+      "text": "leaves are infected with nine diseases."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        64.2,
+        300.0,
+        109.0
+      ],
+      "text": "3) Corn and Maize Leaf Disease Dataset: This dataset [8]\nincludes 4100 images of diseased Corn and Maize plant leaves\ninfected with three different diseases, as mentioned in Table\nI."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        112.2,
+        300.0,
+        169.0
+      ],
+      "text": "4) Plant Village Dataset: The Plant Village Dataset [19]\nconsists of 54,303 images of healthy and unhealthy leaves\ndivided into 38 categories by species and disease. The dataset\ncontains leaves of 14 different plant species with 11 diseases,\nas mentioned in Table I."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        172.1,
+        300.0,
+        205.0
+      ],
+      "text": "5) Plant Pathology 2020 Dataset: The Plant Pathology\n2020 Dataset [17] contains 3,650 RGB images of 3 different\ntypes of apple leaf diseases, as mentioned in Table I."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        208.1,
+        300.0,
+        253.0
+      ],
+      "text": "6) Plant Pathology 2021 Dataset: The Plant Pathology\n2021 dataset [18] contains over 23,000 high-quality RGB\nimages of apple leaves infected with 11 different expert-\nannotated diseases, as mentioned in Table I."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        268.0,
+        300.0,
+        288.9
+      ],
+      "text": "All\nthe\nabove-surveyed\ndatasets\nare\nwell\nlabeled\nand\navailable on ’Kaggle’ in an organized manner."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        112.3,
+        311.4,
+        236.6,
+        320.3
+      ],
+      "text": "C. LITERATURE REVIEW"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        327.0,
+        300.0,
+        383.7
+      ],
+      "text": "In this section, we embark on a holistic exploration of\ndiverse techniques employed for the classification of multi-\nclass leaf diseases, placing particular emphasis on conventional\napproaches, deep learning-based methods, and the advance-\nments in computer vision transformers."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        386.8,
+        300.0,
+        718.6
+      ],
+      "text": "1) Conventional methods: Conventional methods for agri-\ncultural leaf disease classification typically involve feature ex-\ntraction and traditional classification algorithms like decision\ntrees, support vector machines (SVM), k-nearest neighbors\n(KNN), random forests, and naive Bayes classifiers. These\nalgorithms leverage the extracted features to learn patterns\nand classify the leaf images into different disease categories.\nGavhale et al. [10] 2014 proposed a solution that used the\nconventional Image processing approach to detect unhealthy\nregions of Citrus leaf that includes five steps - preprocessing,\nenhancing leaf image, segmentation, feature extraction, and\ndisease classification. The dataset was created by manually\ncollecting leaf images of grapefruit, lemons, limes, and or-\nanges infected with diseases such as citrus canker and an-\nthracnose. A total of 200 images were used for training and\n50 images for final testing. Feature vectors were extracted and\nfed to two versions of the Support Vector Machine, SVM-\nRBF, and SVM-POLY, to classify leaf diseases. Following\nthe conventional approach, Rothe et al. [21] devised a Cotton\nLeaf Disease Identification and Classification solution using a\npattern recognition system. They manually collected cotton\nleaf images from the Central Institute of Cotton Research\nfields. The leaf images were infected with three diseases: Bac-\nterial Blight, Myrothecium, and Alternaria. The researchers\nused an active contour model to segment leaf images, and\nthen image features were extracted to train the neuro-fuzzy\ninference model. Extracted features are then fed into the Back-\nPropagative neural network for disease classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        52.2,
+        563.0,
+        156.7
+      ],
+      "text": "Joshi et al. [12] proposed a solution for rice disease control\nand classification with the help of image processing and\nmachine learning-based classifiers. The researchers used self-\nacquired rice leaf images of four rice diseases: bacterial-blight,\nblast, brown-spot, and sheath-rot. Different features like the\nshape and the color of the infected region of the leaf were\nextracted and fed into the two different classifiers: Minimum\nDistance Classifier (MDC) and K-Nearest Neighbor classifier\n(KNN) for the disease classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        159.8,
+        563.0,
+        348.0
+      ],
+      "text": "Zhang et al. [33] proposed a novel solution for cucumber\ndisease recognition and classification using sparse representa-\ntion. The researchers proposed a simple three-stage procedure:\nsegmenting diseased leaf images (using K-means clustering),\nextracting features from lesion information (shape and color),\nand disease classification. In addition, practical experiments\nwere conducted and compared for performance analysis us-\ning four different feature extraction-based plant leaf disease\nrecognition methods. The cucumber leaf images dataset was\nmanually collected from Northwest A&F University, which\nconsisted of seven different types of leaf diseases: corynespora\ncassiicola, bacterial angular, gray mold, scab, downy mildew,\nanthracnose, and powdery mildew. Finally, the extracted fea-\ntures dictionary was created from diseased leaf images, which\nthe sparse model solver then processed to obtain classification\nresults."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        351.0,
+        563.0,
+        503.4
+      ],
+      "text": "Ramesh et al. [20] proposed another technique using\nmachine-learning-based classifiers for Papaya leaf disease de-\ntection and classification. The proposed solution includes the\nfollowing steps: dataset creation, feature extraction, classifier\ntraining, and disease classification. The dataset is created using\nmanually collected papaya leaf images from the local farms,\nto which a feature extracting technique called Histogram\nof an Oriented Gradient (HOG) was applied. The extracted\nfeatures are then fed into various classifiers such as Logistic\nRegression, SVM, KNN, CART, Random Forests, and Naive\nBayes. Based on performance evaluation, the researchers con-\ncluded that the Random Forest classifier outperformed others\nin accuracy."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 4,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        506.4,
+        563.0,
+        718.6
+      ],
+      "text": "2) Deep Learning methods: Based on the above study,\nwe can note that conventional methods for leaf disease clas-\nsification heavily rely on manual feature engineering, which\nrequires domain expertise and may limit their ability to capture\ncomplex patterns and variations in the data. However, with\nthe advancements in deep learning, more modern approaches\nbased on deep neural networks have gained popularity due to\ntheir ability to automatically learn hierarchical representations\nfrom raw data, potentially improving classification accuracy\nin leaf disease detection tasks. In 2016, Mohanty et al.\n[16] proposed a solution that uses deep convolutional neural\nnetworks to detect disease in plant leaves by focusing on\ntwo popular architectures, AlexNet and GoogLeNet. They\nused the Plant Village Dataset consisting of 26 different leaf\ndiseases, as shown in Table I. Before feeding the dataset to\nthe black-box model, the images were first downscaled to 256\n× 256 pixels. Also, the Plant Village dataset was divided into\nthree different types. The first type was trained with RGB-"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        152.7,
+        47.7,
+        459.3,
+        55.9
+      ],
+      "text": "TABLE II: Conventional plant leaf disease detection and classification techniques."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        79.1,
+        67.4,
+        498.1,
+        74.5
+      ],
+      "text": "Paper\nYear\nDataset\nTechnique\nAccuracy"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        79.1,
+        81.5,
+        532.9,
+        124.6
+      ],
+      "text": "Gavhale et al. [10]\n2014\nSelf-acquired Citrus Leaf Dataset\nSVM-RBF and SVM-POLY\n95% and 96%\nRothe et al. [21]\n2015\nSelf-acquired Cotton Leaf Dataset\nKNN, K-Means, and Texture based Classifier\n80%\nJoshi et al. [12]\n2016\nSelf-acquired Rice Leaf Dataset\nKNN and Minimum Distance Classifier\n87.02% and 89.23%\nZhang et al. [33]\n2017\nCucumber Leaf Dataset\nBack Propagation based Classifier\n85.7 %\nRamesh et al. [20]\n2018\nSelf-acquired Papaya Leaf Dataset\nImage Processing and SVM\n70%"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        151.9,
+        300.0,
+        352.1
+      ],
+      "text": "colored images, followed by grayscaled and segmented image\ndatasets, where all the unimportant background information\nwas masked, which may introduce some bias in the dataset\ndue to the data collection process. Baranwal et al. [5] On the\nother hand, we proposed a deep-learning-based approach for\ndetecting apple leaf disease using the GoogLeNet architecture.\nFor better and more accurate detection of the infected region\nin the leaf, the method also employed image augmentation\nand transformation techniques such as downsizing the image\nsize to 60 × 60 pixels, rotation, width shifts, height shifts,\nand horizontal and vertical flips. Singh et al. [23] used\na Multilayer-Convolutional Neural Network (MCNN) model\nthat uses AlexNet architecture for the disease classification of\nthe Mango leaves infected with Anthracnose fungal disease.\nThey used two different datasets. The first is the self-acquired\nMango leaves dataset, and the other is the Plant Village dataset\nmentioned in Table I."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        359.1,
+        300.0,
+        678.8
+      ],
+      "text": "With the availability of better deep-learning classifiers mod-\nels, De Luna et al. [14] used a Faster-Region-based CNN\nto identify tomato leaf diseases. A motor-controlled image-\ncapturing robot was made to capture images from four dif-\nferent angles of the tomato plant to detect and recognize\nleaf diseases. The study focused on AlexNet architectures and\ndisease recognition networks. Similarly, Srinidhi et al. [24]\nused two more efficient and advanced Deep-CNN models,\nEfficientNet and DenseNet, to detect the infected leaves and\naccurately classify them into various diseases mentioned in\nTable I. Also, the authors have compared these models with\nother CNN models, like AlexNet, VGG, and GooLeNet, per-\nform low compared to the proposed models due to information\nloss (spatial and rotational). They used Apple Leaf Dataset\nfrom Cornell Initiative for Digital Agriculture (CIDA). The\nauthors improved the dataset by employing data augmentation\nand image annotation techniques such as Flipping, Blurring,\nand Canny Edge Detection. On the other hand, Sujatha et\nal. [25] took a different approach, combining both Machine\nLearning and Deep Learning to solve the Citrus plant leaf\ndisease detection problem. The dataset was collected manually\nunder the guidance of experts and Citrus Research Centre,\nGovernment of Punjab. In addition, machine learning and deep\nlearning approaches were compared (Models used: SVM, Ran-\ndom Forest, Stochastic Gradient Descent, Inception-v3, VGG-\n16, and VGG-19). They found that deep learning methods\noutperformed machine learning approaches by a wide edge."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        685.8,
+        300.0,
+        718.6
+      ],
+      "text": "Tiwari et al. [28] proposed a comparison-based disease\ndiagnosis and classification solution using transfer learning.\nPlant Village Dataset extracts relevant features from the potato"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        151.9,
+        563.0,
+        364.1
+      ],
+      "text": "leaf dataset, which is then fed into a pre-trained VGG19 model\nfor fine-tuning. The authors then used multiple classifiers\nto obtain the two most optimal results. Singh et al. [22]\nmethodologies and compared the simulated results for perfor-\nmance evaluation. The first method used data augmentation\ntechniques on the leaf image dataset to extract deep features\nusing CNN. The extracted features were then classified into\ndisease classes using a Bayesian optimized support vector\nmachine classifier. Data preprocessing techniques were first\napplied to the image dataset in the second method. Texture and\ncolor features were extracted using the histogram of oriented\ngradient (HoG) and color moments. These extracted features\nwere then grouped to form hybrid features, which were then\nselected using swarm optimization before classification with\na random forest classifier to obtain simulation results. The\nresearchers have also explored the idea of detecting plant leaf\ndiseases in the compressed domain using deep learning models\n[1][2]."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        371.7,
+        563.0,
+        572.0
+      ],
+      "text": "3) Vision Transformer methods: Transformers, a specific\nclass of deep learning architecture, have garnered substantial\nrecognition, particularly in natural language processing (NLP)\nand computer vision. Vaswani et al. introduced transformers in\n2017 as an alternative to recurrent neural networks (RNNs) for\nsequence modeling tasks, showcasing their exceptional ability\nto capture long-range dependencies. Their effectiveness has\nbeen widely demonstrated in machine translation, language\ngeneration, and text classification tasks. A distinguishing fea-\nture of transformers is their utilization of a self-attention\nmechanism, enabling the model to weigh the significance\nof individual elements within a sequence during processing.\nThis attention mechanism facilitates efficient modeling of re-\nlationships and dependencies among the elements. Comprising\nencoder and decoder components that can be stacked, the\ntransformer architecture allows for the creation of deeper\nmodels with enhanced representational capacity."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 5,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        578.2,
+        563.0,
+        718.6
+      ],
+      "text": "Although initially popularized in NLP, transformers have\nsucceeded remarkably in diverse fields, including computer\nvision. Vision transformers (ViTs) adapt the transformer archi-\ntecture for image recognition tasks. Similar to text-based trans-\nformers, ViTs leverage self-attention mechanisms to model\nrelationships between different patches within an image. By\ndividing an image into smaller patches and treating them\nas input tokens, ViTs process visual data in a sequential\nmanner, akin to sequences of text. A significant breakthrough\nin vision transformers occurred in 2020 with the introduction\nof the ”Vision Transformer” model by Dosovitskiy et al.\n[9], showcasing its competitive performance in image clas-"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        158.2,
+        47.7,
+        453.8,
+        55.9
+      ],
+      "text": "TABLE III: Deep learning-based plant leaf disease detection and classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        61.3,
+        67.4,
+        515.9,
+        74.5
+      ],
+      "text": "Paper\nYear\nDataset\nTechnique\nAccuracy"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        61.3,
+        81.5,
+        550.7,
+        151.5
+      ],
+      "text": "Mohanty et al. [16]\n2016\nPlant Village Dataset\nAlexNet and GoogLeNet\n85.53% and 99.34%\nDe Luna et al. [14]\n2018\nSelf-acquired Tomato Leaf Dataset\nFaster R-CNN\n91.67 %\nSingh et al. [23]\n2019\nMango Leaf and Plant Village Dataset\nMultilayer Convolutional Neural Network (MCNN)\n97.13%\nBaranwal et al. [5]\n2019\nPlant Village Dataset\nCNN\n98.42%\nTiwari et al. [28]\n2020\nPlant Village Dataset\nLogistic Regression Classifier\n97.8 %\nSrinidhi et al. [24]\n2021\nApple Leaf Dataset from CIDA\nEfficientNet and DenseNet\n99.8% and 99.75%\nSujatha et. al. [25]\n2021\nSelf-acquired Citrus Leaf Dataset\nVarious ML and DL (VGG16)\n89.5%\nSingh et al. [22]\n2022\nPlant Village Dataset\nBayesian Optimized SVM, and Random Forest\n96.1%"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        178.8,
+        300.0,
+        235.6
+      ],
+      "text": "sification tasks and affirming the transformers’ capacity to\nhandle visual data effectively. Hence, we present the study\nshowcasing remarkable advancements made by transformers\nin addressing the complex challenge of multi-class plant leaf\ndisease classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        241.0,
+        300.0,
+        429.3
+      ],
+      "text": "Zhenghua Zhang et al. [34] proposed a rice disease identi-\nfication method based on the Swin Transformer, incorporating\nsliding window operation and a hierarchical design. The model\narchitecture shares similarities with CNN, featuring stages\nand repeating units within each stage. The paper addresses\nthe challenge of significant visual entity variations and the\npotential limitations of visual transformers in diverse scenes.\nTo develop their approach, the authors gathered a dataset\ncomprising 6298 images of infected rice leaves from various\nsources, including Google, Baidu, and Kaggle. The dataset\nconsists of five classes: rice stripe (1026 images), rice blast\n(1097 images), rice false smut (1770 images), brown spot\n(1525 images), and sheath blight (880 images). The authors\nassert that their model outperforms traditional machine learn-\ning models by 4.1%, indicating its efficacy in enhancing rice\nleaf disease recognition compared to conventional approaches."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        434.7,
+        300.0,
+        718.6
+      ],
+      "text": "Fengyi Wang et al. [30] proposed an innovative approach\nfor identifying cucumber leaf diseases using an improved\nvariant of the Swin Transformer (SwinT). They addressed the\nchallenge of information loss among patches generated by the\npatch partition layer in the original SwinT by introducing step-\nwise small patch embeddings. This modification enhanced the\nfeature extraction capability without increasing the model’s\nparameters. The authors developed a leaf extraction module\nby integrating the improved SwinT and Grad-CAM into a\nGeneration Adversarial Network (GAN) to augment the dis-\nease dataset and focus on the leaf region of images with\ncomplex backgrounds. This integration led to the creation of\nSTA-GAN (SwinT-based and Attention-guided GAN), which\nselectively generated disease spots only within the leaf region.\nThe dataset used in their study comprised 4740 cucumber leaf\nimages captured by the authors under natural light conditions\nfrom farms in Dawei Town, Hefei City, Anhui Province,\nChina. It included 1800 healthy and 2940 diseased leaf images\nrepresenting Anthrax, Downy mildew, Powdery mildew, and\nTarget spot diseases. The generated dataset was employed\nalong with transfer learning using the proposed network to\ntrain the recognition model for cucumber leaf diseases. The\nauthors also compared their findings with LeafGAN [6], an\nimage-to-image translation system utilizing a custom attention"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        178.8,
+        563.0,
+        536.9
+      ],
+      "text": "mechanism. LeafGAN performed transformations on healthy\nleaf images to generate a diverse range of diseased images,\nwhich were used as an augmentation technique to enhance\nplant disease diagnosis performance. According to the testing\nresults, STA-GAN produced higher-quality images than Leaf-\nGAN, demonstrating a superior performance improvement of\n2.17%.\nA hybrid deep learning model for olive leaf disease classifi-\ncation was proposed by Hamoud Alshammari et al. [3]. Their\nmodel combines the convolutional neural network (CNN) and\nvision transformer architectures to leverage their respective\nstrengths. The entire architecture can be divided into three\nsteps. Firstly, a preprocessing step is applied to the dataset,\nutilizing a noise filter algorithm to remove noise and enhance\nimage quality. A data enhancement procedure is conducted to\naugment the dataset further. The preprocessed dataset is then\nfed into the hybrid model to extract essential features from the\ninfected regions of the leaf images. The third and final step\ninvolves image classification, incorporating a pooling layer and\ndropout mechanism to address the issue of overfitting. Before\nthe final stage, a SoftMax layer is applied for classification.\nThe authors employed a dataset of 3400 self-acquired olive\nleaf images for their research. This dataset was categorized\ninto three distinct classes: healthy leaves, leaves infected with\noculus olearius, and leaves infected with olive peacock spot.\nTo evaluate the performance of their hybrid model, the authors\ncompared it with other deep learning models, namely VGG16,\nVGG19, and ViT. The results demonstrated that the hybrid\nlearning model achieved significantly higher accuracy rates\ncompared to the other models."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 6,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        542.3,
+        563.0,
+        718.6
+      ],
+      "text": "Amer Tabbakh et al. [26] introduced a novel hybrid model,\nTLMViT, for plant disease classification. TLMViT combines\nTransfer Learning with a Vision Transformer approach, uti-\nlizing a four-stage architecture. The model includes data\nacquisition, image augmentation, and leaf feature extraction\nthrough two consecutive phases: Initial features were extracted\nusing a pre-trained model, and in-depth features were extracted\nusing Visual Transformer. In the final stage, an MLP classifier\nis employed for the classification task. The authors conducted\nexperiments using five pre-trained-based models followed by\nViT individually, comparing them with TLMViT. The results\nrevealed improved performance with the transfer learning-\nbased TLMViT model compared to the pre-trained-based\narchitectures. The Plant-Village dataset was analyzed, and\nTLMViT exhibited exceptional performance for classifying"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        148.6,
+        47.7,
+        463.4,
+        55.9
+      ],
+      "text": "TABLE IV: Vision Transformer based plant leaf disease detection and classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        63.5,
+        67.4,
+        548.5,
+        74.5
+      ],
+      "text": "Paper\nYear\nDataset\nTechnique\nAccuracy"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        63.5,
+        81.5,
+        544.0,
+        151.5
+      ],
+      "text": "Zhenghua Zhang et al. [34]\n2021\nCustom Dataset\nSwin Transformer\n95.2%\nFengyi Wang et al. [30]\n2022\nSelf-acquired Cucumber Leaf Dataset\nImproved Swin Transformer\n98.97 %\nHamoud Alshammari et al. [3]\n2022\nSelf-Acquired Olive Leaves Dataset\nCNN + Vision Transformer\n97.0%\nAmer Tabbakh et al. [26]\n2023\nPlantVillage and Wheat Dataset\nVision Transformer\n99.86%\nHuy-Tan Thai et al. [27]\n2023\nCassava Leaf Disease Dataset\nFormerLeaf with LeIAP and SPMM\n96.8%\nBin Yang et al. [31]\n2023\nAI Challenger 2018 Dataset\nTriple-Swin Transformer\n99.0%\nSheng Yu et al. [32]\n2023\nPlant-Village, Ibean, AI2018, and PlantDoc Dataset\nInception + Vision Transformer\n99.94%\nLi Ma et al. [15]\n2023\nPlant-Village Dataset\nYOLOv5 + Swin Transformer\n95.2%"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        178.8,
+        122.1,
+        187.7
+      ],
+      "text": "plant leaf disease."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        192.4,
+        300.0,
+        416.5
+      ],
+      "text": "Huy-Tan Thai et al. [27] introduced a novel leaf disease\ndetection model called FormerLeaf, based on the transformer\narchitecture. Additionally, the authors proposed two perfor-\nmance optimization techniques, namely LeIAP (Least Impor-\ntant Attention Pruning) and SPMM (Sparse Matrix-Matrix\nMultiplication) algorithms, to improve the model’s efficiency.\nThe LeIAP algorithm selectively prunes unimportant attention\nheads in each layer. In contrast, the SPMM algorithm uti-\nlizes sparse matrix-matrix multiplication to calculate matrix\ncorrelation, effectively reducing the model’s complexity and\ntraining time by 10% without compromising performance\nquality. The authors evaluated their model using the Cassava\nLeaf Disease Dataset, which comprises 21,367 labeled images.\nThe results indicate that their model achieves a remarkable\nreduction in model size, shrinking it to only 28%. Moreover,\nit significantly improves training and inference speed, with a\n10% and 15% increase, respectively. These findings highlight\nthe effectiveness of FormerLeaf in efficiently detecting leaf\ndiseases, making it a promising solution in the field."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        421.2,
+        300.0,
+        657.2
+      ],
+      "text": "In a quest for advanced disease classification and severity\ndetection, Bin Yang et al. [31] introduced a Triple-Swin\nTransformer Classification (TSTC) model. This transformative\napproach leverages the power of swin transformers, pushing\nthe boundaries of disease analysis. The TSTC architecture\ncomprises three remarkable modules, each serving a specific\npurpose. The multitasking feature extraction module harnesses\nthe strength of a triple-branch network to extract preliminary\nfeatures dedicated to disease and severity classification. These\npreliminary features are then seamlessly combined through\nthe feature fusion module, utilizing the cutting-edge CBP\ntechnique to enhance their quality. To extract even more\ndiscriminative features, the deep supervision module supports\nthe hidden layers of the TSTC network. To test their model’s\nprowess, the authors turned to the AI Challenger 2018 dataset,\na vast collection of 31,718 leaf disease images. Their TSTC\nmodel boasts an overall accuracy of 99.0% for disease clas-\nsification, ensuring accurate identification, and an impressive\n88.73% for severity classification, enabling precise assessment\nof the disease’s impact."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        661.9,
+        300.0,
+        718.6
+      ],
+      "text": "In their research, Sheng Yu et al. [32] propose a ground-\nbreaking end-to-end deep learning model called Inception\nConvolutional Vision Transformer (ICVT). This novel model\ncombines the effectiveness and efficiency of the inception\nconvolution framework with the Transformer architecture. It"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        178.8,
+        563.0,
+        379.0
+      ],
+      "text": "excels in terms of both network parameters and classification\naccuracy. The ICVT model not only captures local spatial fea-\ntures of surrounding tokens but also emphasizes the learning of\nhigh-level information crucial for plant disease identification.\nIncorporating the inception architecture and cross-channel\nfeature learning further enhances the richness of information,\nparticularly benefiting fine-grained feature learning within the\nmodel. The authors evaluate the ICVT model using four\ndistinct datasets: Plant-Village, Ibean, AI2018, and PlantDoc.\nThrough their analysis, the proposed model surpasses previous\nconvolutional and vision transformer-based models, achieving\nunprecedented accuracy rates. Specifically, it achieves an ac-\ncuracy of 99.94% on the Plant-Village dataset, 99.22% on\nIbean, 86.89% on AI2018, and 77.54% on PlantDoc. The\nexperimental results demonstrate the superiority of the ICVT\nmodel over existing approaches, solidifying its preponderance\nin plant disease identification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        390.5,
+        563.0,
+        662.4
+      ],
+      "text": "Li Ma et al. [15] have presented an innovative model known\nas CTR-YOLOv5n for maize leaf disease recognition. This\nmodel seamlessly integrates the robust YOLOv5n backbone\nwith two key components, namely the Coordinate Attention\n(CA) mechanism and the Swin Transformer (STR). By incor-\nporating the CA mechanism into the backbone network, the\nmodel’s proficiency in identifying maize leaf spots is signifi-\ncantly enhanced, as it allocates greater importance to the spot-\nrelated features, thus enabling the effective classification of\nsmall leaf spots. In parallel, integrating the Swin Transformer\ninto the larger leaf spot detection head amplifies the model’s\nfeature-capturing capabilities. This facilitates the accurate de-\ntection of more prominent leaf spots within the image. The\nanalysis was conducted using 4353 maize leaf images from the\nPlant-Village dataset, consisting of four classes: 1162 healthy\nleaf images, 1000 maize-blotch diseased leaf images, 1191\nmaize-rust diseased leaf images, and 1000 maize-gray spot\ndiseased leaf images. The experimental results demonstrate\nsignificant enhancements, with the proposed model achieving\nan average recognition accuracy of 95.2%. Notably, compared\nto the memory size of YOLOv5l, the proposed model achieves\na remarkable 94.5% reduction in memory requirements, result-\ning in a more efficient and compact model."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 7,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        673.8,
+        563.0,
+        718.6
+      ],
+      "text": "After conducting an extensive literature review, we found\nhow vision-based transformer models offer advantages over\nconventional and CNN-based deep learning models in the\ncontext of multi-class leaf disease classification."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        64.6,
+        52.0,
+        284.4,
+        61.1
+      ],
+      "text": "III. OVERVIEW OF EXPLAINABLE AI (XAI)"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        74.4,
+        300.0,
+        262.6
+      ],
+      "text": "Nowadays, artificial intelligence is receiving a lot of atten-\ntion. Almost every research field plans to use AI or converts\noutdated rule-based technologies to AI-enabled ones. Many of\ntoday’s rule-based systems, which incorporate deep learning\nand machine learning technologies, cannot explain how the\nsystem operates to its users and the variables involved in\ncrucial decision-making. This gap causes users to lose trust\nin the technology, eventually stopping them from using the\nfinal product application. Furthermore, some AI researchers\ncontend that emphasizing explanations is sometimes unneces-\nsary for AI-based research and is too difficult to accomplish\n[11] . Others contend that explanations should accompany\nthe data provided by AI-based systems to improve human\nintelligence. Completing this gap may help the industry trust\nAI systems and open new opportunities for AI-based products\nand services."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        266.9,
+        300.0,
+        538.8
+      ],
+      "text": "On the other hand, users need explanations to understand,\ntrustfully, and effectively manage these new artificially intel-\nligent partners, such as law, medicine, agriculture, finance,\nand defense applications. Providing explanations should be\nconsidered an additional layer of human-computer interaction\nthat helps humans to get more value from the services provided\nby AI-based systems. Recently developed machine-learning\ntechniques that build models from their internal representations\nare primarily responsible for the field of AI’s advancement.\nSome examples are SVMs, Random Forests (RF), Probabilistic\nmodels, and Deep Learning Neural Networks (Black-Box\nmodels). These techniques are designed to work without\nhuman intervention and can be utilized in multiple situations\nwithout customization. An inherent conflict between machine\nlearning-based model performance (e.g., predictive accuracy)\nand explainability may exist. It is observed that the most\naccurate methods (e.g., Deep Learning) are often the least\nexplainable, and the least accurate methods (e.g., Decision\nTrees) are also the most explainable. Fig. 2 provides an exam-\nple of a hypothetical graph representing some ML technique’s\nperformance-explainability trade-off. It can be seen that the\nhigher the accuracy of a method, the lower its explainability.\nSo, to make AI solutions transparent and trustworthy so that"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        52.2,
+        563.0,
+        85.0
+      ],
+      "text": "they can be presented to users more understandably, a research\ndomain called Explainable Artificial Intelligence (XAI) was\nintroduced."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        400.1,
+        95.7,
+        474.9,
+        104.6
+      ],
+      "text": "A. What is XAI?"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        111.3,
+        563.0,
+        371.3
+      ],
+      "text": "Artificial intelligence is used in various fields, from au-\ntonomous vehicles to medical diagnosis (AI). Users without\ntechnical backgrounds seek ways to comprehend the systems\nthey employ so they can have faith in the system’s decisions.\nLooking more closely, critical industries like defense, health-\ncare, and safety rely heavily on AI talent. We must therefore\nconsider the likelihood that AI may eventually replace human\nsupervisors in these industries. Demonstrating how the AI\nsuccessfully reached a particular result or solution is essential.\nAlso, it should explain how the AI works and give users the\nmeans to verify that it does what it claims to do. Explainable\nArtificial Intelligence (XAI), a branch of Machine Learning,\nwas developed to address this issue. Its goal is to make AI sys-\ntems transparent and trustworthy so users can trust them. XAI\nemploys ethics in AI to reveal the system’s inner workings.\nThis increases trust in the model’s judgments by decreasing\nunconscious biases. The primary goal of an Explainable AI\nsystem is to make its actions more understandable to humans\nby providing valid explanations, which can be accomplished\nby applying some general principles to create more efficient\nand humane AI systems. Fig. 3 illustrates the current workflow\nof the Black-Box-based learning approach."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        374.5,
+        563.0,
+        538.8
+      ],
+      "text": "Now let us understand the above workflow from a hypo-\nthetical example. Assume a severe medical condition where a\npatient has breathing-related issues, and the doctor puts him on\na ventilator. Now the doctor is monitoring the patient’s heart\nrate on the AI-incorporated system, which shows a fall and\nrise in the heart rate on the monitor screen. The algorithm of\nthat AI-incorporated system (highly accurate) is designed in\nsuch a way that for the ith instant of time, it will show the\npredicted heart rate of the patient for the next 15 sec based on\nprevious and current heart rate. Again, look at Fig. 3 and relate\nthis problem to the given workflow. In this case, the doctor\nis the existing user relying on the AI-incorporated system’s\noutput. Don’t you think this workflow is too risky, as the\ndoctor is depending on the Black-Box AI system, which only"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 8,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        217.3,
+        707.3,
+        394.7,
+        715.4
+      ],
+      "text": "Fig. 2: Learning Performance vs. Explainability"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        213.0,
+        241.6,
+        399.0,
+        249.7
+      ],
+      "text": "Fig. 3: Black-Box incorporated into the workflow."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        274.5,
+        300.0,
+        307.3
+      ],
+      "text": "shows us the predicted heart rate without giving us the proper\nexplanation of what the internal factors are that are causing\nthe expected heart rate variations?"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        320.3,
+        300.0,
+        436.8
+      ],
+      "text": "So what we have observed from the above example is that\neven the results of a highly accurate black-box model are\nneither trustworthy nor understandable to the user to make\nconclusive decisions. This puts industries relying on Artificial\nIntelligence at significant risk. As a result, proper explanations\nare required for these AI-based predictions, which can be\nfully trusted, and the users can rely on them. Thus, more and\nmore explainable AI systems need to be incorporated, which\nshould be able to explain their understandings like, ”What has\nit done?”, ”What is it currently doing?” and ”What will it"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        274.5,
+        563.0,
+        307.3
+      ],
+      "text": "do next?” reveal the salient information responsible for the\npredicted outcome. The workflow for this Explainable AI-\nbased approach is illustrated in Fig. 4."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        358.7,
+        325.4,
+        516.3,
+        334.4
+      ],
+      "text": "B. Definition and Taxonomy of XAI"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        344.2,
+        563.0,
+        436.8
+      ],
+      "text": "Researchers use the terms explainability and interpretability\nto explain the concept of Explainable AI. Explainability is\nan active property of a model that refers to the measures\ntaken by a model to explain the internal functioning of the\nAI system in a human-understandable form. At the same\ntime, Interpretability (also expressed as transparency) is the\npassive property of a model that enables one to comprehend\nhow a model arrives at a predicted decision in human terms."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 9,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        204.7,
+        707.3,
+        407.3,
+        715.4
+      ],
+      "text": "Fig. 4: Explainable AI incorporated into the workflow."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        52.2,
+        300.0,
+        73.0
+      ],
+      "text": "Interpretability can be further classified into ”Intrinsic” and\n”Post-hoc” interpretability, as shown in Fig. 5."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        106.5,
+        239.7,
+        242.5,
+        247.8
+      ],
+      "text": "Fig. 5: Taxonomy of Interpretability."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        262.2,
+        300.0,
+        331.0
+      ],
+      "text": "• Intrinsic Interpretability: Machine learning models\nwith intrinsic interpretability, such as short decision trees\nand sparse linear models, are considered interpretable due\nto their simple and less complex structure. In general,\nwe can achieve intrinsic interpretability by limiting the\ncomplexity of the machine learning model."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        334.0,
+        300.0,
+        583.3
+      ],
+      "text": "• Post-hoc Interpretability: Models like neural networks\nand gradient boosting are not self-interpretable due to\ntheir complex structure. As a result, an external method\nor technique must be used to explain the facts and feature\nrelationships that drive the model’s decision. ”Post-hoc\ninterpretability” refers to human-comprehensible expla-\nnations obtained after a model’s decision-making by an\nexternal method. In general, methods that analyze the\nmodel after training and decision-making can be used to\nachieve post-hoc interpretability.\nPost-hoc interpretability is further classified as ”model-\nspecific” or ”model-agnostic.” Model-specific interpreta-\ntion refers to methods for generating post-hoc interpreta-\ntion limited to specific model classes. On the other hand,\nmethods that can be used on any machine learning model\nfor acquiring post-hoc interpretations are termed ”model-\nagnostic” interpretations.\n1) Scope\nof\nInterpretability:\nAnother\nmethod\nfor\ncomparing model interpretability is to consider the scope.\nWe can determine whether a model is globally or locally\ninterpretable."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        599.6,
+        300.0,
+        632.4
+      ],
+      "text": "• Global Interpretability: A model is globally interpretable\nif we can fully comprehend its interpretation simultane-\nously."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        635.5,
+        300.0,
+        693.4
+      ],
+      "text": "• Local Interpretability: A model is locally interpretable if\nwe can understand how a specific decision was reached\nfor the given inputs.\n2) White Box and Black Box Models: AI models can be\neither white-box or black-box."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        58.9,
+        697.7,
+        300.0,
+        718.6
+      ],
+      "text": "• White-Box Models: White-box models are the more\nstraightforward and least complex models, like linear"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        332.0,
+        52.2,
+        563.0,
+        96.9
+      ],
+      "text": "regression and decision trees, which offer comparably low\nprediction accuracy compared to black-box models. They\nare self-explanatory and hence do not necessitate the use\nof additional capabilities to be explainable."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        321.9,
+        100.0,
+        563.0,
+        192.6
+      ],
+      "text": "• Black-Box Models: Black-box models, on the other hand,\nare more complex and very hard to understand. They\nare not self-explanatory. Therefore, we must employ\nvarious strategies to extract explanations from the model’s\nunderlying logic or outputs to make them explainable.\nModels like neural networks and gradient boosting are\nexamples of Black-box models that provide higher pre-\ndiction accuracy than White-box models."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        394.9,
+        203.2,
+        480.1,
+        212.2
+      ],
+      "text": "C. Methods of XAI"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        218.8,
+        563.0,
+        251.6
+      ],
+      "text": "We’ve seen how explainable AI can build trust between\nAI technology and users by offering human-understandable\nexplanations. So let’s discuss a few of these XAI approaches."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        254.8,
+        563.0,
+        359.4
+      ],
+      "text": "1) Explainable AI with SHAP: To provide model trans-\nparency, Lundberg and Lee devised an explainer SHAP\n(Shapley Additive Explanations), which uses a game theory-\nbased model agnostic methodology to explain any model.\nThe SHAP delivers three noteworthy features. The first is\nglobal interpretability, followed by local interpretability, and\nfinally by SHAP values. SHAP uses game theory’s classical\nShapley values to connect optimal credit allocation with local\nexplanations."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        362.5,
+        563.0,
+        515.0
+      ],
+      "text": "2) Explainable AI with LIME: To make AI understand-\nable, two sorts of confidence are required: confidence in our\nmodel and our forecast. LIME, an explainer, was introduced\nto earn such trust. It was the first technique to create interest\nin the explainability domain. LIME is an acronym for ”Local\nInterpretable Model Agnostic Explanations.” It is an algorithm\ncapable of faithfully explaining the predictions of any classifier\nor regression model by approximating them locally using an\ninterpretable model. It alters a single data sample by changing\nthe feature values and then observes the resultant effect on the\noutput. LIME produces a unique set of explanations describing\neach characteristic’s contribution to a prediction for a single\nsample, which refers to local interpretability."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        518.1,
+        563.0,
+        658.6
+      ],
+      "text": "3) Explainable AI with Grad-CAM: A Microsoft Inc. team\ndeveloped the InterpretML module, which combines prediction\naccuracy with model interpretability via an integrated API.\nIf you use scikit-learn as your primary modeling tool, the\nInterpretML API provides a unified framework API similar\nto scikit-learn. It extensively uses libraries like Plotly, LIME,\nSHAP, and SALib and is thus already compatible with other\nmodules. Its Explainable Boosting Machine (EBM) is a simple\nmethod based on Generalized Additive Models (GAMs). A\nGAM’s terms are additive, just like those in a linear model,\nbut they do not have to be necessarily linear with the target\nvariable."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 10,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        661.8,
+        563.0,
+        718.6
+      ],
+      "text": "4) Explainable AI with Microsoft’s InterpretML: The In-\nterpretML module, created by a Microsoft Inc. team, provides\nprediction accuracy and model interpretability through an in-\ntegrated API. If you use scikit-learn as your primary modeling\ntool, the InterpretML API provides a unified framework API"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        52.2,
+        300.0,
+        132.8
+      ],
+      "text": "similar to scikit-learn. It uses many libraries, including Plotly,\nLIME, SHAP, and SALib, and is thus already compatible with\nother modules. Its Explainable Boosting Machine (EBM) is an\neasy-to-understand algorithm based on Generalized Additive\nModels (GAMs). A GAM’s terms are additive, just like those\nin a linear model, but they do not have to be linear with the\ntarget variable."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        63.6,
+        143.6,
+        285.4,
+        152.6
+      ],
+      "text": "IV. XAI IN THE CONTEXT OF PLANT LEAF"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        118.3,
+        155.5,
+        230.7,
+        164.5
+      ],
+      "text": "DISEASE DETECTION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        171.6,
+        300.0,
+        467.4
+      ],
+      "text": "This study showed that deep learning and computer vision\nwere essential in plant disease identification and classifica-\ntion. From old traditional methods to machine-learning-based\nconventional methods and then from conventional methods\nto deep-learning-based advanced methods, we have upgraded\nboth the methods and approaches at each stage of solving\nthis problem. At present, we can say that deep-learning-\nbased advanced methods are the most efficient way to detect\ndisease in plants. But, we also can’t deny that with better\nperformance of deep-learning-based methods, understanding\nthe process behind the solution becomes more difficult. If\nwe compare machine-learning-based conventional methods to\ndeep-learning-based advanced methods, we will find that tra-\nditional methods are easier to understand than deep-learning-\nbased methods. Modern methods are more complex due to\nseveral layers of nested structures, which makes them very\ndifficult to understand. This is the prime reason that deep-\nlearning models are still considered black-box models. Thus,\nthe decision-making of deep-learning-based methods requires\na proper explanation so that, in a real-life scenario, the user\n(agricultural practitioner) can easily understand the process\nand the factors behind the classification results and generate\ntrust in the technology. So, in this section, we will examine\nhow researchers have used Explainable AI techniques to\naddress this problem."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        49.0,
+        470.6,
+        300.0,
+        718.6
+      ],
+      "text": "To guarantee trust in the system’s judgment, Arvind et al. [4]\ndeveloped a Computer-Aided-Diagnostic System (CADS) with\nan Explainable AI pipeline in 2021. The learning was divided\ninto two parts by the authors. In the first part, deep neural\nnetwork models are trained with the Transfer learning tech-\nnique using the Plant Village dataset’s original and enhanced\ndata, with 16,684 and 53,476 tomato leaf images, respectively.\nAmong the models used for transfer learning, EffecientNet\nB5 outperformed VGG16, VGG19, ResNet, Inception v3,\nMobileNet, and EfficientNet. In the second part, explainable\nAI methods (LIME and Grad-CAM) were used to interpret\nthe EffecientNet B5 predicted output, and YOLOv4 was used\nto validate the interpretation. Another Explainable AI-based\napproach for deep-learning-based disease detection was put\nforth by Kinger et al. [13] in the same year. They located the\ndisease and highlighted the critical leaf regions for classifying\nit using the GradCAM++ (Gradient-weighted Class Activation\nMapping++) explainer model. They began by utilizing the\nPlant Village Dataset, which contains images of healthy and\ninfected plant leaves. Before being used for model training\nand predictions, the images in the dataset were downscaled"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        52.2,
+        563.0,
+        73.0
+      ],
+      "text": "to 256x256 pixels. The authors used a pre-trained ImageNet\nmodel with a VGG16 deep-learning architecture."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        76.2,
+        563.0,
+        168.8
+      ],
+      "text": "Furthermore, the model’s final layers were trained again on\nthe used dataset to improve training accuracy. The authors\nthen employed the visualization method of Grad-CAM++ for\nmodel interpretation, which successfully extracted the infected\nregions and precisely highlighted them with heatmap overlays.\nSpotty and flaky infected areas on the leaf have been used to\nvalidate the results for multiple features of varying sizes in\nthe same image."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        171.9,
+        563.0,
+        360.1
+      ],
+      "text": "The most well-known explainer models, including SHAP,\nLIME, Grad-CAM, and others, are used to create a visual\nrepresentation in Fig. 6 that demonstrates how the model\nwill function with the idea of Explainable AI. This proposed\ngeneric model will incorporate various explainer techniques to\nrecognize salient areas of the leaf image (infected region) and\nprovide appropriate explanations based on features extracted\nfrom the image and predictions made by the black-box model.\nTo provide adequate explanations, various techniques employ\nvarious features. For example, LIME acts as an ”explainer”\nto explain ”the prediction for a single data sample by altering\nthe feature values and observing the impacted output, which\ntakes the form of local interpretability.” Grad-cam is a post-\nhoc attention method ”that creates heatmaps on trained neural-\nnetwork models and generates maps highlighting regions of\ninterest to support prediction by using feature selection.”"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        373.3,
+        370.6,
+        501.7,
+        379.7
+      ],
+      "text": "V. FUTURE DIRECTIONS"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        386.5,
+        563.0,
+        419.3
+      ],
+      "text": "We have mentioned some points below that may assist in\nimproving and enhancing the existing state-of-the-art and give\nsome fresh ideas to future scholars."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        422.4,
+        563.0,
+        527.0
+      ],
+      "text": "1) Disease Stage Identification: Each infected plant leaf\nprogresses through four stages, from healthy to diseased\n(Healthy, Initial, Middle, and Late). Most researchers are only\ninterested in the type of leaf disease, but none have ever\nfocused on the stage of the disease. Diagnosis of infected\nleaves in the early stages (initial and middle) can assist\nagricultural practitioners in preventing disease spread. Thus, a\nsystem that can recommend specific measures based on disease\nstages must be developed."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        530.1,
+        563.0,
+        610.9
+      ],
+      "text": "2) Multiple Disease Infection:\nMost of the time, re-\nsearchers concentrate on finding just one kind of disease in\na plant. On the other hand, a plant can get simultaneously\ninfected by several diseases at once. As a result, a solution\nto this problem must be discovered so that each disease\ncan be precisely detected and preventive measures can be\nimplemented with caution."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 11,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        312.0,
+        613.9,
+        563.0,
+        718.6
+      ],
+      "text": "3) Quantification of a Disease: Only a few scientists can\ndetermine the level of disease damage on a plant leaf. The\nproportion of a leaf infected with a given disease will be\ndetermined using quantitative methods. This information can\nbe beneficial since remedial steps can be implemented to help\nwith pesticide control. Usually, farmers treat diseases with\npesticides without any diagnosis or quantification. As a result,\nit is necessary to discover a method that will help determine\nwhether a particular pesticide is required."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "I. INTRODUCTION",
+      "bbox": [
+        177.4,
+        301.1,
+        434.6,
+        309.2
+      ],
+      "text": "Fig. 6: Depicting XAI solution for leaf-based plant disease detection."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        128.8,
+        333.9,
+        220.2,
+        342.9
+      ],
+      "text": "VI. CONCLUSION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        49.0,
+        350.8,
+        300.0,
+        622.7
+      ],
+      "text": "This paper surveys diverse plant leaf diseases and discusses\ndifferent leaf disease detection methods and various datasets\nfor plant leaf disease detection. We have also discussed how\nMachine-Learning and Deep-Learning based (Black-Box) so-\nlutions have aided in disease detection in plant leaves. We\nknow that if these diseases are not detected correctly and\non time, they can reduce crop yield, eventually leading to\nlong-term issues such as famine. Based on our review of the\nproposed solutions, we can conclude that there are numerous\nmethods for detecting plant leaf diseases, each with advantages\nand disadvantages. According to the results of this survey,\ndeep-learning-based solutions such as EffecientNet, DenseNet,\nand GoogleNet outperform the other proposed solutions. But,\nas we all know, even these best-performing solutions are the\nmost difficult ones to explain, eventually making the model’s\npredictions untrustworthy. Black-box models are inappropriate\nfor specific applications, such as in the medical domain, where\nincorrect system decisions can be highly harmful, similar to\nour problem. Therefore, explainability was presented as a re-\nquirement for resolving legal issues due to the increased use of\nAI systems. To address this problem, we propose Explainable\nAI (XAI), which focuses on making AI solutions transparent\nto be trusted and presented to users more understandably."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        49.0,
+        626.0,
+        300.0,
+        718.6
+      ],
+      "text": "We seek to integrate deep-learning-based approaches with\nthe visual-explainable techniques offered by XAI in this latest\ndevelopment in leaf disease detection to find a suitable expla-\nnation for the judgments made by the black-box model. Based\non the disease detected by the black-box model, visually ex-\nplainable approaches like LIME, GradCAM, and GradCAM++\nhave performed remarkably well in accurately localizing the\ninfected regions of the leaf image and highlighting them with"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        334.0,
+        563.0,
+        378.8
+      ],
+      "text": "heatmap overlays. Although the findings of the XAI method\nused to detect plant diseases are encouraging, we know the\nfield of XAI is still developing, and the explanation maps are\nnot enough to support decision-making."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        381.8,
+        563.0,
+        414.6
+      ],
+      "text": "Furthermore, future studies will concentrate on making such\ninterpretations logically correct and verbose because visual\ninterpretations, in particular, are inherently biased by humans."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        375.2,
+        424.4,
+        499.9,
+        433.3
+      ],
+      "text": "VII. COMPETING INTERESTS"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        439.5,
+        480.2,
+        448.4
+      ],
+      "text": "Authors declare no conflict of interest."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        372.3,
+        458.2,
+        502.8,
+        467.1
+      ],
+      "text": "VIII. FUNDING INFORMATION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        473.3,
+        563.0,
+        494.1
+      ],
+      "text": "Saurav Sagar recieved partial support from Ministry of\nEducation (GATE Fellowship), Govt. of India."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        375.4,
+        503.9,
+        499.6,
+        512.8
+      ],
+      "text": "IX. AUTHOR CONTRIBUTION"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        519.0,
+        532.8,
+        527.9
+      ],
+      "text": "All authors whose names appear on the submission"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        532.9,
+        563.0,
+        565.8
+      ],
+      "text": "• made substantial contributions to the conception or design\nof the work; or the acquisition, analysis, or interpretation\nof data; or the creation of new software used in the work;"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        568.8,
+        563.0,
+        589.7
+      ],
+      "text": "• drafted the work or revised it critically for important\nintellectual content;"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        592.7,
+        504.1,
+        601.6
+      ],
+      "text": "• approved the version to be published; and"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        321.9,
+        604.7,
+        563.0,
+        649.4
+      ],
+      "text": "• agree to be accountable for all aspects of the work in\nensuring that questions related to the accuracy or integrity\nof any part of the work are appropriately investigated and\nresolved."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        359.1,
+        659.2,
+        515.9,
+        668.1
+      ],
+      "text": "X. DATA AVAILABILITY STATEMENT"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 12,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        674.3,
+        563.0,
+        695.2
+      ],
+      "text": "Data sharing not applicable to this article as no datasets\nwere generated or analysed during the current study."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 13,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        146.6,
+        52.2,
+        202.4,
+        61.1
+      ],
+      "text": "REFERENCES"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 13,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        49.0,
+        67.2,
+        300.0,
+        709.8
+      ],
+      "text": "[1]\nMohammed Javed A Sharma Bulla Rajesh. “Detection\nof Plant Leaf Disease Directly in the JPEG Compressed\nDomain Using Transfer Learning Technique”. In: In\nAdvanced Machine Intelligence and Signal Process-\ning. Lecture Notes in Electrical Engineering, vol 858.\nSpringer, Singapore. Dec. 2022, pp. 407–418. DOI: 10.\n1109/SSCI50451.2021.9659869.\n[2]\nBulla Rajesh et al. “T2CI-GAN Text to Compressed Im-\nage generation using Generative Adversarial Network”.\nIn: In the Computer Vision and Image Processing CVIP\n2022 CCIS vol 1777 Springer. 2022, pp. 292–307.\n[3]\nHamoud Alshammari et al. “Olive Disease Classifica-\ntion Based on Vision Transformer and CNN Models”.\nen. In: Computational Intelligence and Neuroscience\n2022 (July 2022). Ed. by Abdul Rehman Javed, pp. 1–\n10. ISSN: 1687-5273, 1687-5265. DOI: 10.1155/2022/\n3998193. URL: https://www.hindawi.com/journals/cin/\n2022/3998193/ (visited on 06/11/2023).\n[4]\nCS Arvind et al. “Deep Learning Based Plant Disease\nClassification With Explainable AI and Mitigation Rec-\nommendation”. In: 2021 IEEE Symposium Series on\nComputational Intelligence (SSCI). Dec. 2021, pp. 01–\n08. DOI: 10.1109/SSCI50451.2021.9659869.\n[5]\nSaraansh Baranwal, Siddhant Khandelwal, and Anuja\nArora. “Deep Learning Convolutional Neural Network\nfor Apple Leaves Disease Detection”. en. In: SSRN\nElectronic Journal (2019). ISSN: 1556-5068. DOI: 10.\n2139 / ssrn . 3351641. URL: https : / / www. ssrn . com /\nabstract=3351641 (visited on 07/28/2022).\n[6]\nQuan Huu Cap et al. “LeafGAN: An Effective Data\nAugmentation Method for Practical Plant Disease Di-\nagnosis”. In: IEEE Transactions on Automation Science\nand Engineering 19.2 (Apr. 2022). Conference Name:\nIEEE Transactions on Automation Science and Engi-\nneering, pp. 1258–1267. ISSN: 1558-3783. DOI: 10 .\n1109/TASE.2020.3041499.\n[7]\nCassava Leaf Disease Classification. URL: https : / /\nkaggle . com / competitions / cassava - leaf - disease -\nclassification.\n[8]\nCorn or Maize Leaf Disease Dataset. URL: https://www.\nkaggle.com/datasets/smaranjitghose/corn- or- maize-\nleaf-disease-dataset.\n[9]\nAlexey Dosovitskiy et al. An Image is Worth 16x16\nWords: Transformers for Image Recognition at Scale.\narXiv:2010.11929 [cs]. June 2021. URL: http://arxiv.\norg/abs/2010.11929 (visited on 06/11/2023).\n[10]\nKiran R. Gavhale, Ujwalla Gawande, and Kamal O.\nHajari. “Unhealthy region of citrus leaf detection using\nimage processing techniques”. In: International Confer-\nence for Convergence for Technology-2014. Apr. 2014,\npp. 1–6. DOI: 10.1109/I2CT.2014.7092035.\n[11]\nDavid Gunning et al. “XAI—Explainable artificial intel-\nligence”. In: Science Robotics 4.37 (Dec. 2019). Pub-\nlisher: American Association for the Advancement of"
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 13,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        52.2,
+        563.0,
+        706.6
+      ],
+      "text": "Science, eaay7120. DOI: 10.1126/scirobotics.aay7120.\nURL: https://www.science.org/doi/10.1126/scirobotics.\naay7120 (visited on 07/28/2022).\n[12]\nAmrita A. Joshi and B.D. Jadhav. “Monitoring and\ncontrolling rice diseases using Image processing tech-\nniques”. In: 2016 International Conference on Comput-\ning, Analytics and Security Trends (CAST). Dec. 2016,\npp. 471–476. DOI: 10.1109/CAST.2016.7915015.\n[13]\nShakti Kinger and Vrushali Kulkarni. “Explainable AI\nfor Deep Learning Based Disease Detection”. en. In:\n2021 Thirteenth International Conference on Contem-\nporary Computing (IC3-2021). Noida India: ACM, Aug.\n2021, pp. 209–216. ISBN: 978-1-4503-8920-4. DOI: 10.\n1145/3474124.3474154. URL: https://dl.acm.org/doi/10.\n1145/3474124.3474154 (visited on 07/28/2022).\n[14]\nRobert G. de Luna, Elmer P. Dadios, and Argel A.\nBandala. “Automated Image Capturing System for Deep\nLearning-based Tomato Plant Leaf Disease Detection\nand Recognition”. In: TENCON 2018 - 2018 IEEE\nRegion 10 Conference. ISSN: 2159-3450. Oct. 2018,\npp. 1414–1419. DOI: 10.1109/TENCON.2018.8650088.\n[15]\nLi Ma et al. “Maize Leaf Disease Identification Based\non YOLOv5n Algorithm Incorporating Attention Mech-\nanism”. In: Agronomy 13 (Feb. 2023), p. 521. DOI: 10.\n3390/agronomy13020521.\n[16]\nSharada P. Mohanty, David P. Hughes, and Marcel\nSalath´e. “Using Deep Learning for Image-Based Plant\nDisease Detection”. In: Frontiers in Plant Science 7\n(2016). ISSN: 1664-462X. URL: https://www.frontiersin.\norg / articles / 10 . 3389 / fpls . 2016 . 01419 (visited on\n07/28/2022).\n[17]\nPlant Pathology 2020 - FGVC7. URL: https://kaggle.\ncom/competitions/plant-pathology-2020-fgvc7.\n[18]\nPlant Pathology 2021 - FGVC8. URL: https://kaggle.\ncom/competitions/plant-pathology-2021-fgvc8.\n[19]\nPlantVillage Dataset. URL: https://www.kaggle.com/\ndatasets/abdallahalidev/plantvillage-dataset.\n[20]\nShima Ramesh et al. “Plant Disease Detection Using\nMachine Learning”. In: 2018 International Conference\non Design Innovations for 3Cs Compute Communicate\nControl (ICDI3C). Apr. 2018, pp. 41–45. DOI: 10.1109/\nICDI3C.2018.00017.\n[21]\nP. R. Rothe and R. V. Kshirsagar. “Cotton leaf disease\nidentification using pattern recognition techniques”. In:\n2015 International Conference on Pervasive Computing\n(ICPC). Jan. 2015, pp. 1–6. DOI: 10.1109/PERVASIVE.\n2015.7086983.\n[22]\nAshutosh Kumar Singh et al. “Hybrid Feature-Based\nDisease Detection in Plant Leaf Using Convolutional\nNeural Network, Bayesian Optimized SVM, and Ran-\ndom Forest Classifier”. en. In: Journal of Food Quality\n2022 (Feb. 2022). Ed. by Rijwan Khan, pp. 1–16. ISSN:\n1745-4557, 0146-9428. DOI: 10.1155/2022/2845320.\nURL: https : / / www. hindawi . com / journals / jfq / 2022 /\n2845320/ (visited on 07/28/2022)."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 14,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        49.0,
+        52.2,
+        300.0,
+        718.6
+      ],
+      "text": "[23]\nUday Pratap Singh et al. “Multilayer Convolution Neu-\nral Network for the Classification of Mango Leaves\nInfected by Anthracnose Disease”. In: IEEE Access 7\n(2019). Conference Name: IEEE Access, pp. 43721–\n43729. ISSN: 2169-3536. DOI: 10.1109/ACCESS.2019.\n2907383.\n[24]\nV V Srinidhi, Apoorva Sahay, and K. Deeba. “Plant\nPathology Disease Detection in Apple Leaves Using\nDeep Convolutional Neural Networks : Apple Leaves\nDisease Detection using EfficientNet and DenseNet”.\nIn: 2021 5th International Conference on Comput-\ning Methodologies and Communication (ICCMC). Apr.\n2021, pp. 1119–1127. DOI: 10 . 1109 / ICCMC51019 .\n2021.9418268.\n[25]\nR. Sujatha et al. “Performance of deep learning vs\nmachine learning in plant leaf disease detection”. en.\nIn: Microprocessors and Microsystems 80 (Feb. 2021),\np. 103615. ISSN: 0141-9331. DOI: 10.1016/j.micpro.\n2020.103615. URL: https://www.sciencedirect.com/\nscience / article / pii / S0141933120307626 (visited on\n06/11/2023).\n[26]\nAmer Tabbakh and Soubhagya Sankar Barpanda. “A\nDeep Features Extraction Model Based on the Transfer\nLearning Model and Vision Transformer “TLMViT”\nfor Plant Disease Classification”. In: IEEE Access 11\n(2023). Conference Name: IEEE Access, pp. 45377–\n45392. ISSN: 2169-3536. DOI: 10.1109/ACCESS.2023.\n3273317.\n[27]\nHuy-Tan Thai, Kim-Hung Le, and Ngan Luu-Thuy\nNguyen. “FormerLeaf: An efficient vision transformer\nfor Cassava Leaf Disease detection”. en. In: Comput-\ners and Electronics in Agriculture 204 (Jan. 2023),\np. 107518. ISSN: 0168-1699. DOI: 10.1016/j.compag.\n2022.107518. URL: https://www.sciencedirect.com/\nscience / article / pii / S0168169922008262 (visited on\n06/11/2023).\n[28]\nDivyansh Tiwari et al. “Potato Leaf Diseases Detection\nUsing Deep Learning”. In: 2020 4th International Con-\nference on Intelligent Computing and Control Systems\n(ICICCS). May 2020, pp. 461–466. DOI: 10 . 1109 /\nICICCS48265.2020.9121067.\n[29]\nTomato leaf disease detection. URL: https : / / www .\nkaggle.com/datasets/kaustubhb999/tomatoleaf.\n[30]\nFengyi Wang et al. “Practical cucumber leaf disease\nrecognition using improved Swin Transformer and\nsmall sample size”. en. In: Computers and Electron-\nics in Agriculture 199 (Aug. 2022), p. 107163. ISSN:\n01681699. DOI: 10 . 1016 / j . compag . 2022 . 107163.\nURL: https : / / linkinghub . elsevier . com / retrieve / pii /\nS016816992200480X (visited on 06/11/2023).\n[31]\nBin Yang et al. “Identifying plant disease and severity\nfrom leaves: A deep multitask learning framework using\ntriple-branch Swin Transformer and deep supervision”.\nen. In: Computers and Electronics in Agriculture 209\n(June 2023), p. 107809. ISSN: 0168-1699. DOI: 10.1016/\nj.compag.2023.107809. URL: https://www.sciencedirect."
+    },
+    {
+      "paper_id": "2404.16833",
+      "file_name": "2404.16833_Leaf-Based_Plant_Disease_Detection_and_E.pdf",
+      "page_number": 14,
+      "section": "VI. CONCLUSION",
+      "bbox": [
+        312.0,
+        52.2,
+        563.0,
+        288.2
+      ],
+      "text": "com/science/article/pii/S0168169923001977 (visited on\n06/11/2023).\n[32]\nSheng Yu, Li Xie, and Qilei Huang. “Inception con-\nvolutional vision transformers for plant disease iden-\ntification”. en. In: Internet of Things 21 (Apr. 2023),\np. 100650. ISSN: 2542-6605. DOI: 10.1016/j.iot.2022.\n100650. URL: https://www.sciencedirect.com/science/\narticle/pii/S2542660522001317 (visited on 06/11/2023).\n[33]\nShanwen Zhang et al. “Leaf image based cucumber\ndisease recognition using sparse representation classi-\nfication”. en. In: Computers and Electronics in Agri-\nculture 134 (Mar. 2017), pp. 135–141. ISSN: 0168-\n1699. DOI: 10 . 1016 / j . compag . 2017 . 01 . 014. URL:\nhttps : / / www. sciencedirect . com / science / article / pii /\nS0168169917300820 (visited on 07/28/2022).\n[34]\nZhenghua Zhang et al. “Swin-Transformer Based Clas-\nsification for Rice Diseases Recognition”. In: 2021\nInternational Conference on Computer Information Sci-\nence and Artificial Intelligence (CISAI). Sept. 2021,\npp. 153–156. DOI: 10.1109/CISAI54367.2021.00036."
+    }
+  ]
+}

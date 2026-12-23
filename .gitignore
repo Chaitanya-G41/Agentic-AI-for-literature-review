@@ -6,3 +6,4 @@ node_modules/
 dist/
 data/pdf_corpus/*.pdf
 data/figures/
+data/.review.lock

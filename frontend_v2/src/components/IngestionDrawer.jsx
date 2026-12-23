@@ -18,9 +18,13 @@ import {
   HelpCircle
 } from 'lucide-react'
 import clsx from 'clsx'
+import CorpusSelection, { addArxiv, addUploads } from './CorpusSelection'
 import styles from './IngestionDrawer.module.css'
 
 export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
+  const [corpusRevision, setCorpusRevision] = useState(0)
+  const [importing, setImporting] = useState(false)
+  const [importError, setImportError] = useState('')
   const [tab, setTab] = useState('arxiv') // 'arxiv' | 'upload'
   const [query, setQuery] = useState('')
   const [maxResults, setMaxResults] = useState(6)
@@ -68,7 +72,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
             const inc = data.candidates
               .filter(c => c.decision === 'Include')
               .map(c => c.arxiv_id || c.id)
-            setSelectedIds(inc.length ? inc : data.candidates.map(c => c.arxiv_id || c.id))
+            setSelectedIds(inc)
           }
         })
         .catch(() => {})
@@ -90,7 +94,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
           query: query.trim(),
           max_candidates: maxResults,
           max_results: maxResults,
-          recency_weight: 0.20,
+          recency_weight: 0,
           inclusion_criteria: inclusionCriteria.trim(),
           exclusion_criteria: exclusionCriteria.trim(),
         }),
@@ -115,12 +119,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
       }
 
       const included = list.filter(p => p.decision === 'Include').map(p => p.arxiv_id || p.id)
-      if (included.length > 0) {
-        setSelectedIds(included)
-      } else {
-        const nonExcluded = list.filter(p => p.decision !== 'Exclude').map(p => p.arxiv_id || p.id)
-        setSelectedIds(nonExcluded.length ? nonExcluded : list.map(p => p.arxiv_id || p.id))
-      }
+      setSelectedIds(included)
     } catch (err) {
       setScreenError(err.message || 'Failed to screen arXiv.')
     } finally {
@@ -253,46 +252,30 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
   }
 
   // Handle arXiv download & run
-  const handleDownloadAndSynthesize = () => {
-    const selected = candidates.filter(p => selectedIds.includes(p.arxiv_id || p.id))
-    if (!selected.length) return
-    const downloadPromise = (async () => {
-      // Clear out old corpus workspace first so old topics are not mixed
-      await fetch('/api/clear-corpus', { method: 'POST' }).catch(() => {})
-      const res = await fetch('/api/download-papers', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ papers: selected, query: query.trim() }),
-      })
-      if (!res.ok) {
-        const j = await res.json().catch(() => ({}))
-        throw new Error(`Download failed (${res.status}): ${j.detail || 'unknown'}`)
-      }
-      return res
-    })()
-    runFullPipeline(downloadPromise)
+  const importPapers = async (operation) => {
+    setImporting(true)
+    setImportError('')
+    try { await operation() }
+    catch (e) { setImportError(e.message) }
+    finally {
+      setImporting(false)
+      setCorpusRevision(value => value + 1)
+      if (onRefreshData) await onRefreshData()
+    }
   }
 
-  // Handle Local PDF file selection
+  const handleDownloadAndSynthesize = () => importPapers(() =>
+    addArxiv(candidates.filter(p => selectedIds.includes(p.arxiv_id || p.id)), query.trim()))
+
   const handleFilesChosen = (files) => {
     const pdfs = Array.from(files).filter(f => f.name.toLowerCase().endsWith('.pdf'))
     setLocalFiles(prev => [...prev, ...pdfs])
   }
 
-  const handleUploadAndSynthesize = async () => {
-    if (!localFiles.length) return
-    const uploadPromises = localFiles.map(async file => {
-      try {
-        await fetch(`/api/upload-pdf?filename=${encodeURIComponent(file.name)}`, {
-          method: 'POST',
-          body: file,
-        })
-      } catch (e) {
-        console.error('Upload failed for', file.name, e)
-      }
-    })
-    runFullPipeline(Promise.all(uploadPromises))
-  }
+  const handleUploadAndSynthesize = () => importPapers(async () => {
+    await addUploads(localFiles)
+    setLocalFiles([])
+  })
 
   // Load 12 Benchmark Papers
   const handleLoadBenchmark = () => {
@@ -389,6 +372,12 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
             ) : (
               /* Regular Ingestion Tabs */
               <div className={styles.body}>
+                <CorpusSelection revision={corpusRevision} busy={pipelineRunning || importing}
+                  query={query} setQuery={setQuery}
+                  onChanged={() => { onRefreshData?.() }}
+                  onGenerate={() => runFullPipeline()} />
+                {importing && <p role="status">Adding papers…</p>}
+                {importError && <p role="alert">{importError}</p>}
                 <div className={styles.tabsRow}>
                   <button
                     className={clsx(styles.tabBtn, tab === 'arxiv' && styles.tabBtnActive)}
@@ -553,7 +542,7 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
                               const id = p.arxiv_id || p.id
                               const isSelected = selectedIds.includes(id)
                               const scoreVal = typeof p.relevance_score === 'number'
-                                ? Math.round(p.relevance_score > 1 ? p.relevance_score : p.relevance_score * 100)
+                                ? Math.round(p.relevance_score)
                                 : null
 
                               return (
@@ -636,9 +625,9 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
                         <button
                           className={styles.primaryActionBtn}
                           onClick={handleDownloadAndSynthesize}
-                          disabled={!selectedIds.length}
+                          disabled={importing || !selectedIds.length}
                         >
-                          <Sparkles size={14} /> Download Approved & Synthesize ({selectedIds.length} papers)
+                          <Sparkles size={14} /> Add approved papers ({selectedIds.length} papers)
                         </button>
                       </div>
                     )}
@@ -703,8 +692,9 @@ export default function IngestionDrawer({ isOpen, onClose, onRefreshData }) {
                         <button
                           className={styles.primaryActionBtn}
                           onClick={handleUploadAndSynthesize}
+                          disabled={importing}
                         >
-                          <Cpu size={14} /> Upload & Synthesize Monograph
+                          <Cpu size={14} /> Add uploaded papers
                         </button>
                       </div>
                     )}

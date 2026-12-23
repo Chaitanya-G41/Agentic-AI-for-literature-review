@@ -1,0 +1,1471 @@
+{
+  "paper_id": "1802.01523",
+  "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 8,
+  "figures_count": 0,
+  "figures": [],
+  "vector_graphs_count": 0,
+  "vector_graphs": [],
+  "tables_count": 0,
+  "tables": [],
+  "full_text": "arXiv:1802.01523v1  [q-bio.QM]  5 Feb 2018\n\nMultilayer Network Modeling of Integrated Biological\n\nSystems\nComment on “Network Science of Biological Systems at\n\nDiﬀerent Scales: A Review” by Gosak et al.✩\n\nManlio De Domenico\n\nFondazione Bruno Kessler, Via Sommarive 18, 38123 Povo (TN), Italy\n\nBiological systems, from a cell to the human brain, are inherently com-\nplex. A powerful representation of such systems, described by an intricate\nweb of relationships across multiple scales, is provided by complex networks.\nRecently, several studies are highlighting how simple networks – obtained\nby aggregating or neglecting temporal or categorical description of biological\ndata – are not able to account for the richness of information characteriz-\ning biological systems. More complex models, namely multilayer networks,\nare needed to account for interdependencies, often varying across time, of\nbiological interacting units within a cell, a tissue or parts of an organism.\n\nGosak et al [1] review the most recent advances in the application of\nmultilayer networks for modeling complex biological systems, from molecular\ninteractions within a cell to neuronal connectivity of the human brain.\n\n1. Network Science of Biological Systems\n\nBiology provides a fertile ground for some of the most exciting appli-\ncations of Network Science. The essential molecular components of a cell\nare related by functional interdependencies of diﬀerent nature (e.g., genetic,\nphysical, etc.) at diﬀerent scales (e.g., genetic, metabolic, etc. ), making\nnetwork modeling an essential tool for their modeling and analysis.\n\nComplex networks have improved our understanding of life and disease.\nOn the one hand, the function of a human cell is the result of interacting\n\nEmail address: mdedomenico@fbk.eu (Manlio De Domenico)\n\nPreprint submitted to Physics of Life Reviews\nFebruary 6, 2018\n\nproteins which are responsible for the underlying modular and hierarchical\norganization into complexes, organelles and signal transduction pathways\nthat build the human interactome [2]. Because of this interdependency, the\nalteration of single genes can quickly propagate a perturbation to the protein-\nprotein interaction network, causing abnormal functions in tissues and organs\nthat culminate in diseases. Network medicine [3] is a developing branch of\nNetwork Science which provides theoretical and computational tools for an-\nalyzing and predicting the potential eﬀects of such perturbations, by linking\ngenome, transcriptome, proteome and metabolome to human diseases, al-\nlowing for the study of the human diseasome, the network of disease-disease\ninteractions [4].\n\nOn the other hand, understanding the complex mechanisms behind the\nfunction of human brain and cognition is a challenge where promising re-\nsults have been obtained within the framework of network neuroscience [5].\nThis developing branch of Network Science allows for modeling and anal-\nysis of structural interactions and functional interdependencies within the\nhuman brain. The alteration of structural or functional connectivity due, for\ninstance, to localized abnormalities in speciﬁc areas of the brain or in their\nfunctional relationships, can quickly propagate, causing systemic failures that\nculminate in neurodegenerative diseases [6], neurological [7] or psychiatric\ndisorders [8].\n\n2. Multilayer Networks:\na Framework for Integrated Biological\nSystems\n\nDistinct complex networks provide a fair description of isolated networked\nsystems, consisting of static units which are related by a single type of rela-\ntionships. Nowadays, such systems are named single-layer networks or, less\nfrequently, simplex networks.\n\nHowever, biological systems exhibit a higher level of complexity, with in-\nterdependencies within and across diﬀerent networks that can also vary over\ntime. Multilayer network models [9, 10, 11, 12] provide a powerful represen-\ntation [13] of such systems and allow for the integration of multiple types\nof interactions among biological units of diﬀerent types, while reducing loss\nor aggregation of available information. In this framework, each network is\nencoded into a diﬀerent layer of the system, while layers can be coupled each\nother in a complex way, to resemble complex interaction patterns observed\nin biology.\n\n2\n\nGosak et al [1] propose exciting perpsectives for an even more perva-\nsive use of multilayer network modeling in biology. More speciﬁcally, they\ninvestigate possible applications to intercellular interaction patterns, where\nmultilayer networks built from simultaneous multicellular recordings allow for\nintegrated network descriptions at multicellular and tissue level. However,\nthe scarcity of experimental data is not the only obstacle to our comprehen-\nsion of the interplay between structure, dynamics and function of cells.\n\n2.1. Multi-omics\nDespite the eﬀorts [14, 15], integrating diﬀerent sources of genetic data is\nstill challenging. The ultimate goal is to gain novel insights and new knowl-\nedge about life and disease from system-level molecular interactions [16]. To\nthis aim, multiples sources of omics data encode diﬀerent layers, represent-\ning a biological system as a network of networks. This integrated perspective\nallows for more predictive performances [17, 18, 19] and has been shown to\nbetter characterize the evolution of complex diseases such as cancer [20], as\nwell as to better understand the response to genetic and metabolic pertur-\nbations in complex organisms like E. coli [21].\n\n2.2. Connectomics\nAnother open challenge concerns with the integration of multiple rela-\ntionships among units of a nervous system. Only recently multilayer net-\nwork models have been used to map the connectomes of complex organisms\nat diﬀerent scales, from nematoda to Homo Sapiens (see [22] for a review).\nIn the case of the model organism C. elegans, a multilayer network with\nalternative modes of interaction (synaptic, gap junction, and neuromodu-\nlator) between neurons has been introduced [23, 24], allowing for a better\nunderstanding of aminergic and peptidergic modulation of behaviour [25].\nAnatomical and functional information has been integrated to gain insights\nabout the macro-scale topology of the Macaque monkey [26] and the human\nbrain [27]. Temporal [28, 29] and multi-frequency [30, 31, 32, 33] decom-\npositions of human brain activity, followed by their successive integration\ninto multilayer networks, have been used to improve our understanding of\nbrain function in cognitive tasks and brain diseases, such as Alzheimer’s,\nParkinson’s or Schizophrenia.\n\n3\n\n3. Open Challenges\n\nDespite the success of multilayer network modeling and analysis in sys-\ntems biology and systems medicine, some methodological challenges are still\nto be tackled to build consistent, replicable and reproducible [34, 35, 36, 37]\nrepresentations of multi-omics, connectomics and intercellular interactions as\nthe ones central to the review of Gosak et al [1].\n\nIn fact, the extraction of functional connectivity patterns, being them\nof molecular, neuronal or intercellular origin, still suﬀers from i) the lack\nof a robust choice of statistical similarity descriptors (e.g., cross-correlation,\nspectral coherence, information-theoretic measures) and ii) the absence of\nobjective criteria to threshold the resulting similarity matrices for ﬁltering\nthe observed correlations.\n\nNetwork scientists are investigating alternatives to traditional approaches,\ngrounded on the development of objective null models based, for instance,\non random matrix theory [38] or problem-speciﬁc topological principles [39].\nIn fact, the lack of objective and robust methodologies – for dealing with\nsimplex and multilayer networks inferred from measurements – might alter\nthe interpretation of results based on the calculation of centrality measures\nand the determination of meso-scale structures [40].\n\nFurther research is deﬁnitively needed to assess the statistical variability\nof network descriptors and make the interpretation of results more robust.\n\nReferences\n\n[1] M.\nGosak,\nR. Markoviˇc,\nJ. Dolenˇsek,\nM.\nRupnik,\nM.\nMarhl,\nA.\nStoˇzer,\nM.\nPerc,\nNetwork\nscience\nof\nbiological\nsystems\nat\ndiﬀerent\nscales:\na\nreview,\nPhysics\nof\nLife\nReviews\n2017\nhttps://doi.org/10.1016/j.plrev.2017.11.003 [this issue].\n\n[2] E. L. Huttlin, R. J. Bruckner, J. A. Paulo, J. R. Cannon, L. Ting,\n\nK. Baltier, G. Colby, F. Gebreab, M. P. Gygi, H. Parzen, et al., Ar-\nchitecture of the human interactome deﬁnes protein communities and\ndisease networks, Nature 545 (7655) (2017) 505–509.\n\n[3] A.-L. Barab´asi, N. Gulbahce, J. Loscalzo, Network medicine: a network-\n\nbased approach to human disease, Nature Reviews Genetics 12 (1)\n(2010) nrg2918.\n\n4\n\n[4] K.-I. Goh, M. E. Cusick, D. Valle, B. Childs, M. Vidal, A.-L. Barab´asi,\n\nThe human disease network, Proceedings of the National Academy of\nSciences 104 (21) (2007) 8685–8690.\n\n[5] D. S. Bassett, O. Sporns, Network neuroscience, Nature Neuroscience\n\n20 (3) (2017) 353–364.\n\n[6] C. J. Stam, B. Jones, G. Nolte, M. Breakspear, P. Scheltens, Small-world\n\nnetworks and functional connectivity in alzheimer’s disease, Cerebral\ncortex 17 (1) (2006) 92–99.\n\n[7] M. Chavez, M. Valencia, V. Navarro, V. Latora, J. Martinerie, Func-\n\ntional modularity of background activities in normal and epileptic brain\nnetworks, Physical Review Letters 104 (11) (2010) 118701.\n\n[8] M.-E. Lynall, D. S. Bassett, R. Kerwin, P. J. McKenna, M. Kitzbichler,\n\nU. Muller, E. Bullmore, Functional connectivity and brain networks in\nschizophrenia, Journal of Neuroscience 30 (28) (2010) 9477–9487.\n\n[9] M. Kivel¨a, A. Arenas, M. Barthelemy, J. P. Gleeson, Y. Moreno, M. A.\n\nPorter, Multilayer networks, Journal of complex networks 2 (3) (2014)\n203–271.\n\n[10] S. Boccaletti, G. Bianconi, R. Criado, C. I. Del Genio, J. G´omez-\n\nGardenes, M. Romance, I. Sendina-Nadal, Z. Wang, M. Zanin, The\nstructure and dynamics of multilayer networks, Physics Reports 544 (1)\n(2014) 1–122.\n\n[11] Z. Wang, L. Wang, A. Szolnoki, M. Perc, Evolutionary games on multi-\n\nlayer networks: a colloquium, Eur. Phys. J. B 88 (2015) 124.\n\n[12] M. De Domenico, C. Granell, M. A. Porter, A. Arenas, The physics\n\nof spreading processes in multilayer networks, Nature Physics 12 (10)\n(2016) 901–906.\n\n[13] M. De Domenico, A. Sol´e-Ribalta, E. Cozzo, M. Kivel¨a, Y. Moreno,\n\nM. A. Porter, S. G´omez, A. Arenas, Mathematical formulation of mul-\ntilayer networks, Physical Review X 3 (4) (2013) 041022.\n\n[14] S. Mostafavi, Q. Morris, Fast integration of heterogeneous data sources\n\nfor predicting gene function with limited annotation, Bioinformatics\n26 (14) (2010) 1759–1765.\n\n5\n\n[15] M. Bersanelli, E. Mosca, D. Remondini, E. Giampieri, C. Sala,\n\nG. Castellani, L. Milanesi, Methods for the integration of multi-omics\ndata: mathematical aspects, BMC bioinformatics 17 (Suppl 2) (2016)\n15.\n\n[16] K. Sun, N. Buchan, C. Larminie, N. Prˇzulj, The integrated disease net-\n\nwork, Integrative Biology 6 (11) (2014) 1069–1079.\n\n[17] M. De Domenico, V. Nicosia, A. Arenas, V. Latora, Structural reducibil-\n\nity of multilayer networks, Nature communications 6 (2015) 6864.\n\n[18] M. Kim, N. Rai, V. Zorraquino, I. Tagkopoulos, Multi-omics integration\n\naccurately predicts cellular state in unexplored conditions for escherichia\ncoli., Nature Communications 7 (2016) 13090.\n\n[19] M. Zitnik, J. Leskovec, Predicting multicellular function through multi-\n\nlayer tissue networks, Bioinformatics 33 (14) (2017) i190–i198.\n\n[20] F. Tordini, M. Aldinucci, L. Milanesi, P. Li`o, I. Merelli, The genome con-\n\nformation as an integrator of multi-omic data: The example of damage\nspreading in cancer., Frontiers in genetics 7 (2016) 194.\n\n[21] D.\nF.\nKlosik,\nA.\nGrimbs,\nS.\nBornholdt,\nM.-T.\nH¨utt,\nThe interdependent network of gene regulation and metabolism is robust where it needs to be\nNature Communications 8 (1) (2017) 534.\nURL https://doi.org/10.1038/s41467-017-00587-4\n\n[22] M. De Domenico, Multilayer modeling and analysis of human brain net-\n\nworks, Giga Science 6 (5) (2017) 1–8.\n\n[23] M. De Domenico, M. A. Porter, A. Arenas, Muxviz: a tool for multilayer\n\nanalysis and visualization of networks, Journal of Complex Networks\n3 (2) (2015) 159–176.\n\n[24] V. Nicosia, V. Latora, Measuring and modeling correlations in multiplex\n\nnetworks, Physical Review E 92 (3) (2015) 032805.\n\n[25] B. Bentley, R. Branicky, C. L. Barnes, Y. L. Chew, E. Yemini, E. T.\n\nBullmore, P. E. V´ertes, W. R. Schafer, The multilayer connectome\nof caenorhabditis elegans, PLoS computational biology 12 (12) (2016)\ne1005283.\n\n6\n\n[26] J. J. Crofts, M. Forrester, R. D. O’Dea, Structure-function clustering\n\nin multiplex brain networks, EPL (Europhysics Letters) 116 (1) (2016)\n18003.\n\n[27] F. Battiston, V. Nicosia, M. Chavez, V. Latora, Multilayer motif analysis\n\nof brain networks, Chaos 27 (4) (2017) 047404.\n\n[28] D. S. Bassett, N. F. Wymbs, M. A. Porter, P. J. Mucha, J. M. Carlson,\n\nS. T. Grafton, Dynamic reconﬁguration of human brain networks during\nlearning, Proceedings of the National Academy of Sciences 108 (18)\n(2011) 7641–7646.\n\n[29] D. Vidaurre, S. M. Smith, M. W. Woolrich, Brain network dynamics are\n\nhierarchically organized in time, Proceedings of the National Academy\nof Sciences (2017) 201705120.\n\n[30] M. De Domenico, S. Sasai, A. Arenas, Mapping multiplex hubs in human\n\nfunctional brain networks., Frontiers in neuroscience 10 (2016) 326.\n\n[31] P. Tewarie, A. Hillebrand, B. W. van Dijk, C. J. Stam, G. C. O’Neill,\n\nP. Van Mieghem, J. M. Meier, M. W. Woolrich, P. G. Morris, M. J.\nBrookes, Integrating cross-frequency and within band functional net-\nworks in resting-state meg: a multi-layer network approach, Neuroimage\n142 (2016) 324–336.\n\n[32] M. Yu, M. Engels, A. Hillebrand, E. C. van Straaten, A. A. Gouw,\n\nC. Teunissen, W. M. van der Flier, P. Scheltens, C. J. Stam, Selec-\ntive impairment of hippocampus and posterior hub areas in alzheimer?s\ndisease: an meg-based multiplex network study, Brain 140 (5) (2017)\n1466–1485.\n\n[33] J. Guillon, Y. Attal, O. Colliot, V. La Corte, B. Dubois, D. Schwartz,\n\nM. Chavez, F. D. V. Fallani, Loss of brain inter-frequency hubs in\nalzheimer’s disease, Scientiﬁc Reports 7 (1) (2017) 10879.\n\n[34] C. Drummond, Replicability is not reproducibility: Nor is it good sci-\n\nence, in: In Proceedings of the Evaluation Methods for Machine Learn-\ning Workshop at the 26th ICML, Citeseer, 2009.\n\n7\n\n[35] J. P. Ioannidis, D. B. Allison, C. A. Ball, I. Coulibaly, X. Cui, A. C.\n\nCulhane, M. Falchi, C. Furlanello, L. Game, G. Jurman, et al., Repeata-\nbility of published microarray gene expression analyses, Nature genetics\n41 (2) (2009) 149–155.\n\n[36] J. P. Ioannidis, M. J. Khoury, Improving validation practices in ?omics?\n\nresearch, Science 334 (6060) (2011) 1230–1232.\n\n[37] S. N. Goodman, D. Fanelli, J. P. Ioannidis, What does research repro-\n\nducibility mean?, Science translational medicine 8 (341) (2016) 341ps12–\n341ps12.\n\n[38] M. MacMahon, D. Garlaschelli, Unbiased community detection for cor-\n\nrelation matrices, Physical Review X 5 (2013) 021006.\n\n[39] F. D. V. Fallani, V. Latora, M. Chavez, A topological criterion for ﬁlter-\n\ning information in complex brain networks, PLoS computational biology\n13 (1) (2017) e1005305.\n\n[40] F. D. V. Fallani, J. Richiardi, M. Chavez, S. Achard, Graph analysis of\n\nfunctional brain networks: practical issues in translational neuroscience,\nPhil. Trans. R. Soc. B 369 (1653) (2014) 20130521.\n\n8",
+  "chunks": [
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        10.9,
+        180.1,
+        37.6,
+        549.0
+      ],
+      "text": "arXiv:1802.01523v1  [q-bio.QM]  5 Feb 2018"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        120.5,
+        125.6,
+        489.9,
+        141.3
+      ],
+      "text": "Multilayer Network Modeling of Integrated Biological"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        112.3,
+        147.5,
+        498.0,
+        185.1
+      ],
+      "text": "Systems\nComment on “Network Science of Biological Systems at"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        148.7,
+        191.3,
+        461.0,
+        207.0
+      ],
+      "text": "Diﬀerent Scales: A Review” by Gosak et al.✩"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        251.4,
+        227.0,
+        359.2,
+        238.9
+      ],
+      "text": "Manlio De Domenico"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        148.8,
+        246.3,
+        461.4,
+        256.3
+      ],
+      "text": "Fondazione Bruno Kessler, Via Sommarive 18, 38123 Povo (TN), Italy"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        327.2,
+        499.4,
+        454.7
+      ],
+      "text": "Biological systems, from a cell to the human brain, are inherently com-\nplex. A powerful representation of such systems, described by an intricate\nweb of relationships across multiple scales, is provided by complex networks.\nRecently, several studies are highlighting how simple networks – obtained\nby aggregating or neglecting temporal or categorical description of biological\ndata – are not able to account for the richness of information characteriz-\ning biological systems. More complex models, namely multilayer networks,\nare needed to account for interdependencies, often varying across time, of\nbiological interacting units within a cell, a tissue or parts of an organism."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        457.2,
+        499.4,
+        498.0
+      ],
+      "text": "Gosak et al [1] review the most recent advances in the application of\nmultilayer networks for modeling complex biological systems, from molecular\ninteractions within a cell to neuronal connectivity of the human brain."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        519.0,
+        354.7,
+        529.8
+      ],
+      "text": "1. Network Science of Biological Systems"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        541.8,
+        499.4,
+        611.6
+      ],
+      "text": "Biology provides a fertile ground for some of the most exciting appli-\ncations of Network Science. The essential molecular components of a cell\nare related by functional interdependencies of diﬀerent nature (e.g., genetic,\nphysical, etc.) at diﬀerent scales (e.g., genetic, metabolic, etc. ), making\nnetwork modeling an essential tool for their modeling and analysis."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        614.1,
+        499.3,
+        640.6
+      ],
+      "text": "Complex networks have improved our understanding of life and disease.\nOn the one hand, the function of a human cell is the result of interacting"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        128.8,
+        664.6,
+        394.9,
+        674.6
+      ],
+      "text": "Email address: mdedomenico@fbk.eu (Manlio De Domenico)"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        694.6,
+        499.3,
+        704.6
+      ],
+      "text": "Preprint submitted to Physics of Life Reviews\nFebruary 6, 2018"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        128.8,
+        499.5,
+        285.2
+      ],
+      "text": "proteins which are responsible for the underlying modular and hierarchical\norganization into complexes, organelles and signal transduction pathways\nthat build the human interactome [2]. Because of this interdependency, the\nalteration of single genes can quickly propagate a perturbation to the protein-\nprotein interaction network, causing abnormal functions in tissues and organs\nthat culminate in diseases. Network medicine [3] is a developing branch of\nNetwork Science which provides theoretical and computational tools for an-\nalyzing and predicting the potential eﬀects of such perturbations, by linking\ngenome, transcriptome, proteome and metabolome to human diseases, al-\nlowing for the study of the human diseasome, the network of disease-disease\ninteractions [4]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        287.7,
+        499.4,
+        429.7
+      ],
+      "text": "On the other hand, understanding the complex mechanisms behind the\nfunction of human brain and cognition is a challenge where promising re-\nsults have been obtained within the framework of network neuroscience [5].\nThis developing branch of Network Science allows for modeling and anal-\nysis of structural interactions and functional interdependencies within the\nhuman brain. The alteration of structural or functional connectivity due, for\ninstance, to localized abnormalities in speciﬁc areas of the brain or in their\nfunctional relationships, can quickly propagate, causing systemic failures that\nculminate in neurodegenerative diseases [6], neurological [7] or psychiatric\ndisorders [8]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        450.6,
+        499.3,
+        475.9
+      ],
+      "text": "2. Multilayer Networks:\na Framework for Integrated Biological\nSystems"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        488.0,
+        499.4,
+        543.2
+      ],
+      "text": "Distinct complex networks provide a fair description of isolated networked\nsystems, consisting of static units which are related by a single type of rela-\ntionships. Nowadays, such systems are named single-layer networks or, less\nfrequently, simplex networks."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        545.7,
+        499.4,
+        673.2
+      ],
+      "text": "However, biological systems exhibit a higher level of complexity, with in-\nterdependencies within and across diﬀerent networks that can also vary over\ntime. Multilayer network models [9, 10, 11, 12] provide a powerful represen-\ntation [13] of such systems and allow for the integration of multiple types\nof interactions among biological units of diﬀerent types, while reducing loss\nor aggregation of available information. In this framework, each network is\nencoded into a diﬀerent layer of the system, while layers can be coupled each\nother in a complex way, to resemble complex interaction patterns observed\nin biology."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "2"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        128.8,
+        499.4,
+        227.4
+      ],
+      "text": "Gosak et al [1] propose exciting perpsectives for an even more perva-\nsive use of multilayer network modeling in biology. More speciﬁcally, they\ninvestigate possible applications to intercellular interaction patterns, where\nmultilayer networks built from simultaneous multicellular recordings allow for\nintegrated network descriptions at multicellular and tissue level. However,\nthe scarcity of experimental data is not the only obstacle to our comprehen-\nsion of the interplay between structure, dynamics and function of cells."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        242.4,
+        499.4,
+        386.9
+      ],
+      "text": "2.1. Multi-omics\nDespite the eﬀorts [14, 15], integrating diﬀerent sources of genetic data is\nstill challenging. The ultimate goal is to gain novel insights and new knowl-\nedge about life and disease from system-level molecular interactions [16]. To\nthis aim, multiples sources of omics data encode diﬀerent layers, represent-\ning a biological system as a network of networks. This integrated perspective\nallows for more predictive performances [17, 18, 19] and has been shown to\nbetter characterize the evolution of complex diseases such as cancer [20], as\nwell as to better understand the response to genetic and metabolic pertur-\nbations in complex organisms like E. coli [21]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        401.9,
+        499.4,
+        632.9
+      ],
+      "text": "2.2. Connectomics\nAnother open challenge concerns with the integration of multiple rela-\ntionships among units of a nervous system. Only recently multilayer net-\nwork models have been used to map the connectomes of complex organisms\nat diﬀerent scales, from nematoda to Homo Sapiens (see [22] for a review).\nIn the case of the model organism C. elegans, a multilayer network with\nalternative modes of interaction (synaptic, gap junction, and neuromodu-\nlator) between neurons has been introduced [23, 24], allowing for a better\nunderstanding of aminergic and peptidergic modulation of behaviour [25].\nAnatomical and functional information has been integrated to gain insights\nabout the macro-scale topology of the Macaque monkey [26] and the human\nbrain [27]. Temporal [28, 29] and multi-frequency [30, 31, 32, 33] decom-\npositions of human brain activity, followed by their successive integration\ninto multilayer networks, have been used to improve our understanding of\nbrain function in cognitive tasks and brain diseases, such as Alzheimer’s,\nParkinson’s or Schizophrenia."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "3"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        129.4,
+        226.8,
+        140.2
+      ],
+      "text": "3. Open Challenges"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        152.2,
+        499.4,
+        222.0
+      ],
+      "text": "Despite the success of multilayer network modeling and analysis in sys-\ntems biology and systems medicine, some methodological challenges are still\nto be tackled to build consistent, replicable and reproducible [34, 35, 36, 37]\nrepresentations of multi-omics, connectomics and intercellular interactions as\nthe ones central to the review of Gosak et al [1]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        224.4,
+        499.4,
+        308.6
+      ],
+      "text": "In fact, the extraction of functional connectivity patterns, being them\nof molecular, neuronal or intercellular origin, still suﬀers from i) the lack\nof a robust choice of statistical similarity descriptors (e.g., cross-correlation,\nspectral coherence, information-theoretic measures) and ii) the absence of\nobjective criteria to threshold the resulting similarity matrices for ﬁltering\nthe observed correlations."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        311.1,
+        499.4,
+        409.8
+      ],
+      "text": "Network scientists are investigating alternatives to traditional approaches,\ngrounded on the development of objective null models based, for instance,\non random matrix theory [38] or problem-speciﬁc topological principles [39].\nIn fact, the lack of objective and robust methodologies – for dealing with\nsimplex and multilayer networks inferred from measurements – might alter\nthe interpretation of results based on the calculation of centrality measures\nand the determination of meso-scale structures [40]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        412.2,
+        499.4,
+        438.6
+      ],
+      "text": "Further research is deﬁnitively needed to assess the statistical variability\nof network descriptors and make the interpretation of results more robust."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        459.6,
+        173.8,
+        470.4
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        482.4,
+        499.5,
+        537.7
+      ],
+      "text": "[1] M.\nGosak,\nR. Markoviˇc,\nJ. Dolenˇsek,\nM.\nRupnik,\nM.\nMarhl,\nA.\nStoˇzer,\nM.\nPerc,\nNetwork\nscience\nof\nbiological\nsystems\nat\ndiﬀerent\nscales:\na\nreview,\nPhysics\nof\nLife\nReviews\n2017\nhttps://doi.org/10.1016/j.plrev.2017.11.003 [this issue]."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        550.2,
+        499.3,
+        562.2
+      ],
+      "text": "[2] E. L. Huttlin, R. J. Bruckner, J. A. Paulo, J. R. Cannon, L. Ting,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        564.6,
+        499.4,
+        605.5
+      ],
+      "text": "K. Baltier, G. Colby, F. Gebreab, M. P. Gygi, H. Parzen, et al., Ar-\nchitecture of the human interactome deﬁnes protein communities and\ndisease networks, Nature 545 (7655) (2017) 505–509."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        617.9,
+        499.1,
+        629.9
+      ],
+      "text": "[3] A.-L. Barab´asi, N. Gulbahce, J. Loscalzo, Network medicine: a network-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        632.4,
+        499.4,
+        658.8
+      ],
+      "text": "based approach to human disease, Nature Reviews Genetics 12 (1)\n(2010) nrg2918."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "4"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        128.8,
+        499.3,
+        140.8
+      ],
+      "text": "[4] K.-I. Goh, M. E. Cusick, D. Valle, B. Childs, M. Vidal, A.-L. Barab´asi,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        143.2,
+        499.4,
+        169.7
+      ],
+      "text": "The human disease network, Proceedings of the National Academy of\nSciences 104 (21) (2007) 8685–8690."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        180.8,
+        499.1,
+        192.7
+      ],
+      "text": "[5] D. S. Bassett, O. Sporns, Network neuroscience, Nature Neuroscience"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        195.3,
+        250.2,
+        207.2
+      ],
+      "text": "20 (3) (2017) 353–364."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        218.3,
+        499.3,
+        230.3
+      ],
+      "text": "[6] C. J. Stam, B. Jones, G. Nolte, M. Breakspear, P. Scheltens, Small-world"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        232.8,
+        499.3,
+        259.2
+      ],
+      "text": "networks and functional connectivity in alzheimer’s disease, Cerebral\ncortex 17 (1) (2006) 92–99."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        270.4,
+        499.4,
+        282.4
+      ],
+      "text": "[7] M. Chavez, M. Valencia, V. Navarro, V. Latora, J. Martinerie, Func-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        284.8,
+        499.3,
+        311.2
+      ],
+      "text": "tional modularity of background activities in normal and epileptic brain\nnetworks, Physical Review Letters 104 (11) (2010) 118701."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        322.4,
+        499.2,
+        334.3
+      ],
+      "text": "[8] M.-E. Lynall, D. S. Bassett, R. Kerwin, P. J. McKenna, M. Kitzbichler,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        336.8,
+        499.3,
+        363.2
+      ],
+      "text": "U. Muller, E. Bullmore, Functional connectivity and brain networks in\nschizophrenia, Journal of Neuroscience 30 (28) (2010) 9477–9487."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        116.8,
+        374.3,
+        499.3,
+        386.3
+      ],
+      "text": "[9] M. Kivel¨a, A. Arenas, M. Barthelemy, J. P. Gleeson, Y. Moreno, M. A."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        388.8,
+        499.5,
+        415.2
+      ],
+      "text": "Porter, Multilayer networks, Journal of complex networks 2 (3) (2014)\n203–271."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        426.4,
+        499.4,
+        438.4
+      ],
+      "text": "[10] S. Boccaletti, G. Bianconi, R. Criado, C. I. Del Genio, J. G´omez-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        440.8,
+        499.4,
+        481.7
+      ],
+      "text": "Gardenes, M. Romance, I. Sendina-Nadal, Z. Wang, M. Zanin, The\nstructure and dynamics of multilayer networks, Physics Reports 544 (1)\n(2014) 1–122."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        492.9,
+        499.3,
+        504.8
+      ],
+      "text": "[11] Z. Wang, L. Wang, A. Szolnoki, M. Perc, Evolutionary games on multi-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        507.3,
+        446.3,
+        519.2
+      ],
+      "text": "layer networks: a colloquium, Eur. Phys. J. B 88 (2015) 124."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        530.4,
+        499.1,
+        542.4
+      ],
+      "text": "[12] M. De Domenico, C. Granell, M. A. Porter, A. Arenas, The physics"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        544.8,
+        499.4,
+        571.2
+      ],
+      "text": "of spreading processes in multilayer networks, Nature Physics 12 (10)\n(2016) 901–906."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        582.4,
+        499.3,
+        594.4
+      ],
+      "text": "[13] M. De Domenico, A. Sol´e-Ribalta, E. Cozzo, M. Kivel¨a, Y. Moreno,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        596.8,
+        499.3,
+        623.3
+      ],
+      "text": "M. A. Porter, S. G´omez, A. Arenas, Mathematical formulation of mul-\ntilayer networks, Physical Review X 3 (4) (2013) 041022."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        634.4,
+        499.3,
+        646.3
+      ],
+      "text": "[14] S. Mostafavi, Q. Morris, Fast integration of heterogeneous data sources"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        648.9,
+        499.4,
+        675.2
+      ],
+      "text": "for predicting gene function with limited annotation, Bioinformatics\n26 (14) (2010) 1759–1765."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "5"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        128.8,
+        499.4,
+        140.8
+      ],
+      "text": "[15] M. Bersanelli, E. Mosca, D. Remondini, E. Giampieri, C. Sala,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        143.2,
+        499.5,
+        184.1
+      ],
+      "text": "G. Castellani, L. Milanesi, Methods for the integration of multi-omics\ndata: mathematical aspects, BMC bioinformatics 17 (Suppl 2) (2016)\n15."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        196.5,
+        499.4,
+        208.4
+      ],
+      "text": "[16] K. Sun, N. Buchan, C. Larminie, N. Prˇzulj, The integrated disease net-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        211.0,
+        395.4,
+        223.0
+      ],
+      "text": "work, Integrative Biology 6 (11) (2014) 1069–1079."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        235.4,
+        499.3,
+        247.3
+      ],
+      "text": "[17] M. De Domenico, V. Nicosia, A. Arenas, V. Latora, Structural reducibil-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        249.9,
+        472.0,
+        261.8
+      ],
+      "text": "ity of multilayer networks, Nature communications 6 (2015) 6864."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        274.2,
+        499.3,
+        286.2
+      ],
+      "text": "[18] M. Kim, N. Rai, V. Zorraquino, I. Tagkopoulos, Multi-omics integration"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        288.6,
+        499.0,
+        315.1
+      ],
+      "text": "accurately predicts cellular state in unexplored conditions for escherichia\ncoli., Nature Communications 7 (2016) 13090."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        327.5,
+        499.3,
+        339.5
+      ],
+      "text": "[19] M. Zitnik, J. Leskovec, Predicting multicellular function through multi-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        342.0,
+        454.2,
+        354.0
+      ],
+      "text": "layer tissue networks, Bioinformatics 33 (14) (2017) i190–i198."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        366.4,
+        499.4,
+        378.4
+      ],
+      "text": "[20] F. Tordini, M. Aldinucci, L. Milanesi, P. Li`o, I. Merelli, The genome con-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        380.8,
+        499.4,
+        407.3
+      ],
+      "text": "formation as an integrator of multi-omic data: The example of damage\nspreading in cancer., Frontiers in genetics 7 (2016) 194."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        419.7,
+        616.7,
+        475.0
+      ],
+      "text": "[21] D.\nF.\nKlosik,\nA.\nGrimbs,\nS.\nBornholdt,\nM.-T.\nH¨utt,\nThe interdependent network of gene regulation and metabolism is robust where it needs to be\nNature Communications 8 (1) (2017) 534.\nURL https://doi.org/10.1038/s41467-017-00587-4"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        487.5,
+        499.4,
+        499.4
+      ],
+      "text": "[22] M. De Domenico, Multilayer modeling and analysis of human brain net-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        501.9,
+        326.3,
+        513.8
+      ],
+      "text": "works, Giga Science 6 (5) (2017) 1–8."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        526.4,
+        499.2,
+        538.3
+      ],
+      "text": "[23] M. De Domenico, M. A. Porter, A. Arenas, Muxviz: a tool for multilayer"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        540.8,
+        499.3,
+        567.1
+      ],
+      "text": "analysis and visualization of networks, Journal of Complex Networks\n3 (2) (2015) 159–176."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        579.6,
+        499.2,
+        591.6
+      ],
+      "text": "[24] V. Nicosia, V. Latora, Measuring and modeling correlations in multiplex"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        594.0,
+        395.8,
+        606.0
+      ],
+      "text": "networks, Physical Review E 92 (3) (2015) 032805."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        618.4,
+        499.3,
+        630.4
+      ],
+      "text": "[25] B. Bentley, R. Branicky, C. L. Barnes, Y. L. Chew, E. Yemini, E. T."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        632.9,
+        499.5,
+        673.8
+      ],
+      "text": "Bullmore, P. E. V´ertes, W. R. Schafer, The multilayer connectome\nof caenorhabditis elegans, PLoS computational biology 12 (12) (2016)\ne1005283."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "6"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        128.8,
+        499.2,
+        140.8
+      ],
+      "text": "[26] J. J. Crofts, M. Forrester, R. D. O’Dea, Structure-function clustering"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        143.2,
+        499.5,
+        169.7
+      ],
+      "text": "in multiplex brain networks, EPL (Europhysics Letters) 116 (1) (2016)\n18003."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        182.1,
+        499.3,
+        194.0
+      ],
+      "text": "[27] F. Battiston, V. Nicosia, M. Chavez, V. Latora, Multilayer motif analysis"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        196.5,
+        375.8,
+        208.4
+      ],
+      "text": "of brain networks, Chaos 27 (4) (2017) 047404."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        221.0,
+        499.3,
+        232.9
+      ],
+      "text": "[28] D. S. Bassett, N. F. Wymbs, M. A. Porter, P. J. Mucha, J. M. Carlson,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        235.4,
+        499.4,
+        276.2
+      ],
+      "text": "S. T. Grafton, Dynamic reconﬁguration of human brain networks during\nlearning, Proceedings of the National Academy of Sciences 108 (18)\n(2011) 7641–7646."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        288.6,
+        499.5,
+        300.6
+      ],
+      "text": "[29] D. Vidaurre, S. M. Smith, M. W. Woolrich, Brain network dynamics are"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        303.2,
+        499.2,
+        329.5
+      ],
+      "text": "hierarchically organized in time, Proceedings of the National Academy\nof Sciences (2017) 201705120."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        342.0,
+        499.3,
+        354.0
+      ],
+      "text": "[30] M. De Domenico, S. Sasai, A. Arenas, Mapping multiplex hubs in human"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        356.4,
+        479.6,
+        368.4
+      ],
+      "text": "functional brain networks., Frontiers in neuroscience 10 (2016) 326."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        380.8,
+        499.3,
+        392.8
+      ],
+      "text": "[31] P. Tewarie, A. Hillebrand, B. W. van Dijk, C. J. Stam, G. C. O’Neill,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        395.3,
+        499.4,
+        450.6
+      ],
+      "text": "P. Van Mieghem, J. M. Meier, M. W. Woolrich, P. G. Morris, M. J.\nBrookes, Integrating cross-frequency and within band functional net-\nworks in resting-state meg: a multi-layer network approach, Neuroimage\n142 (2016) 324–336."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        463.0,
+        499.3,
+        475.0
+      ],
+      "text": "[32] M. Yu, M. Engels, A. Hillebrand, E. C. van Straaten, A. A. Gouw,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        477.5,
+        499.5,
+        532.8
+      ],
+      "text": "C. Teunissen, W. M. van der Flier, P. Scheltens, C. J. Stam, Selec-\ntive impairment of hippocampus and posterior hub areas in alzheimer?s\ndisease: an meg-based multiplex network study, Brain 140 (5) (2017)\n1466–1485."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        545.2,
+        499.1,
+        557.2
+      ],
+      "text": "[33] J. Guillon, Y. Attal, O. Colliot, V. La Corte, B. Dubois, D. Schwartz,"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        559.7,
+        499.3,
+        586.1
+      ],
+      "text": "M. Chavez, F. D. V. Fallani, Loss of brain inter-frequency hubs in\nalzheimer’s disease, Scientiﬁc Reports 7 (1) (2017) 10879."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        598.5,
+        499.3,
+        610.4
+      ],
+      "text": "[34] C. Drummond, Replicability is not reproducibility: Nor is it good sci-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        613.0,
+        499.4,
+        639.4
+      ],
+      "text": "ence, in: In Proceedings of the Evaluation Methods for Machine Learn-\ning Workshop at the 26th ICML, Citeseer, 2009."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "7"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        128.8,
+        499.3,
+        140.8
+      ],
+      "text": "[35] J. P. Ioannidis, D. B. Allison, C. A. Ball, I. Coulibaly, X. Cui, A. C."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        143.2,
+        499.4,
+        184.1
+      ],
+      "text": "Culhane, M. Falchi, C. Furlanello, L. Game, G. Jurman, et al., Repeata-\nbility of published microarray gene expression analyses, Nature genetics\n41 (2) (2009) 149–155."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        196.5,
+        499.3,
+        208.4
+      ],
+      "text": "[36] J. P. Ioannidis, M. J. Khoury, Improving validation practices in ?omics?"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        211.0,
+        374.9,
+        223.0
+      ],
+      "text": "research, Science 334 (6060) (2011) 1230–1232."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        235.4,
+        499.4,
+        247.3
+      ],
+      "text": "[37] S. N. Goodman, D. Fanelli, J. P. Ioannidis, What does research repro-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        249.9,
+        499.4,
+        276.2
+      ],
+      "text": "ducibility mean?, Science translational medicine 8 (341) (2016) 341ps12–\n341ps12."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        288.6,
+        499.4,
+        300.6
+      ],
+      "text": "[38] M. MacMahon, D. Garlaschelli, Unbiased community detection for cor-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        303.2,
+        412.6,
+        315.1
+      ],
+      "text": "relation matrices, Physical Review X 5 (2013) 021006."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        327.5,
+        499.4,
+        339.5
+      ],
+      "text": "[39] F. D. V. Fallani, V. Latora, M. Chavez, A topological criterion for ﬁlter-"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        342.0,
+        499.4,
+        368.4
+      ],
+      "text": "ing information in complex brain networks, PLoS computational biology\n13 (1) (2017) e1005305."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        110.9,
+        380.8,
+        499.4,
+        392.8
+      ],
+      "text": "[40] F. D. V. Fallani, J. Richiardi, M. Chavez, S. Achard, Graph analysis of"
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        134.9,
+        395.3,
+        499.1,
+        421.7
+      ],
+      "text": "functional brain networks: practical issues in translational neuroscience,\nPhil. Trans. R. Soc. B 369 (1653) (2014) 20130521."
+    },
+    {
+      "paper_id": "1802.01523",
+      "file_name": "1802.01523_Multilayer_Network_Modeling_of_Integrate.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        302.2,
+        693.2,
+        308.0,
+        705.1
+      ],
+      "text": "8"
+    }
+  ]
+}

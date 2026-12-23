@@ -1,0 +1,22 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "Automated Disease Diagnosis in Pumpkin Plants Using Advanced CNN",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Traditional disease identification in pumpkin plants relies on subjective, time-consuming, costly, and potentially destructive human judgment, leading to financial losses.",
+  "methodology_summary": "Fine-tuning and evaluating several state-of-the-art CNN architectures (ResNet, DenseNet, EfficientNet-B7) on a publicly available dataset to enable automated, reliable, and non-destructive disease detection.",
+  "datasets_eval": [
+    "Publicly available dataset of 2000 high-resolution images, covering diseases like dry mildew, mosaic disease, and bacterial leaf spot."
+  ],
+  "empirical_results": "DenseNet-121 was identified as the optimal model, achieving an overall accuracy of 86% when balancing accuracy and computational complexity. ResNet-34 and EfficientNet-B7 were also evaluated.",
+  "explicit_limitations": "The text mentions the limitations of traditional subjective judgment methods but does not explicitly list limitations of the proposed CNN study itself, other than the need for comprehensive study on state-of-the-art CNN models for pumpkin leaf disease.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Models losses in yield and quality."
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

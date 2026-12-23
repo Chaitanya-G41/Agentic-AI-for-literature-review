@@ -1,0 +1,24 @@
+{
+  "paper_id": "1802.01523",
+  "paper_title": "Multilayer Network Modeling of Integrated Biological Systems",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Simple networks fail to capture the richness of biological systems due to neglecting temporal or categorical descriptions; understanding complex mechanisms in human brain and cell function is challenging.",
+  "methodology_summary": "Utilizing multilayer network modeling to represent complex biological systems across multiple scales (e.g., genetic, metabolic) and interdependencies (e.g., molecular, neuronal, intercellular).",
+  "datasets_eval": [
+    "Simultaneous multicellular recordings, multi-omics data (genetic, etc.)"
+  ],
+  "empirical_results": "Multilayer networks provide integrated network descriptions at multicellular and tissue levels, leading to better characterization of complex diseases like cancer and improved predictive performance from integrated omics data.",
+  "explicit_limitations": "Scarcity of experimental data and challenges in integrating different sources of genetic data.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

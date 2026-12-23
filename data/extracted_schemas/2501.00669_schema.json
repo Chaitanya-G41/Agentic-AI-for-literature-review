@@ -1,0 +1,22 @@
+{
+  "paper_id": "2501.00669",
+  "paper_title": "Leaf diseases detection using deep learn",
+  "authors": [
+    "Prof. Dr. Recep ERYİĞİT"
+  ],
+  "venue": "Not Specified",
+  "core_problem": "Current methods for detecting leaf diseases are ineffective, slow, and often require human intervention, leading to negative impacts on crop yields.",
+  "methodology_summary": "Utilizing deep learning methods, specifically improving existing methodologies like Convolutional Neural Networks (CNNs), to achieve more accurate detection and identification of leaf diseases.",
+  "datasets_eval": [
+    "Large datasets of leaf images (varying quality and clarity, different disease stages)."
+  ],
+  "empirical_results": "Not explicitly provided in the context, but the goal is to develop resilient and precise models that generalize better across datasets.",
+  "explicit_limitations": "Existing deep learning methods need improvement to handle images of varying quality/clarity, distinguish between similar diseases and benign conditions, and generalize better across diverse datasets.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "In particular, researchers must develop resilient \nand precise deep learning models capable of accurately d"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

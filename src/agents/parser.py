@@ -64,10 +64,6 @@ class PDFParserAgent:
     def load_parsed_data(self, pdf_filename: str) -> Optional[ParsedPDFData]:
         pid = pdf_filename.split("_")[0].replace(".pdf", "")
         parsed_path = os.path.join(self.output_dir, f"{pid}_parsed.json")
-        if not os.path.exists(parsed_path) and os.path.exists(self.output_dir):
-            candidates = [os.path.join(self.output_dir, f) for f in os.listdir(self.output_dir) if f.startswith(pid) and f.endswith("_parsed.json")]
-            if candidates:
-                parsed_path = candidates[0]
 
         if os.path.exists(parsed_path):
             try:

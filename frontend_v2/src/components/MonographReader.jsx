@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import ReactMarkdown from 'react-markdown'
+import { paperLabel } from './reviewStats'
 import remarkGfm from 'remark-gfm'
 import { Filter, X, Sparkles, BookOpen, Layers, AlertTriangle, Cpu, Target, ExternalLink } from 'lucide-react'
 import clsx from 'clsx'
@@ -29,7 +30,7 @@ const JARGON = {
 }
 
 function wrapJargon(text) {
-  let out = text
+  let out = text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
   Object.entries(JARGON).forEach(([term, def]) => {
     const re = new RegExp(`(?<![\\w-])(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![\\w-])`, 'gi')
     out = out.replace(re, `<abbr class="${styles.jargon}" title="${def}">$1</abbr>`)
@@ -49,10 +50,9 @@ function ParagraphContent({ children, corpus, onSelectPaper }) {
     return parts.map((part, i) => {
       if (CIT_RE.test(part)) {
         CIT_RE.lastIndex = 0
-        const arxivMatch = part.match(/(\d{4}\.\d{4,5})/)?.[1]
-        const paper = arxivMatch
-          ? corpus.find(p => (p.paper_id || '').includes(arxivMatch) || (p.arxiv_id || '').includes(arxivMatch))
-          : null
+        const id = part.slice(1, -1).trim().replace(/^arXiv:\s*/i, '')
+        const paper = corpus.find(p => p.paper_id === id || p.arxiv_id === id)
+          || corpus.find(p => p.paper_id === id.replace(/^(\d{4}\.\d{4,5})v\d+$/, '$1'))
         return (
           <span
             key={i}
@@ -323,7 +323,7 @@ export default function MonographReader({
                     }}
                   >
                     <div className={styles.lensCardTop}>
-                      <span className={styles.lensPaperId}>arXiv:{id}</span>
+                      <span className={styles.lensPaperId}>{paperLabel(id)}</span>
                       <button
                         className={styles.openPdfMiniBtn}
                         onClick={(e) => {
@@ -383,7 +383,8 @@ export default function MonographReader({
                   </div>
                 ),
                 th: ({ children }) => <th className={styles.th}>{children}</th>,
-                td: ({ children }) => <td className={styles.td}>{children}</td>,
+                td: ({ children }) => <td className={styles.td}><ParagraphContent corpus={corpus} onSelectPaper={handleSelectPaper}>{children}</ParagraphContent></td>,
+                strong: ({ children }) => <strong><ParagraphContent corpus={corpus} onSelectPaper={handleSelectPaper}>{children}</ParagraphContent></strong>,
                 code: ({ inline, children }) =>
                   inline ? <code className={styles.inlineCode}>{children}</code> : null,
                 pre: ({ children, node }) => {
@@ -391,7 +392,7 @@ export default function MonographReader({
                   if (code?.properties?.className?.includes('language-mermaid')) return null
                   return <pre className={styles.pre}>{children}</pre>
                 },
-                li: ({ children }) => <li className={styles.li}>{children}</li>,
+                li: ({ children }) => <li className={styles.li}><ParagraphContent corpus={corpus} onSelectPaper={handleSelectPaper}>{children}</ParagraphContent></li>,
                 ul: ({ children }) => <ul className={styles.ul}>{children}</ul>,
                 ol: ({ children }) => <ol className={styles.ol}>{children}</ol>,
                 a: ({ href, children }) => (
@@ -426,7 +427,7 @@ export default function MonographReader({
                     </button>
                   </div>
                   <h3 className={styles.h2}>{p.title?.replace(/^\d+\.\d+\s+/, '')}</h3>
-                  <span className={styles.plainArxiv}>arXiv:{id}</span>
+                  <span className={styles.plainArxiv}>{paperLabel(id)}</span>
 
                   {p.core_problem && (
                     <div className={styles.plainField}>

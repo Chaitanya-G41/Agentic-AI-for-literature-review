@@ -1,0 +1,23 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "A comprehensive review on Plant Leaf Disease",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Accurate and efficient diagnosis of various plant leaf diseases, especially when input image resolution is poor.",
+  "methodology_summary": "Review of deep learning models including ViT, DCNN, CNN, RSNSR-LDD, DDN, and YOLO for leaf disease diagnosis, with a focus on applying transformer-based models to vision.",
+  "datasets_eval": [
+    "Publicly available datasets"
+  ],
+  "empirical_results": "ViT can quickly classify and identify various plant-leaf diseases with high accuracy; existing studies use metrics like accuracy, precision, and recall.",
+  "explicit_limitations": "Poor input image resolution leads to insufficient disease detection accuracies; training deep learning models can face bottlenecks; ViT application in agricultural pathology is under-researched.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "models for the diagnosis of various plant leaf diseases via deep learning.",
+    "For comparing the performance of the models, different metrics such as accuracy, precision, recall, etc."
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

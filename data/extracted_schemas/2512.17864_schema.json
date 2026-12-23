@@ -1,0 +1,24 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "Interpretable Plant Leaf Disease Detection Using CBAM-VGG16",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "The lack of transparency (black-box nature) in traditional CNN models for plant disease detection, which hinders trust and adoption, despite the significant threat plant diseases pose to global food security.",
+  "methodology_summary": "An interpretable attention-guided Convolutional Neural Network (CNN) named CBAM-VGG16, which integrates the Convolution Block Attention Module (CBAM) at each convolutional stage to enhance feature extraction and disease localization.",
+  "datasets_eval": [
+    "Five diverse plant disease datasets"
+  ],
+  "empirical_results": "Achieved high accuracy (up to 98.87%) and demonstrated robust generalization, outperforming recent techniques.",
+  "explicit_limitations": "N/A",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}

@@ -88,7 +88,8 @@ def parse_pdf_file(filepath: str, use_grobid_if_available: bool = True) -> Dict[
         raise FileNotFoundError(f"PDF file not found: {filepath}")
 
     filename = os.path.basename(filepath)
-    paper_id = filename.split("_")[0]
+    from src.paper_identity import pdf_id
+    paper_id = pdf_id(filename)
 
     # Open with PyMuPDF for visual assets (figures, graphs, layout)
     doc = pymupdf.open(filepath)
@@ -196,8 +197,8 @@ def process_pdf_directory(input_dir: str = "data/pdf_corpus", output_dir: str = 
     parsed_count = 0
     for idx, filename in enumerate(pdf_files, start=1):
         filepath = os.path.join(input_dir, filename)
-        pid_match = re.match(r"^(\\d{4}\\.\\d{4,5})", filename)
-        paper_id = pid_match.group(1) if pid_match else filename.replace(".pdf", "")
+        from src.paper_identity import pdf_id
+        paper_id = pdf_id(filename)
         out_filename = f"{paper_id}_parsed.json"
         out_filepath = os.path.join(output_dir, out_filename)
 

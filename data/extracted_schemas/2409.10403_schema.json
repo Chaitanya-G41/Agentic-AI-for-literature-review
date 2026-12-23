@@ -1,0 +1,26 @@
+{
+  "paper_id": "N/A",
+  "paper_title": "A Knowledge-Enhanced Disease Diagnosis Method Based on Prompt Learning",
+  "authors": [
+    "N/A"
+  ],
+  "venue": "N/A",
+  "core_problem": "Enhancing language model understanding and reasoning capabilities for disease diagnosis by integrating structured clinical knowledge.",
+  "methodology_summary": "A knowledge-enhanced disease diagnosis method based on a prompt learning framework that retrieves structured knowledge from external knowledge graphs related to clinical cases, encodes it, and injects it into prompt templates.",
+  "datasets_eval": [
+    "CHIP-CTC",
+    "IMCS-V2-NER",
+    "KUAKE-QTR"
+  ],
+  "empirical_results": "F1 score improvement of 2.4% on CHIP-CTC, 3.1% on IMCS-V2-NER, and 4.2% on KUAKE-QTR. Ablation studies confirmed the critical role of the knowledge injection module.",
+  "explicit_limitations": "Models encompass a wide range of knowledge but perform poorly in structured reasoning.",
+  "numerical_metrics": [],
+  "geographical_data": {},
+  "pipeline_steps": [
+    "Problem Formulation & Data Ingestion",
+    "Method Execution & Architecture",
+    "Empirical Evaluation & Benchmarking"
+  ],
+  "generation_mode": "GENUINE_LLM",
+  "model_name": "NVIDIA_NIM (nvidia/nemotron-3.5-bolt-e4b)"
+}
