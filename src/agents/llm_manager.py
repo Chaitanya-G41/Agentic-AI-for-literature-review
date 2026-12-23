@@ -67,6 +67,8 @@ class LLMManager:
         self.last_used_model = None
         self.last_provider = None
         self.last_error = None
+        self._rejected_keys = set()
+        self._missing_models = set()
         self.generation_mode = "HEURISTIC_FALLBACK"
 
         # Log active provider at initialization
@@ -110,17 +112,21 @@ class LLMManager:
                         keys.append(cleaned)
         return keys
 
-    def generate_text(self, prompt: str, system_instruction: str = None, max_retries: int = 3, max_tokens: int = 8192) -> str:
+    def generate_text(self, prompt: str, system_instruction: str = None, max_retries: int = 3, max_tokens: int = 8192, timeout: float = 120.0) -> str:
         """
         Executes text generation. Tries NVIDIA NIM first, then Gemini, then returns None for Heuristic fallback.
         """
+        self.last_used_model = self.last_provider = self.last_error = None
         # Try NVIDIA NIM first
         if self.nvidia_keys and _OPENAI_AVAILABLE:
             for key in self.nvidia_keys:
+                if key in self._rejected_keys:
+                    continue
                 client = OpenAI(
                     base_url="https://integrate.api.nvidia.com/v1",
                     api_key=key,
-                    timeout=120.0
+                    timeout=timeout,
+                    max_retries=0,
                 )
                 messages = []
                 if system_instruction:
@@ -128,6 +134,10 @@ class LLMManager:
                 messages.append({"role": "user", "content": prompt})
 
                 for model in self.preferred_nvidia_models:
+                    if key in self._rejected_keys:
+                        break
+                    if (key, model) in self._missing_models:
+                        continue
                     for attempt in range(max_retries):
                         try:
                             completion = client.chat.completions.create(
@@ -149,14 +159,24 @@ class LLMManager:
                                     return text.strip()
                         except Exception as e:
                             self.last_error = f"NVIDIA NIM error ({model}): {e}"
-                            time.sleep(1.5 ** attempt)
+                            status = getattr(e, "status_code", None)
+                            if status == 401:
+                                self._rejected_keys.add(key)
+                                break
+                            if status == 404:
+                                self._missing_models.add((key, model))
+                                break
+                            if status is not None and 400 <= status < 500 and status not in (408, 409, 429):
+                                break
+                            if attempt + 1 < max_retries:
+                                time.sleep(1.5 ** attempt)
                             continue
 
         # Secondary fallback: Gemini
         if self.gemini_keys and _GENAI_AVAILABLE:
             for key in self.gemini_keys:
                 try:
-                    client = genai.Client(api_key=key)
+                    client = genai.Client(api_key=key, http_options={"timeout": int(timeout * 1000)})
                     config = genai_types.GenerateContentConfig(
                         system_instruction=system_instruction,
                         max_output_tokens=max_tokens,
@@ -184,12 +204,12 @@ class LLMManager:
         self.generation_mode = "HEURISTIC_FALLBACK"
         return None
 
-    def generate_structured_json(self, prompt: str, system_instruction: str = None, max_retries: int = 3, response_schema=None):
+    def generate_structured_json(self, prompt: str, system_instruction: str = None, max_retries: int = 3, response_schema=None, **generation_options):
         """
         Generates and parses a JSON response from the LLM with robust multi-pass error correction.
         """
         augmented_prompt = prompt + "\n\nCRITICAL: Return ONLY a valid JSON object matching the requested schema. No markdown formatting, no conversational text."
-        raw_text = self.generate_text(augmented_prompt, system_instruction=system_instruction, max_retries=max_retries)
+        raw_text = self.generate_text(augmented_prompt, system_instruction=system_instruction, max_retries=max_retries, **generation_options)
         
         if not raw_text:
             return None
