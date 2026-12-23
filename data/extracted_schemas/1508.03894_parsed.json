@@ -1,0 +1,2937 @@
+{
+  "paper_id": "1508.03894",
+  "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+  "parser_used": "PyMuPDF_Layout_Engine",
+  "total_pages": 14,
+  "figures_count": 0,
+  "figures": [],
+  "vector_graphs_count": 4,
+  "vector_graphs": [
+    {
+      "page_number": 4,
+      "drawing_path_count": 46,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page_number": 5,
+      "drawing_path_count": 20,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page_number": 6,
+      "drawing_path_count": 18,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page_number": 9,
+      "drawing_path_count": 31,
+      "type": "vector_chart_or_graph",
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "tables_count": 1,
+  "tables": [
+    {
+      "table_id": "TAB-1508.03894-P11-1",
+      "page_number": 11,
+      "rows_count": 6,
+      "cols_count": 8,
+      "data": [
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "ProofObligations",
+          ""
+        ],
+        [
+          "Function",
+          "",
+          "",
+          "",
+          "",
+          "scheduled",
+          "valid unknown",
+          "timedout"
+        ],
+        [
+          "cbit set",
+          "work",
+          "",
+          "",
+          "cond",
+          "6",
+          "5 1",
+          "0"
+        ],
+        [
+          "cbit check",
+          "",
+          "temperature",
+          "",
+          "",
+          "22",
+          "17 5",
+          "0"
+        ],
+        [
+          "acq measure",
+          "",
+          "",
+          "temp",
+          "",
+          "237",
+          "221 1",
+          "15"
+        ],
+        [
+          "adc read",
+          "",
+          "",
+          "",
+          "",
+          "-",
+          "- -",
+          "-"
+        ]
+      ]
+    }
+  ],
+  "full_text": "C. Dubois, P. Masci, D. M´ery (Eds): 2nd International Workshop\non Formal Integrated Development Environment (F-IDE 2015)\nEPTCS 187, 2015, pp. 28–41, doi:10.4204/EPTCS.187.3\n\nAn experimental Study using ACSL and Frama-C to\nformulate and verify Low-Level Requirements from a\n\nDO-178C compliant Avionics Project\n\nFrank Dordowsky\n\nESG Elektroniksystem- und Logistik GmbH, 82256 F¨urstenfeldbruck, Germany\n\nfrank.dordowsky@esg.de\n\nSafety critical avionics software is a natural application area for formal veriﬁcation. This is reﬂected\nin the formal method’s inclusion into the certiﬁcation guideline DO-178C and its formal methods\nsupplement DO-333. Airbus and Dassault-Aviation, for example, have conducted studies in using\nformal veriﬁcation. A large German national research project, Verisoft XT, also examined the appli-\ncation of formal methods in the avionics domain.\n\nHowever, formal methods are not yet mainstream, and it is questionable if formal veriﬁcation,\nespecially formal deduction, can be integrated into the software development processes of a resource\nconstrained small or medium enterprise (SME). ESG, a Munich based medium sized company, has\nconducted a small experimental study on the application of formal veriﬁcation on a small portion of a\nreal avionics project. The low level speciﬁcation of a software function was formalized with ACSL,\nand the corresponding source code was partially veriﬁed using Frama-C and the WP plugin, with\nAlt-Ergo as automated prover.\n\nWe established a couple of criteria which a method should meet to be ﬁt for purpose for industrial\nuse in SME, and evaluated these criteria with the experience gathered by using ACSL with Frama-C\non a real world example. The paper reports on the results of this study but also highlights some issues\nregarding the method in general which, in our view, will typically arise when using the method in the\ndomain of embedded real-time programming.\n\n1\nIntroduction\n\nRecent advances in automated theorem provers have brought formal methods from purely academic ex-\nercises close to industrial use. Airborne software has early been recognized as a suitable candidate for\nthe application of formal methods [14, 21]. Airbus, for example, has examined the formal method Caveat\nto replace unit tests [15]. Since Airbus is a trend setter in the avionics industry at least in Europe, one\ncan expect the obligation to use formal methods for the development of highly safety critical airborne\nsoftware in future. Moreover, standard organizations start to incorporate formal methods into their reg-\nulations as one can already see with the formal methods supplement DO-333 [12] of the new version of\nthe avionics software certiﬁcation guidelines, DO-178C [11]. Another well-known example is the Com-\nmon Criteria for Information Technology Security Evaluation that demand the use of formal methods for\nthe highest Evaluation Assurance Levels EAL 6 and EAL 7 [9]. It is probably safe to assume that more\nand more development standards will mandate the application of formal methods in the future. This\nwill force also small and medium enterprises (SME) that develop safety critical software to consider the\nadoption of formal methods in the long run.\n\nESG as a medium sized company that develops airborne system solutions has therefore launched a\nsmall experimental study to examine if formal veriﬁcation can be integrated into its development pro-\n\nF. Dordowsky\n29\n\ncesses for airborne software, and to identify the prerequisites for an adoption of formal methods in future\nDO-178C compliant software projects.\n\nIn Germany, the Verisoft XT project [6] examined the application of formal methods in an industrial\ncontext. ESG participated in a work package of that project that examined the application of formal\nmethods in the avionics domain [7]. This experimental study is a continuation of ESG’s work in that\nproject.\n\nACSL is an acronym for “ANSI C Speciﬁcation Language” provided for the open source tool plat-\nform Frama-C [2, 10]. It is a behavioral speciﬁcation language that can express properties of C source\ncode including pre-conditions and post-conditions of C functions using ﬁrst order logic. The ACSL\nspeciﬁcations are provided as annotations to the source code. The WP plug-in of the framework allows\na deductive veriﬁcation of the source code against the formal annotations in ACSL [3].\n\nDO-178C deﬁnes Low-Level Requirements (LLR) as software requirements from which source code\ncan be directly implemented without further information. In the software projects we have been involved\nin, these requirements were natural language annotations to the subroutines or function declarations\nprovided by the interfaces of the software modules. It is therefore natural to consider ACSL as a candidate\nto formally express the low-level requirements.\n\nSeveral so-called DO-178C objectives are associated with low-level requirements that must be ful-\nﬁlled for acceptance of the software by certiﬁcation authorities. One such objective is the veriﬁability of\nlow-level requirements. This objective is indeed achieved when a formal notation is used. Another ob-\njective is the compliance of the source code with the low-level requirements, which is usually shown by\ncode review. These time consuming reviews may be replaced by automated formal veriﬁcation. Blasum\net al [7] discuss these and other DO-178C objectives for the formal methods of the Verisoft XT project.\n\nThe major goal of the study was to check if formal notations can be used in a real project to formally\nexpress real world low level requirements, i.e. to see if a certain formal method is ﬁt for use in industrial\npractice in general and for ESG in particular. A secondary goal was to examine if available tools can\nverify such annotated code and even be able to ﬁnd bugs not yet discovered by testing, which would\nprove one of the claimed advantages of formal methods over testing.\n\nThe ﬁrst step was to establish criteria which a formal notation and its supporting tools should meet\nin order to be ready for industrial use in an SME setting. In a second step, we selected a function from\na real avionics project and formalized the natural language speciﬁcations of the associated C functions\ninto ACSL speciﬁcations. It was in this step that we encountered the ﬁrst obstacles although the selected\nfunction was rather trivial.\n\nThese obstacles are, in our view, quite typical for embedded real-time programming. The problems\nwere solved with support of Frama-C experts via the Frama-C mailing list. However, the solutions are\nnot fully satisfactory which may be inherent to the approach, as it will be discussed later.\n\nIn a next step, we attempted to verify the source code against the ACSL speciﬁcation while instru-\nmenting the source code with assertions in order to guide the prover. Not all veriﬁcation attempts were\nsuccessful. We were only able to explain some of the failed attempts before running out of time1. In a\nﬁnal step, we compared our experience in using tool and method against the formerly established criteria.\n\n1Ironically, the failed proof attempts that we were not able to explain were those where the prover timed out.\n\n30\nACSL and Frama-C\n\n2\nIndustrial Fit for Purpose\n\nThe main goal of the study was to check if formal speciﬁcation and veriﬁcation is already suitable to be\nused in an industrial rather than academic context, in a small to medium sized enterprise. In order to\ndecide on this question, a number of criteria must be fulﬁlled:\n\n• Notation and method should be within the normal range of experience of an average software\nengineer, i.e. it should be usable for engineers without a PhD in formal logic.\n\n• The complexity of the formal language should have the same level as a programming language\nsuch as Ada or C. The learning curve should be moderate.\n\n• Training courses should be available.\n\n• Information sources such as text books, guidelines, etc. should be available.\n\n• The tools used for speciﬁcation and veriﬁcation should be mature and stable.\n\n• The tool should provide feedback to the user in case a proof fails, ideally by showing the places\nwhere the proof fails together with a counter example.\n\nFor avionics projects that are going to be developed in accordance with DO-178C, additional criteria\nderived from DO-333 objectives such as method soundness, coverage criteria or tool qualiﬁcation have\nto be considered. Such considerations were not in the scope of this study. For a discussion of these\ncriteria for VCC [20], a tool similar to Frama-C, see [7].\n\n3\nFrama-C, WP Plugin and Alt-Ergo\n\nAvionics software is usually real-time, embedded, i.e. hardware related, resource constrained software\nthat often implements complex arithmetic algorithms. One will ﬁnd type casts, especially between inte-\nger and hardware addresses, and low level pointer handling, as well as ﬂoating point calculations.\n\nEmbedded projects often do not use an operating system so that the developer must directly access\nand manipulate the hardware.\n\nThe strict real-time requirements sometimes lead to the application of the most efﬁcient programming\nconstructs that may be difﬁcult to verify with formal methods.\n\nA formal notation and its supporting tools must address these constraints. This is the case with the\nopen source tool platform Frama-C together with its WP plugin. Frama-C is organized into a plug-in\narchitecture with a common kernel that allows the plug-ins to interact with each other using ACSL as\nlingua franca.\n\nThe WP plugin was selected because it well supports the aforementioned properties of avionics\nsoftware. WP uses memory and arithmetic models in order to model memory management of dynamic\nstructures (pointers) and properties of integer and real variables [3].\n\n4\nFunction Selection\n\nThe examples in this study have been taken from the control software of a sensor that ESG has developed\nas a central component of a pilot assistance system for a military helicopter. The sensor control software\nhas been developed in accordance with DO-178B, level D and was accepted by the German military\ncertiﬁcation authority WTD 61/ML in 2014.\n\nF. Dordowsky\n31\n\nMicro Controller\n\nMonitored\n\nUnit\n\nNTC 1\n\nNTC 2\n\nADC 1\n\nADC 2\n\nProcessor\n\nFigure 1: Temperature Monitoring Hardware\n\ncbit check temperature\n\nacq measure temp\n\nadc read\n\ncbit set work cond\n\nFigure 2: Temperature Monitoring Call Hierarchy\n\nMonitoring the environmental conditions, especially the temperature, is important to the correct op-\neration of the sensor. Therefore, two temperature sensors (NTC1 and NTC2 in ﬁgure 1) are installed\nwithin the equipment for redundant temperature measurements.\n\nThe temperature monitoring function is part of the sensor’s control program that is running on\nthe processor shown in ﬁgure 1.\nIt calculates the mean temperature of both readings, as long as\nthey do not differ more than a certain amount (declared as positive integer TEMP FAIL). It accepts\nMAX TEMP ERR CNT consecutive differences larger than TEMP FAIL before returning the error EC TEMP.\n\nFigure 2 shows the temperature monitoring call hierarchy: the function cbit check temperature\nis executed every 500ms. This function calls acq measure temp that returns the temperature readings\nof the two temperature sensors. To do so, the latter function calls adc read to obtain the voltage levels\nfrom the Analog-Digital converters (ADCs, see Fig. 1) connected to the temperature sensors.\n\nIf the temperature reading is outside operational limits, this fact is reported as a working condition in\na module state variable that is set by the function cbit set working cond.\n\nThis set of functions has been selected for the following reasons:\n\n• The functions are rather simple but already required some of the major concepts of ACSL for their\nformalization.\n\n• The selected functions have been taken from a real project, it is real code and real speciﬁcations\nwith all the ﬂaws that typically occur in a time constrained industrial project.\n\n• The functions cover a standard problem (monitoring a certain value obtained from an analogue-to-\ndigital (AD) converter) so it does not reveal intellectual property. They are well suited for public\ndiscussion.\n\n• The example could well be isolated: the source ﬁles contain only the selected C functions without\nfailing compilation and analysis.\n\n• The whole set of functions encompasses purely algorithmic as well as hardware related functions.\n\n32\nACSL and Frama-C\n\n5\nFormalization and Veriﬁcation of LLR\n\nThe analysis approach is the same for all functions: at ﬁrst, the original speciﬁcation of the C function is\nformalized using ACSL behavior speciﬁcations. In a subsequent step, veriﬁcation of the source code is\nattempted to show by proof that the implementation follows the speciﬁcation. This is actually an iterative\napproach which often needs adding instrumentation (assertions, loop invariants) to the source code.\n\nTo illustrate the approach, we use the most simple function cbit set work cond that simply writes\nto a module variable, i.e. a persistent variable only known within the module cbit. This variable is used\nin other parts of the program but is read and write protected by setter and getter functions.\n\nThe update of the state variable is guarded – the function takes a new value of the working condition\nas a parameter new cond and writes that to the module variable WorkCondition unless this module\nvariable has been set previously. The only exception is the special parameter value NCD NO COMMAND\nthat can overwrite all settings. A natural language formulation of the low level requirements would read\nas follows:\n\n1. If the value of the input parameter new cond is equal to NCD NO COMMAND, then the module vari-\nable WorkCondition is set to this value NCD NO COMMAND.\n\n2. If the current content of the module variable WorkCondition is equal to NCD IDLE EMIT, the\nmodule variable WorkCondition is set to the value of the input parameter new cond.\n\n3. If the value of the module variable WorkCondition is not equal to NCD IDLE EMIT and the\nvalue of the input parameter new cond is not equal to NCD NO COMMAND, then the current value\nof WorkCondition is not changed.\n\nThe attempt to formalize these LLR into ACSL encounters the ﬁrst obstacle: the internal module\nvariable – a static variable of ﬁle scope – is not visible in the header ﬁle where the formalized speciﬁcation\nis located. The solution was to introduce a ghost variable that represents the internal data, which in effect\nis uncovering the internal variable, i.e. turning parts of the module inside out. The ghost variable for the\ninternal state is located in the header ﬁle:\n\n//@ ghost uint16_t gWorkCond = NCD_IDLE_EMIT;\n\nThe behavioral speciﬁcation, i.e. the translation of the LLR above, is now straight forward:\n\n/*@\n\n@ behavior NoCommand:\n@\nassumes new_cond == NCD_NO_COMMAND;\n@\nensures gWorkCond == new_cond;\n@ behavior ModifyWC:\n@\nassumes gWorkCond == NCD_IDLE_EMIT;\n@\nassumes new_cond != NCD_NO_COMMAND;\n@\nensures gWorkCond == new_cond;\n@ behavior KeepWC:\n@\nassumes ((gWorkCond != NCD_IDLE_EMIT) &&\n@\n(new_cond != NCD_NO_COMMAND));\n@\nensures gWorkCond == \\old(gWorkCond);\n@ complete\nbehaviors ;\n@\nd i s j o i n t\nbehaviors ;\n@*/\nvoid cbit_set_work_cond( u i n t 1 6 t\nnew_cond);\n\nF. Dordowsky\n33\n\nThe three behavior speciﬁcations above directly correspond to the natural language requirements\nso that they could be replaced by the formalized requirements. The behavior clause can be named\nas shown in the example which facilitates traceability to higher level requirements, an objective that is\nstrongly emphasized in aviation standards. The assumes clauses represent the conditional part of the\nnatural language requirements and are evaluated at the beginning of the execution of the function. More-\nover, with complete and disjoint clauses one can automatically verify completeness and consistency\nof the formal speciﬁcation.\n\nNote that assigns clauses have been omitted from the speciﬁcation above although this is discour-\naged by the ACSL reference manual ([4], section 2.3.5). However, adding assigns clauses generates\nveriﬁcation conditions that cannot be proved. This is due to the fact that the function modiﬁes a state\nvariable of ﬁle scope (WorkCondition) which cannot be listed in the assigns clause because it is not\nvisible there. Several solutions for this problem are under discussion on the tool’s mailing list at this time\nof writing.\n\nFor the veriﬁcation, the ghost state variable must be aligned with the internal module variable using\nassertions, as shown below:\n\nvoid\nc b i t s e t w o r k c o n d ( u i n t 1 6 t\nnew cond )\n{\n\n//@ assert gWorkCond == WorkCondition;\n\ni f\n( ( WorkCondition == NCD IDLE EMIT )\n| |\n( new cond == NCD NO COMMAND) )\n{\n\nWorkCondition = new cond ;\n//@ ghost gWorkCond = WorkCondition;\n}\n}\n\nThe assertion in line 3 is necessary to inform the prover that the internal state is always equal to the\nghost state. It is not possible to prove it.\n\nThe WP plugin generates a veriﬁcation condition for every assertion. The veriﬁcation conditions\nare similar to test cases in traditional veriﬁcation so that a veriﬁcation condition that cannot be proved\nis identical to a test case that has failed. Therefore, justiﬁcation is needed for the assertion in line 3 to\nfulﬁll objective FM2 of table FM.C-7 of DO-333 that demands that formal analysis results are correct\nand discrepancies are explained.\n\nRepresenting internal state with a ghost variable is not optimal as indicated above. The function\ncbit set work cond and its counterpart cbit get work cond would have been better speciﬁed by\nusing algebraic speciﬁcation techniques in the way it is shown in [8] for the stack example. The approach\ndescribed there transforms the axioms into additional, ACSL annotated C code. This essentially means\nthat C code is used as low level requirements which is not acceptable2. The inclusion of algebraic\nspeciﬁcation techniques into ACSL would probably be the most elegant solution for this problem.\n\n6\nObstacles\n\nThe previous section has already discussed one of the obstacles we encountered when applying a formal\nnotation to the speciﬁcation of LLRs, which is the need to address internal state. There were additional\nissues which will be described in the following subsections.\n\n2EASA is concerned of even using pseudocode as LLR [1]\n\n34\nACSL and Frama-C\n\n6.1\nSpecifying Behavior across multiple Invocations\n\nWith ACSL, one can only specify a single execution of a C function. However, the result of a function\ncall sometimes depends on prior executions of this or even other functions. For example, the function\ncbit check temperature tolerates two consecutive discrepancies in the readings of the two tempera-\nture sensors before indicating an error condition. This is usually implemented with internal state variables\n(err cnt in our example), which is a static variable in the deﬁnition of the function, not visible to the\noutside. This again cannot be addressed in the speciﬁcation located in the header ﬁle. As a solution,\na ghost variable gerrcnt has been introduced into the speciﬁcation, but as in the previous section, the\nghost variable must be updated accordingly using assertions within the body of the function.\n\nThis solution is also not optimal because it is rather close to the implementation and discloses inter-\nnals of the implementation.\n\nA better way in this example is to specify the intended behavior with a state automaton. The Frama-C\nplugin Aora¨ı [18] can be used for this purpose. It translates automaton speciﬁcations formulated in YA\nor LTL into ACSL annotations (and additional annotated C code) that can subsequently be veriﬁed with\nthe WP plugin. However, one needs to learn an additional speciﬁcation language to use this approach.\nWe were not able to accomplish this in the time available for the study.\n\nDuring veriﬁcation attempt we detected an inaccuracy in the natural language speciﬁcation con-\ncerning the number of consecutive temperature discrepancies. The implementation is correct, but the\nspeciﬁcation text is misleading.\n\n6.2\nInput Values obtained from Calls to Subroutines\n\nAs shown in Fig. 2, function cbit check temperature calls acq temp measure to obtain tempera-\nture readings as input, and acq temp measure calls adc read to get the voltage levels from the ADCs\nas input. This pattern of calling subroutines to obtain input was used a lot in the real world example.\nAgain, the return values of subroutines are not visible at speciﬁcation level.\n\nGhost variables that represent return values of subroutines were introduced as a work-around. These\nghost variables (T1 and T2) must be aligned with the values of the subroutine call:\n\nacq measure temp (&temp1 , &temp2 ) ;\n//@ ghost T1 = temp1;\n//@ ghost T2 = temp2;\n\nAlthough T1 and T2 act as input, their values are obtained during execution and nothing is known at\npre-state. It is therefore not possible to express pre-conditions in the form of assumes clauses with these\ninput variables.\n\nWe introduced predicates to replace the assumes clauses, as shown in the following code snippet:\n\n@ predicate\nA_TempReadFailTrans\n@\n( inte ger t1, inte ger t2, inte ger\ncnt) =\n@\n(\\abs(t1 - t2) > TEMP_FAIL) && ( cnt <= 2);\n@\n@ predicate\nA_TempReadFailPerm\n@\n( inte ger t1, inte ger t2, inte ger\ncnt) =\n@\n(\\abs(t1 - t2) > TEMP_FAIL) && ( cnt > 2);\n\nThese predicates are now used as replacement for the assumes clause as shown in the following\nspeciﬁcation of the behaviour in case of discrepancies of temperature readings:\n\nF. Dordowsky\n35\n\n@ ...\n@ behavior TempReadFailTrans:\n@\nensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gModuleTemp == \\old(gModuleTemp));\n@\nensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gerrcnt == \\old(gerrcnt) + 1);\n@\nensures\nA_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(\\ r e s u l t\n== EC_NO_ERROR);\n@\n@ behavior TempReadFailPerm:\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gModuleTemp == 0);\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gerrcnt == \\old(gerrcnt));\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(\\ r e s u l t\n== EC_TEMP);\n@\n@ behavior TempOK:\n@\nensures A_TempReadOK(T1,T2) ==>\n@\n(gModuleTemp == temp_average(T1,T2));\n@\nensures A_TempReadOK(T1,T2) ==> (\\ r e s u l t\n== EC_NO_ERROR);\n@\nensures A_TempReadOK(T1,T2) ==> (gerrcnt == 0);\n@\n...\n\nAs one can see in the example above, we used a naming convention to indicate that certain predicates\nreplace assumes clauses. However, this approach is not very elegant and has additional disadvantages\nthat are discussed in the next subsection.\n\nThe veriﬁcation attempt revealed another weakness in the natural language speciﬁcation – it is am-\nbiguous with respect to the calculated module temperature in case of permanent temperature discrepancy.\nHere again is the implementation correct but the speciﬁcation text is misleading.\n\n6.3\nBehavior Speciﬁcations\n\nWithout assumes clauses it is no longer possible to use complete and disjoint clauses, i.e. it is not\npossible anymore to use the tool to simply prove completeness and consistency (i.e. “disjointedness”)\nof the speciﬁcation. As a work-around, one can formulate completeness and consistency properties with\nensures clauses. Completeness is formulated as follows:\n\n@ ensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ||\n@\nA_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ||\n@\nA_TempReadOK(T1,T2);\n\nConsistency is expressed as\n\n@ ensures ! (( A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre))) ||\n@\n(A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadOK(T1,T2)) ||\n@\n(A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadOK(T1,T2)));\n\nFor consistency speciﬁcations with many predicates this easily becomes complicated and nontrans-\nparent.\n\n36\nACSL and Frama-C\n\nWhen taking this problem and the discussion of the previous subsection into account, it is bet-\nter to avoid input values obtained from subroutine calls and to add this as a rule to the design stan-\ndards.\nIn our example, the calling function of cbit check temperature would call adc read,\nacq measure temp, cbit check temperature, and cbit set work cond in a row. This would also\nﬂatten the call hierarchy which has additional advantages as explained in the next subsection.\n\nThere is a subtle ﬂaw in the original natural language speciﬁcation of cbit check temperature as\nwell as in its formal counterpart. The function sets the module variable WorkCondition but this is not\nspeciﬁed for all cases. It is implicitly assumed that it is not modiﬁed in these cases (which is correct),\nbut formally an implementation is free to modify the working condition by any value. Such omissions\ncan become critical if speciﬁcations are part of interface contracts. The method and the notation itself\ncannot prevent such speciﬁcation errors. The problem is addressed by DO-333 in objective FM.5-8 of\ntable FM.C-7 (Veriﬁcation Coverage of Software Structure is achieved). This objective refers to section\nFM.6.7.1.3 (Completeness of the Set of Requirements) that states that for all outputs, the required input\nconditions must have been speciﬁed. The output that must be considered here is the internal module\nvariable WorkCondition.\n\n6.4\nSpeciﬁcation Proliferation\n\nThe original description of cbit check temperature states that, if the module temperature is out-\nside the range between TEMP MIN and TEMP MAX, the module variable WorkCondition shall be set to\nNCD TEMP LOW or NCD TEMP HIGH respectively by calling cbit set work cond (see section 5).\n\nThis was formalized as follows:\n\n@\nensures (A_TempReadOK(T1,T2) && TempTooCold(T1,T2)) ==>\n@\n(gWorkCond == NCD_TEMP_LOW);\n\nThis cannot be proved because cbit set work cond only overwrites the working condition if the\ncurrent value of the working condition is equal to NCD IDLE EMIT (see section 5). The corrected speci-\nﬁcation (which can be proved) is\n\n@\nensures (A_TempReadOK(T1,T2) && TempTooCold(T1,T2) &&\n@\ngWorkCond == NCD_IDLE_EMIT) ==>\n@\n(gWorkCond == NCD_TEMP_LOW);\n\nThis speciﬁcation repeats parts of the speciﬁcation of cbit set work cond. It is an example of\nspeciﬁcation proliferation where higher level functions partially repeat and aggregate those of lower\nlevel functions. It leads to redundancy in the speciﬁcations which in turn leads to a higher maintenance\neffort, and it counteracts to a certain extent the well established information hiding heuristic.\n\nOne option to alleviate the speciﬁcation proliferation is keeping the call hierarchy as ﬂat as possible\n(e.g. by avoiding input values from subroutine calls). However, this might not be possible for large and\ncomplex programs. Another option is to move all algorithmic complexity to the lowest levels of the\ncall hierarchy and use formal speciﬁcations only at these levels. The higher level functions should have\nsimple logic (at best, only call sequences) that can be easily veriﬁed by code review.\n\nAnother alternative is to introduce predicates for the expressions shared in the speciﬁcations. A sim-\nilar approach using “speciﬁcation macros” has been used in the Verisoft project for recurring annotations\n[5]. However, this technique cannot be demonstrated with the small example used in this study.\n\nF. Dordowsky\n37\n\n6.5\nWP Plugin does not support Math Functions\n\nThe function acq measure temp converts the digitized voltage readings of the temperature dependent\nresistors (NTC1 and NTC2 in Fig. 1) into temperature values. In our ﬁrst speciﬁcation attempt we\nformulated the post-condition on the output variables temp1 and temp2 with a logical function that used\nthe exponential function exp as shown in the code extract below:\n\n. . .\n//@ ghost uint16_t D1, D2;\n\n. . .\n/*@\nl o g i c\nreal R( inte ger T) =\n@\n10000.0 *\\exp(3988.0*(1.0/(T+273.15) -1.0/298.15));\n@\n@\nl o g i c\nreal U( inte ger T) = (5.0*R(T))/(R(T)+5360.0);\n@\n@\nl o g i c\ni nteger D( inte ger T) = \\floor(250.0*U(T)+0.5);\n@*/\n...\n/*@\n\n@ ,,,\n@ ensures D(*temp1) >= D1 > D(*temp1 + 1);\n@ ensures D(*temp2) >= D2 > D(*temp2 + 1);\n@ ...\n@*/\nvoid acq_measure_temp( u i n t 1 6 t * temp1, u i n t 1 6 t * temp2);\n\nThe logical function D(T) expresses the relation between the temperature and the digitized voltage\nreading. Is is deﬁned by the temperature characteristic of the NTCs and the electrical circuit design. The\nghost variables D1 and D2 represent the digitized voltage readings returned by function adc read – we\nhave used here the same approach as in section 6.2. The ensures clauses use the logical function to\nconstrain the values of the output variables temp1 and temp2.\n\nWe had to learn that the WP plugin in the version used for the study did not recognize standard\nmath functions. It is possible to extent the WP plugin to incorporate own deﬁnitions of these functions.\nThis is not a trivial task and very likely out of scope for SMEs. However, a speciﬁcation of math\nfunctions would be very useful across many formal speciﬁcation projects. Section 3.2 of the ACSL\nmanual [4] announces a library for logic speciﬁcations of math functions which would be very helpful\nfor requirements speciﬁcations as intended here.\n\nIn a second attempt we deﬁned the logical function D(T) as a piece-wise linear approximation with\nghost arrays containing the sampling points. This was accepted by the WP plugin, but the veriﬁcation\nattempt failed due to timeouts. We were not able to explain the timeouts in the time available for the\nstudy.\n\nNote that the implementation of the function acq measure temp does not use math functions but\niterates through a look-up table of 100 pre-calculated values.\n\n6.6\nCompiler speciﬁc Language Extensions\n\nThe source code of the real world example uses compiler speciﬁc language extensions for easier access\nto hardware registers. These language extensions are obviously not known in standard C and therefore\nnot in the WP plugin. There are three possible solutions to this problem:\n\n38\nACSL and Frama-C\n\nTable 1: Veriﬁcation Status of Temperature Monitoring Functions\n\nProof Obligations\nFunction\nscheduled\nvalid\nunknown\ntimed out\n\ncbit set work cond\n6\n5\n1\n0\ncbit check temperature\n22\n17\n5\n0\nacq measure temp\n237\n221\n1\n15\nadc read\n-\n-\n-\n-\n\n1. Ban compiler speciﬁcs by coding standard.\n\n2. Deﬁne semantics of compiler speciﬁcs to make it known to WP plugin. This is very laborious and\nhas not been tried.\n\n3. Only use compiler speciﬁcs in very small routines at the lowest layer and review these manually.\n\nThe last option is probably the most practical solution, and should be enforced by corresponding\ndesign and coding rules.\n\n6.7\nModelling Hardware for Hardware Access Functions\n\nOne property of avionics software is that it needs hardware related programming (section 3). Speciﬁ-\ncation of hardware access functions requires modelling of hardware in ACSL. The hardware interacts\nwith the external world which operates independently of the software so that the hardware modiﬁes the\ncontent of program variables in a way that is not visible in program statements.\n\nACSL offers so called volatile ghost variables to model side effects such as hardware interaction but\nthis concept was not implemented in the Fluorine version of Frama-C that was used for the study.\n\nThe solution to this obstacle is the same as in section 6.6: all hardware access shall be concentrated\ninto small subroutines which is common programming practice anyway. These hardware access func-\ntions are formally speciﬁed like the other functions, but then reviewed manually for compliance with the\nLLR instead of using automated proof.\n\nThe micro controller that was used in the project provided up to sixteen ADC channels onboard. We\nmodelled the set of ADC channels as a ghost array and used this model to specify and partially verify\nthat the correct ADC channels were used for temperature monitoring.\n\n7\nVeriﬁcation Summary\n\nTable 1 provides an overview over the veriﬁcation attempt of all four functions considered in this study.\n\nThe WP plugin could not be executed on adc read because of the non-standard C statements in the\nsource, see section 6.7. We were able to explain all proof obligations for which a proof attempt failed\nexcept for the 15 proof obligations of acq measure temp that timed out. We were not able to conclude\nthe analysis of the problem due to lack of time. It is not uncommon to use alternative provers (which is\nsupported in Frama-C), but this requires additional effort to understand, install, conﬁgure and use these\nprovers.\n\nF. Dordowsky\n39\n\n8\nResults\n\nThis section matches the experience made in conducting this experiment against the criteria established\nin section 2.\n\nFamiliarity with Notation and Method.\nWe had some exposure to formal methods from past experi-\nence with algebraic speciﬁcations and with the formal notation Z ([16]) as well as his participation in the\nresearch project Verisoft XT, but did not have working knowledge of ACSL and the Frama-C tool suite.\n\nThe ACSL notation is quite close to the C programming language syntax, a couple of additional\nlanguage constructs must be familiarized. However, even the simple example that had been chosen for\nthis study required some more sophisticated concepts such as ghost variables, logic functions, axioms\nand labels. As a consequence, the speciﬁcations are not simple to read for the untrained.\n\nOne particular difﬁculty is to ﬁnd the correct and most efﬁcient loop invariant, which however is a\ncommon problem to formal proof.\n\nIt should be noted that the amount of instrumentation in form of assertions and loop invariants is in\nthe same order of magnitude as the size of the source code, or even exceeds it. This is to be expected and\nin line with DO-178 objectives where all source code must be traceable to requirements.\n\nComplexity of the Formal Language.\nThe language is very close to C syntax and is therefore familiar\nto C programmers. However, for more sophisticated speciﬁcation tasks, the available ACSL constructs\nneed a much deeper knowledge. Some speciﬁcation tasks require learning of additional languages (e.g.\nYA or LTL for Aora¨ı).\n\nTraining.\nWe are only aware of training sessions at conferences, and of courses and project consul-\ntancy that had been offered by the Fraunhofer FOKUS institute. Also the recently founded company\nTrustinSoft offers consultancy for Frama-C.\n\nInformation Sources.\nA few online resources are available, mostly tutorials and papers. The most\nefﬁcient source of information is the Frama-C mailing list, accessible via the Frama-C Website [13]\nwhere the members of the Frama-C community provide fast and accurate advice.\n\nTool Maturity.\nWe had difﬁculties installing the tool set on our Linux distribution (Archlinux 3.14.4-1)\nand on Cygwin over Microsoft Windows 7. With assistance of the tools mailing list and the forum of the\nLinux distribution we managed to install a command line version of Frama-C with the WP plugin and\nthe Alt-Ergo proof engine on the Linux system. Although problems early on in the tool’s usage can have\ndetrimental effects on an organization’s acceptance of the tool, this is considered a minor problem.\n\nThe WP plugin should be extended to include all ACSL features and support of mathematical func-\ntions.\n\nUser Guidance provided by Tool.\nThe tool, even the command line version, highlights the goals that\ncannot be proved. It is possible to record the veriﬁcation conditions that the tool generates. However,\nthese are formulated in an intermediate language as input to the prover which is quite different to the C\nor even ACSL syntax. Analysis of veriﬁcation conditions requires deep knowledge of automated prover\ntechnologies.\n\n40\nACSL and Frama-C\n\nWe were not able to prove all generated proof obligations and could not explain all discrepancies\nin the time that was allocated for this study. It may be possible that the Frama-C GUI together with\ninteractive provers provide more debugging support – which we could not test due to the aforementioned\ninstallation problems.\n\n9\nConclusion\n\nDuring analysis several smaller deﬁciencies were discovered in the low-level requirements. The formal-\nization of natural language requirements into ACSL is an excellent tool to “debug” speciﬁcations and\nto improve their quality. Moreover, the formalization helps to achieve many of the DO-178C objectives\nrelated to LLR.\n\nAt this time of writing, we recommend to use ACSL and Frama-C only in highly safety critical ap-\nplications and even there only in areas that need extra scrutiny. And even so, the team must be supported\nby an experienced consultant for both tool and method who can provide immediate assistance in case\nspeciﬁcation or veriﬁcation problems occur. We also suggest to collect and publish a set of speciﬁcation\npatterns or best practices similar to those for Z [17, 19].\n\nIf formal speciﬁcation is used, then additional rules must be added to the software design and coding\nstandards in order to facilitate formal veriﬁcation. Such rules would include the reduction of the call\nhierarchy, the reduction of internal state where possible and the increase of parameter passing as main\nmethod of data ﬂow. The decision to use ACSL for speciﬁcation and veriﬁcation will shape the software\ndesign and coding practice.\n\nSince formal methods have made their way into aviation standards and guidelines it is to be expected\nthat they will be mandated in certain areas in the future, if not by the certiﬁcation authorities, then by\nmajor aerospace companies like Airbus and Dassault. Since the WP plugin did not fully implement\nthe ACSL language standard at the time of the experiment, we also recommend to observe the further\ndevelopment and to repeat this study in one or two years.\n\nReferences\n\n[1] (2012): EASA Certiﬁcation Memo CM-SWCEH-002 Software Aspects of Certiﬁcation. Technical Report\n\nEASA CM-SWCEH002 Issue 01 Revision 1, European Aviation Safety Agency.\n\n[2] ANSI/ISO C Speciﬁcation Language. Available at http://frama-c.com/acsl.html.\n\n[3] Patrick Baudin, Loic Correnson & Zaynah Dargaye (2013): WP Plug-in Manual. Version 0.7 for Fluorine-\n\n20130601. CEA LIST.\n\n[4] Patrick Baudin, Pascal Cuoq, Jean-Christophe Filliˆatre, Claude March´e, Benjamin Monate, Yannick Moy &\n\nVirgile Prevosto (2013): ACSL: ANSI/ISO C Speciﬁcation Language. Version 1.7. Technical Report, CEA\nLIST, Software Reliability Laboratory. Available at http://frama-c.com/download/acsl.pdf.\n\n[5] C. Baumann, T. Bormer, H. Blasum & S. Tverdyshev (2011): Proving Memory Separation in a Microker-\n\nnel by Code Level Veriﬁcation. In: Object/Component/Service-Oriented Real-Time Distributed Computing\nWorkshops (ISORCW), 2011 14th IEEE International Symposium on, pp. 25–32, DOI:10.1109/ISORCW.\n2011.14.\n\n[6] Christoph Baumann, Bernhard Beckert, Holger Blasum & Thorsten Bormer (2009): Better Avionics Software\n\nReliability by Code Veriﬁcation – A Glance at Code Veriﬁcation Methodology in the Verisoft XT Project. In:\nEmbedded World 2009 Conference, Franzis Verlag, Nuremberg, Germany.\n\nF. Dordowsky\n41\n\n[7] Holger Blasum, Frank Dordowsky, Bruno Langenstein & Andreas Nonnengart (2012): DO-178C Compli-\n\nance of Verisoft Formal Methods. In: Proceedings of the Embedded Real Time Software and Systems Con-\nference, 1. - 3. February, Toulouse.\n\n[8] Jochen Burghardt, Jens Gerlach amd Liangliang Gu, Kerstin Hartig, Hans Pohl, Juan Soto & Kim Vollinger\n\n(2011): ACSL By Example. Towards a Veriﬁed C Standard Library. Technical Report, Fraunhofer FIRST.\n\n[9] (2007): Common Criteria for Information Technology Security Evaluation. Part 3: Security Assurance Com-\n\nponents.\n\n[10] Lo¨ıc Correnson, Pascal Cuoq, Florent Kirchner, Virgile Prevosto, Armand Puccetti, Julien Signoles & Boris\n\nYakobowski (2013): Frama-C User Manual. Release Fluorine-20130601. Available at http://frama-c.\ncom/download/frama-c-user-manual.pdf.\n\n[11] (2011): RTCA DO-178C Software Considerations in Airborne Systems and Equipment Certiﬁcation.\n\n[12] (2011): RTCA DO-333 Formal Methods Supplement to DO-178C and DO-278A.\n\n[13] Frama-C Software Analyzers. Available at http://frama-c.com/.\n\n[14] John Rushby (1993): Formal Methods and the Certiﬁcation of Critical Systems. Technical Report SRI-CSL-\n\n93-7, Computer Science Laboratory, SRI International, Menlo Park, CA.\n\n[15] Jean Souyris, Virginie Wiels, David Delmas & Herv´e Delseny (2009): Formal Veriﬁcation of Avionics Soft-\n\nware Products. In Ana Cavalcanti & Dennis Dams, editors: FM 2009: Formal Methods, Lecture Notes in\nComputer Science 5850, Springer Berlin / Heidelberg, pp. 532–546, DOI:10.1007/978-3-642-05089-3_\n34.\n\n[16] J. M. Spivey (1998): The Z Notation: A Reference Manual, 2nd edition edition. Prentice Hall International\n\n(UK) Ltd.\n\n[17] Susan Stepney, Fiona Polack & Ian Toyn (2003): A Z Patterns Catalogue I: Speciﬁcation and Refactorings.\n\nTechnical Report YCS-2003-349, Department of Computer Science, University of York.\n\n[18] Nicolas Stouls & Virgile Prevosto (2015): Aorai Plugin Tutorial. Technical Report, INRIA. Available at\n\nhttp://frama-c.com/download/frama-c-aorai-manual.pdf.\n\n[19] Samuel H. Valentine, Susan Stepney & Ian Toyn (2004): A Z Patterns Catalogue II: Deﬁnitions and Laws.\n\nTechnical Report YCS-2004-383, Department of Computer Science, University of York.\n\n[20] VCC Website. Available at http://vcc.codeplex.com/.\n\n[21] L.M.G. de Vries (1996): Applying Formal Methods in the DO-178B Certiﬁcation Process. Technical Report\n\nNLR TP 95547, National Aerospace Laboratory NLR, Amsterdam, The Netherlands.",
+  "chunks": [
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        711.0,
+        312.6,
+        741.0
+      ],
+      "text": "C. Dubois, P. Masci, D. M´ery (Eds): 2nd International Workshop\non Formal Integrated Development Environment (F-IDE 2015)\nEPTCS 187, 2015, pp. 28–41, doi:10.4204/EPTCS.187.3"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        109.0,
+        85.9,
+        503.0,
+        123.3
+      ],
+      "text": "An experimental Study using ACSL and Frama-C to\nformulate and verify Low-Level Requirements from a"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        170.5,
+        129.8,
+        441.5,
+        145.2
+      ],
+      "text": "DO-178C compliant Avionics Project"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        262.9,
+        169.3,
+        349.1,
+        180.0
+      ],
+      "text": "Frank Dordowsky"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        162.2,
+        185.2,
+        449.8,
+        193.3
+      ],
+      "text": "ESG Elektroniksystem- und Logistik GmbH, 82256 F¨urstenfeldbruck, Germany"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        254.2,
+        199.8,
+        357.8,
+        207.3
+      ],
+      "text": "frank.dordowsky@esg.de"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        106.5,
+        234.9,
+        505.5,
+        291.6
+      ],
+      "text": "Safety critical avionics software is a natural application area for formal veriﬁcation. This is reﬂected\nin the formal method’s inclusion into the certiﬁcation guideline DO-178C and its formal methods\nsupplement DO-333. Airbus and Dassault-Aviation, for example, have conducted studies in using\nformal veriﬁcation. A large German national research project, Verisoft XT, also examined the appli-\ncation of formal methods in the avionics domain."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        106.5,
+        294.6,
+        505.5,
+        375.3
+      ],
+      "text": "However, formal methods are not yet mainstream, and it is questionable if formal veriﬁcation,\nespecially formal deduction, can be integrated into the software development processes of a resource\nconstrained small or medium enterprise (SME). ESG, a Munich based medium sized company, has\nconducted a small experimental study on the application of formal veriﬁcation on a small portion of a\nreal avionics project. The low level speciﬁcation of a software function was formalized with ACSL,\nand the corresponding source code was partially veriﬁed using Frama-C and the WP plugin, with\nAlt-Ergo as automated prover."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        106.5,
+        378.3,
+        505.5,
+        435.1
+      ],
+      "text": "We established a couple of criteria which a method should meet to be ﬁt for purpose for industrial\nuse in SME, and evaluated these criteria with the experience gathered by using ACSL with Frama-C\non a real world example. The paper reports on the results of this study but also highlights some issues\nregarding the method in general which, in our view, will typically arise when using the method in the\ndomain of embedded real-time programming."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        458.1,
+        178.6,
+        471.0
+      ],
+      "text": "1\nIntroduction"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        485.5,
+        532.8,
+        657.8
+      ],
+      "text": "Recent advances in automated theorem provers have brought formal methods from purely academic ex-\nercises close to industrial use. Airborne software has early been recognized as a suitable candidate for\nthe application of formal methods [14, 21]. Airbus, for example, has examined the formal method Caveat\nto replace unit tests [15]. Since Airbus is a trend setter in the avionics industry at least in Europe, one\ncan expect the obligation to use formal methods for the development of highly safety critical airborne\nsoftware in future. Moreover, standard organizations start to incorporate formal methods into their reg-\nulations as one can already see with the formal methods supplement DO-333 [12] of the new version of\nthe avionics software certiﬁcation guidelines, DO-178C [11]. Another well-known example is the Com-\nmon Criteria for Information Technology Security Evaluation that demand the use of formal methods for\nthe highest Evaluation Assurance Levels EAL 6 and EAL 7 [9]. It is probably safe to assume that more\nand more development standards will mandate the application of formal methods in the future. This\nwill force also small and medium enterprises (SME) that develop safety critical software to consider the\nadoption of formal methods in the long run."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 1,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        661.6,
+        532.8,
+        684.9
+      ],
+      "text": "ESG as a medium sized company that develops airborne system solutions has therefore launched a\nsmall experimental study to examine if formal veriﬁcation can be integrated into its development pro-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n29"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        74.4,
+        532.8,
+        97.7
+      ],
+      "text": "cesses for airborne software, and to identify the prerequisites for an adoption of formal methods in future\nDO-178C compliant software projects."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        101.5,
+        532.8,
+        151.9
+      ],
+      "text": "In Germany, the Verisoft XT project [6] examined the application of formal methods in an industrial\ncontext. ESG participated in a work package of that project that examined the application of formal\nmethods in the avionics domain [7]. This experimental study is a continuation of ESG’s work in that\nproject."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        155.7,
+        532.8,
+        219.7
+      ],
+      "text": "ACSL is an acronym for “ANSI C Speciﬁcation Language” provided for the open source tool plat-\nform Frama-C [2, 10]. It is a behavioral speciﬁcation language that can express properties of C source\ncode including pre-conditions and post-conditions of C functions using ﬁrst order logic. The ACSL\nspeciﬁcations are provided as annotations to the source code. The WP plug-in of the framework allows\na deductive veriﬁcation of the source code against the formal annotations in ACSL [3]."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        223.5,
+        532.8,
+        287.4
+      ],
+      "text": "DO-178C deﬁnes Low-Level Requirements (LLR) as software requirements from which source code\ncan be directly implemented without further information. In the software projects we have been involved\nin, these requirements were natural language annotations to the subroutines or function declarations\nprovided by the interfaces of the software modules. It is therefore natural to consider ACSL as a candidate\nto formally express the low-level requirements."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        291.2,
+        532.8,
+        368.7
+      ],
+      "text": "Several so-called DO-178C objectives are associated with low-level requirements that must be ful-\nﬁlled for acceptance of the software by certiﬁcation authorities. One such objective is the veriﬁability of\nlow-level requirements. This objective is indeed achieved when a formal notation is used. Another ob-\njective is the compliance of the source code with the low-level requirements, which is usually shown by\ncode review. These time consuming reviews may be replaced by automated formal veriﬁcation. Blasum\net al [7] discuss these and other DO-178C objectives for the formal methods of the Verisoft XT project."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        372.5,
+        532.8,
+        436.5
+      ],
+      "text": "The major goal of the study was to check if formal notations can be used in a real project to formally\nexpress real world low level requirements, i.e. to see if a certain formal method is ﬁt for use in industrial\npractice in general and for ESG in particular. A secondary goal was to examine if available tools can\nverify such annotated code and even be able to ﬁnd bugs not yet discovered by testing, which would\nprove one of the claimed advantages of formal methods over testing."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        440.3,
+        532.8,
+        504.2
+      ],
+      "text": "The ﬁrst step was to establish criteria which a formal notation and its supporting tools should meet\nin order to be ready for industrial use in an SME setting. In a second step, we selected a function from\na real avionics project and formalized the natural language speciﬁcations of the associated C functions\ninto ACSL speciﬁcations. It was in this step that we encountered the ﬁrst obstacles although the selected\nfunction was rather trivial."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        508.0,
+        532.8,
+        544.9
+      ],
+      "text": "These obstacles are, in our view, quite typical for embedded real-time programming. The problems\nwere solved with support of Frama-C experts via the Frama-C mailing list. However, the solutions are\nnot fully satisfactory which may be inherent to the approach, as it will be discussed later."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        548.7,
+        532.8,
+        599.1
+      ],
+      "text": "In a next step, we attempted to verify the source code against the ACSL speciﬁcation while instru-\nmenting the source code with assertions in order to guide the prover. Not all veriﬁcation attempts were\nsuccessful. We were only able to explain some of the failed attempts before running out of time1. In a\nﬁnal step, we compared our experience in using tool and method against the formerly established criteria."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 2,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.4,
+        609.0,
+        480.8,
+        619.0
+      ],
+      "text": "1Ironically, the failed proof attempts that we were not able to explain were those where the prover timed out."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "30\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        71.9,
+        258.5,
+        84.8
+      ],
+      "text": "2\nIndustrial Fit for Purpose"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        99.3,
+        532.8,
+        136.1
+      ],
+      "text": "The main goal of the study was to check if formal speciﬁcation and veriﬁcation is already suitable to be\nused in an industrial rather than academic context, in a small to medium sized enterprise. In order to\ndecide on this question, a number of criteria must be fulﬁlled:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        147.1,
+        532.8,
+        171.2
+      ],
+      "text": "• Notation and method should be within the normal range of experience of an average software\nengineer, i.e. it should be usable for engineers without a PhD in formal logic."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        179.2,
+        532.8,
+        203.3
+      ],
+      "text": "• The complexity of the formal language should have the same level as a programming language\nsuch as Ada or C. The learning curve should be moderate."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        211.3,
+        268.3,
+        221.8
+      ],
+      "text": "• Training courses should be available."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        229.8,
+        437.4,
+        240.3
+      ],
+      "text": "• Information sources such as text books, guidelines, etc. should be available."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        248.3,
+        441.4,
+        258.9
+      ],
+      "text": "• The tools used for speciﬁcation and veriﬁcation should be mature and stable."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        266.9,
+        532.8,
+        290.9
+      ],
+      "text": "• The tool should provide feedback to the user in case a proof fails, ideally by showing the places\nwhere the proof fails together with a counter example."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        302.7,
+        532.8,
+        353.1
+      ],
+      "text": "For avionics projects that are going to be developed in accordance with DO-178C, additional criteria\nderived from DO-333 objectives such as method soundness, coverage criteria or tool qualiﬁcation have\nto be considered. Such considerations were not in the scope of this study. For a discussion of these\ncriteria for VCC [20], a tool similar to Frama-C, see [7]."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        376.0,
+        315.4,
+        388.9
+      ],
+      "text": "3\nFrama-C, WP Plugin and Alt-Ergo"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        403.3,
+        532.8,
+        440.2
+      ],
+      "text": "Avionics software is usually real-time, embedded, i.e. hardware related, resource constrained software\nthat often implements complex arithmetic algorithms. One will ﬁnd type casts, especially between inte-\nger and hardware addresses, and low level pointer handling, as well as ﬂoating point calculations."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        444.0,
+        532.8,
+        467.3
+      ],
+      "text": "Embedded projects often do not use an operating system so that the developer must directly access\nand manipulate the hardware."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        471.1,
+        532.8,
+        494.4
+      ],
+      "text": "The strict real-time requirements sometimes lead to the application of the most efﬁcient programming\nconstructs that may be difﬁcult to verify with formal methods."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        498.2,
+        532.8,
+        548.6
+      ],
+      "text": "A formal notation and its supporting tools must address these constraints. This is the case with the\nopen source tool platform Frama-C together with its WP plugin. Frama-C is organized into a plug-in\narchitecture with a common kernel that allows the plug-ins to interact with each other using ACSL as\nlingua franca."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        552.3,
+        532.8,
+        589.2
+      ],
+      "text": "The WP plugin was selected because it well supports the aforementioned properties of avionics\nsoftware. WP uses memory and arithmetic models in order to model memory management of dynamic\nstructures (pointers) and properties of integer and real variables [3]."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        612.1,
+        214.3,
+        625.0
+      ],
+      "text": "4\nFunction Selection"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 3,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        639.4,
+        532.8,
+        689.8
+      ],
+      "text": "The examples in this study have been taken from the control software of a sensor that ESG has developed\nas a central component of a pilot assistance system for a military helicopter. The sensor control software\nhas been developed in accordance with DO-178B, level D and was accepted by the German military\ncertiﬁcation authority WTD 61/ML in 2014."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n31"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        321.0,
+        146.6,
+        388.8,
+        155.5
+      ],
+      "text": "Micro Controller"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        204.3,
+        97.4,
+        246.3,
+        106.3
+      ],
+      "text": "Monitored"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        216.5,
+        109.3,
+        234.2,
+        118.2
+      ],
+      "text": "Unit"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        254.2,
+        85.8,
+        281.6,
+        94.7
+      ],
+      "text": "NTC 1"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        254.2,
+        120.9,
+        281.6,
+        129.8
+      ],
+      "text": "NTC 2"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        309.1,
+        85.8,
+        337.7,
+        94.7
+      ],
+      "text": "ADC 1"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        309.1,
+        120.9,
+        337.7,
+        129.8
+      ],
+      "text": "ADC 2"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        361.8,
+        103.3,
+        400.6,
+        112.2
+      ],
+      "text": "Processor"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        207.9,
+        173.2,
+        404.1,
+        183.0
+      ],
+      "text": "Figure 1: Temperature Monitoring Hardware"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        241.1,
+        201.4,
+        363.9,
+        210.5
+      ],
+      "text": "cbit check temperature"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        159.1,
+        243.6,
+        247.5,
+        252.7
+      ],
+      "text": "acq measure temp"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        181.2,
+        287.7,
+        225.4,
+        296.8
+      ],
+      "text": "adc read"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        352.6,
+        245.2,
+        450.9,
+        254.2
+      ],
+      "text": "cbit set work cond"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        197.2,
+        317.4,
+        414.8,
+        327.1
+      ],
+      "text": "Figure 2: Temperature Monitoring Call Hierarchy"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        348.8,
+        532.8,
+        385.6
+      ],
+      "text": "Monitoring the environmental conditions, especially the temperature, is important to the correct op-\neration of the sensor. Therefore, two temperature sensors (NTC1 and NTC2 in ﬁgure 1) are installed\nwithin the equipment for redundant temperature measurements."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        389.4,
+        532.8,
+        439.9
+      ],
+      "text": "The temperature monitoring function is part of the sensor’s control program that is running on\nthe processor shown in ﬁgure 1.\nIt calculates the mean temperature of both readings, as long as\nthey do not differ more than a certain amount (declared as positive integer TEMP FAIL). It accepts\nMAX TEMP ERR CNT consecutive differences larger than TEMP FAIL before returning the error EC TEMP."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        443.6,
+        532.8,
+        494.0
+      ],
+      "text": "Figure 2 shows the temperature monitoring call hierarchy: the function cbit check temperature\nis executed every 500ms. This function calls acq measure temp that returns the temperature readings\nof the two temperature sensors. To do so, the latter function calls adc read to obtain the voltage levels\nfrom the Analog-Digital converters (ADCs, see Fig. 1) connected to the temperature sensors."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        497.8,
+        532.8,
+        521.2
+      ],
+      "text": "If the temperature reading is outside operational limits, this fact is reported as a working condition in\na module state variable that is set by the function cbit set working cond."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.2,
+        524.9,
+        378.9,
+        534.7
+      ],
+      "text": "This set of functions has been selected for the following reasons:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        542.9,
+        532.8,
+        566.9
+      ],
+      "text": "• The functions are rather simple but already required some of the major concepts of ACSL for their\nformalization."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        574.0,
+        532.8,
+        598.1
+      ],
+      "text": "• The selected functions have been taken from a real project, it is real code and real speciﬁcations\nwith all the ﬂaws that typically occur in a time constrained industrial project."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        605.2,
+        532.8,
+        642.8
+      ],
+      "text": "• The functions cover a standard problem (monitoring a certain value obtained from an analogue-to-\ndigital (AD) converter) so it does not reveal intellectual property. They are well suited for public\ndiscussion."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        649.9,
+        532.8,
+        673.9
+      ],
+      "text": "• The example could well be isolated: the source ﬁles contain only the selected C functions without\nfailing compilation and analysis."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 4,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        95.6,
+        681.0,
+        532.8,
+        691.5
+      ],
+      "text": "• The whole set of functions encompasses purely algorithmic as well as hardware related functions."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "32\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        71.9,
+        337.3,
+        84.8
+      ],
+      "text": "5\nFormalization and Veriﬁcation of LLR"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        99.3,
+        532.8,
+        149.7
+      ],
+      "text": "The analysis approach is the same for all functions: at ﬁrst, the original speciﬁcation of the C function is\nformalized using ACSL behavior speciﬁcations. In a subsequent step, veriﬁcation of the source code is\nattempted to show by proof that the implementation follows the speciﬁcation. This is actually an iterative\napproach which often needs adding instrumentation (assertions, loop invariants) to the source code."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        153.5,
+        532.8,
+        190.3
+      ],
+      "text": "To illustrate the approach, we use the most simple function cbit set work cond that simply writes\nto a module variable, i.e. a persistent variable only known within the module cbit. This variable is used\nin other parts of the program but is read and write protected by setter and getter functions."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        194.1,
+        532.8,
+        258.1
+      ],
+      "text": "The update of the state variable is guarded – the function takes a new value of the working condition\nas a parameter new cond and writes that to the module variable WorkCondition unless this module\nvariable has been set previously. The only exception is the special parameter value NCD NO COMMAND\nthat can overwrite all settings. A natural language formulation of the low level requirements would read\nas follows:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        269.8,
+        532.8,
+        293.2
+      ],
+      "text": "1. If the value of the input parameter new cond is equal to NCD NO COMMAND, then the module vari-\nable WorkCondition is set to this value NCD NO COMMAND."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        301.9,
+        532.8,
+        325.3
+      ],
+      "text": "2. If the current content of the module variable WorkCondition is equal to NCD IDLE EMIT, the\nmodule variable WorkCondition is set to the value of the input parameter new cond."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        334.0,
+        532.8,
+        370.9
+      ],
+      "text": "3. If the value of the module variable WorkCondition is not equal to NCD IDLE EMIT and the\nvalue of the input parameter new cond is not equal to NCD NO COMMAND, then the current value\nof WorkCondition is not changed."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        382.6,
+        532.8,
+        446.6
+      ],
+      "text": "The attempt to formalize these LLR into ACSL encounters the ﬁrst obstacle: the internal module\nvariable – a static variable of ﬁle scope – is not visible in the header ﬁle where the formalized speciﬁcation\nis located. The solution was to introduce a ghost variable that represents the internal data, which in effect\nis uncovering the internal variable, i.e. turning parts of the module inside out. The ghost variable for the\ninternal state is located in the header ﬁle:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.7,
+        456.0,
+        359.8,
+        464.3
+      ],
+      "text": "//@ ghost uint16_t gWorkCond = NCD_IDLE_EMIT;"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.2,
+        474.3,
+        493.1,
+        484.0
+      ],
+      "text": "The behavioral speciﬁcation, i.e. the translation of the LLR above, is now straight forward:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.7,
+        493.5,
+        96.8,
+        501.8
+      ],
+      "text": "/*@"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 5,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        80.4,
+        504.7,
+        347.7,
+        681.1
+      ],
+      "text": "@ behavior NoCommand:\n@\nassumes new_cond == NCD_NO_COMMAND;\n@\nensures gWorkCond == new_cond;\n@ behavior ModifyWC:\n@\nassumes gWorkCond == NCD_IDLE_EMIT;\n@\nassumes new_cond != NCD_NO_COMMAND;\n@\nensures gWorkCond == new_cond;\n@ behavior KeepWC:\n@\nassumes ((gWorkCond != NCD_IDLE_EMIT) &&\n@\n(new_cond != NCD_NO_COMMAND));\n@\nensures gWorkCond == \\old(gWorkCond);\n@ complete\nbehaviors ;\n@\nd i s j o i n t\nbehaviors ;\n@*/\nvoid cbit_set_work_cond( u i n t 1 6 t\nnew_cond);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n33"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        74.4,
+        532.8,
+        165.5
+      ],
+      "text": "The three behavior speciﬁcations above directly correspond to the natural language requirements\nso that they could be replaced by the formalized requirements. The behavior clause can be named\nas shown in the example which facilitates traceability to higher level requirements, an objective that is\nstrongly emphasized in aviation standards. The assumes clauses represent the conditional part of the\nnatural language requirements and are evaluated at the beginning of the execution of the function. More-\nover, with complete and disjoint clauses one can automatically verify completeness and consistency\nof the formal speciﬁcation."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        169.3,
+        532.8,
+        246.8
+      ],
+      "text": "Note that assigns clauses have been omitted from the speciﬁcation above although this is discour-\naged by the ACSL reference manual ([4], section 2.3.5). However, adding assigns clauses generates\nveriﬁcation conditions that cannot be proved. This is due to the fact that the function modiﬁes a state\nvariable of ﬁle scope (WorkCondition) which cannot be listed in the assigns clause because it is not\nvisible there. Several solutions for this problem are under discussion on the tool’s mailing list at this time\nof writing."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        250.6,
+        532.8,
+        273.9
+      ],
+      "text": "For the veriﬁcation, the ghost state variable must be aligned with the internal module variable using\nassertions, as shown below:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.7,
+        282.6,
+        329.0,
+        303.3
+      ],
+      "text": "void\nc b i t s e t w o r k c o n d ( u i n t 1 6 t\nnew cond )\n{"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.7,
+        307.3,
+        318.0,
+        315.6
+      ],
+      "text": "//@ assert gWorkCond == WorkCondition;"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        103.6,
+        317.8,
+        514.3,
+        339.2
+      ],
+      "text": "i f\n( ( WorkCondition == NCD IDLE EMIT )\n| |\n( new cond == NCD NO COMMAND) )\n{"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.7,
+        342.5,
+        341.9,
+        387.0
+      ],
+      "text": "WorkCondition = new cond ;\n//@ ghost gWorkCond = WorkCondition;\n}\n}"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        397.2,
+        532.8,
+        420.5
+      ],
+      "text": "The assertion in line 3 is necessary to inform the prover that the internal state is always equal to the\nghost state. It is not possible to prove it."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        424.3,
+        532.8,
+        488.3
+      ],
+      "text": "The WP plugin generates a veriﬁcation condition for every assertion. The veriﬁcation conditions\nare similar to test cases in traditional veriﬁcation so that a veriﬁcation condition that cannot be proved\nis identical to a test case that has failed. Therefore, justiﬁcation is needed for the assertion in line 3 to\nfulﬁll objective FM2 of table FM.C-7 of DO-333 that demands that formal analysis results are correct\nand discrepancies are explained."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        492.1,
+        532.8,
+        569.6
+      ],
+      "text": "Representing internal state with a ghost variable is not optimal as indicated above. The function\ncbit set work cond and its counterpart cbit get work cond would have been better speciﬁed by\nusing algebraic speciﬁcation techniques in the way it is shown in [8] for the stack example. The approach\ndescribed there transforms the axioms into additional, ACSL annotated C code. This essentially means\nthat C code is used as low level requirements which is not acceptable2. The inclusion of algebraic\nspeciﬁcation techniques into ACSL would probably be the most elegant solution for this problem."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        592.4,
+        159.7,
+        605.3
+      ],
+      "text": "6\nObstacles"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        619.8,
+        532.8,
+        656.6
+      ],
+      "text": "The previous section has already discussed one of the obstacles we encountered when applying a formal\nnotation to the speciﬁcation of LLRs, which is the need to address internal state. There were additional\nissues which will be described in the following subsections."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 6,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.4,
+        666.6,
+        302.4,
+        676.5
+      ],
+      "text": "2EASA is concerned of even using pseudocode as LLR [1]"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "34\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        73.6,
+        350.1,
+        84.3
+      ],
+      "text": "6.1\nSpecifying Behavior across multiple Invocations"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        95.3,
+        532.8,
+        199.9
+      ],
+      "text": "With ACSL, one can only specify a single execution of a C function. However, the result of a function\ncall sometimes depends on prior executions of this or even other functions. For example, the function\ncbit check temperature tolerates two consecutive discrepancies in the readings of the two tempera-\nture sensors before indicating an error condition. This is usually implemented with internal state variables\n(err cnt in our example), which is a static variable in the deﬁnition of the function, not visible to the\noutside. This again cannot be addressed in the speciﬁcation located in the header ﬁle. As a solution,\na ghost variable gerrcnt has been introduced into the speciﬁcation, but as in the previous section, the\nghost variable must be updated accordingly using assertions within the body of the function."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        203.7,
+        532.8,
+        227.0
+      ],
+      "text": "This solution is also not optimal because it is rather close to the implementation and discloses inter-\nnals of the implementation."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        230.8,
+        532.8,
+        294.8
+      ],
+      "text": "A better way in this example is to specify the intended behavior with a state automaton. The Frama-C\nplugin Aora¨ı [18] can be used for this purpose. It translates automaton speciﬁcations formulated in YA\nor LTL into ACSL annotations (and additional annotated C code) that can subsequently be veriﬁed with\nthe WP plugin. However, one needs to learn an additional speciﬁcation language to use this approach.\nWe were not able to accomplish this in the time available for the study."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        298.6,
+        532.8,
+        335.4
+      ],
+      "text": "During veriﬁcation attempt we detected an inaccuracy in the natural language speciﬁcation con-\ncerning the number of consecutive temperature discrepancies. The implementation is correct, but the\nspeciﬁcation text is misleading."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        354.7,
+        353.0,
+        365.5
+      ],
+      "text": "6.2\nInput Values obtained from Calls to Subroutines"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        376.5,
+        532.8,
+        426.9
+      ],
+      "text": "As shown in Fig. 2, function cbit check temperature calls acq temp measure to obtain tempera-\nture readings as input, and acq temp measure calls adc read to get the voltage levels from the ADCs\nas input. This pattern of calling subroutines to obtain input was used a lot in the real world example.\nAgain, the return values of subroutines are not visible at speciﬁcation level."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        430.7,
+        532.8,
+        454.1
+      ],
+      "text": "Ghost variables that represent return values of subroutines were introduced as a work-around. These\nghost variables (T1 and T2) must be aligned with the values of the subroutine call:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        103.6,
+        462.8,
+        298.8,
+        495.7
+      ],
+      "text": "acq measure temp (&temp1 , &temp2 ) ;\n//@ ghost T1 = temp1;\n//@ ghost T2 = temp2;"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        505.6,
+        532.8,
+        542.5
+      ],
+      "text": "Although T1 and T2 act as input, their values are obtained during execution and nothing is known at\npre-state. It is therefore not possible to express pre-conditions in the form of assumes clauses with these\ninput variables."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.2,
+        546.3,
+        523.5,
+        556.1
+      ],
+      "text": "We introduced predicates to replace the assumes clauses, as shown in the following code snippet:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        564.7,
+        377.7,
+        645.5
+      ],
+      "text": "@ predicate\nA_TempReadFailTrans\n@\n( inte ger t1, inte ger t2, inte ger\ncnt) =\n@\n(\\abs(t1 - t2) > TEMP_FAIL) && ( cnt <= 2);\n@\n@ predicate\nA_TempReadFailPerm\n@\n( inte ger t1, inte ger t2, inte ger\ncnt) =\n@\n(\\abs(t1 - t2) > TEMP_FAIL) && ( cnt > 2);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 7,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        655.4,
+        532.8,
+        678.7
+      ],
+      "text": "These predicates are now used as replacement for the assumes clause as shown in the following\nspeciﬁcation of the behaviour in case of discrepancies of temperature readings:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n35"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        75.7,
+        449.5,
+        347.1
+      ],
+      "text": "@ ...\n@ behavior TempReadFailTrans:\n@\nensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gModuleTemp == \\old(gModuleTemp));\n@\nensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gerrcnt == \\old(gerrcnt) + 1);\n@\nensures\nA_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(\\ r e s u l t\n== EC_NO_ERROR);\n@\n@ behavior TempReadFailPerm:\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gModuleTemp == 0);\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(gerrcnt == \\old(gerrcnt));\n@\nensures A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ==>\n@\n(\\ r e s u l t\n== EC_TEMP);\n@\n@ behavior TempOK:\n@\nensures A_TempReadOK(T1,T2) ==>\n@\n(gModuleTemp == temp_average(T1,T2));\n@\nensures A_TempReadOK(T1,T2) ==> (\\ r e s u l t\n== EC_NO_ERROR);\n@\nensures A_TempReadOK(T1,T2) ==> (gerrcnt == 0);\n@\n..."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        356.2,
+        532.8,
+        393.1
+      ],
+      "text": "As one can see in the example above, we used a naming convention to indicate that certain predicates\nreplace assumes clauses. However, this approach is not very elegant and has additional disadvantages\nthat are discussed in the next subsection."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        396.9,
+        532.8,
+        433.7
+      ],
+      "text": "The veriﬁcation attempt revealed another weakness in the natural language speciﬁcation – it is am-\nbiguous with respect to the calculated module temperature in case of permanent temperature discrepancy.\nHere again is the implementation correct but the speciﬁcation text is misleading."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        452.6,
+        225.1,
+        463.4
+      ],
+      "text": "6.3\nBehavior Speciﬁcations"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        474.4,
+        532.8,
+        524.9
+      ],
+      "text": "Without assumes clauses it is no longer possible to use complete and disjoint clauses, i.e. it is not\npossible anymore to use the tool to simply prove completeness and consistency (i.e. “disjointedness”)\nof the speciﬁcation. As a work-around, one can formulate completeness and consistency properties with\nensures clauses. Completeness is formulated as follows:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        532.7,
+        425.4,
+        565.7
+      ],
+      "text": "@ ensures A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) ||\n@\nA_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) ||\n@\nA_TempReadOK(T1,T2);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.2,
+        574.9,
+        216.7,
+        584.6
+      ],
+      "text": "Consistency is expressed as"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        592.6,
+        455.3,
+        661.4
+      ],
+      "text": "@ ensures ! (( A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre))) ||\n@\n(A_TempReadFailTrans(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadOK(T1,T2)) ||\n@\n(A_TempReadFailPerm(T1,T2,\\at(gerrcnt ,Pre)) &&\n@\nA_TempReadOK(T1,T2)));"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 8,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        670.6,
+        532.8,
+        693.9
+      ],
+      "text": "For consistency speciﬁcations with many predicates this easily becomes complicated and nontrans-\nparent."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "36\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        74.4,
+        532.8,
+        138.4
+      ],
+      "text": "When taking this problem and the discussion of the previous subsection into account, it is bet-\nter to avoid input values obtained from subroutine calls and to add this as a rule to the design stan-\ndards.\nIn our example, the calling function of cbit check temperature would call adc read,\nacq measure temp, cbit check temperature, and cbit set work cond in a row. This would also\nﬂatten the call hierarchy which has additional advantages as explained in the next subsection."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        142.2,
+        532.8,
+        273.9
+      ],
+      "text": "There is a subtle ﬂaw in the original natural language speciﬁcation of cbit check temperature as\nwell as in its formal counterpart. The function sets the module variable WorkCondition but this is not\nspeciﬁed for all cases. It is implicitly assumed that it is not modiﬁed in these cases (which is correct),\nbut formally an implementation is free to modify the working condition by any value. Such omissions\ncan become critical if speciﬁcations are part of interface contracts. The method and the notation itself\ncannot prevent such speciﬁcation errors. The problem is addressed by DO-333 in objective FM.5-8 of\ntable FM.C-7 (Veriﬁcation Coverage of Software Structure is achieved). This objective refers to section\nFM.6.7.1.3 (Completeness of the Set of Requirements) that states that for all outputs, the required input\nconditions must have been speciﬁed. The output that must be considered here is the internal module\nvariable WorkCondition."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        293.2,
+        239.7,
+        303.9
+      ],
+      "text": "6.4\nSpeciﬁcation Proliferation"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        314.9,
+        532.8,
+        351.8
+      ],
+      "text": "The original description of cbit check temperature states that, if the module temperature is out-\nside the range between TEMP MIN and TEMP MAX, the module variable WorkCondition shall be set to\nNCD TEMP LOW or NCD TEMP HIGH respectively by calling cbit set work cond (see section 5)."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        96.2,
+        355.6,
+        235.2,
+        365.3
+      ],
+      "text": "This was formalized as follows:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        374.0,
+        437.4,
+        395.1
+      ],
+      "text": "@\nensures (A_TempReadOK(T1,T2) && TempTooCold(T1,T2)) ==>\n@\n(gWorkCond == NCD_TEMP_LOW);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        405.0,
+        532.8,
+        441.8
+      ],
+      "text": "This cannot be proved because cbit set work cond only overwrites the working condition if the\ncurrent value of the working condition is equal to NCD IDLE EMIT (see section 5). The corrected speci-\nﬁcation (which can be proved) is"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        91.6,
+        450.5,
+        425.4,
+        483.5
+      ],
+      "text": "@\nensures (A_TempReadOK(T1,T2) && TempTooCold(T1,T2) &&\n@\ngWorkCond == NCD_IDLE_EMIT) ==>\n@\n(gWorkCond == NCD_TEMP_LOW);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        493.5,
+        532.8,
+        543.9
+      ],
+      "text": "This speciﬁcation repeats parts of the speciﬁcation of cbit set work cond. It is an example of\nspeciﬁcation proliferation where higher level functions partially repeat and aggregate those of lower\nlevel functions. It leads to redundancy in the speciﬁcations which in turn leads to a higher maintenance\neffort, and it counteracts to a certain extent the well established information hiding heuristic."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        547.7,
+        532.8,
+        611.6
+      ],
+      "text": "One option to alleviate the speciﬁcation proliferation is keeping the call hierarchy as ﬂat as possible\n(e.g. by avoiding input values from subroutine calls). However, this might not be possible for large and\ncomplex programs. Another option is to move all algorithmic complexity to the lowest levels of the\ncall hierarchy and use formal speciﬁcations only at these levels. The higher level functions should have\nsimple logic (at best, only call sequences) that can be easily veriﬁed by code review."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 9,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        615.4,
+        532.8,
+        652.3
+      ],
+      "text": "Another alternative is to introduce predicates for the expressions shared in the speciﬁcations. A sim-\nilar approach using “speciﬁcation macros” has been used in the Verisoft project for recurring annotations\n[5]. However, this technique cannot be demonstrated with the small example used in this study."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n37"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        73.6,
+        334.0,
+        84.3
+      ],
+      "text": "6.5\nWP Plugin does not support Math Functions"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        95.3,
+        532.8,
+        145.8
+      ],
+      "text": "The function acq measure temp converts the digitized voltage readings of the temperature dependent\nresistors (NTC1 and NTC2 in Fig. 1) into temperature values. In our ﬁrst speciﬁcation attempt we\nformulated the post-condition on the output variables temp1 and temp2 with a logical function that used\nthe exponential function exp as shown in the code extract below:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.7,
+        154.6,
+        234.3,
+        175.5
+      ],
+      "text": ". . .\n//@ ghost uint16_t D1, D2;"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.7,
+        178.5,
+        437.5,
+        295.0
+      ],
+      "text": ". . .\n/*@\nl o g i c\nreal R( inte ger T) =\n@\n10000.0 *\\exp(3988.0*(1.0/(T+273.15) -1.0/298.15));\n@\n@\nl o g i c\nreal U( inte ger T) = (5.0*R(T))/(R(T)+5360.0);\n@\n@\nl o g i c\ni nteger D( inte ger T) = \\floor(250.0*U(T)+0.5);\n@*/\n...\n/*@"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        80.4,
+        298.7,
+        413.6,
+        366.8
+      ],
+      "text": "@ ,,,\n@ ensures D(*temp1) >= D1 > D(*temp1 + 1);\n@ ensures D(*temp2) >= D2 > D(*temp2 + 1);\n@ ...\n@*/\nvoid acq_measure_temp( u i n t 1 6 t * temp1, u i n t 1 6 t * temp2);"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        376.5,
+        532.8,
+        440.7
+      ],
+      "text": "The logical function D(T) expresses the relation between the temperature and the digitized voltage\nreading. Is is deﬁned by the temperature characteristic of the NTCs and the electrical circuit design. The\nghost variables D1 and D2 represent the digitized voltage readings returned by function adc read – we\nhave used here the same approach as in section 6.2. The ensures clauses use the logical function to\nconstrain the values of the output variables temp1 and temp2."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        444.4,
+        532.8,
+        521.9
+      ],
+      "text": "We had to learn that the WP plugin in the version used for the study did not recognize standard\nmath functions. It is possible to extent the WP plugin to incorporate own deﬁnitions of these functions.\nThis is not a trivial task and very likely out of scope for SMEs. However, a speciﬁcation of math\nfunctions would be very useful across many formal speciﬁcation projects. Section 3.2 of the ACSL\nmanual [4] announces a library for logic speciﬁcations of math functions which would be very helpful\nfor requirements speciﬁcations as intended here."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        525.6,
+        532.8,
+        576.1
+      ],
+      "text": "In a second attempt we deﬁned the logical function D(T) as a piece-wise linear approximation with\nghost arrays containing the sampling points. This was accepted by the WP plugin, but the veriﬁcation\nattempt failed due to timeouts. We were not able to explain the timeouts in the time available for the\nstudy."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        579.9,
+        532.8,
+        603.2
+      ],
+      "text": "Note that the implementation of the function acq measure temp does not use math functions but\niterates through a look-up table of 100 pre-calculated values."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        622.5,
+        306.4,
+        633.3
+      ],
+      "text": "6.6\nCompiler speciﬁc Language Extensions"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 10,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        644.3,
+        532.8,
+        681.1
+      ],
+      "text": "The source code of the real world example uses compiler speciﬁc language extensions for easier access\nto hardware registers. These language extensions are obviously not known in standard C and therefore\nnot in the WP plugin. There are three possible solutions to this problem:"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "38\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        162.7,
+        80.9,
+        449.3,
+        90.6
+      ],
+      "text": "Table 1: Veriﬁcation Status of Temperature Monitoring Functions"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        145.8,
+        97.1,
+        463.4,
+        120.4
+      ],
+      "text": "Proof Obligations\nFunction\nscheduled\nvalid\nunknown\ntimed out"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        145.8,
+        130.6,
+        463.5,
+        181.0
+      ],
+      "text": "cbit set work cond\n6\n5\n1\n0\ncbit check temperature\n22\n17\n5\n0\nacq measure temp\n237\n221\n1\n15\nadc read\n-\n-\n-\n-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        206.6,
+        294.4,
+        216.3
+      ],
+      "text": "1. Ban compiler speciﬁcs by coding standard."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        225.1,
+        532.8,
+        248.4
+      ],
+      "text": "2. Deﬁne semantics of compiler speciﬁcs to make it known to WP plugin. This is very laborious and\nhas not been tried."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        92.9,
+        257.2,
+        527.8,
+        266.9
+      ],
+      "text": "3. Only use compiler speciﬁcs in very small routines at the lowest layer and review these manually."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        278.7,
+        532.8,
+        302.0
+      ],
+      "text": "The last option is probably the most practical solution, and should be enforced by corresponding\ndesign and coding rules."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        321.3,
+        376.3,
+        332.0
+      ],
+      "text": "6.7\nModelling Hardware for Hardware Access Functions"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        343.1,
+        532.8,
+        393.5
+      ],
+      "text": "One property of avionics software is that it needs hardware related programming (section 3). Speciﬁ-\ncation of hardware access functions requires modelling of hardware in ACSL. The hardware interacts\nwith the external world which operates independently of the software so that the hardware modiﬁes the\ncontent of program variables in a way that is not visible in program statements."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        397.3,
+        532.8,
+        420.6
+      ],
+      "text": "ACSL offers so called volatile ghost variables to model side effects such as hardware interaction but\nthis concept was not implemented in the Fluorine version of Frama-C that was used for the study."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        424.4,
+        532.8,
+        474.8
+      ],
+      "text": "The solution to this obstacle is the same as in section 6.6: all hardware access shall be concentrated\ninto small subroutines which is common programming practice anyway. These hardware access func-\ntions are formally speciﬁed like the other functions, but then reviewed manually for compliance with the\nLLR instead of using automated proof."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        478.6,
+        532.8,
+        515.4
+      ],
+      "text": "The micro controller that was used in the project provided up to sixteen ADC channels onboard. We\nmodelled the set of ADC channels as a ghost array and used this model to specify and partially verify\nthat the correct ADC channels were used for temperature monitoring."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        538.3,
+        236.0,
+        551.2
+      ],
+      "text": "7\nVeriﬁcation Summary"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        565.6,
+        530.6,
+        575.4
+      ],
+      "text": "Table 1 provides an overview over the veriﬁcation attempt of all four functions considered in this study."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 11,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        579.2,
+        532.8,
+        656.7
+      ],
+      "text": "The WP plugin could not be executed on adc read because of the non-standard C statements in the\nsource, see section 6.7. We were able to explain all proof obligations for which a proof attempt failed\nexcept for the 15 proof obligations of acq measure temp that timed out. We were not able to conclude\nthe analysis of the problem due to lack of time. It is not uncommon to use alternative provers (which is\nsupported in Frama-C), but this requires additional effort to understand, install, conﬁgure and use these\nprovers."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n39"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        71.9,
+        145.4,
+        84.8
+      ],
+      "text": "8\nResults"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        99.3,
+        532.8,
+        122.6
+      ],
+      "text": "This section matches the experience made in conducting this experiment against the criteria established\nin section 2."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        142.2,
+        532.8,
+        179.2
+      ],
+      "text": "Familiarity with Notation and Method.\nWe had some exposure to formal methods from past experi-\nence with algebraic speciﬁcations and with the formal notation Z ([16]) as well as his participation in the\nresearch project Verisoft XT, but did not have working knowledge of ACSL and the Frama-C tool suite."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        183.0,
+        532.8,
+        233.4
+      ],
+      "text": "The ACSL notation is quite close to the C programming language syntax, a couple of additional\nlanguage constructs must be familiarized. However, even the simple example that had been chosen for\nthis study required some more sophisticated concepts such as ghost variables, logic functions, axioms\nand labels. As a consequence, the speciﬁcations are not simple to read for the untrained."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        237.2,
+        532.8,
+        260.5
+      ],
+      "text": "One particular difﬁculty is to ﬁnd the correct and most efﬁcient loop invariant, which however is a\ncommon problem to formal proof."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        264.3,
+        532.8,
+        301.1
+      ],
+      "text": "It should be noted that the amount of instrumentation in form of assertions and loop invariants is in\nthe same order of magnitude as the size of the source code, or even exceeds it. This is to be expected and\nin line with DO-178 objectives where all source code must be traceable to requirements."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        320.7,
+        532.8,
+        371.3
+      ],
+      "text": "Complexity of the Formal Language.\nThe language is very close to C syntax and is therefore familiar\nto C programmers. However, for more sophisticated speciﬁcation tasks, the available ACSL constructs\nneed a much deeper knowledge. Some speciﬁcation tasks require learning of additional languages (e.g.\nYA or LTL for Aora¨ı)."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        390.9,
+        532.8,
+        427.9
+      ],
+      "text": "Training.\nWe are only aware of training sessions at conferences, and of courses and project consul-\ntancy that had been offered by the Fraunhofer FOKUS institute. Also the recently founded company\nTrustinSoft offers consultancy for Frama-C."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        447.5,
+        532.8,
+        484.5
+      ],
+      "text": "Information Sources.\nA few online resources are available, mostly tutorials and papers. The most\nefﬁcient source of information is the Frama-C mailing list, accessible via the Frama-C Website [13]\nwhere the members of the Frama-C community provide fast and accurate advice."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        504.1,
+        532.8,
+        568.2
+      ],
+      "text": "Tool Maturity.\nWe had difﬁculties installing the tool set on our Linux distribution (Archlinux 3.14.4-1)\nand on Cygwin over Microsoft Windows 7. With assistance of the tools mailing list and the forum of the\nLinux distribution we managed to install a command line version of Frama-C with the WP plugin and\nthe Alt-Ergo proof engine on the Linux system. Although problems early on in the tool’s usage can have\ndetrimental effects on an organization’s acceptance of the tool, this is considered a minor problem."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        572.0,
+        532.8,
+        595.3
+      ],
+      "text": "The WP plugin should be extended to include all ACSL features and support of mathematical func-\ntions."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 12,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        614.9,
+        532.8,
+        679.0
+      ],
+      "text": "User Guidance provided by Tool.\nThe tool, even the command line version, highlights the goals that\ncannot be proved. It is possible to record the veriﬁcation conditions that the tool generates. However,\nthese are formulated in an intermediate language as input to the prover which is quite different to the C\nor even ACSL syntax. Analysis of veriﬁcation conditions requires deep knowledge of automated prover\ntechnologies."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "40\nACSL and Frama-C"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        74.4,
+        532.8,
+        124.8
+      ],
+      "text": "We were not able to prove all generated proof obligations and could not explain all discrepancies\nin the time that was allocated for this study. It may be possible that the Frama-C GUI together with\ninteractive provers provide more debugging support – which we could not test due to the aforementioned\ninstallation problems."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        147.7,
+        169.3,
+        160.6
+      ],
+      "text": "9\nConclusion"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        175.0,
+        532.8,
+        225.4
+      ],
+      "text": "During analysis several smaller deﬁciencies were discovered in the low-level requirements. The formal-\nization of natural language requirements into ACSL is an excellent tool to “debug” speciﬁcations and\nto improve their quality. Moreover, the formalization helps to achieve many of the DO-178C objectives\nrelated to LLR."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        229.2,
+        532.8,
+        293.2
+      ],
+      "text": "At this time of writing, we recommend to use ACSL and Frama-C only in highly safety critical ap-\nplications and even there only in areas that need extra scrutiny. And even so, the team must be supported\nby an experienced consultant for both tool and method who can provide immediate assistance in case\nspeciﬁcation or veriﬁcation problems occur. We also suggest to collect and publish a set of speciﬁcation\npatterns or best practices similar to those for Z [17, 19]."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        297.0,
+        532.8,
+        360.9
+      ],
+      "text": "If formal speciﬁcation is used, then additional rules must be added to the software design and coding\nstandards in order to facilitate formal veriﬁcation. Such rules would include the reduction of the call\nhierarchy, the reduction of internal state where possible and the increase of parameter passing as main\nmethod of data ﬂow. The decision to use ACSL for speciﬁcation and veriﬁcation will shape the software\ndesign and coding practice."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        364.7,
+        532.8,
+        428.7
+      ],
+      "text": "Since formal methods have made their way into aviation standards and guidelines it is to be expected\nthat they will be mandated in certain areas in the future, if not by the certiﬁcation authorities, then by\nmajor aerospace companies like Airbus and Dassault. Since the WP plugin did not fully implement\nthe ACSL language standard at the time of the experiment, we also recommend to observe the further\ndevelopment and to repeat this study in one or two years."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        451.5,
+        145.9,
+        464.4
+      ],
+      "text": "References"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        477.9,
+        532.8,
+        486.8
+      ],
+      "text": "[1] (2012): EASA Certiﬁcation Memo CM-SWCEH-002 Software Aspects of Certiﬁcation. Technical Report"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        489.9,
+        421.9,
+        498.8
+      ],
+      "text": "EASA CM-SWCEH002 Issue 01 Revision 1, European Aviation Safety Agency."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        504.8,
+        451.2,
+        513.8
+      ],
+      "text": "[2] ANSI/ISO C Speciﬁcation Language. Available at http://frama-c.com/acsl.html."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        519.8,
+        532.8,
+        528.7
+      ],
+      "text": "[3] Patrick Baudin, Loic Correnson & Zaynah Dargaye (2013): WP Plug-in Manual. Version 0.7 for Fluorine-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        531.7,
+        192.4,
+        540.6
+      ],
+      "text": "20130601. CEA LIST."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        546.6,
+        532.8,
+        555.6
+      ],
+      "text": "[4] Patrick Baudin, Pascal Cuoq, Jean-Christophe Filliˆatre, Claude March´e, Benjamin Monate, Yannick Moy &"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        558.6,
+        532.8,
+        579.5
+      ],
+      "text": "Virgile Prevosto (2013): ACSL: ANSI/ISO C Speciﬁcation Language. Version 1.7. Technical Report, CEA\nLIST, Software Reliability Laboratory. Available at http://frama-c.com/download/acsl.pdf."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        585.5,
+        532.8,
+        594.4
+      ],
+      "text": "[5] C. Baumann, T. Bormer, H. Blasum & S. Tverdyshev (2011): Proving Memory Separation in a Microker-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        597.5,
+        532.8,
+        630.3
+      ],
+      "text": "nel by Code Level Veriﬁcation. In: Object/Component/Service-Oriented Real-Time Distributed Computing\nWorkshops (ISORCW), 2011 14th IEEE International Symposium on, pp. 25–32, DOI:10.1109/ISORCW.\n2011.14."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        636.3,
+        532.8,
+        645.2
+      ],
+      "text": "[6] Christoph Baumann, Bernhard Beckert, Holger Blasum & Thorsten Bormer (2009): Better Avionics Software"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 13,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        648.3,
+        532.8,
+        669.1
+      ],
+      "text": "Reliability by Code Veriﬁcation – A Glance at Code Veriﬁcation Methodology in the Verisoft XT Project. In:\nEmbedded World 2009 Conference, Franzis Verlag, Nuremberg, Germany."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        38.6,
+        532.8,
+        48.3
+      ],
+      "text": "F. Dordowsky\n41"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        75.1,
+        532.8,
+        84.0
+      ],
+      "text": "[7] Holger Blasum, Frank Dordowsky, Bruno Langenstein & Andreas Nonnengart (2012): DO-178C Compli-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        87.0,
+        532.8,
+        107.9
+      ],
+      "text": "ance of Verisoft Formal Methods. In: Proceedings of the Embedded Real Time Software and Systems Con-\nference, 1. - 3. February, Toulouse."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        113.9,
+        532.8,
+        122.8
+      ],
+      "text": "[8] Jochen Burghardt, Jens Gerlach amd Liangliang Gu, Kerstin Hartig, Hans Pohl, Juan Soto & Kim Vollinger"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        125.9,
+        521.4,
+        134.8
+      ],
+      "text": "(2011): ACSL By Example. Towards a Veriﬁed C Standard Library. Technical Report, Fraunhofer FIRST."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        84.2,
+        140.8,
+        532.8,
+        149.7
+      ],
+      "text": "[9] (2007): Common Criteria for Information Technology Security Evaluation. Part 3: Security Assurance Com-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        152.8,
+        134.8,
+        161.7
+      ],
+      "text": "ponents."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        167.7,
+        532.8,
+        176.6
+      ],
+      "text": "[10] Lo¨ıc Correnson, Pascal Cuoq, Florent Kirchner, Virgile Prevosto, Armand Puccetti, Julien Signoles & Boris"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        179.7,
+        532.8,
+        200.6
+      ],
+      "text": "Yakobowski (2013): Frama-C User Manual. Release Fluorine-20130601. Available at http://frama-c.\ncom/download/frama-c-user-manual.pdf."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        206.6,
+        501.8,
+        215.5
+      ],
+      "text": "[11] (2011): RTCA DO-178C Software Considerations in Airborne Systems and Equipment Certiﬁcation."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        221.5,
+        423.5,
+        230.4
+      ],
+      "text": "[12] (2011): RTCA DO-333 Formal Methods Supplement to DO-178C and DO-278A."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        236.5,
+        375.3,
+        245.4
+      ],
+      "text": "[13] Frama-C Software Analyzers. Available at http://frama-c.com/."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        251.4,
+        532.8,
+        260.3
+      ],
+      "text": "[14] John Rushby (1993): Formal Methods and the Certiﬁcation of Critical Systems. Technical Report SRI-CSL-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        263.4,
+        390.7,
+        272.3
+      ],
+      "text": "93-7, Computer Science Laboratory, SRI International, Menlo Park, CA."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        278.3,
+        532.8,
+        287.2
+      ],
+      "text": "[15] Jean Souyris, Virginie Wiels, David Delmas & Herv´e Delseny (2009): Formal Veriﬁcation of Avionics Soft-"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        290.3,
+        532.8,
+        323.1
+      ],
+      "text": "ware Products. In Ana Cavalcanti & Dennis Dams, editors: FM 2009: Formal Methods, Lecture Notes in\nComputer Science 5850, Springer Berlin / Heidelberg, pp. 532–546, DOI:10.1007/978-3-642-05089-3_\n34."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        329.1,
+        532.8,
+        338.0
+      ],
+      "text": "[16] J. M. Spivey (1998): The Z Notation: A Reference Manual, 2nd edition edition. Prentice Hall International"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        341.1,
+        141.1,
+        350.0
+      ],
+      "text": "(UK) Ltd."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        356.0,
+        532.8,
+        364.9
+      ],
+      "text": "[17] Susan Stepney, Fiona Polack & Ian Toyn (2003): A Z Patterns Catalogue I: Speciﬁcation and Refactorings."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        368.0,
+        453.3,
+        376.9
+      ],
+      "text": "Technical Report YCS-2003-349, Department of Computer Science, University of York."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        382.9,
+        532.8,
+        391.8
+      ],
+      "text": "[18] Nicolas Stouls & Virgile Prevosto (2015): Aorai Plugin Tutorial. Technical Report, INRIA. Available at"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        394.9,
+        377.7,
+        403.8
+      ],
+      "text": "http://frama-c.com/download/frama-c-aorai-manual.pdf."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        409.8,
+        532.8,
+        418.7
+      ],
+      "text": "[19] Samuel H. Valentine, Susan Stepney & Ian Toyn (2004): A Z Patterns Catalogue II: Deﬁnitions and Laws."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        421.8,
+        453.3,
+        430.7
+      ],
+      "text": "Technical Report YCS-2004-383, Department of Computer Science, University of York."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        436.7,
+        337.8,
+        445.7
+      ],
+      "text": "[20] VCC Website. Available at http://vcc.codeplex.com/."
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        79.2,
+        451.7,
+        532.8,
+        460.6
+      ],
+      "text": "[21] L.M.G. de Vries (1996): Applying Formal Methods in the DO-178B Certiﬁcation Process. Technical Report"
+    },
+    {
+      "paper_id": "1508.03894",
+      "file_name": "1508.03894_An_experimental_Study_using_ACSL_and_Fra.pdf",
+      "page_number": 14,
+      "section": "Abstract / Introduction",
+      "bbox": [
+        101.3,
+        463.6,
+        440.8,
+        472.5
+      ],
+      "text": "NLR TP 95547, National Aerospace Laboratory NLR, Amsterdam, The Netherlands."
+    }
+  ]
+}
