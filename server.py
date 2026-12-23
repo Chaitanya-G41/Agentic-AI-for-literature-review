@@ -949,6 +949,7 @@ def run_extraction_agent_api():
     """
     from src.ingestion.parser import parse_pdf_file
     from src.agents.extraction import run_extraction_agent
+    from src.agents.llm_manager import LLMManager
 
     active_ids = _get_active_corpus_ids()
     pdf_files = sorted(glob.glob(os.path.join(PDF_DIR, "*.pdf")))
@@ -979,6 +980,7 @@ def run_extraction_agent_api():
             }
         raise HTTPException(status_code=400, detail="No PDF files in corpus to extract")
 
+    manager = None
     for pdf_path in pdf_files:
         pdf_name = os.path.basename(pdf_path)
         paper_id = pdf_id(pdf_name)
@@ -999,9 +1001,10 @@ def run_extraction_agent_api():
         with open(parsed_json_path, "w", encoding="utf-8") as f:
             json.dump(parsed_doc, f, indent=2, ensure_ascii=False)
 
-        schema = run_extraction_agent(parsed_json_path, output_dir=SCHEMAS_DIR)
+        if manager is None:
+            manager = LLMManager()
+        schema = run_extraction_agent(parsed_json_path, output_dir=SCHEMAS_DIR, llm_manager=manager)
         extracted_schemas.append(schema.dict() if hasattr(schema, "dict") else schema)
-        time.sleep(1)
 
     return {
         "status": "completed",
